@@ -1,0 +1,43 @@
+{
+  "number": 284,
+  "volume": 24,
+  "year": 2002,
+  "month": 9,
+  "label": "Eylül 2002",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 794
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 794
+    }
+  },
+  "articles": [
+    "gunumuzun-karasevdalilari",
+    "bilim-ve-teknoloji-ufuklari",
+    "ruh-ve-kalbimizin-canliligi",
+    "kazlarin-sirli-dunyasi",
+    "karakter-egitimi-nicin-onemlidir",
+    "asagilik-kompleksine-bir-sebeb",
+    "beklenen-misafir",
+    "ekip-calismasi",
+    "vahdet-ve-kesret-1",
+    "cignerken-dilimizi-isirirsak",
+    "biyolojik-periskoplar-devekuslari",
+    "gurbet-sadece-ona-gurbet",
+    "yeni-ufuklar-acabilecek-bir-teknoloji-iletken-organik-polimerler",
+    "damlalar",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "number": 299,
+  "volume": 25,
+  "year": 2003,
+  "month": 12,
+  "label": "Aralık 2003",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 814
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 816
+    }
+  },
+  "articles": [
+    "musluman-ufkundan-dunya-ve-icindekiler",
+    "yer-ve-gok-bitisikken-nasil-ayrildi",
+    "ruhum-buna-dayanamaz",
+    "karakter-egitiminde-mizac",
+    "gozlerinden-hayat-akan",
+    "kemiklere-giydirilen-kaslar",
+    "cocuk-egitiminde-uygun-mesajlar",
+    "hayat-sabra-denktir",
+    "varidat-ve-mevhibe",
+    "bir-arada-yasama-sanati",
+    "altin-oran",
+    "tembellikten-kurtulma",
+    "nurlar-tekrar-tekrar-okunsun-diye",
+    "cocuk-deyip-gecmeyin",
+    "damlalar",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

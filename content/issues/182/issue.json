@@ -1,0 +1,46 @@
+{
+  "number": 182,
+  "volume": 16,
+  "year": 1994,
+  "month": 3,
+  "label": "Mart 1994",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 766,
+      "height": 1112
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 761,
+      "height": 1098
+    }
+  },
+  "articles": [
+    "bayram",
+    "yeni-bir-bakis-acisiyla-saglik",
+    "firtina",
+    "kalbin-gorevini-ustlenen-sirt-kaslari",
+    "bilgisayar-aglari",
+    "biyolojik-toprak-islahi-bioremeditasyon",
+    "canakklae-sehitlerine",
+    "otolitlerde-sakli-ciltler-dolusu-malumat",
+    "cihad-ruhu",
+    "haya",
+    "bilinmeyen-yonleriyle-incir",
+    "her-tarafi-karartan-kara-duman",
+    "teknolojinin-bugunu",
+    "bilgisayariniza-asi-yaptirdiniz-mi",
+    "savunma-kamburu",
+    "insanin-ebed-ozlemi-ve-utopyalar",
+    "4460",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

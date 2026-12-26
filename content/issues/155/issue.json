@@ -1,0 +1,44 @@
+{
+  "number": 155,
+  "volume": 13,
+  "year": 1991,
+  "month": 12,
+  "label": "Aralık 1991",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 872
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 818
+    }
+  },
+  "articles": [
+    "dinin-yenilmeyen-gucu",
+    "biyolojide-gayecilik",
+    "egitimde-yabanci-dil",
+    "yanardaglar",
+    "isiga-gonul-verenler",
+    "suclu-kim",
+    "daglarin-secdesi",
+    "ravza",
+    "yakin",
+    "hersey-buyuk-patlama-ile-mi",
+    "buyuk-aksiyonda-ilk-merhale",
+    "pamuk-arilari-devriye-geziyor",
+    "iki-insan-olmak-ister-misiniz",
+    "bulmaca",
+    "ilim-damlalari",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

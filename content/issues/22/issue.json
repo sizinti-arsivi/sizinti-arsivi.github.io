@@ -1,0 +1,40 @@
+{
+  "number": 22,
+  "volume": 2,
+  "year": 1980,
+  "month": 11,
+  "label": "Kasım 1980",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 498,
+      "height": 730
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 550,
+      "height": 739
+    }
+  },
+  "articles": [
+    "merhamet",
+    "icimizdeki-idareci",
+    "tesadufiligin-muhasebesi",
+    "trombosit-ve-vazifeleri",
+    "zitlik-ve-mutluluk",
+    "vucudumuzdaki-karakollar",
+    "onun-sahitleri",
+    "benlik-ve-ilim",
+    "telepati",
+    "atomda-fisyon-olayi",
+    "sorular-ve-cevaplar",
+    "bulbulun-figanesi"
+  ],
+  "olcu": "olculer-ve-guzel-sozler",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

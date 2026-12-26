@@ -1,0 +1,45 @@
+{
+  "number": 278,
+  "volume": 24,
+  "year": 2002,
+  "month": 3,
+  "label": "Mart 2002",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 795
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 810
+    }
+  },
+  "articles": [
+    "olum",
+    "dunyanin-yasi-ve-uranyum-kursun-metodunun-problemleri",
+    "esir-maddesi-arius-ve-newton",
+    "hafizanin-molekul-perdesi",
+    "akrebin-kiskacinda",
+    "meslek-seciminde-kisilik-bandlarinin-onemi",
+    "elektrik-kullanarak-avlanan-balik",
+    "bir-leyla-duslemesi",
+    "bursali-edhem-sogutlu-yusuf-kayserili-huseyin-cavus",
+    "zurafanin-boynundan",
+    "yogun-empati",
+    "ii-abdulhamidin-ingiliz-siyaseti",
+    "telkinden-vesvese-ve-supheye",
+    "biz-ne-oluyoruz",
+    "uzun-yasamada-4-kromozom",
+    "damlalar",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

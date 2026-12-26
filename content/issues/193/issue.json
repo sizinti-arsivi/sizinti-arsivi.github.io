@@ -1,0 +1,46 @@
+{
+  "number": 193,
+  "volume": 17,
+  "year": 1995,
+  "month": 2,
+  "label": "Şubat 1995",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 795
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 795
+    }
+  },
+  "articles": [
+    "bizim-dunyamiz-veya-cehennemde-berd-u-selam",
+    "insanligin-yuzkarasi",
+    "dorduncu-boyut",
+    "sanli-maziyi-dusunurken",
+    "bati-liberalizmi-ve-ferdi-hurriyet",
+    "sunnet-uzerine",
+    "dostlukta-sefkat-cenneti",
+    "isik-yol",
+    "edeb",
+    "mucize-uzerine-bir-tartisma",
+    "odur-egrilige-duzun-hamlesi",
+    "koku-ile-tedavi",
+    "kitaplar-arasinda",
+    "tarih-perspektifi",
+    "sirlarin-perde-onu",
+    "his-ve-dusunce-ufku",
+    "sizinle-yuzyuze",
+    "1706"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

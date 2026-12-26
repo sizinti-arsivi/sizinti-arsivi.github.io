@@ -1,0 +1,46 @@
+{
+  "number": 156,
+  "volume": 13,
+  "year": 1992,
+  "month": 1,
+  "label": "Ocak 1992",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 891
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 897
+    }
+  },
+  "articles": [
+    "isik-evler",
+    "yaralar-nasil-iyilesir",
+    "yunusun-gurbette-sila-yolculugu",
+    "sinir-cidarlarinin-cokusu",
+    "bilim-ve-mutluluk",
+    "topragin-ucretsiz-iscileri",
+    "edebiyatin-sanat-yonu-ve-islami-fonksiyonu",
+    "sabir-cilesi",
+    "musahede",
+    "tevbe",
+    "baliklarda-besin-alma-yollari",
+    "teknolojinin-bugunu",
+    "gunumuz-aydinlarina-ithaf",
+    "sentetik-yaglar-ve-zeytinyagi",
+    "bilimden-imana",
+    "olum-gercegi-ve-biz",
+    "bulmaca",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

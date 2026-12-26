@@ -1,0 +1,38 @@
+{
+  "number": 43,
+  "volume": 4,
+  "year": 1982,
+  "month": 8,
+  "label": "Ağustos 1982",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 741,
+      "height": 1029
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 741,
+      "height": 1045
+    }
+  },
+  "articles": [
+    "bayram",
+    "adele-ve-kemiklerdeki-sir",
+    "yalnizlik-ve-taranci-nesli",
+    "kulucka-parazitleri",
+    "sanat-ve-guzellik",
+    "sibernetik",
+    "tarihte-bu-ay",
+    "bir-ama-cocugun-tahassuru",
+    "devamli-bir-denge",
+    "otelere-seyahat"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

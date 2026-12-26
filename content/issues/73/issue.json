@@ -1,0 +1,42 @@
+{
+  "number": 73,
+  "volume": 7,
+  "year": 1985,
+  "month": 2,
+  "label": "Şubat 1985",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 765,
+      "height": 1118
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 767,
+      "height": 1126
+    }
+  },
+  "articles": [
+    "izdirabla-butunlesen-ruhlar",
+    "deniz-taraginin-esrarli-serencamesi",
+    "zararli-aliskanliklar",
+    "insan-dostu-karincalar",
+    "kizilotesi-dedektor",
+    "avlanma-ve-avlanma-kutbunda-ahenk",
+    "yabanci-kuslara-firsat-yok",
+    "izdirap",
+    "penceredeki-isaretciler",
+    "ortacagda-tababet",
+    "mercanlara-acilan-pencereler",
+    "enteresan-bir-tesbit-demirin-sakladigi-sir",
+    "modern-ilalcilar",
+    "genclik-1"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

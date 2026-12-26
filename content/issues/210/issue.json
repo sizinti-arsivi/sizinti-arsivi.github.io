@@ -1,0 +1,46 @@
+{
+  "number": 210,
+  "volume": 18,
+  "year": 1996,
+  "month": 7,
+  "label": "Temmuz 1996",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 537,
+      "height": 767
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 548,
+      "height": 768
+    }
+  },
+  "articles": [
+    "ahlak-aski",
+    "kanser-tedavisinde-umit-isigi-kok-hucre-nakli",
+    "dunden-bugune-deli-dana",
+    "canlilarda-donma-toleransi",
+    "kainatin-kader-ve-nizami",
+    "tabiat-eczanesinden-sogan",
+    "cevre-muhendisi-bitkiler",
+    "aynalar-yolumu-kesti",
+    "medinenin-gulu",
+    "gaybet",
+    "kiriklarda-sivi-kemik-tedavisi",
+    "hak-dostu-uzerine",
+    "bilim-sermayenin-emrine-girince",
+    "kosucu-kus",
+    "fen-ve-teknoloji-dunyasindan",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

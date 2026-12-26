@@ -1,0 +1,42 @@
+{
+  "number": 192,
+  "volume": 16,
+  "year": 1995,
+  "month": 1,
+  "label": "Ocak 1995",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 757,
+      "height": 1104
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 766,
+      "height": 1101
+    }
+  },
+  "articles": [
+    "inanan-gonuller",
+    "iki-goz-iki-kulak",
+    "modern-bilimin-dusundurdukleri",
+    "yabanci-kelimelerle-savasalim-mi",
+    "bize-gore-biyolojik-degisim",
+    "yagmur-yagarken",
+    "asiri-sismanligin-tedavisi",
+    "isar",
+    "kokler",
+    "fikre-dusen-golge",
+    "kuvarslarin-tilsimli-parlakligi",
+    "yanmak-vakti",
+    "dezenfromasyon",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

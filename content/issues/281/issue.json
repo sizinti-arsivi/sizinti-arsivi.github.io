@@ -1,0 +1,43 @@
+{
+  "number": 281,
+  "volume": 24,
+  "year": 2002,
+  "month": 6,
+  "label": "Haziran 2002",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 790
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 787
+    }
+  },
+  "articles": [
+    "ey-arkadas",
+    "insan-benligini-kesfetme-yolculugunda",
+    "incir",
+    "alperenlere-selam-olsun",
+    "fosiller-evrime-hayir-diyor",
+    "yumurta-kabugu-gozenekleri-ve-ideal-boyutlandirma",
+    "harbi-sulh-vasitasi-olarak-kullanan-lider-selahaddin-eyyubi",
+    "kelimelerin-azizligi-ve-iki-abdullah",
+    "akil-baska-yurek-baska-siir",
+    "anneden-gecen-enerji-santralleri-mitokondriler",
+    "allaha-emanet",
+    "sifali-bitkiler-kusuvezi",
+    "can-erik",
+    "damlalar",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

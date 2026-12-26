@@ -1,0 +1,40 @@
+{
+  "number": 225,
+  "volume": 19,
+  "year": 1997,
+  "month": 10,
+  "label": "Ekim 1997",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 552,
+      "height": 799
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 552,
+      "height": 801
+    }
+  },
+  "articles": [
+    "bir-demet-yol-mulahazasi",
+    "beslenmedeki-kritik-dengeler",
+    "kimlik-meselesi-uzerine",
+    "kutup-dinozorlari-ve-soru-isaretleri",
+    "biyolojik-sistem-ve-toplum",
+    "hic-eskimeyen",
+    "fena-fillah-1",
+    "hafifce-kosarak-dinlenme",
+    "ucan-dairelerin-sonu-mu",
+    "agla-gozum",
+    "karasinegin-renkli-dunyasi",
+    "gormeye-elektronik-destek"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

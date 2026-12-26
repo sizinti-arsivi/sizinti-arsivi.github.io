@@ -1,0 +1,48 @@
+{
+  "number": 200,
+  "volume": 17,
+  "year": 1995,
+  "month": 9,
+  "label": "Eylül 1995",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 804
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 808
+    }
+  },
+  "articles": [
+    "umit-ufku",
+    "insan-yuzu-bir-anahtar-mi",
+    "kafkaslarda-iki-asir-suren-soykirim",
+    "kara-deliklerin-esrarengiz-cazibesi",
+    "batida-irkcilik-ve-medya",
+    "yesil-kubbeye-mektup",
+    "stres-ve-careleri",
+    "aksirigin-anatomisi",
+    "allah-ve-insan",
+    "berk",
+    "buyumenin-siniri-cevre-ve-ekonomi-dengesi",
+    "basariyi-yakalayabilmek",
+    "robotlar",
+    "din-ilim-beraberligine-temelden-bir-yaklasim",
+    "sirlarin-perde-onu",
+    "kitaplar-arasinda",
+    "tarih-perspektifinde",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze",
+    "1852"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

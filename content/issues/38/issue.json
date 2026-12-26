@@ -1,0 +1,38 @@
+{
+  "number": 38,
+  "volume": 4,
+  "year": 1982,
+  "month": 3,
+  "label": "Mart 1982",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 720,
+      "height": 1052
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 741,
+      "height": 1052
+    }
+  },
+  "articles": [
+    "olumsuz-ruhlar",
+    "sibernetik",
+    "yilanlar",
+    "gencligin-problemleri",
+    "islam-alemi",
+    "otelere-seyahat",
+    "makina-ve-hayat",
+    "musanin-ogullari",
+    "esrarli-yildizlar",
+    "virusler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

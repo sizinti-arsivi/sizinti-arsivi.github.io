@@ -1,0 +1,41 @@
+{
+  "number": 52,
+  "volume": 5,
+  "year": 1983,
+  "month": 5,
+  "label": "Mayıs 1983",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 726,
+      "height": 1062
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 721,
+      "height": 1049
+    }
+  },
+  "articles": [
+    "hak-dusuncesi",
+    "denizlerin-guclu-ve-garip-yaratiklari",
+    "yun-ve-onemi",
+    "bal-arilari",
+    "benligin-karanlik-ve-aydinlik-yanlari",
+    "hava-kirliligi",
+    "her-sey-onu-anlatiyor",
+    "lazer-teknigin-hizmetinde",
+    "gozyasi-dedikleri",
+    "aglayabilsem",
+    "sizintidan-sonra-basinda",
+    "sizden-gelenler",
+    "tekerrur"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

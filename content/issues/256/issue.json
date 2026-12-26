@@ -1,0 +1,43 @@
+{
+  "number": 256,
+  "volume": 22,
+  "year": 2000,
+  "month": 5,
+  "label": "Mayıs 2000",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 810
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 832
+    }
+  },
+  "articles": [
+    "hususi-bir-acidan-iman",
+    "sistemlerin-hayat-sigortasi-olarak-ogrenme-kulturu",
+    "metafizik-bir-paradigma-yaratilis",
+    "yara-tedavisinde-antibiyotiklere-alternatif",
+    "muzigin-gucu",
+    "cocuk-egitimi-mi-anne-baba-egitimi-mi",
+    "papatya-fali",
+    "antifrizli-baliklar",
+    "insan-i-kamil-2",
+    "yahya-kemal-ve-necip-fazilin-siirlerinde-zaman",
+    "cocuk-egitiminde-eskimeyen-usuller",
+    "tedavi-ve-zihin-gelisiminde-muzik",
+    "konusma-ozurluler",
+    "internetten-saglik-haberleri",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

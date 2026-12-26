@@ -1,0 +1,44 @@
+{
+  "number": 268,
+  "volume": 23,
+  "year": 2001,
+  "month": 5,
+  "label": "Mayıs 2001",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 818
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 812
+    }
+  },
+  "articles": [
+    "inanan-sarsilsa-da-devrilmez",
+    "2000li-yillarda-bilimlerin-yeni-ufuklari",
+    "kelebegin-gozyaslari",
+    "vucudun-buyuk-dengeleyici-sistemi-uyku",
+    "tabiattan-kopan-sehir",
+    "sosyal-cevre-ve-sagligimiz",
+    "sifali-bitkiler",
+    "ulvi-alemler",
+    "haksizliga-veda",
+    "tek-boyuttan-cok-boyuta-sicrayis",
+    "insan-iliskilerinde-en-guclu-duygu-guven",
+    "gonul-topragina-ekilen-sevgi",
+    "ben-hasanin-bagisiklik-sistemiyim",
+    "his-ve-dusunce-ufku",
+    "diyalog-kosesi",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "number": 89,
+  "volume": 8,
+  "year": 1986,
+  "month": 6,
+  "label": "Haziran 1986",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 575,
+      "height": 823
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 575,
+      "height": 835
+    }
+  },
+  "articles": [
+    "genclik-ruhu",
+    "vahset-kusaginda-merhamet",
+    "12-asir-once-cizilmis-goz-ve-beyin-semasi",
+    "deri-vasitasiyla-teneffus",
+    "meger-ne-imisiz",
+    "zirvelerde-hayat",
+    "pusula-kullanan-bakteriler",
+    "bulbulun-cigligi",
+    "penceredeki-isaretciler",
+    "spiral-galaksiler",
+    "renklerin-dili",
+    "gunluk-hayatta-kufler",
+    "kutlu-esaret",
+    "bitkilerde-suur",
+    "sonsuzluk-denizi",
+    "isik-ordusu",
+    "atinin-mimarlari"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

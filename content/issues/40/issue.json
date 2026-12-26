@@ -1,0 +1,39 @@
+{
+  "number": 40,
+  "volume": 4,
+  "year": 1982,
+  "month": 5,
+  "label": "Mayıs 1982",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 750,
+      "height": 1056
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 748,
+      "height": 1046
+    }
+  },
+  "articles": [
+    "mutluluk",
+    "safra-ve-vazifeleri",
+    "onuncu-gezegen",
+    "cinsiyet-mevzuu",
+    "su-muhendisi-ismail-el-ceziri",
+    "suleymaniyedeyim",
+    "otelere-seyahat",
+    "sibernetik",
+    "gozyaslari",
+    "fatih-ve-ilim-teknik",
+    "tabiat-ve-terzilik"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

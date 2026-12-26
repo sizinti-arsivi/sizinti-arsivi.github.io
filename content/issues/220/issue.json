@@ -1,0 +1,41 @@
+{
+  "number": 220,
+  "volume": 19,
+  "year": 1997,
+  "month": 5,
+  "label": "Mayıs 1997",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 551,
+      "height": 797
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 557,
+      "height": 808
+    }
+  },
+  "articles": [
+    "kaos-ve-yeseren-umitler",
+    "21-yuzyilda-universiteler",
+    "nisbi-mantik",
+    "vakif-universitelerine-dogru",
+    "ilk-insanlar-vahsi-miydi",
+    "tutusturdun",
+    "nefis",
+    "sekr-ve-sahv",
+    "oncesiyle-ve-sonrasiyla-universiteye-giris",
+    "iknanin-temel-dinamikleri",
+    "arastirma-gelistirme-acisindan-universitelerimiz",
+    "ses-ve-taklidustadlari-kuslar",
+    "universitelerimizde-yenilenme-ihtiyaci"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

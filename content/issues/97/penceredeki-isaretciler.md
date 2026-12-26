@@ -1,0 +1,29 @@
+---
+id: 4233
+source: cd-06-10
+title: Penceredeki İşaretçiler
+slug: penceredeki-isaretciler
+issue: 97
+volume: 9
+year: 1987
+month: 2
+page: 20
+page_end: 22
+section: kalbin-zumrut-tepeleri
+category: kalbin-zumrut-tepelerinde
+author: sizinti
+author_title: null
+byline: null
+images:
+- penceredeki-isaretciler-1.webp
+glosses: {}
+first_published_in: null
+republished_in: []
+audio: null
+sources:
+  category: cd
+  section: cd
+  author: cd
+---
+
+![](penceredeki-isaretciler-1.webp){.opening width=1000 height=716}

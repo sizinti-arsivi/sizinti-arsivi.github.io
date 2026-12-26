@@ -1,0 +1,44 @@
+{
+  "number": 266,
+  "volume": 23,
+  "year": 2001,
+  "month": 3,
+  "label": "Mart 2001",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 836
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 847
+    }
+  },
+  "articles": [
+    "mabedlerin-buyulu-dunyasi-veya-mabed-medeniyeti",
+    "gorulebilir-dunyanin-ne-kadarini-gorebiliyoruz",
+    "cagriya-kucak-acarken",
+    "organ-bahcesi",
+    "hepimizin-meryemi",
+    "ne-kadar-su-icelim",
+    "dagistandan-medineye-seyh-samil",
+    "vahiy-ve-ilham",
+    "ayaklar-bas-olunca",
+    "taziye",
+    "maddenin-4-hali-plazma",
+    "olumun-fiziki-manasi",
+    "yeniyi-bulmak",
+    "his-ve-dusunce-ufku",
+    "diyalog-kosesi",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

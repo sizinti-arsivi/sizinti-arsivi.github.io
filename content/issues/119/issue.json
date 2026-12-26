@@ -1,0 +1,47 @@
+{
+  "number": 119,
+  "volume": 10,
+  "year": 1988,
+  "month": 12,
+  "label": "Aralık 1988",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 460,
+      "height": 657
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 450,
+      "height": 654
+    }
+  },
+  "articles": [
+    "gecmisten-gelecege-bizim-evimiz",
+    "archaeopteryx-sahte-mi",
+    "gerilim",
+    "dirilen-bitkiler",
+    "mimar-sinanin-yaptigi-darussifalar",
+    "volkanlar-simsek-caktiriyor",
+    "bir-suurun-gelismesi",
+    "katarakt-icin-yeni-bir-umut",
+    "yollarin-ayrimindaki-zatla",
+    "dondurarak-saklamak-mumkun-mu",
+    "ideal-bayragi",
+    "harika-gida",
+    "prof-dr-tahsin-banguoglu-ile-tanzimat-uzerine-bir-sohbet",
+    "kitin-insanligin-hizmetinde",
+    "sikintilarin-giderilmesinde-ibadet",
+    "kayip-cocuklari-bulan-bilgisayar-programi",
+    "yasamak",
+    "sizden-gelenler",
+    "938"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

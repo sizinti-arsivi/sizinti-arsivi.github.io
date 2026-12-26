@@ -1,0 +1,45 @@
+{
+  "number": 152,
+  "volume": 13,
+  "year": 1991,
+  "month": 9,
+  "label": "Eylül 1991",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 834
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 832
+    }
+  },
+  "articles": [
+    "yeni-bir-dunyaya-dogru",
+    "donmaya-ragmen-hayatin-devami",
+    "sultan-osmanin-hazin-drami",
+    "insanlar-ve-sarsintilar",
+    "muslumanlarin-ilme-bakisi",
+    "tefekkur-tablolar-5",
+    "zerre",
+    "gencligim",
+    "sevk-u-istiyak",
+    "evlerdeki-tek-gozlu-devler",
+    "muhtesem-imparatorlugun-muhtesem-dili-osmanli-turkcesi",
+    "sulugun-yeni-merhabasi",
+    "cozulen-kelepce",
+    "astronomik-gercekler-degisiyor-mu",
+    "dirilis",
+    "ilim-damlalari",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

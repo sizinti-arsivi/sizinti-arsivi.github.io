@@ -1,0 +1,45 @@
+{
+  "number": 159,
+  "volume": 14,
+  "year": 1992,
+  "month": 4,
+  "label": "Nisan 1992",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 774,
+      "height": 1084
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 768,
+      "height": 1088
+    }
+  },
+  "articles": [
+    "bayram-dusunceleri",
+    "yeni-bir-bakis-acisindan-kaos",
+    "insanin-uc-zindani",
+    "beynimizim-gumruk-kapilari",
+    "karar-kime-ait",
+    "organoid",
+    "bursa-ve-bedeli",
+    "uzaklar-yakin",
+    "bayram-sevinci",
+    "kalb",
+    "karidesler-nicin-birlikte-yasarlar",
+    "idealist-nesiller-ve-orhan-veli-nesli",
+    "bir-konferanstan-enterasan-tesbitler",
+    "ikbal-dolu-istikbal",
+    "yepyeni-cehresiyle-yumurta",
+    "dirilis-soluklari",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

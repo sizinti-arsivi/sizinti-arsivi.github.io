@@ -1,0 +1,42 @@
+{
+  "number": 283,
+  "volume": 24,
+  "year": 2002,
+  "month": 8,
+  "label": "Ağustos 2002",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 794
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 794
+    }
+  },
+  "articles": [
+    "mukaddes-goc-yolculari",
+    "dengeler-dunyasi",
+    "basimiza-gelenler",
+    "kemik-tasariminda-mukemmellik",
+    "saglikta-mizac-ve-inancin-rolu",
+    "kimyevi-bir-haber-ve-tesir-yolu-feromonlar",
+    "bir-mubarek-sefer",
+    "dengenin-stabilitesi",
+    "amerikali-bir-aile-ile-uc-gun",
+    "bir-cekirgenin-dilinden",
+    "ikinci-viyana-kusatmasi-uzerine",
+    "gunes-isinlarindan-korunalim",
+    "damlalar",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

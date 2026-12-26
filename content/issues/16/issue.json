@@ -1,0 +1,38 @@
+{
+  "number": 16,
+  "volume": 2,
+  "year": 1980,
+  "month": 5,
+  "label": "Mayıs 1980",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 393,
+      "height": 556
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 393,
+      "height": 562
+    }
+  },
+  "articles": [
+    "insana-saygi",
+    "kokler",
+    "enteresan-devreler",
+    "kalbimiz-ve-damarlarimiz",
+    "bunlarin-faili-kim",
+    "onun-sahitleri",
+    "rengarenk-motifler",
+    "dort-kuvvet",
+    "bal-peteginde-mimari-sanat",
+    "sorular-ve-cevaplar"
+  ],
+  "olcu": "olculer-ve-guzel-sozler",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

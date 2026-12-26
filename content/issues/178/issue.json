@@ -1,0 +1,46 @@
+{
+  "number": 178,
+  "volume": 15,
+  "year": 1993,
+  "month": 11,
+  "label": "Kasım 1993",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 555,
+      "height": 791
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 571,
+      "height": 812
+    }
+  },
+  "articles": [
+    "gecmisin-hulyali-dunyasi",
+    "tatma-hadisesi-ve-dil",
+    "dogum-kontrolu",
+    "canli-meteorologlar",
+    "tacin-incisindeki-osmanlinin-yetimleri",
+    "katilasan-sivilar-ve-kullanim-alanlari",
+    "aldanan-ve-aldatan-aydin-uzerine",
+    "vuslat",
+    "huluk",
+    "gec-anlasilan-su-samuru",
+    "tercih-cizgisi",
+    "ilham-kaynagi-tabiat",
+    "kalbin-sesi",
+    "teknolojinin-bugunu",
+    "sukre-donusen-keder",
+    "bukalemundan-renk-degistiren-cama",
+    "sanata-yeni-bir-bakis",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

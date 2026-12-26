@@ -1,0 +1,44 @@
+{
+  "number": 101,
+  "volume": 9,
+  "year": 1987,
+  "month": 6,
+  "label": "Haziran 1987",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 764,
+      "height": 1107
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 770,
+      "height": 1107
+    }
+  },
+  "articles": [
+    "aldatan-dunya",
+    "zitlik-icinde-ahenk",
+    "zaman-ipleri",
+    "bulutlar-ve-suni-yagmur",
+    "karinca-bali",
+    "osmanlilarda-ticari-hayat",
+    "ordekler-arkalarini-gorebiliyor",
+    "bizlerde-dirilecegiz",
+    "yollarin-ayrimindaki-zatla",
+    "et-yiyen-bitkiler",
+    "sirli-tabiat-kitabi",
+    "jeotermal-enerji",
+    "dostluk-uzerine",
+    "sabir-ve-sukunet",
+    "kuran-i-kerim-ve-fenni-kesifler-1",
+    "agackakanin-mudafaasi"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

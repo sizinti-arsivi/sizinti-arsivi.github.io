@@ -1,0 +1,38 @@
+{
+  "number": 19,
+  "volume": 2,
+  "year": 1980,
+  "month": 8,
+  "label": "Ağustos 1980",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 438,
+      "height": 639
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 550,
+      "height": 750
+    }
+  },
+  "articles": [
+    "ilim-ve-teknige-kuskunluk",
+    "insanda-muafiyet-gelisimi",
+    "garipler-diyari",
+    "dunyanin-sonu-mu",
+    "medeniyetler",
+    "okyanusdaki-hayat",
+    "onun-sahitleri",
+    "hayati-anlamaya-basladim",
+    "bitkilerin-gocleri",
+    "supheler-uzerine"
+  ],
+  "olcu": "olculer-ve-guzel-sozler",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

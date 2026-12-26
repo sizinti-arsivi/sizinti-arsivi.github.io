@@ -1,0 +1,43 @@
+{
+  "number": 129,
+  "volume": 11,
+  "year": 1989,
+  "month": 10,
+  "label": "Ekim 1989",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 771,
+      "height": 1091
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 766,
+      "height": 1088
+    }
+  },
+  "articles": [
+    "hersey-olmaya-acik-cocukluk-dunyasi",
+    "hayali-soy-agaclarinin-hangisi-dogru",
+    "ideal-cemiyete-dogru",
+    "kirmizi-otesini-goren-yilanlar",
+    "okuma-teknikleri",
+    "cinsiyet-tesekkulunde-hassas-denge",
+    "parola",
+    "izdirap-insani",
+    "isikdan-muvazeneler-veya-mesnevi-bahcesinde",
+    "patates-bitine-karsi-tedbir",
+    "ya-karsilasmasaydim",
+    "yeni-enerji-kaynaklari",
+    "avrupa-islamdan-neden-korkuyor",
+    "denizler-murekkep-olsaydi",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

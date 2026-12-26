@@ -1,0 +1,39 @@
+{
+  "number": 1,
+  "volume": 1,
+  "year": 1979,
+  "month": 2,
+  "label": "Şubat 1979",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 600,
+      "height": 800
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 337,
+      "height": 257
+    }
+  },
+  "articles": [
+    "bu-aglamayi-dindirmek-icin-yavru",
+    "ciliz-omuzlarda-buyuk-yuk",
+    "isitme-ve-konusma-beraberligi",
+    "kahraman",
+    "kanun-birligi",
+    "galaksiler",
+    "bu-sarayi-kim-yapabilir",
+    "delil-bir-degil-ki",
+    "su-ayakta-mi-icilmeli",
+    "sorular",
+    "yakaris"
+  ],
+  "olcu": "olculer-ve-guzel-sozler",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

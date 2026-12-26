@@ -1,0 +1,30 @@
+---
+id: 3323
+source: cd-01-05
+title: Penceredeki İşaretçiler
+slug: penceredeki-isaretciler
+issue: 60
+volume: 5
+year: 1984
+month: 1
+page: 20
+page_end: 22
+section: kalbin-zumrut-tepeleri
+category: kalbin-zumrut-tepelerinde
+author: sizinti
+author_title: null
+byline: null
+images:
+- penceredeki-isaretciler-1.webp
+- penceredeki-isaretciler-2.webp
+glosses: {}
+first_published_in: null
+republished_in: []
+audio: null
+sources:
+  category: cd
+  section: cd
+  author: cd
+---
+
+![](penceredeki-isaretciler-1.webp){.opening width=741 height=1066}![](penceredeki-isaretciler-2.webp){width=741 height=1055}

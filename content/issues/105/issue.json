@@ -1,0 +1,45 @@
+{
+  "number": 105,
+  "volume": 9,
+  "year": 1987,
+  "month": 10,
+  "label": "Ekim 1987",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 770,
+      "height": 1107
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 767,
+      "height": 1095
+    }
+  },
+  "articles": [
+    "hazanla-gidip-baharla-gelenler",
+    "mikroplara-karsi-orulen-duvar",
+    "yeni-bir-kulture-dogru-ve-t-v",
+    "bebegin-yeniden-kesfi",
+    "cinnet-sinirini-zorlamak",
+    "antarktik-baliklari",
+    "islam-medeniyet-ve-tip",
+    "ginseng",
+    "oteler-uzerindeki-kanevice",
+    "yollarin-ayrimindaki-zatla",
+    "denizin-biyolojik-fenerleri",
+    "hayatta-kalma-ve-sasirtmacalar",
+    "fetih-ve-fatih",
+    "damlalar",
+    "tarihte-imar-plani",
+    "kokarca",
+    "bir-mabedin-feryadi"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

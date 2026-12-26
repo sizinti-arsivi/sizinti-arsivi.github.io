@@ -1,0 +1,43 @@
+{
+  "number": 250,
+  "volume": 21,
+  "year": 1999,
+  "month": 11,
+  "label": "Kasım 1999",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 746,
+      "height": 1058
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 741,
+      "height": 1050
+    }
+  },
+  "articles": [
+    "kendimizi-dinleme-zamani",
+    "gercek-ve-dogru-uzerine",
+    "farkliligin-degeri",
+    "tanimadigimiz-einstein",
+    "ben-hasanin-midesiyim",
+    "hazan-soleni",
+    "sefer",
+    "biyoetik-acisindan-tartisilan-yeni-bir-konu-genetik-musavirlik",
+    "21-yuzyilda-hz-muhammed-s-a-s-gercegi",
+    "agiz-bakimi",
+    "kurak-yuzler",
+    "cozulmesi-cok-zor-bir-yakit-problemi",
+    "internetten-saglik-haberleri",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

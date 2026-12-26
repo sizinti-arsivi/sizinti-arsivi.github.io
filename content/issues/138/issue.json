@@ -1,0 +1,45 @@
+{
+  "number": 138,
+  "volume": 12,
+  "year": 1990,
+  "month": 7,
+  "label": "Temmuz 1990",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 783
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 787
+    }
+  },
+  "articles": [
+    "kamplarda-zaman",
+    "temizlikci-balik",
+    "tercume-telif-ve-yazar",
+    "kus-gagalarindaki-esrar",
+    "altin-cagda-bilim",
+    "yengecin-gozundeki-mercek",
+    "fikirlerimiz",
+    "denizlerdeki-trajedik-sona-dogru",
+    "hicranli-yillar",
+    "muslumanca-yasama-2",
+    "evrimin-asamadigi-molekuller-proteinler",
+    "bilim-ve-tefekkir",
+    "dog-ey-gunesim",
+    "ufolar-ne-zaman-gorulur",
+    "renkler-kusaginda-hakikat-tomurcuklari",
+    "islamin-getirdigi-medeniyet-anlayisi-ve-asrimizin-buna-duydugu-ihtiyac",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

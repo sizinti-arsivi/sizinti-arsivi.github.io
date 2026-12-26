@@ -1,0 +1,44 @@
+{
+  "number": 282,
+  "volume": 24,
+  "year": 2002,
+  "month": 7,
+  "label": "Temmuz 2002",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 795
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 526,
+      "height": 737
+    }
+  },
+  "articles": [
+    "alma-mazlumun-ahini-cikar-aheste-aheste",
+    "madde-ve-enerjinin-yeni-cehresi",
+    "dunya-temizlik-devleri-mikroorganizmalar",
+    "yeniden-hayata-donus",
+    "insan-fitrati-modellenebilir-mi",
+    "uzaktan-algilama-goz-beyin-sisteminin-ilham-ettigi-teknoloji",
+    "evrensel-dil",
+    "kaplumbaga-hareketindeki-mukemmellik",
+    "yorumlanacak-bir-ruyaniz-da-mi-yok",
+    "kalbin-zumrut-tepelerinde-yolculuk",
+    "retina-uzerine-mulahazalar",
+    "iki-bayram",
+    "ayaklarimiz",
+    "dilde-yabancilasma",
+    "damlalar",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

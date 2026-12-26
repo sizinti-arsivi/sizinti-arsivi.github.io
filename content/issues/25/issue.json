@@ -1,0 +1,39 @@
+{
+  "number": 25,
+  "volume": 3,
+  "year": 1981,
+  "month": 2,
+  "label": "Şubat 1981",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 799
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 793
+    }
+  },
+  "articles": [
+    "hisablasma",
+    "sihhat-ve-sigara",
+    "sonsuza-kadar-kainat-yasayacak-mi",
+    "seslerin-otesindeki-ses",
+    "demir-metabolizmasi",
+    "onu-arayan-seyyah",
+    "sut",
+    "bitkilerin-fisiltilari",
+    "enduluse-dogru",
+    "zaman-ve-insan",
+    "sorular-ve-cevaplar"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

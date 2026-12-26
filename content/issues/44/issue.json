@@ -1,0 +1,37 @@
+{
+  "number": 44,
+  "volume": 4,
+  "year": 1982,
+  "month": 9,
+  "label": "Eylül 1982",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 749,
+      "height": 1043
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 749,
+      "height": 1058
+    }
+  },
+  "articles": [
+    "vefa",
+    "samanyolunda-bir-sistem",
+    "intiharlar-ve-sosyolojik-sebepleri",
+    "yon-tayini",
+    "ucurum",
+    "otelere-seyahat",
+    "sibernetik",
+    "kar-harikasi",
+    "tarihte-bu-ay"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

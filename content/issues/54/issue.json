@@ -1,0 +1,41 @@
+{
+  "number": 54,
+  "volume": 5,
+  "year": 1983,
+  "month": 7,
+  "label": "Temmuz 1983",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 741,
+      "height": 1048
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 734,
+      "height": 1064
+    }
+  },
+  "articles": [
+    "ruhun-zaferi",
+    "yarim-asirlik-olumden-sonra-dirilenler",
+    "tufan-gercegi-ve-nuhun-gemisi",
+    "ufolar-sahnede",
+    "soyle",
+    "zerreden-gunese",
+    "penceredeki-isaretciler",
+    "naturel-seleksiyona-ragmen-zayifin-zaferi",
+    "visale-ermis-gonuller",
+    "kelimelerde-neseb",
+    "vucudun-teknik-mudafaasi",
+    "basinda-akisler",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

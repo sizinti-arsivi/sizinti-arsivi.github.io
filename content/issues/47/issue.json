@@ -1,0 +1,37 @@
+{
+  "number": 47,
+  "volume": 4,
+  "year": 1982,
+  "month": 12,
+  "label": "Aralık 1982",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 737,
+      "height": 1037
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 750,
+      "height": 1047
+    }
+  },
+  "articles": [
+    "kendini-yenileme",
+    "psikokinezi-veya-nazar",
+    "koala",
+    "dusuncelerin-cizgisinde",
+    "devam-eden-sir",
+    "tesbitler",
+    "hersey-onu-anlatiyor",
+    "feaza-enerji-istasyonlari",
+    "biyolojik-su-arindirmasinda-bakteriler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

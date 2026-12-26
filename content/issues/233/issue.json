@@ -1,0 +1,46 @@
+{
+  "number": 233,
+  "volume": 20,
+  "year": 1998,
+  "month": 6,
+  "label": "Haziran 1998",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 559,
+      "height": 790
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 795
+    }
+  },
+  "articles": [
+    "zitliklar-arenasi",
+    "hayvanlarda-saglik",
+    "bilim-izm-lere-oyuncak-olursa",
+    "kanserde-ispatlanmamis-tedaviler",
+    "fatih-devri-donanma-ve-deniz-siyaseti",
+    "degisime-uyum-saglamak",
+    "uslubumuz",
+    "vucud-4",
+    "tabiata-bakis-ve-onunla-konusma",
+    "asil-mesele",
+    "uzaydan-gelen-var-mi",
+    "yalnizlik-var-yalnizlik-var",
+    "halinizi-iyi-supurun",
+    "internetten-saglik-haberleri",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze",
+    "1632"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

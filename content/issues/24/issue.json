@@ -1,0 +1,37 @@
+{
+  "number": 24,
+  "volume": 2,
+  "year": 1981,
+  "month": 1,
+  "label": "Ocak 1981",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 523,
+      "height": 736
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 544,
+      "height": 768
+    }
+  },
+  "articles": [
+    "yeni-tabu",
+    "su-altinda-tip-servisi",
+    "akif-ve-istiklal-marsi",
+    "ultra-ses",
+    "sevgi-ile-dolmak",
+    "onu-arayan-seyyah",
+    "orta-cagi-aydinlatanlar",
+    "vucut-faaliyetlerindeki-nizam",
+    "sorular-ve-cevaplar"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

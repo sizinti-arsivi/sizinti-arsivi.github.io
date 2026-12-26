@@ -1,0 +1,44 @@
+{
+  "number": 179,
+  "volume": 15,
+  "year": 1993,
+  "month": 12,
+  "label": "Aralık 1993",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 551,
+      "height": 799
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 572,
+      "height": 809
+    }
+  },
+  "articles": [
+    "suleymaniye",
+    "farazi-dunyalar",
+    "cocuklar-olmesin-ama-sadece-bedenleri-degil-ruhlarida",
+    "okyanus-derinliklerindeki-hayat-yelpazesi",
+    "mavi-denizin-derinliklerinde",
+    "biyonik-kalp",
+    "karanliklari-hirpalarken",
+    "hizir-cesmesi",
+    "tevazu",
+    "buyuk-osmanli-astronomu-takiyuddin-rasid-ve-istanbul-rasathanesi",
+    "gozyasinin-gida-buudu",
+    "fani-dunya",
+    "cekirge-aclik-ve-ekolojik-denge-arasinda-insan",
+    "yagmur",
+    "yavru-kaplumbagadaki-rahmet-cilvesi",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "number": 165,
+  "volume": 14,
+  "year": 1992,
+  "month": 10,
+  "label": "Ekim 1992",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 769,
+      "height": 1057
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 768,
+      "height": 1108
+    }
+  },
+  "articles": [
+    "hak-ve-kuvvet-muvazenesi",
+    "minik-canlilar-ve-iklim",
+    "televizyonda-siddet-unsuru-ve-cocuklar",
+    "orta-kulak-kaslari",
+    "gunah-senfonisi",
+    "egitimde-yaratilis-ve-evrim",
+    "mucidler-ve-kesif",
+    "millet-ruhu-2",
+    "firar-ve-itisam",
+    "bilim-hileleri",
+    "kutadgu-biligde-devlet-adamina-nasihatler",
+    "darwinizmin-sonu",
+    "bir-sayhanin-ardindan",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

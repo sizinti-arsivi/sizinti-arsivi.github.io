@@ -1,0 +1,44 @@
+{
+  "number": 75,
+  "volume": 7,
+  "year": 1985,
+  "month": 4,
+  "label": "Nisan 1985",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 768,
+      "height": 1122
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 758,
+      "height": 1111
+    }
+  },
+  "articles": [
+    "genc-adam",
+    "jeotermal-enerji",
+    "ekmek-nasil-yenmeli",
+    "kitalar-kayiyor-mu",
+    "golgeler",
+    "damlalar",
+    "cildirtan-duygular-ve-zirvedeki-isik",
+    "kalk-yigidim",
+    "penceredeki-isaretciler",
+    "tropikal-ormanlarda-armoni",
+    "genclik-ve-zararli-aliskanliklar",
+    "penguenler-alemine-dogru",
+    "gercege-acilan-yeni-bir-pencere",
+    "ortacagda-tebabet",
+    "hesap",
+    "ana"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "number": 79,
+  "volume": 7,
+  "year": 1985,
+  "month": 8,
+  "label": "Ağustos 1985",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 724,
+      "height": 1091
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 754,
+      "height": 1101
+    }
+  },
+  "articles": [
+    "medeniyet-veya-mefhum-kargasasi",
+    "her-an-af-yuruluktedir",
+    "bocek-gozlerindeki-bas-donduruculuk",
+    "sut-hakkinda-bilmediklerimiz",
+    "batidan-asirlarca-once-ruh-tababeti",
+    "bilgisayarin-tekamulu",
+    "anadolunun-fethi",
+    "uyandigim-safak",
+    "penceredeki-isaretciler",
+    "insan-vucudundan-harikalar",
+    "hakki-anlamak",
+    "teknik-ve-kuslar",
+    "genclik",
+    "uzun-yillar-gecse-de",
+    "mutlulugun-anahtari",
+    "yosunlarin-cehresindeki-gizli-mesajlar",
+    "nerdesin",
+    "geceler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

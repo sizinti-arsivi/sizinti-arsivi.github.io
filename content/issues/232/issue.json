@@ -1,0 +1,44 @@
+{
+  "number": 232,
+  "volume": 20,
+  "year": 1998,
+  "month": 5,
+  "label": "Mayıs 1998",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 551,
+      "height": 792
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 795
+    }
+  },
+  "articles": [
+    "gonuller-sevgi-ariyor",
+    "sosyal-darvinizm",
+    "bilinmeyen-yonleriyle-el-nino",
+    "ebedi-genclik-mumkun-mu",
+    "gurbetteki-turk-cocuklari",
+    "kiyiya-vuran-fotograflar",
+    "umidin-soluklari",
+    "vucud-3",
+    "metaforlar-dis-dunyayla-ic-dunyamiz-arasindaki-kopru",
+    "modern-fizik-isiginda-kainat-2-belirsizlikler-ve-deternizm",
+    "dunya-degisiyor-ya-biz",
+    "internetten-saglik-haberleri",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze",
+    "1639"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

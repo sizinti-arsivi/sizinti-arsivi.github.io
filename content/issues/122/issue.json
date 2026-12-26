@@ -1,0 +1,44 @@
+{
+  "number": 122,
+  "volume": 11,
+  "year": 1989,
+  "month": 3,
+  "label": "Mart 1989",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 771,
+      "height": 1107
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 756,
+      "height": 1089
+    }
+  },
+  "articles": [
+    "bizim-milletimiz-1",
+    "bilim-ve-dinin-obur-yani",
+    "medeniyet-gercegi-ve-tanzimat",
+    "notrinolarla-saklambac",
+    "ilahi-sirlarin-usturlabi",
+    "spirallerden-demet",
+    "islam-hukukunda-kadinin-bosanma-hakki",
+    "inancin-atlas-iklimi",
+    "isikdan-muvazeneler-veya-mesnevi-bahcesinde",
+    "sigara-ile-alakali-hastaliklar",
+    "izler",
+    "klorofilde-sirli-yapi",
+    "tuba-dallaiyla-orulen-yuva",
+    "balik-gozleri",
+    "batili-gozuyle-endulus",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

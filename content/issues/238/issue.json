@@ -1,0 +1,46 @@
+{
+  "number": 238,
+  "volume": 20,
+  "year": 1998,
+  "month": 11,
+  "label": "Kasım 1998",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 557,
+      "height": 797
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 551,
+      "height": 789
+    }
+  },
+  "articles": [
+    "kaos-ve-inancin-sihirli-dunyasi-1",
+    "carpitilan-mekanizmalar",
+    "dunyaya-dagilmanin-zarureti",
+    "kanserde-gen-tedavisi",
+    "super-egosuz-dahiler",
+    "kurtulus",
+    "yola-dusen-otelerin-golgesi",
+    "tevhid-1",
+    "bulutlarin-diliyle",
+    "yaprak-dokumu-romani-ve-cagristirdiklari",
+    "batakliklari-kurutmayalim",
+    "degisim",
+    "internetten-saglik-haberleri",
+    "kitaplar-arasinda",
+    "kitaplar-arasinda-2",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze",
+    "1676"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

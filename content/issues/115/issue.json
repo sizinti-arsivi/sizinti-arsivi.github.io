@@ -1,0 +1,49 @@
+{
+  "number": 115,
+  "volume": 10,
+  "year": 1988,
+  "month": 8,
+  "label": "Ağustos 1988",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 446,
+      "height": 651
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 458,
+      "height": 668
+    }
+  },
+  "articles": [
+    "insan-olmanin-dusundurdukleri",
+    "hadislerle-insan-sagligi",
+    "insan-kainat-ikilisi-hipotez-ve-gercekler",
+    "dusun",
+    "yusufcuk",
+    "tarihte-ilk-tapu-kanunu",
+    "gen-teknolojisinin-dusundurdukleri",
+    "zaman-nehrinde-bir-yaprak",
+    "bir-kasik-irfan",
+    "yollarin-ayrimindaki-zatla",
+    "balarisinin-mudafaa-sistemi",
+    "tarihte-tibbi-arastirmalar",
+    "yildiz-burunlu-kostebek",
+    "bir-mensurun-dusundurdukleri",
+    "bulmaca",
+    "kollektif-suur",
+    "gunes-enerjili-otomobil-umit-vadediyor",
+    "bitkilerde-savunma-mekanizmasi",
+    "tarihin-yukunu-sirtinda-tasiyan-kutlu-hayvan",
+    "dua",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "number": 123,
+  "volume": 11,
+  "year": 1989,
+  "month": 4,
+  "label": "Nisan 1989",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 767,
+      "height": 1104
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 773,
+      "height": 1107
+    }
+  },
+  "articles": [
+    "bizim-milletimiz-2",
+    "ekolojik-dengede-orumcegin-payi",
+    "baibos",
+    "tohumlar-konusuyor",
+    "buyuk-bir-milli-kultur-unsurumuz-turk-musikisi",
+    "ultraviyole-isinlari-veya-delinen-ozon",
+    "bugun-sen-yarin-ben",
+    "altin-sacli-bahar",
+    "isikdan-muvazeneler-veya-mesnevi-bahcesinde",
+    "karincalarda-is-bolumu",
+    "vehim-zincirini-kirmak",
+    "anne-mahrumiyeti-sendromu",
+    "olduren-sesler",
+    "batidan-doguya-esen-ruzgar-savas-korkusu",
+    "tarihte-dis-hijyeni",
+    "damar-tikanikliginin-yenilmesinde-tabii-ilaclar",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

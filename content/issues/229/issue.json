@@ -1,0 +1,45 @@
+{
+  "number": 229,
+  "volume": 20,
+  "year": 1998,
+  "month": 2,
+  "label": "Şubat 1998",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 554,
+      "height": 794
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 795
+    }
+  },
+  "articles": [
+    "merhamet-cagrisi",
+    "tumor-hucreleri-ve-metastaz-yapan-teror",
+    "yaratilisa-muhendislik-perspektifinden-bakis",
+    "bir-arayisin-yeni-adi-postmodernizm",
+    "diz-eklemi-ve-baglari",
+    "batinin-orta-dogu-politikasi",
+    "uzayan-bir-safak-sonrasi",
+    "telbis",
+    "kuran-ayetlerine-yaklasirken",
+    "kutadgu-bilig-ve-siyasi-ahlak",
+    "goz-kamastiran-ses-ustadlari",
+    "eskimeyeyn-elbise",
+    "internetten-saglik-haberleri",
+    "kitaplar-arasinda",
+    "his-ve-dusunece-ufku",
+    "sizlerle-yuzyuze",
+    "1656"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

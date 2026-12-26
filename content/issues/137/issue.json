@@ -1,0 +1,44 @@
+{
+  "number": 137,
+  "volume": 12,
+  "year": 1990,
+  "month": 6,
+  "label": "Haziran 1990",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 867
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 905
+    }
+  },
+  "articles": [
+    "ideal-cemiyet",
+    "inkarin-ilmiligi",
+    "ikbalde-ask",
+    "cevre-kirliligi",
+    "kosova-savasi-ve-murad-i-hudavendigarin-sehadeti",
+    "kainata-acilan-yeni-bir-pencere-hubble-teleskobu",
+    "islamin-getirdigi-medeniyet-anlayisi-ve-asrimizin-buna-duydugu-ihtiyac",
+    "el-degmemis-bahar",
+    "muslumanca-yasama-1",
+    "ruyalarimizin-esrari",
+    "fen-derslerinde-gozden-kacan-hususlar",
+    "biyo-yakitlar",
+    "huzmeler-ve-iktibaslar",
+    "ilim-damlalari",
+    "ayyuzluler-kaderi",
+    "nicin-hala-sigara"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

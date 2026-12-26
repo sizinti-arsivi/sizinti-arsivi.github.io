@@ -1,0 +1,48 @@
+{
+  "number": 139,
+  "volume": 12,
+  "year": 1990,
+  "month": 8,
+  "label": "Ağustos 1990",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 845
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 812
+    }
+  },
+  "articles": [
+    "gonul",
+    "toprak-fabrikasinin-sessiz-iscileri",
+    "pencerede-duyulan-ses",
+    "gunun-24-saati-ve-bilmediklerimiz",
+    "tarihte-cevre-tahribati",
+    "kaplumbagalarin-dunyasi",
+    "insan-ve-hayat-grafigi",
+    "yaz-tatilimiz",
+    "kamp-gunleri",
+    "isik-evlerde-hayat",
+    "tarihi-kaynaklarda-kalp-ve-kan-dolasimi",
+    "ekolojik-denge-ve-bir-teorinin-daha-yikilisi",
+    "dunden-bugune",
+    "suyun-deverani-ve-hayat",
+    "izdusum",
+    "yagmur-yagarken",
+    "ilimde-yeni-gelismeler",
+    "mahzun-mabedin-umitli-yarinlari",
+    "kudsiler-vakti",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

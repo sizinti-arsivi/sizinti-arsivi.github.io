@@ -1,0 +1,47 @@
+{
+  "number": 212,
+  "volume": 18,
+  "year": 1996,
+  "month": 9,
+  "label": "Eylül 1996",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 541,
+      "height": 768
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 541,
+      "height": 768
+    }
+  },
+  "articles": [
+    "kendi-ruhumuzu-araken",
+    "vucudun-isi-dengesi",
+    "ogrenme-teknikleri",
+    "kendini-yenilemenin-dinamikleri",
+    "biyolojik-vitesler",
+    "gel-git-bolgelerinde-cevre-dengeleri",
+    "kendi-elinizle-kendinizi-tehlikeye-atmayin",
+    "olumle-aralanan-kapi",
+    "safa",
+    "virus-kilifi",
+    "gaye-ve-irade-acisindan-okuma-sevgisi",
+    "yonetimde-yeni-anlayislar",
+    "dil-hakimiyeti-ve-kelimelerin-gucu",
+    "tuzunu-sudan-cikaran-mahir-kimyager",
+    "erkek-adam-aglar",
+    "fen-ve-teknoloji-dunyasindan",
+    "kitaplar-arasinda",
+    "his-ve-dusune-ufku",
+    "sizlerle-yuzyuze"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

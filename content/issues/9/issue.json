@@ -1,0 +1,40 @@
+{
+  "number": 9,
+  "volume": 1,
+  "year": 1979,
+  "month": 10,
+  "label": "Ekim 1979",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 377,
+      "height": 558
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 384,
+      "height": 533
+    }
+  },
+  "articles": [
+    "bizim-maarifimiz",
+    "muhendislik-ve-canlilar",
+    "degersizlesen-insan",
+    "hayvanlar-aleminde-temizlik",
+    "ses",
+    "kistan-sonra",
+    "cocuk",
+    "tenkid",
+    "ona-isaretler",
+    "hassas-aletlerin-onculeri-bocekler",
+    "ana-dostlugu",
+    "sorular-ve-cevaplar"
+  ],
+  "olcu": "olculer-ve-guzel-sozler",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

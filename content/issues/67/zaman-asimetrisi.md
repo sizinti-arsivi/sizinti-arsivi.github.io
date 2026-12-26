@@ -1,0 +1,28 @@
+---
+id: 3944
+source: cd-06-10
+title: Zaman Asimetrisi
+slug: zaman-asimetrisi
+issue: 67
+volume: 6
+year: 1984
+month: 8
+page: 19
+page_end: 19
+section: null
+category: siir
+author: m-fethullah-gulen
+author_title: null
+byline: Sızıntı
+images:
+- zaman-asimetrisi-1.webp
+glosses: {}
+first_published_in: null
+republished_in: []
+audio: null
+sources:
+  category: cd
+  author: epub
+---
+
+![](zaman-asimetrisi-1.webp){.opening width=729 height=1067}

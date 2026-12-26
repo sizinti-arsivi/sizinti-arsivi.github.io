@@ -1,0 +1,46 @@
+{
+  "number": 169,
+  "volume": 15,
+  "year": 1993,
+  "month": 2,
+  "label": "Şubat 1993",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 556,
+      "height": 800
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 544,
+      "height": 800
+    }
+  },
+  "articles": [
+    "paradokslar-cenderesinde-bir-millet",
+    "bukalemunlar",
+    "kuantum-seviyesinden-varliklara-bakis",
+    "umit-anahtarlari",
+    "tutarsiz-nufus-siyaseti",
+    "gunumuzde-implant-uygulamalari",
+    "yazi-yazarken",
+    "semud-medeniyeti",
+    "huzun",
+    "podofoni-degisik-bir-haberlesme",
+    "avustralyadan-bir-mektup",
+    "orumcekteki-hiz-rekoru",
+    "teknolojinin-bugunu",
+    "yepyeni-bir-bag-ve-bagban",
+    "hz-ademin-a-s-boyu",
+    "rucuat",
+    "lisanin-dili",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

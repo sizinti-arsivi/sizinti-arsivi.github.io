@@ -1,0 +1,43 @@
+{
+  "number": 174,
+  "volume": 15,
+  "year": 1993,
+  "month": 7,
+  "label": "Temmuz 1993",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 555,
+      "height": 785
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 557,
+      "height": 791
+    }
+  },
+  "articles": [
+    "bir-yakaris",
+    "genetik-yapimiza-yerlestirilen-olum-genleri",
+    "toplumun-erbain-i",
+    "su-gelecegin-yakiti-mi",
+    "estetikte-ilahi-oran",
+    "bilgisayarlar-ve-sahit-kayitlar",
+    "vuslat",
+    "vera",
+    "yuksek-tansiyon-hikmet-ve-azim",
+    "bilinmeyen-yonleriyle-sultan-mehmed-resad",
+    "kavrulmadan-yasamak",
+    "gulu-tarife-ne-hacet",
+    "teknolojinin-bugunu",
+    "ay-yuzlu-serenati",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

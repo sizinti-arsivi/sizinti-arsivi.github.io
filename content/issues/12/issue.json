@@ -1,0 +1,39 @@
+{
+  "number": 12,
+  "volume": 1,
+  "year": 1980,
+  "month": 1,
+  "label": "Ocak 1980",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 381,
+      "height": 550
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 382,
+      "height": 571
+    }
+  },
+  "articles": [
+    "neslin-bekledigi-kurtarici-el",
+    "insan-varolma-yolunda",
+    "bir-gulistana-dogru",
+    "maddeciligin-kargasadaki-rolu",
+    "zaman-ve-canlilar",
+    "yolculuk",
+    "onun-sahidleri",
+    "zamani-yutan-varliklar",
+    "en-ideal-isinma",
+    "kirlettigimiz-dunyamiz",
+    "sorular-ve-cevaplar"
+  ],
+  "olcu": "olculer-ve-guzel-sozler",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

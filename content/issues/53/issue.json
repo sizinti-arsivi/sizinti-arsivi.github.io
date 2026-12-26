@@ -1,0 +1,41 @@
+{
+  "number": 53,
+  "volume": 5,
+  "year": 1983,
+  "month": 6,
+  "label": "Haziran 1983",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 735,
+      "height": 1059
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 728,
+      "height": 1063
+    }
+  },
+  "articles": [
+    "mukaddes-azap",
+    "yanim-bir-feryat",
+    "lazer-ve-su-alti-haberlesmesi",
+    "onunla-olgunluga-ermis-ruhlar",
+    "yer-altinda-kalorifer-kazanlari",
+    "cozulmeyen-nagmeler-kus-sesleri",
+    "agaclarda-haberlesiyor",
+    "sonsuzluk-yolunda",
+    "buyuk-hekimimiz-serafeddin-bn-ali",
+    "dunyamizin-esrarengiz-iscileri",
+    "asit-yagmuru",
+    "sizden-gelenler",
+    "yalnizlik"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

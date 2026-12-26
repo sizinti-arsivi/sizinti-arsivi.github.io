@@ -1,0 +1,44 @@
+{
+  "number": 218,
+  "volume": 19,
+  "year": 1997,
+  "month": 3,
+  "label": "Mart 1997",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 552,
+      "height": 795
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 565,
+      "height": 825
+    }
+  },
+  "articles": [
+    "kaos-icindeki-isik",
+    "tabiat-sehir-ve-insan-sagligi",
+    "paradigma-degisimi",
+    "sularda-biyolojik-aritma",
+    "tabiattan-teknoloji-ilhami",
+    "kavramlara-dair-egitim-ogretim",
+    "kalca-biyomekanigindeki-sanat",
+    "mucitlerin-dunyasi",
+    "ac-kapini",
+    "tecelli",
+    "fedakar-anne-orumcek",
+    "cinsiyeti-ve-uremeyi-bozan-zirai-ilaclar",
+    "bilgisayar-ozurlulerin-hizmetinde",
+    "verem-tekrar-gundemde-mi",
+    "yalniz-adam",
+    "tuy-ve-tirnak-yiyen-bakteriler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

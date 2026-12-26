@@ -1,0 +1,41 @@
+{
+  "number": 65,
+  "volume": 6,
+  "year": 1984,
+  "month": 6,
+  "label": "Haziran 1984",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 730,
+      "height": 1062
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 723,
+      "height": 1067
+    }
+  },
+  "articles": [
+    "isik-suvarileri",
+    "kis-bocekleri",
+    "zuhrevi-hastaliklara-bir-bakis",
+    "incinin-sessiz-sancisi",
+    "yaratilistaki-tek-kuvvet",
+    "penceredeki-isaretciler",
+    "dunya",
+    "quarklarla-asilan-yeni-pencere",
+    "muafiyet-sistemi",
+    "guvercin-ingilizcesi",
+    "bedir-duragi",
+    "seracilikta-yeni-bir-buud",
+    "yunuslarla-sohbet"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

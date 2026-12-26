@@ -1,0 +1,42 @@
+{
+  "number": 222,
+  "volume": 19,
+  "year": 1997,
+  "month": 7,
+  "label": "Temmuz 1997",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 557,
+      "height": 789
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 552,
+      "height": 801
+    }
+  },
+  "articles": [
+    "hayatin-gayesi",
+    "teknoloji-karamsar-tabloyu-dagitiyor",
+    "selcuklu-hastahaneleri",
+    "hangi-matematik",
+    "sehrin-kalbini-delmek",
+    "gunes-carpmasinda-peygamber-tedavisi",
+    "mekanik-yonetimden-organik-yonetime",
+    "fasl-vasl",
+    "yatak-yaralari",
+    "bu-senin-hikayen",
+    "dusunce-firtinasi-teknigi",
+    "duvarci-arilar",
+    "kavunun-tadi",
+    "bakterilerle-madencilik"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

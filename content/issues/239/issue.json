@@ -1,0 +1,45 @@
+{
+  "number": 239,
+  "volume": 20,
+  "year": 1998,
+  "month": 12,
+  "label": "Aralık 1998",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 788
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 553,
+      "height": 790
+    }
+  },
+  "articles": [
+    "kaos-ve-inancin-sihirli-dunyasi-2",
+    "bosluk-sivilari",
+    "21-yuzyil-anlayisinda-yeni-bir-model-hizmetkar-liderlik",
+    "derideki-antimikrobiyal-proteinler",
+    "bir-haccin-dusundurdukleri",
+    "bomba-imha-ekiplerinin-yeni-umidi-ispanak",
+    "tevhid-2",
+    "canli-gubre-mikoriza",
+    "soyutlama-sanat-ve-islamin-sanat-tasavvuru-uzerine-bir-deneme",
+    "ben-ve-dx",
+    "bir-urperti-bir-sezis",
+    "zulf-i-siyah",
+    "internetten-saglik-haberleri",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze",
+    "1683"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

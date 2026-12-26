@@ -1,0 +1,45 @@
+{
+  "number": 150,
+  "volume": 13,
+  "year": 1991,
+  "month": 7,
+  "label": "Temmuz 1991",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 838
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 858
+    }
+  },
+  "articles": [
+    "bir-millet-dirilirken",
+    "hafizanin-sekillenmesi",
+    "sovyet-imparatorlugu-ve-somurgelestirme",
+    "sekoyalar",
+    "fatihin-bogdan-seferi",
+    "tropikal-cayirlar",
+    "felsefeye-bakis-ve-tenkidi",
+    "kaos-ve-umit-ufku",
+    "canli-iradeler",
+    "muhabbet",
+    "ortacag-cerrahisinde-muslumanlarin-yeri",
+    "sarktan-yanik-bir-feryat-ikbal",
+    "fezanin-tehlikeleri",
+    "izdirabin-kan-kirmizi-dunyasinda-inancin-ak-iklimi",
+    "tefekkur-tablolari-3",
+    "prensiplerin-isik-buudlarinda",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

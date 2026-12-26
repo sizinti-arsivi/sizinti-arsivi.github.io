@@ -1,0 +1,44 @@
+{
+  "number": 208,
+  "volume": 18,
+  "year": 1996,
+  "month": 5,
+  "label": "Mayıs 1996",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 536,
+      "height": 768
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 541,
+      "height": 768
+    }
+  },
+  "articles": [
+    "ilim-aski",
+    "yilan-ve-saglik",
+    "bir-gul-devrini-idrak-ederken",
+    "sisman-hastalarda-bakim-ve-tedavi-stratejileri",
+    "filistinli-cocuklar",
+    "tartisilan-tur-kavrami",
+    "fusunlu-isik",
+    "igtirap-2",
+    "asri-saadetten-gunumuze-piyasa-ahlaki",
+    "azinlik-okullari",
+    "yasayan-fosillerden-kilickuyruklar",
+    "insanin-degeri",
+    "dusunduren-gercekler",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

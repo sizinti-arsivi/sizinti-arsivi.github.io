@@ -1,0 +1,46 @@
+{
+  "number": 215,
+  "volume": 18,
+  "year": 1996,
+  "month": 12,
+  "label": "Aralık 1996",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 549,
+      "height": 768
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 1136,
+      "height": 1630
+    }
+  },
+  "articles": [
+    "buhranlar-ufku-ve-beklentilerimiz",
+    "bir-tas-duserken",
+    "gelecegin-dunyasina-dogru",
+    "et-yiyen-bitkiler",
+    "ruhlar-alemi",
+    "riyazi-dusunce",
+    "boyali-kaplumbaga",
+    "su",
+    "mukasefe",
+    "su-ustunde-hava-yastigi-kullanan-iguana",
+    "dag-kecileri",
+    "hayat-materyalizme-gecit-vermiyor",
+    "egitimde-cinsiyet-faktoru",
+    "bediuzzamanin-esaret-yolculugunda-ikinci-durak-culfa",
+    "fen-ve-teknoloji-dunyasindan",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

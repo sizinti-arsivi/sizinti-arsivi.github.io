@@ -1,0 +1,30 @@
+---
+id: 3916
+source: cd-06-10
+title: Penceredeki İşaretçiler
+slug: penceredeki-isaretciler
+issue: 65
+volume: 6
+year: 1984
+month: 6
+page: 20
+page_end: 21
+section: kalbin-zumrut-tepeleri
+category: kalbin-zumrut-tepelerinde
+author: sizinti
+author_title: null
+byline: null
+images:
+- penceredeki-isaretciler-1.webp
+- penceredeki-isaretciler-2.webp
+glosses: {}
+first_published_in: null
+republished_in: []
+audio: null
+sources:
+  category: cd
+  section: cd
+  author: cd
+---
+
+![](penceredeki-isaretciler-1.webp){.opening width=731 height=1061}![](penceredeki-isaretciler-2.webp){width=741 height=1071}

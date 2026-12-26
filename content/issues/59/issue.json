@@ -1,0 +1,37 @@
+{
+  "number": 59,
+  "volume": 5,
+  "year": 1983,
+  "month": 12,
+  "label": "Aralık 1983",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 731,
+      "height": 1053
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 729,
+      "height": 1047
+    }
+  },
+  "articles": [
+    "ak-ve-kara",
+    "okyanuslardaki-ecza-paketleri",
+    "gozlerdeki-sihir",
+    "kaosdan-aydinliga",
+    "kirlilige-karsi-bir-set",
+    "penceredeki-isaretciler",
+    "zayifin-puskurtucu-mudafaasi",
+    "kelimelerin-tilsimi",
+    "hayatin-aurasi"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

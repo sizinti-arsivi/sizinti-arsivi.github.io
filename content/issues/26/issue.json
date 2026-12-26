@@ -1,0 +1,40 @@
+{
+  "number": 26,
+  "volume": 3,
+  "year": 1981,
+  "month": 3,
+  "label": "Mart 1981",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 839
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 553,
+      "height": 807
+    }
+  },
+  "articles": [
+    "nerdesin",
+    "kis-uykusu",
+    "gencligin-problemlerine-dogru",
+    "kertenkele",
+    "bal",
+    "susuzluktan-sonra",
+    "onu-arayan-seyyah",
+    "dunyayi-aydinlatanlar-el-biruni",
+    "sasirtan-gozler",
+    "toprak-su-ve-hava",
+    "tereddutler-etrafinda",
+    "bir-resmin-akisleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

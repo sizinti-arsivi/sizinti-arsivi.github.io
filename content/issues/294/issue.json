@@ -1,0 +1,44 @@
+{
+  "number": 294,
+  "volume": 25,
+  "year": 2003,
+  "month": 7,
+  "label": "Temmuz 2003",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 821
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 822
+    }
+  },
+  "articles": [
+    "allah-sevgisi-2",
+    "benlik-ve-kisilik",
+    "aglamak-mi-gulmek-mi",
+    "dengeler-dunyasi",
+    "gariplere-mujdeler-olsun",
+    "gorenin-gozundeki-gorunmez-yazi-matematik",
+    "peygamber-emanetleri",
+    "osmanli-mezar-taslarinin-dili",
+    "nefis-2",
+    "vucudun-kontrol-memurlari",
+    "insani-anlamada-nilufer-sembolu",
+    "secde",
+    "bir-husn-u-hat-teshirgahi",
+    "gergedanin-boynuzundan",
+    "damlalar",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

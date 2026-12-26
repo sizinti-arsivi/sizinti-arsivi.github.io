@@ -1,0 +1,42 @@
+{
+  "number": 296,
+  "volume": 25,
+  "year": 2003,
+  "month": 9,
+  "label": "Eylül 2003",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 818
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 817
+    }
+  },
+  "articles": [
+    "minarelerin-sesi",
+    "propaganda",
+    "iftira-romanlarina-en-guzel-cevap-osmanli-kadinefendi-mimarisi",
+    "karadelikler-bir-gok-kapisi-mi",
+    "dili-yeniden-dusunmek",
+    "ihlas-ve-farkli-kisilikler",
+    "keramet-2",
+    "bir-evrim-ideolojisi-sosyal-darvinizm",
+    "su-gibi-aziz-olasin",
+    "televizyon-kulturu-ve-toplum",
+    "bosa-gecen-yillar",
+    "kireclenmede-yeni-tedaviler",
+    "damlalar",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

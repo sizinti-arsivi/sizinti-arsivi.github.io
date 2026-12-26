@@ -1,0 +1,45 @@
+{
+  "number": 162,
+  "volume": 14,
+  "year": 1992,
+  "month": 7,
+  "label": "Temmuz 1992",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 760,
+      "height": 1109
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 756,
+      "height": 1095
+    }
+  },
+  "articles": [
+    "mabedlerin-sirli-dunyasi",
+    "bilim-adamlari-sesleniyor",
+    "20-y-y-in-modern-mankurtlastirma-araci-tv-televizyona-aykiri-bir-bakis-2",
+    "modern-tip-anlayisina-farkli-bir-bakis",
+    "bir-ikindi-hatirasi",
+    "petrol-ve-gaz-kapanlari",
+    "ogrenmede-alternatif-bir-metod-grup-calismasi",
+    "ultrasonik-ve-gunumuzde-kullanma-sahalari",
+    "zulmet-cozuluyor",
+    "ihlas",
+    "dunyamiza-asteroid-carpabilir",
+    "insani-latifeler-ve-birbirlerine-tesirleri",
+    "biyolojinin-cozulmeyi-bekleyen-sirli-harikalari",
+    "1912-1913-balkan-savasi-ve-dersler",
+    "mucidlerin-dunyasi-3-mucid-sahsiyetlerin-vasiflari",
+    "ihsanlar-ufkunda-bir-lutuf-daha",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

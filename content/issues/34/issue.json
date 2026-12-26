@@ -1,0 +1,37 @@
+{
+  "number": 34,
+  "volume": 3,
+  "year": 1981,
+  "month": 11,
+  "label": "Kasım 1981",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 792
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 798
+    }
+  },
+  "articles": [
+    "sabir",
+    "yusufcuk",
+    "tam-randiman",
+    "gencligin-problemleleri",
+    "saclar",
+    "otelere-seyahat",
+    "ilimdeki-iktidar",
+    "ibn-i-batuta-dunyayin-dolasan-seyyah",
+    "tereddutler-etrafinda"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "number": 149,
+  "volume": 13,
+  "year": 1991,
+  "month": 6,
+  "label": "Haziran 1991",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 816
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 571,
+      "height": 791
+    }
+  },
+  "articles": [
+    "kanli-kabus",
+    "tabiatta-temiz-enerji-kaynaklari",
+    "okuma-ve-yazma-uzerine",
+    "beynimizi-koruyan-surlar",
+    "gurultu-kirliligi",
+    "bunlari-biliyormuydunuz",
+    "zamani-anlamaya-dogru",
+    "bu-yigitler",
+    "marifet",
+    "uyusturucu-aglari-ve-cikis-yollari",
+    "beklenen-bahar",
+    "feza-kirliligi",
+    "cilede-insani-ufuk",
+    "ilim-damlalari",
+    "gonul-ehli-olmak",
+    "zarflar-ve-mazruflar",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

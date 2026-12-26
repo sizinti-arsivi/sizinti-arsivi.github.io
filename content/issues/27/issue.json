@@ -1,0 +1,40 @@
+{
+  "number": 27,
+  "volume": 3,
+  "year": 1981,
+  "month": 4,
+  "label": "Nisan 1981",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 841
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 814
+    }
+  },
+  "articles": [
+    "sen",
+    "karaciger",
+    "gencligin-problemlerine-dogru",
+    "karincalar",
+    "tekamulun-hedefi",
+    "onu-arayan-seyyah",
+    "yerkure",
+    "disler",
+    "ihtiyar-cinar",
+    "uzum",
+    "genclik",
+    "tereddutler-etrafinda"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

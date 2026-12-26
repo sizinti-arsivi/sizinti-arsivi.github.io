@@ -1,0 +1,42 @@
+{
+  "number": 106,
+  "volume": 9,
+  "year": 1987,
+  "month": 11,
+  "label": "Kasım 1987",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 770,
+      "height": 1082
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 761,
+      "height": 1103
+    }
+  },
+  "articles": [
+    "yokluklar-arenasi",
+    "bu-da-bitkileden-mesaj",
+    "guneslenmede-olcu",
+    "biyoteknoloji-uzerine",
+    "cocoklari-kavramaya-dogru",
+    "ruhun-rabitalari",
+    "yollarin-ayrimindaki-zatla",
+    "en-yeni-sirlariyla-karadelikler",
+    "batili-gozuyle-dogu-ve-batida-temizlik",
+    "sivrisinekler-malaryayi-kontrol-edebilir-mi",
+    "sana-hayran-bu-gonul",
+    "yuva-yapan-baliklar",
+    "sozlerle-kriterya",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

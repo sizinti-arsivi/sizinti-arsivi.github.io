@@ -1,0 +1,49 @@
+{
+  "number": 113,
+  "volume": 10,
+  "year": 1988,
+  "month": 6,
+  "label": "Haziran 1988",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 395,
+      "height": 565
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 399,
+      "height": 551
+    }
+  },
+  "articles": [
+    "vicdan-ve-ruhun-iklimi",
+    "ekolojik-dengede-zamanin-rolu",
+    "beyaz-bastonlu-doktor",
+    "hakikat-kahramani",
+    "bitkilerde-yardimlasma",
+    "osmanli-adaleti",
+    "kainatin-incisi-dunya",
+    "umit-gulleri",
+    "ilk-ses",
+    "zumrutten-tepeler",
+    "yollarin-ayrimindaki-zatla",
+    "cicekler-enerji-tasarrufunu-biliyor-mu",
+    "hirkayi-kaftanin-altina-giymek",
+    "hayat-kurtaran-taklit",
+    "fezadaki-gozlerimiz-uydular",
+    "ibn-i-sina-ve-tip-tarihindeki-yeri",
+    "enerji-ve-gunluk-hayatimiz",
+    "istigrak",
+    "umuma-ait-yikanma-yerleri-ve-sihhi-yonu",
+    "kainat-kusagi-ve-kiyamet-ordusu",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

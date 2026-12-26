@@ -1,0 +1,47 @@
+{
+  "number": 90,
+  "volume": 8,
+  "year": 1986,
+  "month": 7,
+  "label": "Temmuz 1986",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 575,
+      "height": 829
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 575,
+      "height": 841
+    }
+  },
+  "articles": [
+    "futuvvet-ruhu",
+    "harika-makina",
+    "fonksiyon-ve-aksiyon",
+    "mese-ve-sincap-yardimlasmasi",
+    "halk-ilaclari-ve-yeni-dusunceler",
+    "garib-agaclar",
+    "batinin-ilk-muallimleri",
+    "dokumaci-karincalar",
+    "tarih-ve-suur",
+    "yedibin-metrede-hayat",
+    "ideal-ruhlar",
+    "penceredeki-isaretciler",
+    "cenin-ve-dusundurdukleri",
+    "gunler",
+    "fitratin-canli-saheserleri",
+    "osmanlilarda-vakif-anlayisi",
+    "nerde-derde-sifa-nerde",
+    "bir-kere-daha-tufan",
+    "yusufcugun-kanatlari"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

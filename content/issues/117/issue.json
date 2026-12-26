@@ -1,0 +1,45 @@
+{
+  "number": 117,
+  "volume": 10,
+  "year": 1988,
+  "month": 10,
+  "label": "Ekim 1988",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 455,
+      "height": 649
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 430,
+      "height": 630
+    }
+  },
+  "articles": [
+    "kendi-guzelligiyle-geceler",
+    "islam-adaletdir",
+    "iskence-ve-psikolojik-tesirleri",
+    "astrofizikcilerin-korkusu",
+    "zombiler-uyanirsa",
+    "tauriden-mesaj",
+    "yeni-bir-isik-kaynagi-atespireleri",
+    "gonuller-tahtin",
+    "yollarin-ayrimindaki-zatla",
+    "modern-bilim-tenkid-edilir-mi",
+    "sefkatte-yeni-buudlar",
+    "arayis",
+    "arzin-derinliklerine-dogru",
+    "sevgi-ve-ebediyet-uzerine",
+    "karsilikli-hic",
+    "sizden-gelenler",
+    "900"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "number": 136,
+  "volume": 12,
+  "year": 1990,
+  "month": 5,
+  "label": "Mayıs 1990",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 835
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 821
+    }
+  },
+  "articles": [
+    "beklenen-genclik-2",
+    "margarinler",
+    "zaman-suuru",
+    "kanser-ve-viruslere-karsi-yeni-bir-umit-peptitler",
+    "yahudi-tehciri-ve-osmanli-hosgorusu",
+    "kara-hayvanlari-en-fazla-ne-kadar-buyuk-olabilir",
+    "tarihte-perhiz-ve-diyet-tedavisi",
+    "sigara-dumanindaki-radyasyon-canavari",
+    "hulyalardaki-gercek",
+    "insan-iradesi-ve-hakkin-dilemesi-2",
+    "bilim-toplumu-ayakta-tutan-yegane-ideoloji-ve-alternatif-midir",
+    "fatihin-kis-seferi",
+    "dirilise-cagiran-kitaplar",
+    "sinapstaki-sir",
+    "manevi-silahimiz-dua-ve-ecdadimizin-duaya-verdigi-onem",
+    "olcu-veya-yoldaki-isiklar",
+    "olcu-veya-yoldaki-isiklar-2"
+  ],
+  "olcu": "sizden-gelenler",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

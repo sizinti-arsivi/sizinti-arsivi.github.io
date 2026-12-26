@@ -1,0 +1,46 @@
+{
+  "number": 131,
+  "volume": 11,
+  "year": 1989,
+  "month": 12,
+  "label": "Aralık 1989",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 761,
+      "height": 1071
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 750,
+      "height": 1058
+    }
+  },
+  "articles": [
+    "dun-ve-bugun",
+    "enteresan-malzeme-yari-iletkenler",
+    "ferdiyetcilik-ve-yalniz-yasayanlar",
+    "bir-goz-kirpmasinin-anlattiklari",
+    "batmayan-gunesin-son-takipcileri",
+    "canli-enerji-santralleri",
+    "medeni-yarasalar",
+    "buyuk-cilekes",
+    "isikdan-muvazeneler-veya-mesnevi-bahcesinde",
+    "kirlilikteki-guzellik",
+    "ilhamlarimiz",
+    "cileye-hitap",
+    "vanilyanin-ic-dunyasi",
+    "ondan-geriye-kalanlar",
+    "mutevazi-filtreler-agir-metal-mantarlari",
+    "tarihte-ulser-ve-diyet",
+    "eski-hukukumuzda-devletin-temel-fonksiyonlari",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

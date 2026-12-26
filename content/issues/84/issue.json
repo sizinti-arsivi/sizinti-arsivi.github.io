@@ -1,0 +1,46 @@
+{
+  "number": 84,
+  "volume": 7,
+  "year": 1986,
+  "month": 1,
+  "label": "Ocak 1986",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 757,
+      "height": 1105
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 763,
+      "height": 1088
+    }
+  },
+  "articles": [
+    "izdirapli-nesiller-ve-ufuktaki-isik",
+    "bazi-meyveler-nicin-morotesi-isik-nesrederler",
+    "izdirap-yudumlayip-kevser-sunan-bir-gonul",
+    "dunaynin-en-derin-sondaji",
+    "korkunun-kokusu",
+    "profesyonel-ustalar",
+    "insana-verilen-gercek-kiymet-ve-kervansaraylar",
+    "surmenin-tiptaki-yeri",
+    "hic",
+    "penceredeki-isaretciler",
+    "dinya-bir-besik-mi",
+    "gerilim-gevseyince",
+    "kum-akrebinin-sirlari",
+    "yavrular-icin",
+    "sogut-agacinin-sirli-mucadelesi",
+    "atesten-sineler",
+    "zaman-kapsulleri",
+    "soguk-su-vasitasiyla-kurtulus"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

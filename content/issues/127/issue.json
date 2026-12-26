@@ -1,0 +1,43 @@
+{
+  "number": 127,
+  "volume": 11,
+  "year": 1989,
+  "month": 8,
+  "label": "Ağustos 1989",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 762,
+      "height": 1112
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 771,
+      "height": 1110
+    }
+  },
+  "articles": [
+    "tarihi-dinamikler",
+    "okyanus-diplerinden-goklere",
+    "nereye-gidiyoruz",
+    "gelecegin-materyali-seramik",
+    "seni-anlamak-zor",
+    "dislerin-izdirabi",
+    "malazgirt-savasi",
+    "tatli-ruyalar",
+    "isikdan-muvazeneler-vaya-mavlana-bahcesinde",
+    "bati-ve-islam-astronomisi",
+    "aydinlik-ufka-dogru",
+    "intertidal-baliklar",
+    "mehmede-tarihi-mesaj",
+    "yetim-medeniyet",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

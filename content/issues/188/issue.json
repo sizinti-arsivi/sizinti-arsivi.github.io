@@ -1,0 +1,42 @@
+{
+  "number": 188,
+  "volume": 16,
+  "year": 1994,
+  "month": 9,
+  "label": "Eylül 1994",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 745,
+      "height": 1112
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 767,
+      "height": 1110
+    }
+  },
+  "articles": [
+    "hulyalarimdaki-yarinlar",
+    "baliklar-uuyur-mu",
+    "kavramlar-uzerine-evolusyon-evrim",
+    "modern-insanin-kirlenen-dunyasi",
+    "hayati-ve-hakikati-cozumleme",
+    "kalp-lazeri",
+    "gece",
+    "mensei-itibariyle-tasavvuf",
+    "biyoritm-2",
+    "pasta-tabaklarini-kiralim",
+    "vucut-ve-zaman-4-refleksler",
+    "kaba-hasin-ve-maddeci-bir-asrin-bagrinda-inceliklerle-incelmek",
+    "gulistana-girerken",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

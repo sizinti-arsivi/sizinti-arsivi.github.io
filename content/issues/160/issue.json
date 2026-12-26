@@ -1,0 +1,42 @@
+{
+  "number": 160,
+  "volume": 14,
+  "year": 1992,
+  "month": 5,
+  "label": "Mayıs 1992",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 767,
+      "height": 1106
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 761,
+      "height": 1102
+    }
+  },
+  "articles": [
+    "bayram-dusunceleri-2",
+    "maddelerin-seruveni",
+    "nefsi-islah-cizgisi",
+    "zehirli-bal-uyusturucu",
+    "mucitlerin-dunyasi-1",
+    "ilaclarin-en-guzeli-anne",
+    "yikik-abide",
+    "kalb-2",
+    "odundan-sentetik-petrole",
+    "amerikali-bir-dostun-mektubu-munasebetiyle",
+    "lut-golu",
+    "cahit-sitkinin-siirlerinda-allah-ve-ote-duygusu",
+    "madencilikte-cevreci-bakteriler",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

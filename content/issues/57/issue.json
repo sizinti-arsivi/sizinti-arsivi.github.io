@@ -1,0 +1,43 @@
+{
+  "number": 57,
+  "volume": 5,
+  "year": 1983,
+  "month": 10,
+  "label": "Ekim 1983",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 733,
+      "height": 1043
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 739,
+      "height": 1067
+    }
+  },
+  "articles": [
+    "irade",
+    "buzlar-sir-vermiyor",
+    "asilmaz",
+    "caglari-asan-harika-mimarlar",
+    "pamuk-beyaz-altinmi",
+    "yunuslarda-akrobasi",
+    "cocukluk-doneminin-problemleri",
+    "penceredeki-isaretciler",
+    "gunes",
+    "taban-baliklarinin-asimetrisi",
+    "noktanin-ufkunda-dusunceler",
+    "boyle-dediler",
+    "soz",
+    "kirlilikle-bogusan-bitkiler",
+    "mekan-tomurcugu"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

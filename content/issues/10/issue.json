@@ -1,0 +1,39 @@
+{
+  "number": 10,
+  "volume": 1,
+  "year": 1979,
+  "month": 11,
+  "label": "Kasım 1979",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 375,
+      "height": 550
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 381,
+      "height": 561
+    }
+  },
+  "articles": [
+    "bizim-maarifimiz",
+    "batili-annenin-kaderi-bu-mu",
+    "insanin-olusumu-yolunda",
+    "ruhsuzlasma",
+    "hava-kure",
+    "cildin-mesaji",
+    "ona-isaretler",
+    "incir",
+    "fotosentez",
+    "batili-kadin-toplumda-yer-mi-degistiriyor",
+    "sorular-ve-cevaplar"
+  ],
+  "olcu": "olculer-ve-guzel-sozler",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

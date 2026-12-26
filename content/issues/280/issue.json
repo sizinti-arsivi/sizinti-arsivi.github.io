@@ -1,0 +1,46 @@
+{
+  "number": 280,
+  "volume": 24,
+  "year": 2002,
+  "month": 5,
+  "label": "Mayıs 2002",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 783
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 794
+    }
+  },
+  "articles": [
+    "hirosimada-kirilan-medeniyet-kasesi",
+    "sesine-ve-sozune-hasret",
+    "ana",
+    "hollywood-nereye-gidiyor",
+    "hassas-dengede-kuslar-ve-bocekler",
+    "kir-ciceginin-gul-yani",
+    "hikmet-perdeli-bir-sefkat-aserme",
+    "hangi-vadiden",
+    "ogluma",
+    "muezzinimiz-bilal-i-habesi",
+    "yitik-gelenek-veya-sosyal-sermaye-diyalog",
+    "ucan-radarin-dilinden",
+    "petek-gozlerdeki-matematik-mukemmellik",
+    "erguvan-renkli-gunler",
+    "vicdan",
+    "damlalar",
+    "internetten-saglik-haberleri",
+    "canim-annem"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

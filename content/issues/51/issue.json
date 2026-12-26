@@ -1,0 +1,38 @@
+{
+  "number": 51,
+  "volume": 5,
+  "year": 1983,
+  "month": 4,
+  "label": "Nisan 1983",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 728,
+      "height": 1050
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 718,
+      "height": 1052
+    }
+  },
+  "articles": [
+    "buhranlarimiz",
+    "insan-vucudunda-yeni-tesbitler",
+    "sozlerle-kriterya",
+    "lazere-umumi-bakis",
+    "roger-garaudy-ve-islam-dini",
+    "hersey-onu-anlatiyor",
+    "karincalarda-idare-sekli",
+    "sigara-ve-nikotin",
+    "mektup",
+    "ben"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

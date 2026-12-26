@@ -1,0 +1,37 @@
+{
+  "number": 45,
+  "volume": 4,
+  "year": 1982,
+  "month": 10,
+  "label": "Ekim 1982",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 749,
+      "height": 1041
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 746,
+      "height": 1060
+    }
+  },
+  "articles": [
+    "garibler",
+    "sahaplar",
+    "komputerize-edilen-hareketler",
+    "deniz-akintilari",
+    "kurbagalar-ve-bozulan-denge",
+    "otelere-seyahat-uzerine",
+    "sibernetik",
+    "sut-ve-harika-mekanizmasi",
+    "mimar-sinan"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

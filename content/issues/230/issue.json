@@ -1,0 +1,47 @@
+{
+  "number": 230,
+  "volume": 20,
+  "year": 1998,
+  "month": 3,
+  "label": "Mart 1998",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 795
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 795
+    }
+  },
+  "articles": [
+    "varligin-mana-buudu",
+    "fermente-gidalar-ve-alkol",
+    "isletmelerde-basarinin-sirri-halkla-iliskiler",
+    "matematik-ve-sabun-kopugu",
+    "sultan-abdulhamidin-dis-politikasi",
+    "ekosistemin-bir-parcasi-gubrebocegi",
+    "yarinlar-meski",
+    "vucud-1",
+    "internet-ve-isimler",
+    "zeka-ve-akil-uzerine",
+    "gul-bitirmek-icin",
+    "hala-uyuyor-musun",
+    "seher-kusunun-ikinci-gelisi",
+    "beynimiz-ve-ikinici-lisan",
+    "internetten-saglik-haberleri",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze",
+    "1651"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

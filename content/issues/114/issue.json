@@ -1,0 +1,46 @@
+{
+  "number": 114,
+  "volume": 10,
+  "year": 1988,
+  "month": 7,
+  "label": "Temmuz 1988",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 400,
+      "height": 566
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 396,
+      "height": 568
+    }
+  },
+  "articles": [
+    "dua-ve-yakaristaki-guc",
+    "planktonlar-canli-termostat-mi",
+    "tarihteki-imaret-muesseseleri",
+    "kozmozu-tehdit-eden-zerrecikler",
+    "avrupa-seyahatnamelerinde-osmanli-toplum-yapisi",
+    "mikroorganizmalar-insanligin-hizmetinde",
+    "bugunku-bilim-ve-insanlik-catismasi",
+    "yollari-ve-yolumuz",
+    "yollarin-ayrimindaki-zatla",
+    "okyanus-tabanindaki-motifler",
+    "mihenk-tasi",
+    "eklem-bacaklilarin-zirhi",
+    "yalnizlik-niye",
+    "ice-demiryollari-tarihinde-yeni-bir-cag-aciyor",
+    "kalp-hastaliklarina-karsi-ogle-uykusu",
+    "iltibaslar",
+    "misvak-dis-macunu-ve-florid",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

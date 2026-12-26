@@ -1,0 +1,43 @@
+{
+  "number": 226,
+  "volume": 19,
+  "year": 1997,
+  "month": 11,
+  "label": "Kasım 1997",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 552,
+      "height": 810
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 552,
+      "height": 802
+    }
+  },
+  "articles": [
+    "din-ufku",
+    "muhtesem-alemde-yolculuk",
+    "ogrenen-kurumlar",
+    "mercan-denizlerinin-cicekleri",
+    "hikmete-yolculuk",
+    "ici-disi-yumusak-omurgasiz-ahtapot",
+    "kamuflaj-ustasi-renk-koru-cikti",
+    "sisli-ufuklar",
+    "fena-fillah-2",
+    "olestra",
+    "bilgisayar-mi-ustun-insan-mi",
+    "bilgisayar-mi-ustun-insan-mi-2",
+    "myo-elektronik-protezler",
+    "varligi-okuyabilmek",
+    "batik-yuzen-tunel"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

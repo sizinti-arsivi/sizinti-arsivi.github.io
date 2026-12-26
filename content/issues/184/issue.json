@@ -1,0 +1,45 @@
+{
+  "number": 184,
+  "volume": 16,
+  "year": 1994,
+  "month": 5,
+  "label": "Mayıs 1994",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 767,
+      "height": 1096
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 768,
+      "height": 1099
+    }
+  },
+  "articles": [
+    "olanlar-ve-olmasi-gerekenler",
+    "atom-alti-dunyasi",
+    "inanmak-vey-inanmamak",
+    "muthis-bir-ultra-refleks",
+    "dinyada-dahi-yetistiren-merkezler",
+    "osmanli-devletinde-devsirme-sistemi",
+    "yildizlar-arasi-mesaj",
+    "moda",
+    "sukur",
+    "vucut-ve-zaman-1-zamanlamaya-dikkat",
+    "iktisadi-bunyenin-kanseri-faiz",
+    "tabit-eczahanesinden",
+    "avae-gunlerle-gelen-uyari",
+    "fotograf-albumunden",
+    "canli-elektrik-dedektoru",
+    "destanlara-sigmayan-analar",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

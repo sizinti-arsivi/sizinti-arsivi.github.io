@@ -1,0 +1,44 @@
+{
+  "number": 263,
+  "volume": 22,
+  "year": 2000,
+  "month": 12,
+  "label": "Aralık 2000",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 794
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 794
+    }
+  },
+  "articles": [
+    "herseye-ragmen-bizdeki-ramazanlar",
+    "banka-hesabi",
+    "beslenme-yoluyla-denge",
+    "kuresellesmeyle-gelen",
+    "toplam-kalite-uzerine-bir-deneme",
+    "mehmet-akifte-dini-duygu-ve-dusunce",
+    "modern-cesnicibasi",
+    "hissedisin-doruk-noktasi",
+    "feyiz-ve-tecelli",
+    "bugday-basagi-ile-mi-saklanmali",
+    "teselli-psikolojisinin-farkli-boyutlari",
+    "ben-hasanin-derisiyim",
+    "inanmak-ustunluktur",
+    "siirler-beni-sana-cagirir",
+    "his-ve-dusunce-ufku",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

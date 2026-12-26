@@ -1,0 +1,46 @@
+{
+  "number": 111,
+  "volume": 10,
+  "year": 1988,
+  "month": 4,
+  "label": "Nisan 1988",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 452,
+      "height": 658
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 526,
+      "height": 669
+    }
+  },
+  "articles": [
+    "gecis-donemleri-ve-kaoslar",
+    "yaban-arilarindan-mesajlar",
+    "topragin-asitlenmesi",
+    "kendine-gelmen-icin",
+    "fabrika-kapatan-trona",
+    "akin-ve-akinci-ruhu",
+    "goz-hala-dusunduruculugunu-koruyor",
+    "umit-ve-devlet-kusu",
+    "col-yilanlari",
+    "altin-nefesler",
+    "yollarin-ayrimindaki-zatla",
+    "kudret-mucizesi-agiz-sutu",
+    "dunyada-haberlesme-agi-ve-aldatilan-insanimiz",
+    "nimetler-zinciri",
+    "tolstoy-ve-ic-hesaplasmalari",
+    "osmanli-ticari-hayatinda-carsi-ve-bedestenler",
+    "780",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

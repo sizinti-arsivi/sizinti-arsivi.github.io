@@ -1,0 +1,39 @@
+{
+  "number": 74,
+  "volume": 7,
+  "year": 1985,
+  "month": 3,
+  "label": "Mart 1985",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 756,
+      "height": 1115
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 758,
+      "height": 1118
+    }
+  },
+  "articles": [
+    "zirvedeki-isigin-golgesinde",
+    "lagrange-noktalari-veya-feza-kentleri",
+    "alkole-bagli-suclar",
+    "genclik-2",
+    "hayatin-izleri-jeolojik-yaratilis",
+    "penceredeki-isaretciler",
+    "alkol-ve-kan-yapici-sistem",
+    "inancsizlik-tufani",
+    "yoldaki-son-isaret",
+    "kitap-sevgisini-mayalayan-dunya",
+    "magrur-ilim-adami"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

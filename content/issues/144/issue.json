@@ -1,0 +1,44 @@
+{
+  "number": 144,
+  "volume": 12,
+  "year": 1991,
+  "month": 1,
+  "label": "Ocak 1991",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 834
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 871
+    }
+  },
+  "articles": [
+    "tarihi-devr-i-daimler",
+    "beslenmede-selulozik-maddelerin-onemi",
+    "beser-uzerine-kucuk-bir-deneme",
+    "iridoloji",
+    "akciger-kanserinde-koruma-ve-erken-teshis-icin-teknoloji",
+    "donemecsiz-yol",
+    "yildizlarin-bagrinda-kimyevi-elementlerin-dogusu",
+    "hatiralar",
+    "kast-ve-azim",
+    "ekonomi",
+    "yazsiz-seneler",
+    "osmanlida-standard-anlayisi",
+    "dogu-ve-guneydogu-hadiselerinin-gercek-recetesi-1",
+    "sifre",
+    "isiga-yukselen-nokta",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

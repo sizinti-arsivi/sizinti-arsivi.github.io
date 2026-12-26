@@ -1,0 +1,43 @@
+{
+  "number": 176,
+  "volume": 15,
+  "year": 1993,
+  "month": 9,
+  "label": "Eylül 1993",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 549,
+      "height": 781
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 813
+    }
+  },
+  "articles": [
+    "anne",
+    "gorme-mucizesinde-metafizik-buut",
+    "hat-sanatinda-bir-deha-seyh-hamdullah",
+    "yardimlasma-ve-rekabet-dengesi",
+    "semseddin-nuri",
+    "ozlenen-genclik",
+    "termitlerde-mimari",
+    "gecmis-ve-gelecek",
+    "istikamet",
+    "renk-mesheri-mercan-adalari",
+    "yabanci-dil-ogretiminde-yabancilastirma",
+    "mikroalemin-gucu",
+    "hakikat-ve-izafiyet",
+    "harika-bir-gida-sut",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

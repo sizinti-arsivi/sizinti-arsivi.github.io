@@ -1,0 +1,44 @@
+{
+  "number": 99,
+  "volume": 9,
+  "year": 1987,
+  "month": 4,
+  "label": "Nisan 1987",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 762,
+      "height": 1111
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 768,
+      "height": 1087
+    }
+  },
+  "articles": [
+    "milli-dusuncenin-gurbet-yillari",
+    "hucreler-arasi-haberlesme",
+    "cagdaslik-medeniyet-ve-mutluluk",
+    "ses-stratejileri",
+    "bulbulun-diliyle",
+    "koklerdeki-sir",
+    "el-temizligi-ve-sagligimiz",
+    "bahar-turkusu",
+    "yollarin-ayrimindaki-zatla",
+    "gozden-kacanlar",
+    "tabiatin-doku-ustalari",
+    "nasil-atalim",
+    "zehirli-yilanlar-ve-insan",
+    "gel-efendim",
+    "deniz-altindaki-yapi-ustalari",
+    "yahya-kemal-ve-medeniyet-buhrani-edebiyati"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

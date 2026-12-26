@@ -1,0 +1,43 @@
+{
+  "number": 3,
+  "volume": 1,
+  "year": 1979,
+  "month": 4,
+  "label": "Nisan 1979",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 358,
+      "height": 530
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 384,
+      "height": 553
+    }
+  },
+  "articles": [
+    "ana",
+    "sebebler-de-bir-dua",
+    "disler-kadrini-bilmedigimiz-uzuv",
+    "disler-kadrini-bilmedigimiz-uzuv-2",
+    "yakaristaki-guc",
+    "atomlar",
+    "faaliyette-lezzet",
+    "hak",
+    "fenlerin-diliyle",
+    "bobrekler",
+    "sima-da-bir-kitap",
+    "ideal-yapi-ve-ideal-kullanilisi",
+    "sorular-ve-cevaplar",
+    "emarelerin-fecri",
+    "genc-adam"
+  ],
+  "olcu": "olculer-ve-guzel-sozler",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

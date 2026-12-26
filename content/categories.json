@@ -1,6 +1,50 @@
 {
+  "anatomi": {
+    "name": "Anatomi",
+    "parent": "konular"
+  },
+  "ars-gor": {
+    "name": "Arş. Gör.",
+    "parent": null
+  },
+  "astronomi": {
+    "name": "Astronomi",
+    "parent": "konular"
+  },
+  "bilgi-felsefesi": {
+    "name": "Bilgi Felsefesi",
+    "parent": "konular"
+  },
+  "bilim-felsefesi": {
+    "name": "Bilim Felsefesi",
+    "parent": "konular"
+  },
+  "biyografi": {
+    "name": "Biyografi",
+    "parent": "konular"
+  },
+  "biyoloji": {
+    "name": "Biyoloji",
+    "parent": "konular"
+  },
+  "biyomuhendislik": {
+    "name": "Biyomühendislik",
+    "parent": "konular"
+  },
   "biyoteknoloji": {
     "name": "Biyoteknoloji",
+    "parent": "konular"
+  },
+  "botanik": {
+    "name": "Botanik",
+    "parent": "konular"
+  },
+  "bulmaca": {
+    "name": "Bulmaca",
+    "parent": "konular"
+  },
+  "dil": {
+    "name": "Dil",
     "parent": "konular"
   },
   "din-ve-ahlak": {
@@ -11,6 +55,38 @@
     "name": "Edebiyat",
     "parent": "konular"
   },
+  "egitim": {
+    "name": "Eğitim",
+    "parent": "konular"
+  },
+  "ekoloji": {
+    "name": "Ekoloji",
+    "parent": "konular"
+  },
+  "felsefe": {
+    "name": "Felsefe",
+    "parent": "konular"
+  },
+  "fen-ve-teknoloji-dunyasindan": {
+    "name": "Fen Ve Teknoloji Dünyasından",
+    "parent": "konular"
+  },
+  "fizik": {
+    "name": "Fizik",
+    "parent": "konular"
+  },
+  "geometri": {
+    "name": "Geometri",
+    "parent": "konular"
+  },
+  "gida-muh": {
+    "name": "Gıda Müh.",
+    "parent": "konular"
+  },
+  "icindekiler": {
+    "name": "İçindekiler",
+    "parent": null
+  },
   "ictimai": {
     "name": "İçtimai",
     "parent": "konular"
@@ -19,24 +95,116 @@
     "name": "İnceleme",
     "parent": "konular"
   },
+  "jeoloji": {
+    "name": "Jeoloji",
+    "parent": "konular"
+  },
   "kalbin-zumrut-tepelerinde": {
     "name": "KALBİN ZÜMRÜT TEPELERİNDE",
+    "parent": "konular"
+  },
+  "kimya": {
+    "name": "Kimya",
+    "parent": "konular"
+  },
+  "kitaplar": {
+    "name": "Kitaplar",
     "parent": "konular"
   },
   "konular": {
     "name": "KONULAR",
     "parent": null
   },
+  "m-ali-sengul": {
+    "name": "M.Ali Şengül",
+    "parent": null
+  },
+  "matematik": {
+    "name": "Matematik",
+    "parent": "konular"
+  },
+  "muhendislik": {
+    "name": "Mühendislik",
+    "parent": "konular"
+  },
+  "murteza-ozdemir": {
+    "name": "Murteza Özdemir",
+    "parent": null
+  },
+  "norofizyoloji": {
+    "name": "Nörofizyoloji",
+    "parent": "konular"
+  },
+  "nurdan-pakdemirli": {
+    "name": "Nurdan Pakdemirli",
+    "parent": null
+  },
   "olcu": {
     "name": "ÖLÇÜ",
+    "parent": null
+  },
+  "paleontoloji": {
+    "name": "Paleontoloji",
+    "parent": "konular"
+  },
+  "pedagoji": {
+    "name": "Pedagoji",
+    "parent": "konular"
+  },
+  "prof-dr": {
+    "name": "Prof.Dr.",
+    "parent": null
+  },
+  "psikoloji": {
+    "name": "Psikoloji",
+    "parent": "konular"
+  },
+  "saglik": {
+    "name": "Sağlık",
+    "parent": "konular"
+  },
+  "sanat": {
+    "name": "Sanat",
+    "parent": "konular"
+  },
+  "selim-ayduz": {
+    "name": "Selim Aydüz",
     "parent": null
   },
   "siir": {
     "name": "Şiir",
     "parent": "konular"
   },
+  "siirler": {
+    "name": "ŞİİRLER",
+    "parent": null
+  },
+  "sinema": {
+    "name": "Sinema",
+    "parent": "konular"
+  },
+  "sosyoloji": {
+    "name": "Sosyoloji",
+    "parent": "konular"
+  },
+  "tabiat": {
+    "name": "Tabiat",
+    "parent": "konular"
+  },
+  "talha-turgut": {
+    "name": "Talha Turgut",
+    "parent": null
+  },
+  "tarih": {
+    "name": "Tarih",
+    "parent": "konular"
+  },
   "tip": {
     "name": "Tıp",
+    "parent": "konular"
+  },
+  "ziraat": {
+    "name": "Ziraat",
     "parent": "konular"
   },
   "zooloji": {

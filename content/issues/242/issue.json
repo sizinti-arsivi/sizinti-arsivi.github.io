@@ -1,0 +1,45 @@
+{
+  "number": 242,
+  "volume": 21,
+  "year": 1999,
+  "month": 3,
+  "label": "Mart 1999",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 746,
+      "height": 1020
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 746,
+      "height": 1031
+    }
+  },
+  "articles": [
+    "kendi-degerleriyle-insan",
+    "kanatkar-col-bekcileri",
+    "gunumuzde-sosyal-bilimlerin-yeri",
+    "uzay-asiri-gezegenler",
+    "ideal-ogretim",
+    "kizgin-sulardan-yildizlara-gunesin-atesinden-dunyanin-otesine-hayat",
+    "nicin-diyalog",
+    "avare-gonul",
+    "seyr-u-suluk-1",
+    "didaktik-ve-dusunme-eksenli-egitimde-bilgiye-yaklasim",
+    "organ-naklinde-yeni-bir-boyut",
+    "20-senelik-arkadasimla-hasbihal",
+    "biz-balinalar",
+    "gerek",
+    "internetten-saglik-haberleri",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "number": 191,
+  "volume": 16,
+  "year": 1994,
+  "month": 12,
+  "label": "Aralık 1994",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 767,
+      "height": 1115
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 770,
+      "height": 1104
+    }
+  },
+  "articles": [
+    "dirilmek-bizimde-hakkimiz",
+    "ardindaki-sirli-gercekleriyle-iskelet-sistemi",
+    "bizim-universitelerimiz",
+    "biyolojik-cihazlar-hislerin-hizmetinde",
+    "ilme-dair",
+    "isikta-gormeyen-gozler",
+    "bir-insan-olarak-mehmet-akif",
+    "duyuslar",
+    "hurriyet",
+    "beynimiz-ve-suni-sinir-aglari",
+    "bulgaristan-turklerinin-yakin-gecmisi-ve-bugunu",
+    "ebe-yarasalar",
+    "4596",
+    "bunlari-biliyormuydunuz",
+    "pasli-mizrak",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

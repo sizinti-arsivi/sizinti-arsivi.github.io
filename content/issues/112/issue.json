@@ -1,0 +1,46 @@
+{
+  "number": 112,
+  "volume": 10,
+  "year": 1988,
+  "month": 5,
+  "label": "Mayıs 1988",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 405,
+      "height": 579
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 405,
+      "height": 579
+    }
+  },
+  "articles": [
+    "inancin-sihirli-ikliminde",
+    "hidrostatigi-pascaldan-once-kullananlar",
+    "is-ve-isci-anlayisimiz",
+    "yesil-dunyanin-sirlari",
+    "celalettin-harzemsah",
+    "dinazorlarin-olumu",
+    "soze-kafiye-koyma",
+    "nukleer-fuzyonda-yeni-gelismeler",
+    "altin-nefesler",
+    "yollarin-ayrimindaki-zatla",
+    "yeryuzunun-ilk-tunel-ustalari",
+    "bitkiler-otamat-mi",
+    "tarihte-dis-hijyeni",
+    "hala-cozulemeyen-sir-beyin",
+    "bahcivan-ve-cicekleri",
+    "konusan-baliklar",
+    "masum-yavrucuklar",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

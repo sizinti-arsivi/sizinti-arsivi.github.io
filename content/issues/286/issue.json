@@ -1,0 +1,44 @@
+{
+  "number": 286,
+  "volume": 24,
+  "year": 2002,
+  "month": 11,
+  "label": "Kasım 2002",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 794
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 794
+    }
+  },
+  "articles": [
+    "dua-zamani-i",
+    "dunya-barisinda-orta-asyanin-kulturel-mirasi",
+    "bir-kurbaganin-dilinden",
+    "kabak",
+    "gonulluler-medeniyetinde-ogretmenler",
+    "otcul-hayvanlarda-mukemmel-hazim-sistemi-tasarimlari",
+    "ruh-ve-otesi-1",
+    "teori-ve-pratik",
+    "bahti-i-ahmed",
+    "elde-kalan-mektup",
+    "otelere-mektup",
+    "ogretmenin-7-prensibi",
+    "fitratin-kucaginda-nezih-bir-hayat",
+    "bir-tur-olarak-deneme",
+    "damlalar",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

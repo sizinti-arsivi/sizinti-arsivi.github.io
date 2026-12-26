@@ -1,0 +1,44 @@
+{
+  "number": 277,
+  "volume": 24,
+  "year": 2002,
+  "month": 2,
+  "label": "Şubat 2002",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 794
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 794
+    }
+  },
+  "articles": [
+    "yagmur-dusunceleri",
+    "farkinda-olma-ve-nasip-arasindaki-baglanti",
+    "bir-fransizin-gozuyle-istanbul-ve-osmanli-insani",
+    "bir-fotonun-dilinden",
+    "hayati-degerlendirme",
+    "turkler-ve-islam-panoramik-bir-bakis",
+    "el-ve-ayaklarin-sirli-dunyasi-refleksoloji",
+    "orada-bir-yer-var-uzakta",
+    "yeryuzu-bekcileri",
+    "vefatinin-155-yilinda-dede-efendi-ve-oz-musikimiz",
+    "benden-habersiz",
+    "soz-maymunda",
+    "sozumuzde-bir-orman-yangini",
+    "vucudumuz-ve-yuk-kaldirma-mukavemeti",
+    "damlalar",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

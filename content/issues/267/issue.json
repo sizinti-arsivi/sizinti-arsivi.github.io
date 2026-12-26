@@ -1,0 +1,43 @@
+{
+  "number": 267,
+  "volume": 23,
+  "year": 2001,
+  "month": 4,
+  "label": "Nisan 2001",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 817
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 794
+    }
+  },
+  "articles": [
+    "catlayan-ruya",
+    "isletmelerin-toplumla-butunlesme-stratejisi-halkla-iliskiler",
+    "saglik-bakimindan-riskli-bir-madde-kafein",
+    "ogrenememe-hastaliklari",
+    "ressam",
+    "ben-bir-japonum",
+    "sifali-bitkiler",
+    "ayan-i-sabite-ve-alem-i-misal",
+    "21-yuzyilda-egitim-ve-bilimin-temel-prensipleri",
+    "ben-hasanin-ic-salgi-hormon-sistemiyim",
+    "izdirap-yuklu-siirler",
+    "celebi-mehmedin-huzurunda",
+    "his-ve-dusunce-ufku",
+    "diyalog-kosesi",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

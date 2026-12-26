@@ -1,0 +1,43 @@
+{
+  "number": 243,
+  "volume": 21,
+  "year": 1999,
+  "month": 4,
+  "label": "Nisan 1999",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 747,
+      "height": 1042
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 739,
+      "height": 1032
+    }
+  },
+  "articles": [
+    "yeri-ve-sorumluluklariyla-insan",
+    "sistem-kavrami-ve-yerkure-ornegi",
+    "yesil-cay-ve-kanser",
+    "bahar-panoramasi",
+    "koku-almanin-sirlari-cozuluyor-mu",
+    "istanbula-donmek-isterim-ben",
+    "oyle-agir-bir-aci-ki",
+    "icimdeki-ezan-sesi",
+    "seyr-u-suluk-2",
+    "atomlarin-hareketinin-perde-arkasi",
+    "yatis-pozisyonu",
+    "biz-uveyikler",
+    "internetten-saglik-haberleri",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

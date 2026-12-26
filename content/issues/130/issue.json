@@ -1,0 +1,41 @@
+{
+  "number": 130,
+  "volume": 11,
+  "year": 1989,
+  "month": 11,
+  "label": "Kasım 1989",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 759,
+      "height": 1092
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 750,
+      "height": 1080
+    }
+  },
+  "articles": [
+    "koskoca-bir-omr-u-heder",
+    "yeni-cehresiyle-batakliklar",
+    "bulasici-hastaklarin-tarihi-ve-sosyolojik-yonu",
+    "marmot-kis-uykusuna-hazirlaniyor",
+    "anne-cocuk-munasebetinde-yeni-tesbitler",
+    "rahmet-uykusu",
+    "agaclar-konusuyor",
+    "simsek-yildirim-ve-biz",
+    "milletlerarasi-hadiseler-vahsi-hayat-tehlikede",
+    "konusan-gozyaslari",
+    "osmanli-hukukunun-mahiyeti-ve-kaynaklari",
+    "sizden-gelenler",
+    "sessiz-mercan-magaralari"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

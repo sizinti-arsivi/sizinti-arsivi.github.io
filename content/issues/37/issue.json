@@ -1,0 +1,38 @@
+{
+  "number": 37,
+  "volume": 4,
+  "year": 1982,
+  "month": 2,
+  "label": "Şubat 1982",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 689,
+      "height": 1044
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 734,
+      "height": 1054
+    }
+  },
+  "articles": [
+    "buhran-ve-gerilim",
+    "sibernetik",
+    "disiplin-ve-temizlik",
+    "yedek-kuvvetler",
+    "ufuk-cizgisinde",
+    "otelere-seyahat",
+    "bakteriler",
+    "ilk-ucanlar",
+    "uterus",
+    "olumun-ardindan"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

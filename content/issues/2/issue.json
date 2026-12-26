@@ -1,0 +1,43 @@
+{
+  "number": 2,
+  "volume": 1,
+  "year": 1979,
+  "month": 3,
+  "label": "Mart 1979",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 364,
+      "height": 535
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 391,
+      "height": 409
+    }
+  },
+  "articles": [
+    "enkaz-hayranligi-ve-biz",
+    "kucuk-ekran-i-harp",
+    "ruyalar",
+    "neslimiz",
+    "ya-insan-nicin",
+    "sigara-uzerine-dusunceler",
+    "bu-zati-taniyormusunuz",
+    "insan-vucudunda-azami-tasarruf",
+    "her-fen-ondan-bahsediyor",
+    "yeis",
+    "hersey-yerli-yerinde",
+    "sorular-ve-cevaplar",
+    "atom-insan-kainat",
+    "taslar-sak-sak-oluyor",
+    "okuyucu-mektuplari"
+  ],
+  "olcu": "olculer-ve-guzel-sozler",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

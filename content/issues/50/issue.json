@@ -1,0 +1,37 @@
+{
+  "number": 50,
+  "volume": 5,
+  "year": 1983,
+  "month": 3,
+  "label": "Mart 1983",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 723,
+      "height": 1061
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 714,
+      "height": 1031
+    }
+  },
+  "articles": [
+    "diriltici-ruh",
+    "darvin-de-yanilmisti",
+    "toplum-ve-irade",
+    "collerde-ispanak",
+    "mechul-kahramanlar",
+    "burnumuz-ve-kokular",
+    "hersey-onu-anlatiyor",
+    "hava-kontrolu",
+    "goethe-ve-hakli-ciglik"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

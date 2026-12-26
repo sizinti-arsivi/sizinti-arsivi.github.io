@@ -1,0 +1,42 @@
+{
+  "number": 81,
+  "volume": 7,
+  "year": 1985,
+  "month": 10,
+  "label": "Ekim 1985",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 767,
+      "height": 1123
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 762,
+      "height": 1111
+    }
+  },
+  "articles": [
+    "mukaddes-goc",
+    "basit-gorulen-islerdeki-harikuledelik",
+    "kehanet-ve-nostradamus-diye-biri",
+    "gamze-cakan-basaklar",
+    "gullerib-basdondurucu-dunyasi",
+    "ebed-yolcusu",
+    "inancin-ak-ikliminde",
+    "penceredeki-isaretciler",
+    "gecelerin-sus-lambalari",
+    "meteoritler",
+    "semayi-ayagimiza-getiren-muessese-rasadhaneler",
+    "agaclarin-sirri",
+    "gandi",
+    "gecen-sayidaki-bulmacain-cozumu"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

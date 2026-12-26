@@ -1,0 +1,42 @@
+{
+  "number": 221,
+  "volume": 19,
+  "year": 1997,
+  "month": 6,
+  "label": "Haziran 1997",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 557,
+      "height": 810
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 557,
+      "height": 808
+    }
+  },
+  "articles": [
+    "kaos-ve-yeseren-umitler-2",
+    "basdondururcu-laboratuar-hucre",
+    "din-ve-bilim-icin-iki-ayri-alan-mi",
+    "gok-gurultusu-ve-yagmur",
+    "kendini-yenileme-ihtiyaci",
+    "nicin-uyuyoruz",
+    "yuregi-aciyan-adam",
+    "ruh",
+    "sekr-ve-sahv-2",
+    "hayatin-temel-nirengisi-denge",
+    "okullarimizda-rehberlik-ve-psikolojik-danismanlik-uzerine",
+    "organlari-hafifleten-kuvvetler",
+    "kurulus-devrinde-osmanli-deniz-siyaseti",
+    "460"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

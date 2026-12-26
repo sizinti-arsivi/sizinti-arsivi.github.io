@@ -1,0 +1,43 @@
+{
+  "number": 121,
+  "volume": 11,
+  "year": 1989,
+  "month": 2,
+  "label": "Şubat 1989",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 771,
+      "height": 1104
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 768,
+      "height": 1097
+    }
+  },
+  "articles": [
+    "eski-sehirlerimiz",
+    "bernoulli-prensibi-ve-ilk-tatbikcileri",
+    "islam-hukukunda-sahsi-haklarin-korunmasi",
+    "muhtesem-koalisyon",
+    "tedavide-virusler",
+    "sanatin-gucunu-anlamaya-dogru",
+    "kendinize-nasil-kan-verirsiniz",
+    "ebediyete-uyananlar",
+    "isiktan-muvazeneler-veya-mesnevi-bahcesinde",
+    "sessiz-mucadele",
+    "perdelerin-ardinda",
+    "erkekler-de-dogurabilir",
+    "selcuklu-ve-osmanlilarda-komsu-devletlerle-munasebetler",
+    "tarihte-beslenme-bozukluklari-ve-alinan-tedbirler",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

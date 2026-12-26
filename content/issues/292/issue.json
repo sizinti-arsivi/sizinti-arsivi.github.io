@@ -1,0 +1,42 @@
+{
+  "number": 292,
+  "volume": 25,
+  "year": 2003,
+  "month": 5,
+  "label": "Mayıs 2003",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 808
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 805
+    }
+  },
+  "articles": [
+    "kaos-imtihan-ve-umit",
+    "fatih-ic-fethin-insani",
+    "internet-kontrolu-nicin-gerekli",
+    "kucuk-canlilar-nicin-yaratilmis-olabilir",
+    "cadi-ve-buyu-furyasi",
+    "beden-temizligi",
+    "islamin-kayzer-friedriche-tesiri",
+    "akil",
+    "kisisel-gelisimden-beklentiler",
+    "bu-da-benim-dugunum-olsun",
+    "kolektif-suuralti-ruyalar-ve-ufuklar",
+    "kangurunun-cebinden",
+    "damlalar",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

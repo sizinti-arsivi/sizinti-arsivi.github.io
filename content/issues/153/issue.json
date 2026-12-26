@@ -1,0 +1,42 @@
+{
+  "number": 153,
+  "volume": 13,
+  "year": 1991,
+  "month": 10,
+  "label": "Ekim 1991",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 830
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 405,
+      "height": 560
+    }
+  },
+  "articles": [
+    "kutlu-dogum",
+    "kalbler-ates-hattinda",
+    "direnisteki-dirilis-mustusu",
+    "ekolojik-dengede-insan-unsuru",
+    "fotografta-ebediyet",
+    "islam-ilim-tarihinde-cografya",
+    "dusunce-tokmagi",
+    "dehset-ve-hayret",
+    "berzahtaki-sarsinti",
+    "ucmanin-ardindaki-sirlar",
+    "batinin-islamla-kavgasinda-onemli-tesbit",
+    "arap-memleketleri-osmanli-devletine-iltihak-mi-etmislerdi",
+    "ilim-damlalari",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

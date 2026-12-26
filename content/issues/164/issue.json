@@ -1,0 +1,44 @@
+{
+  "number": 164,
+  "volume": 14,
+  "year": 1992,
+  "month": 9,
+  "label": "Eylül 1992",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 781,
+      "height": 1104
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 764,
+      "height": 1098
+    }
+  },
+  "articles": [
+    "umit-ve-endise",
+    "tarimda-tabiat-modeli-mi-yoksa-endustriyel-model-mi",
+    "sistemli-dusunme-veya-dogru-mantik",
+    "islam-alimlerinin-fizige-katkilari",
+    "ekip-nasil-kurulur",
+    "yarali-hucreler-nasil-iyilesir",
+    "dusunceler",
+    "yarasalarla-kaktusler-arasindaki-ahenk",
+    "zikir",
+    "hayvanlarda-dogum-ve-rahmet",
+    "dine-donus",
+    "beyinsiz-ve-kalpsiz-bir-canli-sungerler",
+    "medreselerde-egitimin-gerilemesi",
+    "su-kirliligini-olcen-canli-cihaz",
+    "pozitivizmin-turkiyeye-girisi-ve-modern-turk-edebiyati-uzerindeki-tesirleri-2",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "number": 61,
+  "volume": 6,
+  "year": 1984,
+  "month": 2,
+  "label": "Şubat 1984",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 713,
+      "height": 1070
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 731,
+      "height": 1071
+    }
+  },
+  "articles": [
+    "gokkubbe",
+    "enerji-problemi-ve-hidrojenin-vadettikleri",
+    "malaproplar-enflasyonu",
+    "karinca-kelebek-diyalogu",
+    "fotografciligin-perspektifinden",
+    "orumcek-baliklara-meydan-okuyor",
+    "bebekler-alim-olarak-doguyor",
+    "penceredeki-isaretciler",
+    "gorunmeyen-yoldaslarinizla",
+    "sebat",
+    "aycicegini-taklid",
+    "nicin-iki-yil",
+    "imparatorluk-dilleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

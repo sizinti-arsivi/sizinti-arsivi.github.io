@@ -1,0 +1,45 @@
+{
+  "number": 291,
+  "volume": 25,
+  "year": 2003,
+  "month": 4,
+  "label": "Nisan 2003",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 797
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 823
+    }
+  },
+  "articles": [
+    "dun-bugun-yarin",
+    "gozumuzdeki-uyum-mekanizmalari",
+    "kisisel-gelisimde-bazi-dinamikler",
+    "kisisel-gelisim-uzerine-mulahazalar",
+    "halil-ibrahim-bereketi",
+    "nasil-bir-kisisel-gelisim",
+    "manevi-bosluk-ve-intihar",
+    "kisisel-gelisimde-bir-baska-cizgi",
+    "insanin-uc-potansiyeli",
+    "vicdan-2",
+    "sivrisinegin-sazindan",
+    "osmanlida-ev-kulturu",
+    "batan-seyler",
+    "kisisel-gelisimin-dunu-ve-bugunu",
+    "oncelik-iyi-ahlak-mi-kisisel-gelisim-mi",
+    "damlalar",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

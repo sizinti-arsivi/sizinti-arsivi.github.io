@@ -1,0 +1,44 @@
+{
+  "number": 64,
+  "volume": 6,
+  "year": 1984,
+  "month": 5,
+  "label": "Mayıs 1984",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 730,
+      "height": 1067
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 721,
+      "height": 1067
+    }
+  },
+  "articles": [
+    "utanma-ufku",
+    "isaac-newton-hala-cok-yeni",
+    "insanligin-ilk-muallimleri",
+    "simetri-asimetri",
+    "gel-ey",
+    "daglar-kukredigi-zaman",
+    "yasayan-fosiller",
+    "sikilsin",
+    "penceredeki-isaretciler",
+    "sehirlerin-akcigeri",
+    "fikir-paletinin-renkleri",
+    "atlet-hayvanlar",
+    "nankorluk-ve-sukran-hissi",
+    "annenin-ak-sutu",
+    "inat-yuzunden-bugune-kadar-kabul-edilemeyen-seyler",
+    "curumus-seylerde-diriliyor"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

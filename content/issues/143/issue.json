@@ -1,0 +1,47 @@
+{
+  "number": 143,
+  "volume": 12,
+  "year": 1990,
+  "month": 12,
+  "label": "Aralık 1990",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 808
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 831
+    }
+  },
+  "articles": [
+    "aydinlarimizin-gaflet-yillari",
+    "biyoloji-ve-din",
+    "alparslanin-mefkuresi",
+    "dunyamizin-gorunmeyen-kalkani",
+    "akinci-millet",
+    "tarihte-tedavi-usulleri",
+    "denge-insaninin-ruh-portresi",
+    "soyumun-sarkisi",
+    "inbisat",
+    "mechul-bir-hayat-mechul-bir-olu",
+    "ilimde-yeni-gelismeler",
+    "perdelerin-ardinda-3",
+    "zayiflarin-bilinmeyen-gucu",
+    "sigarayi-yakindan-taniyin",
+    "gozyaslarin",
+    "etini-yedigimiz-hayvanlari-nicin-bogazindan-keseriz",
+    "deha-devleti",
+    "ilmi-bulmaca",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

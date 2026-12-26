@@ -1,0 +1,43 @@
+{
+  "number": 163,
+  "volume": 14,
+  "year": 1992,
+  "month": 8,
+  "label": "Ağustos 1992",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 765,
+      "height": 1096
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 762,
+      "height": 1101
+    }
+  },
+  "articles": [
+    "tekye",
+    "kainatta-tercihlilik-simetri-icin-asimetri",
+    "pozitivizmin-turkiyeye-girisi-ve-modern-turk-edebiyati-uzerine-tesirleri",
+    "suni-kan",
+    "bir-hamle-daha",
+    "ilmin-son-siniri-iman",
+    "tuketim-toplumunun-tukenisi",
+    "millet-ruhu-1",
+    "tefekkur",
+    "topraktan-celige-ateste-saflasma",
+    "hizli-okumada-prensipler",
+    "psikiyatride-normal-insan",
+    "bir-baska-zaviyeden-kurulus",
+    "hayvanlar-dunyasinda-goc",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

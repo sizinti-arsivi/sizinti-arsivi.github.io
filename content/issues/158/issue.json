@@ -1,0 +1,44 @@
+{
+  "number": 158,
+  "volume": 14,
+  "year": 1992,
+  "month": 3,
+  "label": "Mart 1992",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 770,
+      "height": 1108
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 759,
+      "height": 1088
+    }
+  },
+  "articles": [
+    "gunler-bahara-kayarken",
+    "ellerdeki-sir",
+    "insan-olmanin-yuceligi-ve-mesuliyeti",
+    "ekonomiye-ekolojik-yaklasim",
+    "bilgisayar-destekli-egitim",
+    "hakperest-bir-batili-kuran-allah-kelami",
+    "gunes-balcikla-sivanmaz",
+    "ziraatta-genetik-muhendisligi",
+    "simsekler-gibi",
+    "muhasebe",
+    "firtina-bulutlari-ve-elektriklenme",
+    "bir-medeniyetin-ibretli-sonu-babil",
+    "telvinden-temkine-renkler-kusaginda-hakikat-tomurcuklari-2",
+    "ramazan-ve-yahya-kemal",
+    "oruc-mucizesi",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

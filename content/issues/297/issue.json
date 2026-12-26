@@ -1,0 +1,44 @@
+{
+  "number": 297,
+  "volume": 25,
+  "year": 2003,
+  "month": 10,
+  "label": "Ekim 2003",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 808
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 820
+    }
+  },
+  "articles": [
+    "sukutun-cigliklari",
+    "matematik-ve-hayat-uzerine",
+    "omur-sayfalari",
+    "ogrenmeyi-ogrenmek",
+    "senin-yerin",
+    "su-bitkisi-yaratici-var-diyor",
+    "isimsiz-sokak",
+    "yildizlarin-olumu",
+    "nazar-ve-teveccuh",
+    "dile-gul-koymak",
+    "bir-seyden-hersey-hidrojen",
+    "igman-dagi-emaneti",
+    "vazifeli-molekuller-antioksidanlar",
+    "zor-denklem",
+    "damlalar",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

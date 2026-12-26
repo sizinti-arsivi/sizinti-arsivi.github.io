@@ -1,0 +1,38 @@
+{
+  "number": 49,
+  "volume": 5,
+  "year": 1983,
+  "month": 2,
+  "label": "Şubat 1983",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 722,
+      "height": 1058
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 723,
+      "height": 1069
+    }
+  },
+  "articles": [
+    "varolma",
+    "tipta-degisik-tedavi",
+    "atesten-kartopu",
+    "hasret",
+    "atmosferin-dusundurdukleri",
+    "gokkusagi",
+    "hersey-onu-anlatiyor",
+    "agackakanlar",
+    "goethe-dunyamizin-hayraniydi",
+    "boceklerle-birkac-dakika"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

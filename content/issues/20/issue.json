@@ -1,0 +1,40 @@
+{
+  "number": 20,
+  "volume": 2,
+  "year": 1980,
+  "month": 9,
+  "label": "Eylül 1980",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 489,
+      "height": 715
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 568,
+      "height": 814
+    }
+  },
+  "articles": [
+    "gelecegin-mimarlari",
+    "cevre-kirliligi",
+    "gozler",
+    "en-mukemmel-ordu",
+    "plasentayi-kim-idare-ediyor",
+    "dikenler-arasinda-guller-var",
+    "onun-sahitleri",
+    "ipek-bocegi",
+    "tedavide-madde-ve-mana",
+    "hayvanlarda-kimyevi-haberlesme",
+    "sorular-ve-cevaplar",
+    "raftaki-kitap"
+  ],
+  "olcu": "olculer-ve-guzel-sozler",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

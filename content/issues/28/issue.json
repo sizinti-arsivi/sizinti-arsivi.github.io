@@ -1,0 +1,40 @@
+{
+  "number": 28,
+  "volume": 3,
+  "year": 1981,
+  "month": 5,
+  "label": "Mayıs 1981",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 805
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 793
+    }
+  },
+  "articles": [
+    "kahraman",
+    "vucudumuzdaki-sivilar",
+    "dil-uzerine",
+    "gencligin-problemlerine-dogru-yuva",
+    "bu-da-batili-dusunce-matematigin-sirlari",
+    "onu-arayan-seyyah",
+    "orumceklerin-sohbeti",
+    "lenf-dolasimi",
+    "gozler-semada",
+    "sizden-gelenler",
+    "tereddutler-etrafinda-ulfet",
+    "dunya-ve-otesi"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

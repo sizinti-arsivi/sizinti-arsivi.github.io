@@ -1,0 +1,44 @@
+{
+  "number": 253,
+  "volume": 22,
+  "year": 2000,
+  "month": 2,
+  "label": "Şubat 2000",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 823
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 820
+    }
+  },
+  "articles": [
+    "huzur-ufku",
+    "alternatif-tip-ve-ahlak-1",
+    "homeopathy-alternatif-tibbin-farkli-bir-yonu",
+    "ideal-akademisyenlige-dogru",
+    "alternatif-tibbin-gozdelerinden-rahmet-hazineleri-bitkiler-fitokimyasallar",
+    "beyin-firtinasi-ve-think-tanklar",
+    "egitimde-davranis-degisikliginin-biyolojik-ve-etik-boyutu",
+    "haz-ve-sizi",
+    "halvet-ve-celvet",
+    "alternatif-tip-ve-ahlak",
+    "gunes-dogacak",
+    "ben-hasanin-karacigeriyim",
+    "akupunktur-igneler-ve-sinirler",
+    "internetten-saglik-haberleri",
+    "biri-vardir",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

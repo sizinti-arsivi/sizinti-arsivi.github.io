@@ -1,0 +1,48 @@
+{
+  "number": 205,
+  "volume": 18,
+  "year": 1996,
+  "month": 2,
+  "label": "Şubat 1996",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 539,
+      "height": 768
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 554,
+      "height": 768
+    }
+  },
+  "articles": [
+    "gonuller-rikkatle-carparken",
+    "anne-sutu",
+    "sizintinin-dunyasindan",
+    "viruslerin-zafere-kavustuklari-an-nezle",
+    "haber-analizi",
+    "plasenta-basit-degil",
+    "tarihi-ve-siyasi-boyutlariyla-sark-meselesi",
+    "hulayali-mavilikleriyle-geceler",
+    "velayet",
+    "hayvanlarin-gercek-krali",
+    "burkuntu-ve-hicret",
+    "calinan-bilgisayarlara-care",
+    "masum-yavru",
+    "kurtlarin-sosyal-hayati",
+    "olumun-zamansizliginda-bir-tenezzuh",
+    "deniz-kaplumbagalarinda-yon-bulma",
+    "sirlarin-perde-onu",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

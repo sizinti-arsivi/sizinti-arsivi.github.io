@@ -1,0 +1,45 @@
+{
+  "number": 77,
+  "volume": 7,
+  "year": 1985,
+  "month": 6,
+  "label": "Haziran 1985",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 759,
+      "height": 1110
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 763,
+      "height": 1121
+    }
+  },
+  "articles": [
+    "pismanliklar-kusagi",
+    "denizden-petrol-elde-edilmesinde-yeni-bir-sistem",
+    "catismanin-tutarsiz-sebebleri",
+    "koparilan-bir-yapragin-serencamesi",
+    "zenci-cocuk",
+    "kuslar-ve-ucaklar",
+    "son-fetih",
+    "yeni-kesfedilen-gezegenler-sistemi",
+    "akyol",
+    "penceredeki-isaretciler",
+    "beyin-vucud-armonisi",
+    "ak-dunyanin-karanlik-menfezleri",
+    "yara-iyilesmesinde-bal",
+    "damlalar",
+    "seyyah-kelimeler",
+    "aclik",
+    "zeka-problemleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

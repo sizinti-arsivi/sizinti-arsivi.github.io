@@ -1,0 +1,45 @@
+{
+  "number": 76,
+  "volume": 7,
+  "year": 1985,
+  "month": 5,
+  "label": "Mayıs 1985",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 758,
+      "height": 1118
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 762,
+      "height": 1113
+    }
+  },
+  "articles": [
+    "mucedele-ruhu",
+    "ekolojik-dengede-parazitlerin-rolu",
+    "gecenin-ardindan",
+    "sessiz-tehlike",
+    "olumsuz-sarki",
+    "bir-agacin-macerasi",
+    "kilavuz",
+    "sinuzit-tedavisi-veya-burun-drenaji",
+    "isiga-gonul-verenler",
+    "penceredeki-isaretciler",
+    "tohumlarda-program",
+    "gozlerde-gorebildiklerimiz",
+    "fatih-ve-fetih",
+    "alkolun-metabolik-tesirleri-ve-sindirim-sistemi",
+    "batakliktaki-gul-kokusu",
+    "masum-dil-turkce",
+    "zeka-problemleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

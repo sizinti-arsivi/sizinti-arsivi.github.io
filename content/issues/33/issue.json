@@ -1,0 +1,39 @@
+{
+  "number": 33,
+  "volume": 3,
+  "year": 1981,
+  "month": 10,
+  "label": "Ekim 1981",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 807
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 802
+    }
+  },
+  "articles": [
+    "tevbe",
+    "gozler",
+    "zihni-kuvvetlendirmek",
+    "gencligin-problemleri",
+    "ciceklerin-dili",
+    "otelere-seyahat",
+    "dunyanin-ilk-baraj-muhendisleri",
+    "iyonizan-isinlar",
+    "atesler-arasinda-hayat",
+    "insan-olmasaydi",
+    "tereddutler-etrafinda"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

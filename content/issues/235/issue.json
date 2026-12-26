@@ -1,0 +1,46 @@
+{
+  "number": 235,
+  "volume": 20,
+  "year": 1998,
+  "month": 8,
+  "label": "Ağustos 1998",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 543,
+      "height": 788
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 564,
+      "height": 795
+    }
+  },
+  "articles": [
+    "fesada-acik-ruhlar",
+    "moderniteden-postmoderniteye-problemler",
+    "koku-ve-molekuler-dizayn",
+    "okullardaki-siddet",
+    "elit-dil-kullanimi-ve-irkcilik-2-egitimde-medya",
+    "yanik-tedavisinde-umit-verici-bir-gelisme",
+    "her-yerde-camalin",
+    "tefrid",
+    "tedavide-hasta-hekim-is-birligi",
+    "tabiat-sahnesinden",
+    "kistan-bahara",
+    "beynimiz-ne-kadar",
+    "garibler",
+    "internetten-saglik-haberleri",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "1620",
+    "sizlerle-yuzyuze"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

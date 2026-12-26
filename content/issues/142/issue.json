@@ -1,0 +1,48 @@
+{
+  "number": 142,
+  "volume": 12,
+  "year": 1990,
+  "month": 11,
+  "label": "Kasım 1990",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 479,
+      "height": 625
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 831
+    }
+  },
+  "articles": [
+    "milli-ofke",
+    "bulut-tohumlari",
+    "haber-aglari-ve-hipnoz-edilen-insanimiz-2",
+    "toprak-mucizesi-ve-verimliligin-ardindaki-sir",
+    "bilimin-gucu-ve-sinirlari",
+    "hayat-ve-enerji-kaynagi-su",
+    "ben-bir-ogretmenim",
+    "sahbaz-deri",
+    "beni-yalniz-birakma",
+    "kabz-u-bast",
+    "et-yiyen-orkideler",
+    "dusunce-prizmasindan-suzulenler",
+    "baliklarda-dis-bakimi",
+    "sevgi-ve-tedavi",
+    "ilim-damlalari",
+    "bazen-gunesler-de-usur",
+    "tefekkur-tablolari-2",
+    "turkiye-ile-azerbaycan",
+    "tarihte-yaslilikta-beslenme",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

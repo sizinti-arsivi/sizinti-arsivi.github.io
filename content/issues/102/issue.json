@@ -1,0 +1,44 @@
+{
+  "number": 102,
+  "volume": 9,
+  "year": 1987,
+  "month": 7,
+  "label": "Temmuz 1987",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 768,
+      "height": 1110
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 766,
+      "height": 1067
+    }
+  },
+  "articles": [
+    "bekledikleri-ve-bulduklariyla-millet",
+    "sasirtan-yolculuk",
+    "dante-alighieri",
+    "dev-ari-petekleri",
+    "tedavide-gunes-isigi",
+    "dunyamiz-feza-hadiselerinin-tesirinde",
+    "tarihte-sabun",
+    "dar-pantolon-ve-jean-sendromu",
+    "guneslere-tac-giydiren",
+    "yollarin-ayrimindaki-zatla",
+    "petrolun-hikayesi",
+    "kurbagalardaki-mukemmel-mekanizma",
+    "muteradiler-es-mamanli-kelimeler",
+    "oldurucu-nukleer-artiklar",
+    "kuran-i-kerin-ve-fenni-kesifler-2",
+    "huzurundadir"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

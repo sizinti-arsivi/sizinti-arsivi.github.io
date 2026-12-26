@@ -1,0 +1,40 @@
+{
+  "number": 14,
+  "volume": 2,
+  "year": 1980,
+  "month": 3,
+  "label": "Mart 1980",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 392,
+      "height": 575
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 401,
+      "height": 574
+    }
+  },
+  "articles": [
+    "musamaha",
+    "ekonomi-ustatlari",
+    "ruya-bereketi",
+    "canlilar-arasi-muvazene",
+    "fitrat-ve-anarsi",
+    "harika-motifler",
+    "onun-sahitleri",
+    "dokumaci-karincalar",
+    "hayret-veren-mekanizma",
+    "garipler-nesli",
+    "sorular-ve-cevaplar",
+    "inilti"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

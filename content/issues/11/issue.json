@@ -1,0 +1,39 @@
+{
+  "number": 11,
+  "volume": 1,
+  "year": 1979,
+  "month": 12,
+  "label": "Aralık 1979",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 386,
+      "height": 558
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 390,
+      "height": 557
+    }
+  },
+  "articles": [
+    "maarifimizde-muallim",
+    "hayvanlarda-rejenerasyon",
+    "fotosentez-mahsulleri",
+    "maddeciligin-kargasadaki-rolu",
+    "boyle-eli-bos-donduler",
+    "onun-sahidleri",
+    "yalniz-gibisin",
+    "son-muhasebe",
+    "gercek-bir-takvim",
+    "garip-ana",
+    "sorular-ve-cevaplar"
+  ],
+  "olcu": "olculer-ve-guzel-sozler",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

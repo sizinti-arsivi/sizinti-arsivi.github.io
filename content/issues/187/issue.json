@@ -1,0 +1,45 @@
+{
+  "number": 187,
+  "volume": 16,
+  "year": 1994,
+  "month": 8,
+  "label": "Ağustos 1994",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 770,
+      "height": 1116
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 777,
+      "height": 1109
+    }
+  },
+  "articles": [
+    "surat-cagi-vaya-tekarb-i-zaman",
+    "vucut-ve-zaman-3-goz-kirpma",
+    "anneler-ve-sairler",
+    "kolumuzdaki-muhendislik",
+    "miskinler-tekkesi",
+    "girdaplardaki-hayat",
+    "cagimizin-problemi-sagduyudan-yoksun-kitle-hareketleri",
+    "baliklarda-gizli-zehir-civa",
+    "vuslat",
+    "tasavvuf",
+    "biyoritm",
+    "kapidaki-olum",
+    "isik-lensi",
+    "kompozisyon-kabiliyeti-ve-egitim",
+    "vucudumuzdaki-air-conditioner-burun",
+    "kabemiz-bina-edilirken",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

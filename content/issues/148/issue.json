@@ -1,0 +1,45 @@
+{
+  "number": 148,
+  "volume": 13,
+  "year": 1991,
+  "month": 5,
+  "label": "Mayıs 1991",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 868
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 849
+    }
+  },
+  "articles": [
+    "kine-doymayan-dunya",
+    "bilimin-hayat-adina-vadettikleri",
+    "tenkit-uzerine-bir-deneme",
+    "kus-tuylerindeki-buyu",
+    "mutlak",
+    "ogle-uykusu-kaylule",
+    "rumelinde-bir-sehit-sultan-murad-han",
+    "gurbet",
+    "kurb-bud",
+    "dunya-bir-bakteri-kadar-olsaydi",
+    "bir-isimle-gunese-tasinmak",
+    "temiz-enerji-kaynagi-su",
+    "ruhumu-ceken-isik",
+    "kaplumbagalarin-dunyasi-2",
+    "ilim-damlalari",
+    "mim-farki",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "number": 60,
+  "volume": 5,
+  "year": 1984,
+  "month": 1,
+  "label": "Ocak 1984",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 729,
+      "height": 1065
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 738,
+      "height": 1059
+    }
+  },
+  "articles": [
+    "aydinlik-kapiya-dogru",
+    "bakalim-evrim-boceklerle-basacikabilecek-mi",
+    "dudaktaki-sirli-sifre",
+    "semanin-renk-oyunu-gokkusagi",
+    "sirli-sarayin-atesin-timleri",
+    "penceredeki-isaretciler",
+    "sirli-bitkiler-ve-tersyuz-edilen-adaptasyon",
+    "usumede-bir-nimet",
+    "inkisar",
+    "leviathan",
+    "binbesyuz-senelik-harika-ilac"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1984-1988"
+  }
+}

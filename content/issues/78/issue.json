@@ -1,0 +1,45 @@
+{
+  "number": 78,
+  "volume": 7,
+  "year": 1985,
+  "month": 7,
+  "label": "Temmuz 1985",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 764,
+      "height": 1090
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 741,
+      "height": 1113
+    }
+  },
+  "articles": [
+    "yabancilasma",
+    "karincanin-omuzlarinda-agac",
+    "canlilarda-anlasma-vasitalari",
+    "denizdeki-sanat-galerisi-diatomerler",
+    "kinanin-tiptaki-yeri",
+    "m-87-ve-dusundurdukleri",
+    "fidanlar",
+    "sagir-kulaklardaki-nagme",
+    "oteller",
+    "penceredeki-isaretciler",
+    "dediler",
+    "yogurt-gercegi",
+    "bocekler-ve-kanatlari",
+    "sasirilan-hedef-insan-olmanin-yuceligi",
+    "arktik-buzullarin-efendileri",
+    "victor-hugo",
+    "bulmaca"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

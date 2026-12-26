@@ -1,0 +1,44 @@
+{
+  "number": 216,
+  "volume": 18,
+  "year": 1997,
+  "month": 1,
+  "label": "Ocak 1997",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 547,
+      "height": 768
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 595,
+      "height": 739
+    }
+  },
+  "articles": [
+    "olumun-hatirlattiklari-ve-otesi",
+    "kime-gore-mukemmel-neye-gore-basit",
+    "toplanti-teknikleri",
+    "bir-mucize-daha-her-ekleme-bir-sadaka",
+    "umidin-rengi-solmasin",
+    "agri-kesici-okcu-deniz-salyangozu",
+    "egitimde-yeni-ufuklar",
+    "besin-zinciri",
+    "suyun-harika-ozellikleri",
+    "sifreli-canta",
+    "7-altin-kural",
+    "islam-ilim-tarihinde-ilkler",
+    "fen-ve-teknoloji-dunyasindan",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

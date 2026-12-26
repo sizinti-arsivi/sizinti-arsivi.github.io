@@ -1,0 +1,47 @@
+{
+  "number": 80,
+  "volume": 7,
+  "year": 1985,
+  "month": 9,
+  "label": "Eylül 1985",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 763,
+      "height": 1104
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 761,
+      "height": 1118
+    }
+  },
+  "articles": [
+    "oze-donmek",
+    "midede-gelisen-yavru",
+    "hatira",
+    "tomurcuk",
+    "tarihin-ilk-sayfalari",
+    "baliklar-nasil-gorur",
+    "huzun",
+    "murekkep-baliklarinda-tepkili-yuzme",
+    "neid-collerinden",
+    "penceredeki-isaretciler",
+    "bogazimiz",
+    "sonsuza-dogus",
+    "gelecegin-savas-ucagi-himat-ve-bir-kiyaslama",
+    "zaman",
+    "damlalar",
+    "yusuf-degil-kenan-zindanda",
+    "biyometeoroloji",
+    "gencligin-cilesi",
+    "bulmaca"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "number": 132,
+  "volume": 11,
+  "year": 1990,
+  "month": 1,
+  "label": "Ocak 1990",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 762,
+      "height": 1100
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 763,
+      "height": 1098
+    }
+  },
+  "articles": [
+    "tahrib-edilen-tabiat",
+    "kucuk-deniz-savascilari",
+    "fizikcinin-duasi",
+    "korfezdeki-ekolojik-denge",
+    "kudsi-kosu",
+    "sorumsuz-endustrilesmenin-faturasi",
+    "safaklar-tullenirken",
+    "isikdan-muvanezeler-veya-mesnevi-bahcesinden",
+    "biyoteknolojinin-getirdikleri",
+    "olume-care-bulunacakmi",
+    "mutebessim-cehre",
+    "gezegen-x-arastirmasi",
+    "cisim-tulu-cekilince",
+    "yaralara-sifa-bal-merhemi",
+    "osmanli-devletinin-anayasa-duzeni-ve-azinliklara-taninan-haklar",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

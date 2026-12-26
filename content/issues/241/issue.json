@@ -1,0 +1,43 @@
+{
+  "number": 241,
+  "volume": 21,
+  "year": 1999,
+  "month": 2,
+  "label": "Şubat 1999",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 737,
+      "height": 1040
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 743,
+      "height": 1021
+    }
+  },
+  "articles": [
+    "bayram",
+    "coller-deniz-suyuyla-diriliyor",
+    "bilim-okur-yazarliginda-farkli-buudlar",
+    "zirai-ekosistem-anlayisina-dogru",
+    "ucuncu-dunya-gercegi",
+    "suni-tatlandiricilar-cozum-mu",
+    "efendim",
+    "mucahede",
+    "gunumuzde-cogunlukla-ihmal-edilen-el-temizligi",
+    "konusan-ben-olursam",
+    "yeni-beyin-teorisi-ve-egitim",
+    "susat",
+    "internetten-saglik-haberleri",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

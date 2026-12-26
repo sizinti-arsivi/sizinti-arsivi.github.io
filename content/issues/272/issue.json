@@ -1,0 +1,43 @@
+{
+  "number": 272,
+  "volume": 23,
+  "year": 2001,
+  "month": 9,
+  "label": "Eylül 2001",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 808
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 807
+    }
+  },
+  "articles": [
+    "biraz-da-gurbet-dustu",
+    "balinalar-nasil-kolay-yuzuyor",
+    "ruhu-daralan-uygarlik",
+    "aspirin-kalp-krizini-onler-mi",
+    "orumcek-zehiri-kalbe-sifa-mi",
+    "ruh-dunyamizdan-bedenimize-acilan-kapi-limbik-sistem",
+    "hasan-sukrediyor",
+    "gokyuzunu-hatirlatan-kitaplariniz-var-mi",
+    "tibbi-hedefler",
+    "insana-yakilan-turku",
+    "mucizevi-meyva-elma-ve-sirkesi",
+    "yazilmamis-destanlar",
+    "his-ve-dusunce-ufku",
+    "diyalog-kosesi",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

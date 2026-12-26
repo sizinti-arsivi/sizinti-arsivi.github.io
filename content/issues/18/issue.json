@@ -1,0 +1,41 @@
+{
+  "number": 18,
+  "volume": 2,
+  "year": 1980,
+  "month": 7,
+  "label": "Temmuz 1980",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 397,
+      "height": 565
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 396,
+      "height": 567
+    }
+  },
+  "articles": [
+    "hisablasma",
+    "alyuvarlarin-vazifesi",
+    "nevbahar-mesaji",
+    "gunumuz-ve-gurultu",
+    "hayat-ve-biyokimyasal-enerji",
+    "onun-sahitleri",
+    "tansiyonun-ayarlanmasi",
+    "sekerat",
+    "kuslar-ve-yuva",
+    "inanc-ve-insanlar",
+    "varolus-mujdesi",
+    "muallimin-yeri",
+    "sis"
+  ],
+  "olcu": "olculer-ve-guzel-sozler",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "number": 177,
+  "volume": 15,
+  "year": 1993,
+  "month": 10,
+  "label": "Ekim 1993",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 557,
+      "height": 782
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 577,
+      "height": 802
+    }
+  },
+  "articles": [
+    "hosgoru",
+    "beyinden-bir-pencere",
+    "zihnin-uc-buudu-ve-dogru-karar-verme",
+    "tarimda-eskiye-donus-mu",
+    "tacin-incisindeki-osmanlinin-yetimleri",
+    "okyanus-diplerinde-maden-tesekkulu",
+    "gonle-sitem",
+    "mabed-ve-insan",
+    "tevekkul-ve-tefviz",
+    "elma-kalp-hastalarinin-hizmetinde",
+    "insan-ve-teknoloji",
+    "kokulari-nasil-aliyor-ve-taniyoruz",
+    "teknolojinin-bugunu",
+    "baharin-getirdikleri",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

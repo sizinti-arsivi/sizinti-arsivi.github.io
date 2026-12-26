@@ -1,0 +1,44 @@
+{
+  "number": 207,
+  "volume": 18,
+  "year": 1996,
+  "month": 4,
+  "label": "Nisan 1996",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 538,
+      "height": 764
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 547,
+      "height": 768
+    }
+  },
+  "articles": [
+    "ilim-dusuncesi",
+    "sismanlik-ve-saglikli-hayat",
+    "bir-garip-sokrates",
+    "parapsikoloji",
+    "cekirge-bereketi",
+    "efendim",
+    "diken-deyip-gecmeyiniz",
+    "gurbet-1",
+    "matbaa-osmanliya-gec-mi-geldi",
+    "fedakarlik",
+    "sismanligin-sebepleri",
+    "insan-toplum-hayati-ve-dusuncede-denge",
+    "sirlarin-perde-onu",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

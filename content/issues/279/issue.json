@@ -1,0 +1,44 @@
+{
+  "number": 279,
+  "volume": 24,
+  "year": 2002,
+  "month": 4,
+  "label": "Nisan 2002",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 793
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 813
+    }
+  },
+  "articles": [
+    "sahile-dogru",
+    "saglikli-sehirden-saglikli-topluma",
+    "bir-dertlinin-gunlugunden",
+    "sahte-metafizik-ve-siddet-edebiyati",
+    "robot-tirtil-enkaz-altindakilere-yardim-edecek",
+    "gozler-onundeki-bu-galeriyi-seyredelim",
+    "seni-derketmeye",
+    "hucre-zari",
+    "gulpembe",
+    "yok-olan-duvar",
+    "yoksulluga-karsi-sosyal-dayanisma",
+    "eyyup-sultan",
+    "kainatta-yasanabilirlik",
+    "aksemseddin-olabilmek",
+    "damlalar",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "number": 82,
+  "volume": 7,
+  "year": 1985,
+  "month": 11,
+  "label": "Kasım 1985",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 758,
+      "height": 1127
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 759,
+      "height": 1107
+    }
+  },
+  "articles": [
+    "zirvedeki-ruhlar",
+    "yeni-protein-kaynaklari",
+    "bir-olumun-kaleme-alinisi",
+    "fuzyon-insanligin-hizmetinde",
+    "saat",
+    "herkesin-isareti-farkli",
+    "roket-teknolojisi-ve-roket-motorlari",
+    "sudan-silah-olurmu",
+    "altin-tenler",
+    "pencereki-isaretciler",
+    "termodinamik-entropi-madde-ve-hayat",
+    "meyvelerde-tabiilik",
+    "ibni-sina-ve-egitime-dair",
+    "alkol-ihtiva-eden-ilaclar-ve-yolactigi-problemler",
+    "ari-sokmasi",
+    "ruhumun-emeli",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "number": 29,
+  "volume": 3,
+  "year": 1981,
+  "month": 6,
+  "label": "Haziran 1981",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 790
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 800
+    }
+  },
+  "articles": [
+    "zafer",
+    "dogru-diye-bildikleirimiz",
+    "gencligin-problemlerine-dogru-yuvanin-tesekkulu",
+    "onu-arayan-seyyah",
+    "burnumuz",
+    "gurbetten-silaya",
+    "dil-ve-kelimeler",
+    "hayvanlarda-hassasiyet",
+    "tereddutler-etrafinda-taklid-ve-tahkik"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

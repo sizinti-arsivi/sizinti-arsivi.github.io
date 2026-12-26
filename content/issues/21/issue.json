@@ -1,0 +1,40 @@
+{
+  "number": 21,
+  "volume": 2,
+  "year": 1980,
+  "month": 10,
+  "label": "Ekim 1980",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 503,
+      "height": 738
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 550,
+      "height": 737
+    }
+  },
+  "articles": [
+    "son-karakol",
+    "akyuvarlar-ve-yaptiklari",
+    "ideal-ve-idealist",
+    "nebatatda-hassasiyet",
+    "muvazene",
+    "alkol-ve-alkolun-neticeleri",
+    "ahlakin-kaynak-ve-dayanaklari",
+    "onun-sahitleri",
+    "rahmet-cesmeleri",
+    "beynimizin-esrari",
+    "sorular-ve-cevaplar",
+    "kaybolan-yillar"
+  ],
+  "olcu": "olculer-ve-guzel-sozler",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

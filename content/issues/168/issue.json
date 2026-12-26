@@ -1,0 +1,44 @@
+{
+  "number": 168,
+  "volume": 14,
+  "year": 1993,
+  "month": 1,
+  "label": "Ocak 1993",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 768,
+      "height": 1105
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 768,
+      "height": 1091
+    }
+  },
+  "articles": [
+    "dinin-yenilmez-gucu",
+    "gunes-sisteminin-disinda-ne-var",
+    "marifet-yaprakta-mi",
+    "bilgi-ve-siniflanmasi",
+    "tabii-secim-mi-tabiat-ustu-plan-mi",
+    "endulus-islam-medeniyetinin-avrupaya-tesiri",
+    "halvet-ve-uzlet",
+    "kultur-gercegine-farkli-bir-bakis",
+    "celik",
+    "reklam-kusatmasi-altindaki-cocuklarimiz",
+    "biyolojik-mucadelede-parazit-yaban-arilari",
+    "ayasofya-ile-hasbihal",
+    "agiz-dis-sagligi-ve-misvak",
+    "karanligina-saplanan-hilal",
+    "ilmin-gercek-sahipleri-ilmi-yarisma-2",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

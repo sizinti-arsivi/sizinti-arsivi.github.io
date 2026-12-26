@@ -1,0 +1,46 @@
+{
+  "number": 213,
+  "volume": 18,
+  "year": 1996,
+  "month": 10,
+  "label": "Ekim 1996",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 515,
+      "height": 719
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 540,
+      "height": 768
+    }
+  },
+  "articles": [
+    "karamsarlik-ve-vicdan-cagi",
+    "matematik-oyunlari",
+    "otorite-hakimiyeti",
+    "balikci-baliklar",
+    "uzaktan-tamir",
+    "egsersizin-bagisiklik-sistemi-uzerine-tesiri",
+    "tabii-secimmi-dengeli-mucadele-mi",
+    "darwin-siirden-anlarmiydi",
+    "nadir-bir-element-helyum",
+    "hasbihal",
+    "surur",
+    "ekokanserler",
+    "amerikada-basarili-bir-ilim-adami",
+    "sonbaharda-yaprak-dokumu",
+    "bir-sevgi-muhasebesi",
+    "fen-ve-teknoloji-dunyasindan",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "number": 198,
+  "volume": 17,
+  "year": 1995,
+  "month": 7,
+  "label": "Temmuz 1995",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 575,
+      "height": 820
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 813
+    }
+  },
+  "articles": [
+    "hulyalarimizdaki-yarinlar",
+    "anne-olabilmek",
+    "kainatin-kisa-bir-tarihcesi",
+    "medya-ve-dil",
+    "geometrik-mucizeler",
+    "kunduzun-donusu",
+    "batili-imajlarla-basa-cikmak",
+    "oteler",
+    "vecd-ve-tevacud",
+    "surulerin-koruyucu-ozelligi",
+    "dogru-dusunebilme-yollari",
+    "hristiyanlik-saflasacak",
+    "osmanli-hanedaninin-serancamesi",
+    "kitaplar-arasinda",
+    "tarih-perspektifi",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze",
+    "1809"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

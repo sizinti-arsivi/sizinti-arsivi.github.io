@@ -1,0 +1,43 @@
+{
+  "number": 173,
+  "volume": 15,
+  "year": 1993,
+  "month": 6,
+  "label": "Haziran 1993",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 551,
+      "height": 793
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 552,
+      "height": 790
+    }
+  },
+  "articles": [
+    "kendi-derinlikleriyle-insan-2",
+    "nicin-yaslaniyoruz",
+    "dil-ve-kultur",
+    "balmumundaki-sifa-propolis",
+    "gercek-hayal",
+    "zurafalar",
+    "teknolojinin-bugunu",
+    "hak-erleri",
+    "takva",
+    "kurbaga-derisindeki-sifa",
+    "tesaduf-ve-kaos",
+    "ifade-buudlari",
+    "sisleri-dagilan-hakikat",
+    "nicin-iki-goz",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

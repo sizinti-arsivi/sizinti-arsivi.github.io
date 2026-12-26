@@ -1,0 +1,42 @@
+{
+  "number": 223,
+  "volume": 19,
+  "year": 1997,
+  "month": 8,
+  "label": "Ağustos 1997",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 552,
+      "height": 791
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 552,
+      "height": 794
+    }
+  },
+  "articles": [
+    "besinci-kat-1",
+    "bilgiye-ulasmanin-yollari",
+    "fitri-zirihimiz-deri",
+    "seni-dinliyorum-anne",
+    "tabiatin-matematik-duzeni",
+    "sevgi",
+    "gurbet",
+    "marifet-1",
+    "surmenin-goze-etkileri",
+    "pirilti-esinti-sizinti",
+    "anadolu-fatihi-kutalmisoglu-suleyman-sah",
+    "dalga-enerjisinde-son-gelismeler",
+    "zaman-tunelinin-teleferigi-hayal",
+    "metal-yiyen-bitikiler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "number": 120,
+  "volume": 10,
+  "year": 1989,
+  "month": 1,
+  "label": "Ocak 1989",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 460,
+      "height": 656
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 449,
+      "height": 661
+    }
+  },
+  "articles": [
+    "bizim-koyumuz",
+    "bati-bilimi-sorgulaniyor",
+    "oluler-mahallesi",
+    "biat",
+    "fosillerden-yeni-bir-mesaj",
+    "goz-hijyeni",
+    "ekolojik-dengede-yeni-bir-tesbit",
+    "idareci-hastaligi",
+    "sinan-ve-gurbetteki-eserleri",
+    "sevgi-kanatlariyla-yukselis",
+    "kansere-sifa-vucudumuzda-cif",
+    "tarihte-sehircilik",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1989-1993"
+  }
+}

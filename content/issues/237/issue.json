@@ -1,0 +1,44 @@
+{
+  "number": 237,
+  "volume": 20,
+  "year": 1998,
+  "month": 10,
+  "label": "Ekim 1998",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 556,
+      "height": 793
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 795
+    }
+  },
+  "articles": [
+    "mefkure-insani",
+    "olume-programlanmis-hucreler",
+    "insan-tabiatini-anlamada-yeni-bir-sentez",
+    "ihmal-edilmemesi-gereken-bir-durum-hipertansiyon",
+    "yeni-dunya-duzeni",
+    "ruh-ufku",
+    "fark",
+    "nufus-artsin-mi",
+    "selcuklu-devletinin-dogusu-ve-tugrul-bey",
+    "emniyeti-saglayan-nobetciler",
+    "olmeyen-yigit",
+    "altin-nesil",
+    "internetten-saglik-haberleri",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

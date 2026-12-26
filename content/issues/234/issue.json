@@ -1,0 +1,46 @@
+{
+  "number": 234,
+  "volume": 20,
+  "year": 1998,
+  "month": 7,
+  "label": "Temmuz 1998",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 547,
+      "height": 789
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 795
+    }
+  },
+  "articles": [
+    "dusunce-kaymalari",
+    "hayatin-biyolojik-temelinde-kesfedilen-senfoni-dna-ve-proteinlerin-musikisi",
+    "elit-dil-kullanimi-ve-irkcilik-1",
+    "goremediklerimiz-de-var",
+    "akrabalik-iliskilerimiz",
+    "gokyuzu-sinyal-veriyor",
+    "akupunktur-ve-cin-tibbinin-tarihi-gelisimi",
+    "bu-gelen-bahar",
+    "tecrid",
+    "ofke",
+    "dua-vakti",
+    "simdi-baliklar-kacamiyor",
+    "sevgili-anacigim",
+    "internetten-saglik-haberleri",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze",
+    "1627"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

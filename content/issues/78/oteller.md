@@ -1,0 +1,28 @@
+---
+id: 4109
+source: cd-06-10
+title: Öteller
+slug: oteller
+issue: 78
+volume: 7
+year: 1985
+month: 7
+page: 19
+page_end: 19
+section: null
+category: siir
+author: sizinti
+author_title: null
+byline: null
+images:
+- oteller-1.webp
+glosses: {}
+first_published_in: null
+republished_in: []
+audio: null
+sources:
+  category: cd
+  author: cd
+---
+
+![](oteller-1.webp){.opening width=741 height=1117}

@@ -1,0 +1,43 @@
+{
+  "number": 167,
+  "volume": 14,
+  "year": 1992,
+  "month": 12,
+  "label": "Aralık 1992",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 756,
+      "height": 1100
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 764,
+      "height": 1105
+    }
+  },
+  "articles": [
+    "kozmik-isiklar",
+    "bilimlere-bir-menfez",
+    "21-yuzyilda-su",
+    "tarihin-yeniden-aklanmasi",
+    "canlilar-ve-azami-tasarruf",
+    "sarikamis-faciasi",
+    "sekil-hafizali-metaller",
+    "deprem-habercileri",
+    "baldaki-ince-oranlar",
+    "edebiyatimizda-aydin-halk-catismasi",
+    "batida-iki-kitap-modeli",
+    "cahil-kime-denir",
+    "cakallarda-yardimlasma",
+    "olum-dogum-handikap",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

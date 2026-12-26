@@ -1,0 +1,46 @@
+{
+  "number": 236,
+  "volume": 20,
+  "year": 1998,
+  "month": 9,
+  "label": "Eylül 1998",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 558,
+      "height": 795
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 795
+    }
+  },
+  "articles": [
+    "karamsarliga-bir-nester",
+    "akil-kalp-dualitesi-nereye-kadar",
+    "korku",
+    "bilimsel-arastirmada-dunya-nereye-gidiyor",
+    "kainatin-gelecegi",
+    "hulyalarimdaki-dunya",
+    "cem",
+    "horoz-sekeri-ve-sazlik-kamisi",
+    "21-yuzyilin-teknolojisi-biyoteknoloji",
+    "bir-oyun-ve-oyalanma-alani",
+    "bir-gece-ve-dusundurdukleri",
+    "can-ahmedim",
+    "internetten-saglik-haberleri",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze",
+    "1662",
+    "1664"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

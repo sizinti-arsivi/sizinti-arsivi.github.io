@@ -1,0 +1,42 @@
+{
+  "number": 4,
+  "volume": 1,
+  "year": 1979,
+  "month": 5,
+  "label": "Mayıs 1979",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 370,
+      "height": 561
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 386,
+      "height": 571
+    }
+  },
+  "articles": [
+    "hep-agladik",
+    "colun-harika-kamburu",
+    "sefkat",
+    "tevrat-incil-kuran-ve-ilim",
+    "organlardaki-esrarli-calisma",
+    "ona-isaretler",
+    "canlilarda-soguk-ve-sicaga-karsi-korunma-mekanizmasi",
+    "muhtesem-nakis",
+    "sessizlik",
+    "kapiciya-bahsis",
+    "koruyucu-hekimlik",
+    "sevgili-sizintiya",
+    "sorular-ve-cevaplar",
+    "genc-adam-bunu-dusundun-mu"
+  ],
+  "olcu": "olculer-ve-guzel-sozler",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

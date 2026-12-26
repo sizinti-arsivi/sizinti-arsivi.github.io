@@ -1,0 +1,45 @@
+{
+  "number": 69,
+  "volume": 6,
+  "year": 1984,
+  "month": 10,
+  "label": "Ekim 1984",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 716,
+      "height": 1059
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 718,
+      "height": 1069
+    }
+  },
+  "articles": [
+    "zaman-muammasi",
+    "jeofizik-ve-yaratilis",
+    "kutlu-misafir",
+    "asker-karincalar",
+    "ilim-adamlari-iki-buklum",
+    "midenin-izdirabi",
+    "isik-atlilari",
+    "penceredeki-isaretciler",
+    "sifa-kusaginda-ari-sutu",
+    "dillerin-dogusu",
+    "sibernetik-ve-yeni-buudlariyla-varlik",
+    "dunya-gida-gununun-dusundurdukleri",
+    "cekisen-dunyalar",
+    "kendimiz-olmak",
+    "kamuflaj-teknigi",
+    "dirilis",
+    "kuslar-ucarken"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

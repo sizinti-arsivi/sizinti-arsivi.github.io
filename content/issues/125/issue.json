@@ -1,0 +1,44 @@
+{
+  "number": 125,
+  "volume": 11,
+  "year": 1989,
+  "month": 6,
+  "label": "Haziran 1989",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 763,
+      "height": 1106
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 762,
+      "height": 1088
+    }
+  },
+  "articles": [
+    "kuran",
+    "kokularin-hafizasi",
+    "islam-hukukunda-insan-hak-ve-hurruyetlerinin-tarihi-gelisimi-2",
+    "eller-sigara-icenleri-ele-veriyor",
+    "hangi-sahsiyet",
+    "samanyolunun-yalniz-cifti",
+    "kurtarici-nesle",
+    "gonlumun-gulu",
+    "isikdan-muvazeneler-veya-mesnevi-bahcesinde",
+    "mikrobik-hastaliklarda-bal",
+    "gok-cadirina-cekilen-bayrak",
+    "stresin-beyin-uzerine-tesirleri",
+    "akdeniz-oluyor",
+    "meteoroloji-tahminleri",
+    "ihsanlar-tahtinda-insanoglu",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

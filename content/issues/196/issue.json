@@ -1,0 +1,48 @@
+{
+  "number": 196,
+  "volume": 17,
+  "year": 1995,
+  "month": 5,
+  "label": "Mayıs 1995",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 812
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 768
+    }
+  },
+  "articles": [
+    "aci-gercekler-ve-umit-dunyamiz",
+    "buyuk-patlamanin-enteresan-yonleri",
+    "cok-boyutlu-zeka-kavramalari-isiginda-zeka-testleri",
+    "gizli-guzellikler",
+    "gap-toprak-insan-iliskisi",
+    "omurganin-sekli-ve-hareketleri",
+    "zirve-insanlar",
+    "ondan-sanatina",
+    "firaset",
+    "yenilenebilen-kaynaklara-dogru",
+    "duslerde-donusler-donuslerde-dususler",
+    "hiper-metin",
+    "yeni-buudlariyla-hucre",
+    "nasip-meselesi",
+    "sirlarin-perde-onu",
+    "kitaplar-arasinda",
+    "tarih-perspektifi",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze",
+    "1769"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

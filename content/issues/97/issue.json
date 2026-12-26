@@ -1,0 +1,44 @@
+{
+  "number": 97,
+  "volume": 9,
+  "year": 1987,
+  "month": 2,
+  "label": "Şubat 1987",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 775,
+      "height": 1093
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 771,
+      "height": 1095
+    }
+  },
+  "articles": [
+    "kaos-ve-inanc",
+    "bebege-tolerans",
+    "kultur-cografyasi",
+    "gunesin-gelecegi",
+    "yukselme-doneminde-harp-taktigi",
+    "kainatin-sinirlari-ve-otesi",
+    "ultrases-yer-tesbiti-ve-teshis",
+    "ruyalardaki-gibi",
+    "penceredeki-isaretciler",
+    "birden-trilyonlara",
+    "dost",
+    "deniz-kabuklarindaki-gizli-sanat",
+    "yeni-bir-hayata-dogus",
+    "gunes-havuzlari-ve-enerji",
+    "bri-yabancinin-kaleminden-osmanli-insani",
+    "bir-cesit-asker"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

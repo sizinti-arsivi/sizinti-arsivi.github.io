@@ -1,0 +1,48 @@
+{
+  "number": 134,
+  "volume": 12,
+  "year": 1990,
+  "month": 3,
+  "label": "Mart 1990",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 812
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 807
+    }
+  },
+  "articles": [
+    "kudsiler-ve-hakikatin-elmas-kilici",
+    "insan-vucudunda-ilahi-bir-program",
+    "batida-coken-aile",
+    "demirden-adam",
+    "olum-ve-dusundurdukleri",
+    "harikalar-iklimi-beynimiz",
+    "genclik-nicin-hircin",
+    "bilgisayar-caginda-bilgisayar-suclari",
+    "deryadan-katreler",
+    "hak-erleri",
+    "soz",
+    "islamin-discilige-kazandirdiklari",
+    "yasayan-toprak",
+    "ilimde-yeni-gelismeler",
+    "insan-olmanin-sundugu",
+    "1370lerdeki-enteresan-tesbit",
+    "egitim-sistemimizin-temel-meseleleri",
+    "sizden-gelenler",
+    "dayan",
+    "olcu-veya-yoldaki-isiklar-2"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

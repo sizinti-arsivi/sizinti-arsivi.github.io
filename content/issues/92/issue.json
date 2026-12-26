@@ -1,0 +1,44 @@
+{
+  "number": 92,
+  "volume": 8,
+  "year": 1986,
+  "month": 9,
+  "label": "Eylül 1986",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 575,
+      "height": 767
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 575,
+      "height": 824
+    }
+  },
+  "articles": [
+    "gel",
+    "dedektor-gagali-ornitorenk",
+    "goc-uzerine-dusunceler",
+    "temizlik-kusaginda-beslenme",
+    "bahar-ve-uyanis",
+    "gozden-kacan-sahne",
+    "arayis",
+    "canlilarda-mudafaa-mekanizmalari",
+    "deniz-altinda-renk-cumbusu",
+    "tan-yeri-agarirken",
+    "agaclar-ve-tirtillarin-fisildadigi-sirlar",
+    "gozsuz-hayat",
+    "acliga-karsi-gelecegin-yiyecekleri",
+    "isikli-organlar",
+    "donus",
+    "ates-bocekleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

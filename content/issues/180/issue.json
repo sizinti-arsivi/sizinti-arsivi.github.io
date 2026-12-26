@@ -1,0 +1,43 @@
+{
+  "number": 180,
+  "volume": 15,
+  "year": 1994,
+  "month": 1,
+  "label": "Ocak 1994",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 545,
+      "height": 796
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 571,
+      "height": 811
+    }
+  },
+  "articles": [
+    "yenilenme-fantezisi",
+    "birden-coga-dogru",
+    "sibernetik-kulturun-perde-arkasi",
+    "kayip-bir-dunyaya-acilan-altin-pencere",
+    "orta-doguda-dort-asirlik-barisin-sonu",
+    "genetik-muhendisligi",
+    "teknolojinin-bugunu",
+    "eski-sarki",
+    "futuvvet",
+    "mikroskopla-aralanan-perde",
+    "astin-magdur-milleti",
+    "kalbin-elektrik-sahasi",
+    "fundamentalizm",
+    "etme-bulma-dunyasi",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1994-1998"
+  }
+}

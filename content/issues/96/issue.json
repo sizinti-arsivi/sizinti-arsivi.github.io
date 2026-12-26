@@ -1,0 +1,44 @@
+{
+  "number": 96,
+  "volume": 8,
+  "year": 1987,
+  "month": 1,
+  "label": "Ocak 1987",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 575,
+      "height": 835
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 575,
+      "height": 838
+    }
+  },
+  "articles": [
+    "ilmin-putlastirilmasi",
+    "insan-yuzundeki-muazzam-geometri",
+    "zekanin-serbest-oyunlari",
+    "degisik-sekillerde-avlanan-orumcekler",
+    "jeolojik-sahaser",
+    "gulmek",
+    "hazan-vurmus-ruhlar",
+    "penceredeki-isaretciler",
+    "caglayan",
+    "challenger-ve-dusundurdukleri",
+    "tebessum-goncasi",
+    "bir-baska-petrol",
+    "umit-ve-gayret",
+    "bir-arastiricidan-dinlediklerim",
+    "devlettir-gelen",
+    "dirahsan-cehreler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

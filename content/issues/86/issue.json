@@ -1,0 +1,43 @@
+{
+  "number": 86,
+  "volume": 8,
+  "year": 1986,
+  "month": 3,
+  "label": "Mart 1986",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 575,
+      "height": 832
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 575,
+      "height": 839
+    }
+  },
+  "articles": [
+    "varolustaki-basdondurucu-sirlar",
+    "alexis-carrelin-dusunce-dunyasindan",
+    "sasirtici-yeni-bir-gen-programi",
+    "aylandozlar",
+    "sigara-icenlerin-icmeyenler-uzerine-tesiri",
+    "alkol-nesilleri-hala-tehdit-ediyor",
+    "tabiilige-karsi-savas-mi",
+    "isitmenin-dusundurdukleri",
+    "colden-mesajlar",
+    "sosyal-psikiyatri-acisindan-sigara-aliskanligi",
+    "mesane-ve-ayakta-idrar",
+    "kelimelerin-kokleri",
+    "bakterilerin-temizlik-hizmetleri",
+    "inanc-canakkale-ve-otesi",
+    "mevlananin-bir-gazelinden"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

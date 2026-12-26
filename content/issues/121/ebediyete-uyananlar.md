@@ -1,0 +1,28 @@
+---
+id: 4621
+source: cd-11-15
+title: Ebediyete Uyananlar
+slug: ebediyete-uyananlar
+issue: 121
+volume: 11
+year: 1989
+month: 2
+page: 19
+page_end: 19
+section: null
+category: siir
+author: m-fethullah-gulen
+author_title: null
+byline: Sızıntı
+images:
+- ebediyete-uyananlar-1.webp
+glosses: {}
+first_published_in: null
+republished_in: []
+audio: null
+sources:
+  category: cd
+  author: epub
+---
+
+![](ebediyete-uyananlar-1.webp){.opening width=734 height=1065}

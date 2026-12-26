@@ -1,0 +1,42 @@
+{
+  "number": 300,
+  "volume": 25,
+  "year": 2004,
+  "month": 1,
+  "label": "Ocak 2004",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 819
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 833
+    }
+  },
+  "articles": [
+    "paranoya-ihtiyaci",
+    "fizyonomi-ilm-i-kiyafet",
+    "ey-daglarda-koyun-otlatanlar",
+    "kozmetiklerin-oteki-yuzu",
+    "topraga-vurulan-muhurler",
+    "terorde-psiko-farmakolojik-faktor",
+    "hullet",
+    "kisilik-gelisimi-ve-tarihi-sahsiyetler",
+    "siirin-burclarinda-acan-cicek-nat",
+    "foklarin-dilinden",
+    "kullukta-derinlik",
+    "yemek-yemede-olcu",
+    "damlalar",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-2004-2008"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "number": 124,
+  "volume": 11,
+  "year": 1989,
+  "month": 5,
+  "label": "Mayıs 1989",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 806,
+      "height": 1121
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 785,
+      "height": 1122
+    }
+  },
+  "articles": [
+    "zamanin-altin-dilimi",
+    "kanser-tedavisinde-yenilik",
+    "islam-hukukunda-hak-ve-hurriyetlerin-tarihi-gelisimi-1",
+    "titizlikle-gorulup-gozetiliyor",
+    "yabanci-gozuyle-modern-bilim",
+    "arilarda-dna-programi-ve-fedakarlik",
+    "arayislar",
+    "olimpik-pireler",
+    "isik-adam",
+    "isikdan-muvazeneler-veya-mesnevi-bahcesinde",
+    "yildiz-fotografciligi",
+    "orman-tahribatinin-ekonomik-degerlendirmesi",
+    "meteoritler-ve-tornavidalar",
+    "ictimai-dalgalanmalar-ve-zafer-filosu",
+    "hipertansiyon",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

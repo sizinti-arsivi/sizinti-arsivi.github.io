@@ -1,0 +1,45 @@
+{
+  "number": 240,
+  "volume": 20,
+  "year": 1999,
+  "month": 1,
+  "label": "Ocak 1999",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 550,
+      "height": 779
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 563,
+      "height": 793
+    }
+  },
+  "articles": [
+    "isigin-gorundugu-ufuk",
+    "halk-ilaclarina-dogru",
+    "okur-yazarliktan-bilim-okur-yazarligina",
+    "bilimde-atilim",
+    "yavrumu-gozlerken",
+    "bilgisayar-aglari-ve-guvenirlik",
+    "ciceklerde-bahar-nesvesi",
+    "yakaza",
+    "genetik-hastaliklar",
+    "patolojik-onyargi",
+    "istiklal-marsi-sairimizin-son-gunleri",
+    "bir-umid-daha-var",
+    "internetten-saglik-haberleri",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze",
+    "1688"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1999-2003"
+  }
+}

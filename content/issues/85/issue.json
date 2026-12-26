@@ -1,0 +1,48 @@
+{
+  "number": 85,
+  "volume": 8,
+  "year": 1986,
+  "month": 2,
+  "label": "Şubat 1986",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 813
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 830
+    }
+  },
+  "articles": [
+    "sogudun-bagrindaki-dirilis",
+    "karincalarda-muhendislik",
+    "insanlik-adina-itimada-muhtaciz",
+    "yarasalarin-yuzundeki-pece-aralanirken",
+    "idealizmdeki-izdirapli-zevk",
+    "gunesin-son-sirlari",
+    "kimin-mahkumusun",
+    "dava-adami",
+    "penceredeki-isaretciler",
+    "penceredeki-isaretciler-2",
+    "arz-kabugu-ve-madenler",
+    "ozle-butunlesme",
+    "olum-kacinilmaz-mi",
+    "dili-yapanlar",
+    "sirli-bir-gelisme",
+    "insan-eser-verdigi-muddetce-yasar",
+    "coldeki-esrarengiz-hayatin-penceresinden",
+    "sehadet",
+    "insan-ve-gozyaslari",
+    "mezarlarin-sirri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "number": 23,
+  "volume": 2,
+  "year": 1980,
+  "month": 12,
+  "label": "Aralık 1980",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 437,
+      "height": 631
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 550,
+      "height": 661
+    }
+  },
+  "articles": [
+    "umit",
+    "kontrol-mekanizmasi",
+    "birlik-ve-termodinamik",
+    "alp-daglarinin-akrobatlari",
+    "insan-organizmasinda-yardimlasma",
+    "kuslarin-gocleri",
+    "onu-arayan-seyyah",
+    "deniz-yelpazesi",
+    "ben-kalbinizim",
+    "girdap",
+    "sorular-ve-cevaplar"
+  ],
+  "olcu": "olculer-ve-guzel-sozler",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

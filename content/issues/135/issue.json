@@ -1,0 +1,47 @@
+{
+  "number": 135,
+  "volume": 12,
+  "year": 1990,
+  "month": 4,
+  "label": "Nisan 1990",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 575,
+      "height": 916
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 575,
+      "height": 862
+    }
+  },
+  "articles": [
+    "beklenen-genclik",
+    "islami-psikiyatri",
+    "gida-ile-kanser-arasindaki-iliski",
+    "canakkalede-kaybolan-birlik",
+    "harika-varlik-insan",
+    "mum-isigi",
+    "plutoniumun-iki-yuzu",
+    "fethin-ileri-karakollari-zaviyeler",
+    "nat",
+    "insan-iradesi-ve-hakkin-dilemesi",
+    "otelere-inanma-ihtiyaci",
+    "bilime-karsi-toplum-mudafaa-edilmeli-mi",
+    "siren",
+    "ilim-damlalari",
+    "orkidelerde-renk-armonisi",
+    "asrin-getirdigi-tereddutler",
+    "ilimde-yeni-gelismeler",
+    "sizden-gelenler",
+    "bir-dostla-hasbihal"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "number": 228,
+  "volume": 19,
+  "year": 1998,
+  "month": 1,
+  "label": "Ocak 1998",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 592,
+      "height": 629
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 552,
+      "height": 862
+    }
+  },
+  "articles": [
+    "kaos-ve-ramazanlasan-ruhlar",
+    "bilgi-caginda-teknoloji-krizi",
+    "tenkitte-denge",
+    "hicaz-demiryolu-ve-sultan-ii-abdulhamid-han",
+    "bakterilerde-otomasyon",
+    "namazim",
+    "ruyalar",
+    "tahkik",
+    "uzuntu",
+    "ahmed-cevdet-pasa-ve-ruhbanlik-uzerine",
+    "devran-gulleri",
+    "felc-tedavisinde-kesfe-bir-adim-kala",
+    "musibetzedelerin-bahar-ozlemi",
+    "farkli-bir-sogutucu"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

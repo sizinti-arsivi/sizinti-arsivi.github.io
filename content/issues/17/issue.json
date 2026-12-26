@@ -1,0 +1,41 @@
+{
+  "number": 17,
+  "volume": 2,
+  "year": 1980,
+  "month": 6,
+  "label": "Haziran 1980",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 393,
+      "height": 552
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 394,
+      "height": 555
+    }
+  },
+  "articles": [
+    "susadigimiz-soluklar",
+    "hayatin-sirlari",
+    "gelecegin-akisleri",
+    "solunumda-ek-fonksiyonlar",
+    "akil-his-ve-hayat",
+    "calkanti-ve-rota",
+    "onun-sahitleri",
+    "enerji-kaynaklari",
+    "goklere-seyahat",
+    "fitrat-ve-ilim",
+    "toplum-ve-inanc",
+    "yusuf-icin",
+    "bir-hesap"
+  ],
+  "olcu": "olculer-ve-guzel-sozler",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

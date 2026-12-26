@@ -1,0 +1,43 @@
+{
+  "number": 154,
+  "volume": 13,
+  "year": 1991,
+  "month": 11,
+  "label": "Kasım 1991",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 815
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 836
+    }
+  },
+  "articles": [
+    "yeni-dunyalara-dogru",
+    "bir-baska-acidan-bulutlar",
+    "kitaplarin-isik-ikliminde",
+    "zirai-mucadele-saskinligi",
+    "bir-sair-ogretmenin-siiri-ve-dusundurdukleri",
+    "alternatif-tarim",
+    "efendim",
+    "cezbe",
+    "elektromanyetik-dalga-kirliligi",
+    "ogretmenim",
+    "biyogaz",
+    "el-kindi",
+    "zamanin-altin-diliminin-sihirli-iklimi",
+    "ilim-damlalari",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

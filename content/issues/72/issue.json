@@ -1,0 +1,44 @@
+{
+  "number": 72,
+  "volume": 6,
+  "year": 1985,
+  "month": 1,
+  "label": "Ocak 1985",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 736,
+      "height": 1068
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 741,
+      "height": 1030
+    }
+  },
+  "articles": [
+    "paradokslarin-cenderesinde",
+    "yag-kuslari",
+    "dunya-literaturunde-sarimsak",
+    "gurbet",
+    "agaclar-ve-kokleri",
+    "taslardaki-geometri",
+    "korku",
+    "suda-yuruyenlerde-var",
+    "penceredeki-isaretciler",
+    "sevk-ufku",
+    "galaksilerin-yapisi-uzerine",
+    "insanligin-buyuk-derdi-sismanlik",
+    "toprak-alti-hizmetcileri",
+    "dekart-metod-uzerine-konusma",
+    "haykiriken-aksama-aksam-turbede",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

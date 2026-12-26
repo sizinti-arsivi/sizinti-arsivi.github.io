@@ -1,0 +1,45 @@
+{
+  "number": 172,
+  "volume": 15,
+  "year": 1993,
+  "month": 5,
+  "label": "Mayıs 1993",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 549,
+      "height": 799
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 573,
+      "height": 808
+    }
+  },
+  "articles": [
+    "kendi-derinlikleriyle-insan",
+    "simulasyon-ve-biyomekanik",
+    "beseri-munasebetlerde-haberlesme",
+    "sigara-ve-kalp-damar-hastaliklari",
+    "bir-pazartesi-dusunceleri",
+    "bir-molekulun-dogusu",
+    "bunlar-onun-teri",
+    "zuhd",
+    "radyasyona-karsi-akrep",
+    "kusurunu-gormek",
+    "teknolojinin-bugunu",
+    "can-yoldaslarima",
+    "dis-hekimliginde-misvagin-yeri",
+    "ruhun-geometrisi",
+    "muzisyen",
+    "insan-bu-gunah-isler",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

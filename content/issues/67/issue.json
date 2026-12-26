@@ -1,0 +1,42 @@
+{
+  "number": 67,
+  "volume": 6,
+  "year": 1984,
+  "month": 8,
+  "label": "Ağustos 1984",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 724,
+      "height": 1061
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 734,
+      "height": 1049
+    }
+  },
+  "articles": [
+    "fikir-cilesi",
+    "arilarin-sirli-dunyasi",
+    "hesaplar-anaforunda-insan",
+    "bu-nedir",
+    "kolibrinin-sirlaro",
+    "dusunduren-gercekler",
+    "zaman-asimetrisi",
+    "penceredeki-isaretciler",
+    "zzararlilarla-mucadelede-yeni-bir-buud",
+    "bir-buyuk-dev-daha",
+    "bildiklerimizle-ilim-kisaginda-bulusma",
+    "harika-bir-isi-ayar-merkezi",
+    "sihirli-kelimeler",
+    "super-nova-ve-yoklukda-varliga-gecis"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

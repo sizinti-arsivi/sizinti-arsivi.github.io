@@ -1,0 +1,45 @@
+{
+  "number": 116,
+  "volume": 10,
+  "year": 1988,
+  "month": 9,
+  "label": "Eylül 1988",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 451,
+      "height": 665
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 446,
+      "height": 643
+    }
+  },
+  "articles": [
+    "mabetten-tasan-mana",
+    "ilim-ilim-bilmektir",
+    "hafizamizin-sirli-calismasi",
+    "kultur-emperyalizmi",
+    "osmanlida-agac-oymaciligi",
+    "kucuk-parcaciklarin-biricik-dunyasi",
+    "yakin-gelinceye-dek",
+    "yollarin-ayrimindaki-zatla",
+    "bitkiler-aleminde-sirlar",
+    "kus-goclerindeki-essiz-dinamizm",
+    "oku-yayda-germek",
+    "sukur",
+    "enfeksiyonlarin-tedavisinde-yogurt",
+    "kelimelerin-sirli-dunyasi",
+    "her-an",
+    "ozi-katliami",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

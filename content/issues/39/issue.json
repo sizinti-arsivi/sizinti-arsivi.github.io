@@ -1,0 +1,39 @@
+{
+  "number": 39,
+  "volume": 4,
+  "year": 1982,
+  "month": 4,
+  "label": "Nisan 1982",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 743,
+      "height": 1061
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 717,
+      "height": 1022
+    }
+  },
+  "articles": [
+    "yolda-kalanlarda-var",
+    "inkisar-ve-umit",
+    "sibernetik",
+    "cocuklarda-oyun-ve-eglence",
+    "piramitlerin-sakladiklari-sir",
+    "beynimizin-yapisi",
+    "ates",
+    "epiktetos",
+    "harika-agac-mim-agaci",
+    "deniz-kaplumbagalari",
+    "otelere-seyahat"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "number": 55,
+  "volume": 5,
+  "year": 1983,
+  "month": 8,
+  "label": "Ağustos 1983",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 740,
+      "height": 1053
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 740,
+      "height": 1062
+    }
+  },
+  "articles": [
+    "idealsiz-nesiller",
+    "ruzgarda-bir-enerji-kaynagi",
+    "kelimelerdeki-sihir",
+    "bas-dondurucu-denge",
+    "destanlarla-ilmi-arastirmalar-ic-ice",
+    "ilk-nbc-savascilari",
+    "penceredeki-isaretciler",
+    "insan-organlari-ve-soru-soru-ustune",
+    "sefkat-bir-iksirdir",
+    "nereden-bu-ahenk",
+    "dunyanin-muvazenesi-degisiyor",
+    "boyle-dediler",
+    "yollar",
+    "gurbet"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

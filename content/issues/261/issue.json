@@ -1,0 +1,43 @@
+{
+  "number": 261,
+  "volume": 22,
+  "year": 2000,
+  "month": 10,
+  "label": "Ekim 2000",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 794
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 794
+    }
+  },
+  "articles": [
+    "hakka-adanmis-ruhlar",
+    "dusunce-ve-zihni-kontrol-etmede-farkinda-olmak",
+    "mevlid-i-serifin-terbiye-ettigi-yazar-yakup-kadri",
+    "ilaclardaki-gizli-tehlikeler",
+    "dil-kasabasi",
+    "fizik-kanunlarinda-simetri",
+    "ben-hasanin-burnuyum",
+    "veli-ve-evliyaullah-1",
+    "sanal-dunya-gercek-dunyayi-ele-gecirecek-mi",
+    "dunya",
+    "cok-ozel-bir-gezegen",
+    "ahmet-beyin-penceresi",
+    "elmasin-fiyati-ve-sukur",
+    "his-ve-dusunce-ufku",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "number": 88,
+  "volume": 8,
+  "year": 1986,
+  "month": 5,
+  "label": "Mayıs 1986",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 575,
+      "height": 821
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 575,
+      "height": 828
+    }
+  },
+  "articles": [
+    "kokusuyla-bile-anne",
+    "bir-devletin-dogusundan-dersler",
+    "cekirgeler",
+    "fetihler-armagani-bir-sive-istanbul-sivesi",
+    "bitki-tohumlarinda-isik-tunelleri",
+    "tip-da-fitrattan-yana",
+    "udu-hindinin-tiptaki-yeri",
+    "ruhumun-emeli",
+    "ilim-damlalari",
+    "arilar-cicekleri-nasil-tanirla",
+    "kudsi-davet-bestesi",
+    "sen-sen-sen",
+    "pluton",
+    "tarihte-cicek-ve-su-cicegi",
+    "nasil-bir-gelisme",
+    "bizde-matba-ve-gizlenmis-gercekler",
+    "masum-cocuk"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

@@ -1,0 +1,47 @@
+{
+  "number": 108,
+  "volume": 9,
+  "year": 1988,
+  "month": 1,
+  "label": "Ocak 1988",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 774,
+      "height": 1106
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 771,
+      "height": 1112
+    }
+  },
+  "articles": [
+    "mutlu-nesiller",
+    "ihtiyarliga-karsi-beyin-jimnastigi",
+    "madde-ve-bunalim",
+    "kurbaga-derisinin-actigi-isikli-yol",
+    "hayat-prizmasi",
+    "tabiat-eczanesinden-yeni-bir-ilac",
+    "dusunce-uzerine",
+    "devedeki-sirlar",
+    "varolma-sevinci",
+    "yollarin-ayrimindaki-zatla",
+    "col-kusu",
+    "cocuklar-gule-benzer",
+    "dunyada-beslenme-tarzi-degisiyormu",
+    "suclular",
+    "tabandan-isitma-sistemi",
+    "mahkum",
+    "hareketlilik-icinde-denge",
+    "bosanmanin-cocuklar-uzerinde-tesiri",
+    "mukemmel-kurk"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

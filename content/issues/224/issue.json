@@ -1,0 +1,43 @@
+{
+  "number": 224,
+  "volume": 19,
+  "year": 1997,
+  "month": 9,
+  "label": "Eylül 1997",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 552,
+      "height": 816
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 552,
+      "height": 804
+    }
+  },
+  "articles": [
+    "besinci-kat-2",
+    "anjiyo-yapilan-kalp-ve-virusler",
+    "kitap-bizim-neyimiz-olur",
+    "spermden-sisteme-ve-olume-dogru",
+    "yunusun-kokusu",
+    "bakterileri-olduren-salgi",
+    "basirete-acilan-kapi",
+    "kuvars-tasiyla-avlanan-orumcek",
+    "yobaz",
+    "marifet-2",
+    "midedeki-sinir-agi",
+    "donmus-yakitlar",
+    "etki-ve-ilgi-cemberi-perspektifi",
+    "sayilar-tarihi-uzerine",
+    "webtv-internet-mi-televizyonda-televizyon-mu-internette"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

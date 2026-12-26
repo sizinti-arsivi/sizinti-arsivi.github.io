@@ -1,0 +1,43 @@
+{
+  "number": 260,
+  "volume": 22,
+  "year": 2000,
+  "month": 9,
+  "label": "Eylül 2000",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 798
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 848
+    }
+  },
+  "articles": [
+    "gelin-bir-kere-daha-kendimiz-olalim",
+    "kuantum-fiziginin-dusundurdukleri",
+    "ekonomik-buyumede-fikirlerin-rolu",
+    "aziz-misafirler",
+    "el-temizligi-icin-kac-dakikanizi-ayiriyorsunuz",
+    "dengeli-yasamada-bedenimiz",
+    "amerikali-bir-musluman-muhammed-russel-webb-efendi-ve-osmanli-devleti",
+    "irsad-ve-mursid",
+    "insan-kaynaklari",
+    "boceklerde-ucus-teknolojisi",
+    "ben-hasanin-kulagiyim",
+    "beyaz-dua",
+    "tuketim-toplumu-uzerine-kisa-notlar",
+    "his-ve-dusunce-ufku",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

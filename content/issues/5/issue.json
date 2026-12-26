@@ -1,0 +1,40 @@
+{
+  "number": 5,
+  "volume": 1,
+  "year": 1979,
+  "month": 6,
+  "label": "Haziran 1979",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 375,
+      "height": 557
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 411,
+      "height": 543
+    }
+  },
+  "articles": [
+    "asker",
+    "canlilar-aleminde-denge",
+    "ideal-nesil",
+    "canlilarda-anlatim-ve-haberlesme",
+    "bahari-zorlayanlar",
+    "taifelerin-bayraklari",
+    "ona-isaretler",
+    "yildizlarin-sirlari",
+    "bilmek",
+    "tefekkur-tablolari",
+    "insan",
+    "sorular-ve-cevaplar"
+  ],
+  "olcu": "olculer-ve-guzel-sozler",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "number": 183,
+  "volume": 16,
+  "year": 1994,
+  "month": 4,
+  "label": "Nisan 1994",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 768,
+      "height": 1101
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 753,
+      "height": 1097
+    }
+  },
+  "articles": [
+    "bir-dusuncede-devr-i-daim",
+    "en-cok-aranan-tanecik-quark",
+    "dogru-dusunme-sanati-uzerine",
+    "bocek-larvalarindakisir",
+    "probleme-dayali-ogrenme-teknigi",
+    "ilahi-modellerden-baseri-buluslara",
+    "sultanim",
+    "kalb-ve-bazi-dinamikleri",
+    "arzin-derinliklerine-dogru-ates-cukurlari",
+    "ruhumuzun-topraktaki-heykeli-mimarimiz",
+    "kelebek-kanatlarindaki-sir",
+    "haritalarin-gucu",
+    "mahir-rabot",
+    "bir-askerin-not-defterienden",
+    "allah-gizlidir",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

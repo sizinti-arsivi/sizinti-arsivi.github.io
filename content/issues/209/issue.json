@@ -1,0 +1,45 @@
+{
+  "number": 209,
+  "volume": 18,
+  "year": 1996,
+  "month": 6,
+  "label": "Haziran 1996",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 531,
+      "height": 768
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 608,
+      "height": 783
+    }
+  },
+  "articles": [
+    "toprak",
+    "hayvanlar-aleminde-koku",
+    "nesillerin-mahvedilisi",
+    "cevre-gen-ve-kanser-teknolojisi",
+    "cocuklarda-asiri-hareketlilik-ve-dikkat-eksikligi",
+    "ortadoguda-su-ve-siyaset",
+    "hak-dostu",
+    "istigrak",
+    "hucrenin-cop-fabrikalari-proteazomlar",
+    "egitimde-kabiliyet-ve-siniflandirmasi",
+    "hemoglobinin-gorevi-sadece-oksijen-tasimak-mi",
+    "sosyal-enerji",
+    "fen-ve-teknoloji-dunyasindan",
+    "dusunduren-gercekler",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

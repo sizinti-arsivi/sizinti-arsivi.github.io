@@ -1,0 +1,48 @@
+{
+  "number": 126,
+  "volume": 11,
+  "year": 1989,
+  "month": 7,
+  "label": "Temmuz 1989",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 768,
+      "height": 1105
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 770,
+      "height": 1113
+    }
+  },
+  "articles": [
+    "arkada-kalan-bir-buhranli-donem",
+    "ucaklarda-yakit-tasarrufu",
+    "hiss-i-kablel-vuku-onsezi",
+    "beden-sagligi-ve-banyo",
+    "yeni-bir-lutuf-azolla",
+    "tahlil-gucu",
+    "alet-kullanan-hayvanlar",
+    "fatih-sultan-mehmed-devrinde-din-ve-vicdan-hurriyeti",
+    "ayyuzlu",
+    "isikdan-muvazeneler-vaya-mevlana-bahcesinde",
+    "akciger-kanseri",
+    "hendesi-ruh",
+    "bilgisayar-viruslerinin-istilasi",
+    "fetih-ruhu",
+    "denizler-aleminden-damlalar",
+    "kelimelerin-azizligi-mi",
+    "bitkiler-de-bronzlasiyor",
+    "ari-viziltisinin-bilinmeyen-fonksiyonlari",
+    "yasamak-istiyorum",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

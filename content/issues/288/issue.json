@@ -1,0 +1,42 @@
+{
+  "number": 288,
+  "volume": 24,
+  "year": 2003,
+  "month": 1,
+  "label": "Ocak 2003",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 794
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 794
+    }
+  },
+  "articles": [
+    "sen-fail-i-muhtarsin-dua-zamani-3",
+    "hayatin-ilk-yillari-ve-televizyon",
+    "pol-ve-virjini-romaninda-ilahi-hakikat-ve-dersler",
+    "canlilarda-optimum-beslenme-teknikleri",
+    "bir-anlik-dus",
+    "su-donarken-sasirir-mi",
+    "ritalin-cocuklari",
+    "ruh-ve-otesi-3",
+    "isimler-ve-lakaplar",
+    "karincanin-ayak-sesinden",
+    "bilebildigin-kadar",
+    "tevekkul",
+    "damlalar",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

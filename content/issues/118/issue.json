@@ -1,0 +1,45 @@
+{
+  "number": 118,
+  "volume": 10,
+  "year": 1988,
+  "month": 11,
+  "label": "Kasım 1988",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 457,
+      "height": 657
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 460,
+      "height": 656
+    }
+  },
+  "articles": [
+    "bu-ulke",
+    "tip-nereye-gidiyor",
+    "futuvvet-ve-ahilik",
+    "kuslar-nasil-oter",
+    "osmanlilarda-harp-sanayii",
+    "izdirab-senfonisi",
+    "dag-hastaligi",
+    "ezeli-nur",
+    "yollarin-ayrimindaki-zatla",
+    "hayvanlarda-cemiyet-ruhu",
+    "huzura-acilan-pencere",
+    "iletken-plastikler",
+    "tefekkurlerin-simgesi-bir-cicek-lale",
+    "tabii-ilaclarin-zaferi",
+    "dertliler",
+    "tarihte-cevre-dezenfeksiyonu",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

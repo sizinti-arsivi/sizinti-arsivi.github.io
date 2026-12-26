@@ -1,0 +1,45 @@
+{
+  "number": 201,
+  "volume": 17,
+  "year": 1995,
+  "month": 10,
+  "label": "Ekim 1995",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 809
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 805
+    }
+  },
+  "articles": [
+    "dinleyebilmek",
+    "kuresellesen-dunyamizda-bilgi-aglari",
+    "iletisimde-elektronik-aglar",
+    "bosna-hersek-ve-balkanlar",
+    "yardimlasma-kusaginda-mantarlar",
+    "haberlesme-uydulari",
+    "kemik-yiyen-kus",
+    "iradeyle-imtihan-olma",
+    "gecmisten-gunumuze-savas-kavrami",
+    "alternatif-bitki-bambu",
+    "sessiz-sehir",
+    "mikrodunyayi-goren-gozler",
+    "sirlarin-perde-onu",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze",
+    "1871"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

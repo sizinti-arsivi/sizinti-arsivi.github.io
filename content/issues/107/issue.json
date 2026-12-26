@@ -1,0 +1,43 @@
+{
+  "number": 107,
+  "volume": 9,
+  "year": 1987,
+  "month": 12,
+  "label": "Aralık 1987",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 762,
+      "height": 1107
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 761,
+      "height": 1060
+    }
+  },
+  "articles": [
+    "mutlu-yarinlar",
+    "soguk-gunlerin-minik-canlilari",
+    "milli-sanatlarimizdan-cinicilik",
+    "fillerin-gizli-telefonu",
+    "tecrube-tahtasi",
+    "yaban-arilarinin-bas-dondurucu-sanatlari",
+    "kus-saraylari",
+    "gumus-tenli-dunya",
+    "yollarin-ayrimindaki-zatla",
+    "sanat-ve-kuslar",
+    "ebedi-konusmak",
+    "bilgisayarin-omrunu-uzatan-minik-kelebekler",
+    "nufus-gercegi-bati-ve-biz",
+    "tozlasmada-aerodinamik",
+    "olumsuzlik-hakkinda-dusunceler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

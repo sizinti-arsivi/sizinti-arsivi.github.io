@@ -1,0 +1,38 @@
+{
+  "number": 32,
+  "volume": 3,
+  "year": 1981,
+  "month": 9,
+  "label": "Eylül 1981",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 815
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 500,
+      "height": 695
+    }
+  },
+  "articles": [
+    "gunah",
+    "1-20-sabitesi",
+    "gencligin-problemleri",
+    "sivrisinekler-ve-beslenmeleri",
+    "seyyah-uzerine",
+    "tukruk-olmasaydi",
+    "sevda",
+    "yildirim",
+    "kelimeler-uzerine",
+    "teredduter-etrafinda"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "number": 194,
+  "volume": 17,
+  "year": 1995,
+  "month": 3,
+  "label": "Mart 1995",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 557,
+      "height": 798
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 800
+    }
+  },
+  "articles": [
+    "huysuz-ruhlar",
+    "ucuncu-goz-epifiz",
+    "siradisi-dusunme-ve-mucitlik",
+    "yardimlasma-sirri",
+    "mehmetcikten-olumsuz-mektuplar",
+    "harika-molekuller-ve-yaratilis",
+    "kutsiler",
+    "huzun",
+    "ilim",
+    "sigara-ve-kanser",
+    "varligin-anlami",
+    "dil-ve-nezaket",
+    "sirlarin-perde-onu",
+    "kitaplar-arasinda",
+    "tarih-perspektifi",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze",
+    "1726"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

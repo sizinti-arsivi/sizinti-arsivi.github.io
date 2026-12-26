@@ -1,0 +1,47 @@
+{
+  "number": 199,
+  "volume": 17,
+  "year": 1995,
+  "month": 8,
+  "label": "Ağustos 1995",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 532,
+      "height": 758
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 540,
+      "height": 779
+    }
+  },
+  "articles": [
+    "kalplerin-sultanligina-dogru",
+    "gelisme-ufkunda-insan-ve-celik",
+    "organizasyon-kulturu-uzerine",
+    "basarida-zeki-olmanin-payi",
+    "yakup-kadri-yaban-ve-turk-koylusu",
+    "yumurtalarda-haberlesme",
+    "gozyaslari",
+    "dehset-ve-heyman",
+    "havva-hipotezine-cevap",
+    "gurbet-adli-o-sehirde",
+    "egitimde-yeni-bir-model",
+    "arastirmaci-ve-munekkidler-araniyor",
+    "gurultu-kirliligine-son-veren-ucak",
+    "sirlarin-perde-onu",
+    "kitaplar-arasinda",
+    "tarih-perspektifi",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze",
+    "1830"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

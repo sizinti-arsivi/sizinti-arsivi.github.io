@@ -1,0 +1,40 @@
+{
+  "number": 206,
+  "volume": 18,
+  "year": 1996,
+  "month": 3,
+  "label": "Mart 1996",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 535,
+      "height": 768
+    },
+    "back": null
+  },
+  "articles": [
+    "degisen-dunyanin-dinamikleri",
+    "zaman-tanzimi-uzerine",
+    "baska-gezegenlerde-hayat-var-mi",
+    "said-halim-pasaya-gore-dogu-ve-bati-toplumlarinda-taassup",
+    "cok-agir-bir-uyku",
+    "seyyah-gozuyle-turk-insani",
+    "balinanin-hizmetindeki-mikro-canlilar",
+    "ben-geldim",
+    "sir",
+    "gida-katki-maddeleri",
+    "kendinle-tanismak",
+    "genetik-algoritmalar",
+    "isigi-yakalayanlar",
+    "sirlarin-perde-onu",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

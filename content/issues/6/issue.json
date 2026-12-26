@@ -1,0 +1,43 @@
+{
+  "number": 6,
+  "volume": 1,
+  "year": 1979,
+  "month": 7,
+  "label": "Temmuz 1979",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 376,
+      "height": 560
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 370,
+      "height": 547
+    }
+  },
+  "articles": [
+    "insan-yukseltme",
+    "hucre",
+    "sulh-cizgisi-uzerine",
+    "ilimler-ve-canlilar",
+    "terkedildigi-icin",
+    "ona-isaretler",
+    "eksi-cehre-arasindaki-emniyet",
+    "dirilise-hazirlik",
+    "su",
+    "guzelliklerin-perdeleri",
+    "sorular-ve-cevaplar",
+    "fikrin-mevsimleri",
+    "buyuk-endise",
+    "inanc-ve-gencligimiz",
+    "ilimler-ve-canlilar-2"
+  ],
+  "olcu": "olculer-ve-guzel-sozler",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "number": 293,
+  "volume": 25,
+  "year": 2003,
+  "month": 6,
+  "label": "Haziran 2003",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 819
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 833
+    }
+  },
+  "articles": [
+    "allah-sevgisi",
+    "hucre-ici-trafik-ve-motor-proteinler",
+    "ihmal-ettigimiz-bir-guzellik-akrabalik",
+    "gizli-bir-hastalik-anemi",
+    "kuslar-ve-agaclar-cizmek",
+    "gonullerde-bestelenen-sarki",
+    "motivasyon",
+    "nefis-1",
+    "anatomi-ve-durus",
+    "tozlu-yollardan-eve-donus",
+    "elim-sana-ulasmiyor",
+    "osmanlida-mahalle",
+    "ciktik-bu-yola",
+    "kirpinin-dikeninden",
+    "damlalar",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

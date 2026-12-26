@@ -1,0 +1,43 @@
+{
+  "number": 170,
+  "volume": 15,
+  "year": 1993,
+  "month": 3,
+  "label": "Mart 1993",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 554,
+      "height": 793
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 543,
+      "height": 787
+    }
+  },
+  "articles": [
+    "bir-kere-daha-ramazanlasirken",
+    "kirilan-kavram-cerceveleri",
+    "dev-gezegenler",
+    "ekmek-kalitesi-ve-mikroorganizmalar",
+    "kesif-ve-icatlarda-teori-ile-deneyin-onemi",
+    "orumcek-gozlerinden-teknolojiye",
+    "haclilar-ve-kudus-katliami",
+    "havf-ve-hasyet",
+    "ari-gozunun-actigi-yeni-ufuklar",
+    "kemankes-sirri-okculuk-uzerine",
+    "matematigin-gelisiminde-muslumanlarin-rolu",
+    "sanat-ve-sanatkara-dair",
+    "teknolojinin-bugunu",
+    "bir-dem-gelir",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

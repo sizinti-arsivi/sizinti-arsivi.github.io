@@ -1,0 +1,39 @@
+{
+  "number": 30,
+  "volume": 3,
+  "year": 1981,
+  "month": 7,
+  "label": "Temmuz 1981",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 847
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 802
+    }
+  },
+  "articles": [
+    "kiragi-korkusu",
+    "toplardamar-dolasimi",
+    "gencligin-problemleri",
+    "dunyayi-aydinlatanlar-ibn-i-sina",
+    "onu-arayan-seyyah",
+    "nufus-artisi",
+    "anne-sutu",
+    "muthis-bilmece",
+    "yardimlasma",
+    "insanlik-icin-yeni-ufuklar",
+    "nicin"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "number": 87,
+  "volume": 8,
+  "year": 1986,
+  "month": 4,
+  "label": "Nisan 1986",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 575,
+      "height": 837
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 1127,
+      "height": 1649
+    }
+  },
+  "articles": [
+    "kucuk-spermin-sirli-dunyasi",
+    "folklorik-bir-tedavi-kulak-ve-goz-iltihaplarinda-sut-damlatilmasi",
+    "susuz-hayat",
+    "yolcu",
+    "ve-sonunda-magmadan-enerji",
+    "kanunlar-cikmazi",
+    "bitkilerin-bilinmeyen-yonleri",
+    "sanci",
+    "ipekbocegi-tekrar-insanligin-hizmetinde",
+    "kelebekleri-taniyor-musunuz",
+    "olum",
+    "muhtesem-dalgiclar",
+    "sozlerle-kriterya",
+    "dusunce",
+    "denizden-bir-sahit",
+    "genc-osmanlar-dunyasina-dogru",
+    "garibler"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

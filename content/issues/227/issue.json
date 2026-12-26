@@ -1,0 +1,43 @@
+{
+  "number": 227,
+  "volume": 19,
+  "year": 1997,
+  "month": 12,
+  "label": "Aralık 1997",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 552,
+      "height": 799
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 552,
+      "height": 807
+    }
+  },
+  "articles": [
+    "gecmis-ve-gelecek",
+    "kucukluk-basitlik-degildir",
+    "enflasyon-ve-carpik-iktisadi-yapi",
+    "azot-cevre-ve-insan-sagligi",
+    "ninem",
+    "ise-yaramaz-zannedilen-kuyruk-sokumu",
+    "himmetini-ali-tutanlar",
+    "bukalemunun-gozunde-keskinlik-ayari",
+    "zitliklar-ufku",
+    "beka-billah",
+    "spora-dusen-golge-doping",
+    "balkanlarda-istikrar-ve-turkiyenin-misyonu",
+    "dort-dakika-icin-bile-olsa-okuyabilmek",
+    "capaya-tirmiga-son-topraksiz-tasarim",
+    "gunes-sakinlesiyor-mu"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

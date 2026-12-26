@@ -1,0 +1,48 @@
+{
+  "number": 94,
+  "volume": 8,
+  "year": 1986,
+  "month": 11,
+  "label": "Kasım 1986",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 575,
+      "height": 802
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 575,
+      "height": 824
+    }
+  },
+  "articles": [
+    "evrim-anoforu-uzerine-bir-tedkik",
+    "bir-annenin-duasi",
+    "alkolle-kanser-arasindaki-alaka",
+    "ebediyet-yolculugunda",
+    "defaatle-nakavt-olan-nazariye",
+    "buyuk-karar",
+    "son-sarsintilariyla-evrim",
+    "eskiye-ait-urbasiyla-yepyeni-bir-dusunce",
+    "kozmuzun-kitabina",
+    "mutosyanlar-uzerine-bir-degerlendirme",
+    "edebiyat-denince",
+    "getirdikleri-ve-goturdukleriyle-erezyon",
+    "kelimelerin-musikisi",
+    "deniz-yilanlari-hakkinda-sontespitler",
+    "huzur",
+    "bindortyuz-yetmis-insani",
+    "profesyonel-dalgic",
+    "paleontoloji-gelistikce",
+    "sevmek",
+    "tarihte-jeoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

@@ -1,0 +1,41 @@
+{
+  "number": 70,
+  "volume": 6,
+  "year": 1984,
+  "month": 11,
+  "label": "Kasım 1984",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 728,
+      "height": 1065
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 728,
+      "height": 1067
+    }
+  },
+  "articles": [
+    "lutuflar-ufkunda-insan",
+    "ihsanlar-ufkunda-yeni-bir-lutuf",
+    "yuksek-himmetler",
+    "insan-irklari",
+    "kuslar-ve-cicekler-diyalogu",
+    "siir-umide-tutsak",
+    "penceredeki-isaretciler",
+    "isik-ordusu",
+    "okyanus-derinliklerinde-isik-cumbusu",
+    "yuruyen-mantarlar-ufkunda",
+    "turkceden-kacanlar-ve-turkceyi-arayanlar",
+    "yuzen-daglar",
+    "dekart"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

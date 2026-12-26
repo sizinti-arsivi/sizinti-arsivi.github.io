@@ -1,0 +1,44 @@
+{
+  "number": 244,
+  "volume": 21,
+  "year": 1999,
+  "month": 5,
+  "label": "Mayıs 1999",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 743,
+      "height": 1058
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 747,
+      "height": 1048
+    }
+  },
+  "articles": [
+    "inanmis-insanin-nitelikleri",
+    "kazandirdiklari-ve-kaybettirdikleriyle-barajlar",
+    "sismanlik-ve-hastaliga-davetiye",
+    "olum-haber-veriyor",
+    "birakin-mikroplarla-tanisalim",
+    "ilke-merkezli-yasamak",
+    "varligin-dili",
+    "seyr-u-suluk-3",
+    "yer-altinin-ciplak-iscileri",
+    "kan-ver-uzun-yasa",
+    "isi-transferi",
+    "yalnizlik-kulvari",
+    "isildayan-hayvanlar-ates-bocekleri",
+    "internetten-saglik-haberleri",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

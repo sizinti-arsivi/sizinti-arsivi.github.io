@@ -1,0 +1,47 @@
+{
+  "number": 195,
+  "volume": 17,
+  "year": 1995,
+  "month": 4,
+  "label": "Nisan 1995",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 795
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 812
+    }
+  },
+  "articles": [
+    "dunyamizin-ledunniligi",
+    "yeni-kimlik-kartimiz-dna-izi",
+    "isaretbilim",
+    "okyanus-sularinin-korunan-dengesi",
+    "kudsiler-kafilesi",
+    "fatihten-karadzice-medeniyet-kiyaslamalari",
+    "tabiat-felsefesi-uzerine-bir-deneme",
+    "degisimden-degistirmeye",
+    "hatira",
+    "hikmet",
+    "karin-kaslari",
+    "tarih-perspektifinde-bati-taasubu",
+    "bir-katilin-portresi-grip",
+    "bilgi-birikiminden-ilim-ufkuna",
+    "sirlarin-perde-onu",
+    "kitaplar-arasinda",
+    "tarih-perspektifi",
+    "sizlerle-yuzyuze",
+    "1747"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

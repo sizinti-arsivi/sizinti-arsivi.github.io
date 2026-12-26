@@ -1,0 +1,39 @@
+{
+  "number": 46,
+  "volume": 4,
+  "year": 1982,
+  "month": 11,
+  "label": "Kasım 1982",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 738,
+      "height": 1031
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 753,
+      "height": 1043
+    }
+  },
+  "articles": [
+    "tufeyli",
+    "atomik-rotuslama",
+    "suleymaniye-siireyle-y-k-b",
+    "kalb-sagligi-ve-kalsiyum",
+    "toplumun-bas-agrilari",
+    "parlak-satih-ve-su-damlalari",
+    "yunuslara-ait-aydinlatici-tablo",
+    "hersey-onu-soyluyor",
+    "zirvedeki-hayat",
+    "cebir-ilmi-ve-harzemi",
+    "karar-verme"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "number": 109,
+  "volume": 10,
+  "year": 1988,
+  "month": 2,
+  "label": "Şubat 1988",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 457,
+      "height": 645
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 1139,
+      "height": 1626
+    }
+  },
+  "articles": [
+    "saglam-gecmis-guclu-yarin",
+    "biyolojik-saatler",
+    "sistemler-zincirinde-hakikat-arayisi",
+    "renkli-dunyanin-beyaz-yaratiklari",
+    "harika-uzuv-beyin-ve-bilgisayar",
+    "savunma-sistemlerinde-yeni-buud",
+    "kis-geceleri",
+    "yollarin-ayrimindaki-zatla",
+    "harikulade-sekiller",
+    "yekpare-sevgi",
+    "kutuplarda-esrarengiz-isiklar",
+    "aylarin-isimleri",
+    "tropikal-batikliklarda-camursekenler",
+    "tarihimizdeki-ictimai-guvenlik-meseleleri",
+    "topragin-kimyevi-olumu"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

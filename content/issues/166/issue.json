@@ -1,0 +1,45 @@
+{
+  "number": 166,
+  "volume": 14,
+  "year": 1992,
+  "month": 11,
+  "label": "Kasım 1992",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 769,
+      "height": 1099
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 763,
+      "height": 1094
+    }
+  },
+  "articles": [
+    "mabed",
+    "zehirli-atiklar-ve-bakteriler",
+    "dilbilim",
+    "metal-kusurlari",
+    "yahya-kemal-ve-fetih-ruzgari",
+    "milli-egitimimizde-biyoloji",
+    "nasil-ve-nekadar-okumali",
+    "orumcek-aglarindaki-sirli-guzellik",
+    "fakr-u-gina",
+    "karin-ici-polisi-omentum-majus",
+    "mantik-ve-mantigin-islamla-tanismasi",
+    "bitmeyen-petrol-savasi",
+    "nat-gelenegi-ve-sefaat-ufku",
+    "paleobiyoloji-ve-fosillere-dayali-biyolojik-tahminler",
+    "mimar-sinan-ve-istanbul-su-yollari",
+    "ilmin-gercek-sahipleri-ilmi-yarisma",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

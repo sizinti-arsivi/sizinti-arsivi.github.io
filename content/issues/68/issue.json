@@ -1,0 +1,42 @@
+{
+  "number": 68,
+  "volume": 6,
+  "year": 1984,
+  "month": 9,
+  "label": "Eylül 1984",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 729,
+      "height": 1067
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 722,
+      "height": 1048
+    }
+  },
+  "articles": [
+    "kayan-yildizlar",
+    "en-hizli-pulsar",
+    "digergamlik",
+    "nukleer-enerji-ve-canlanan-umit",
+    "dinya-ufkunda-oksijen",
+    "leylaya-mecnunlar",
+    "balinalarda-haberlesme",
+    "penceredeki-isaretciler",
+    "tavsanlarda-izdivac",
+    "topragin-yeni-buudlari",
+    "dusunceler",
+    "varligin-asil-cevheri-ruh",
+    "modern-papaganlar",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

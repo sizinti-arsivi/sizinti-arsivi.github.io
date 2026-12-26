@@ -1,0 +1,41 @@
+{
+  "number": 13,
+  "volume": 2,
+  "year": 1980,
+  "month": 2,
+  "label": "Şubat 1980",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 398,
+      "height": 566
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 400,
+      "height": 566
+    }
+  },
+  "articles": [
+    "hasretini-cektigimiz-insan",
+    "maddeciligin-kargasadaki-rolu",
+    "hilkatin-esrar-dolu-sinesi",
+    "kurbaga-yagmuru",
+    "zaman",
+    "insanin-evrimi-uzerine",
+    "kaptan-o-olunca",
+    "onun-sahitleri",
+    "hayatin-sevk-ve-idaresi",
+    "sigara",
+    "sorular-ve-cevaplar",
+    "ben",
+    "kirilis"
+  ],
+  "olcu": "olculer-ve-guzel-sozler",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

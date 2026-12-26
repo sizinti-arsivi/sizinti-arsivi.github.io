@@ -1,0 +1,42 @@
+{
+  "number": 185,
+  "volume": 16,
+  "year": 1994,
+  "month": 6,
+  "label": "Haziran 1994",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 770,
+      "height": 1062
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 767,
+      "height": 1107
+    }
+  },
+  "articles": [
+    "hac",
+    "lisan-ve-insan",
+    "hareket-ve-yuruyus-bakimindan-maymun-ve-insan",
+    "kaybolan-silah",
+    "fotonik-dunyasindan-mesajlar",
+    "sabir",
+    "migrene-bir-bakis",
+    "nesli-tukenmekte-olan-bir-canli-lepisma-sakkarina",
+    "ilacsiz-tedavi",
+    "esaret-ve-hurriyet",
+    "rehmet-ve-nimet-ufkunda-seyreder-gunes",
+    "kuzey-kutbunda-yasayan-garip-bir-yaratik-turlu-ayi-tirtili",
+    "ilham-uzerine",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

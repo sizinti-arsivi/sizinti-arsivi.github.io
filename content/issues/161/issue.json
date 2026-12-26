@@ -1,0 +1,44 @@
+{
+  "number": 161,
+  "volume": 14,
+  "year": 1992,
+  "month": 6,
+  "label": "Haziran 1992",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 769,
+      "height": 1109
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 765,
+      "height": 1100
+    }
+  },
+  "articles": [
+    "duslerdeki-turkiye",
+    "arz-tarihinde-madenleri-gunumuze-tasiyan-farkli-notorlar",
+    "tabiati-korumada-kizilderili-hassasiyeti",
+    "karbon-devri-ve-ehemmiyeti",
+    "kalbe-coken-sis",
+    "vucud-saati",
+    "yasadigimiz-gunler",
+    "yeralti-sulari",
+    "ihsan",
+    "mucidlerin-dunyasi-2",
+    "ilim-damlalari",
+    "her-derde-deva-hind-tesbih-agaci",
+    "varligin-gur-soluklari",
+    "20-y-y-in-modern-mankurtlastirma-araci-tv",
+    "teknolojinin-bugunu",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

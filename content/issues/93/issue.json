@@ -1,0 +1,45 @@
+{
+  "number": 93,
+  "volume": 8,
+  "year": 1986,
+  "month": 10,
+  "label": "Ekim 1986",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 575,
+      "height": 832
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 575,
+      "height": 857
+    }
+  },
+  "articles": [
+    "ne-dendi-ve-neredeyiz",
+    "topraga-dogru",
+    "rehberler",
+    "ve-fotosentez-insanligin-hizmetinde",
+    "buhranlar-anaforu",
+    "fezada-olum",
+    "israf-aclik-ve-olum",
+    "ruhsun-sen-sifasin",
+    "pencerdeki-isaretciler",
+    "denizden-ibretli-sayfalar",
+    "kucuk-farkliliklar",
+    "hucreler-savasi",
+    "sabir-yokusu",
+    "bu-da-sefkatin-saltanati",
+    "hala-bir-bilmece-olarak-devam-eden-beyin",
+    "gunun-hangi-saatinde-calismali",
+    "hizmet"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

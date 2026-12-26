@@ -1,0 +1,46 @@
+{
+  "number": 100,
+  "volume": 9,
+  "year": 1987,
+  "month": 5,
+  "label": "Mayıs 1987",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 751,
+      "height": 1097
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 749,
+      "height": 1095
+    }
+  },
+  "articles": [
+    "hayret-kusagi",
+    "gen-muhendisliginde-yeni-bir-merhale",
+    "isgucu-ve-calisma-uzerine",
+    "anne-sutu-daima-en-ustun",
+    "agri-tedavisi",
+    "semadaki-saatler",
+    "ebedi-kivilcim",
+    "gece-gazelhanligi",
+    "yollarin-ayrimindaki-zatla",
+    "bir-fedakarlik-ornegi",
+    "hipertansiyona-yeni-bir-cozum-mu",
+    "bilinmeyenler-uzerine-kurulan-bilim-ve-teknoloji",
+    "bahcevan",
+    "deprem-tahminlerinde-yeni-bir-adim",
+    "propaganda",
+    "nezle-virusleri-felce-ugratilabilecek-mi",
+    "gurbet",
+    "kurtulus"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

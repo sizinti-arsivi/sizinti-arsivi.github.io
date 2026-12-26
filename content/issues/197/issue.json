@@ -1,0 +1,46 @@
+{
+  "number": 197,
+  "volume": 17,
+  "year": 1995,
+  "month": 6,
+  "label": "Haziran 1995",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 811
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 1262
+    }
+  },
+  "articles": [
+    "hicret",
+    "genleri-cozmek-hersey-mi",
+    "insan-yuzunun-soyledikleri",
+    "robotlar",
+    "universitelerimiz-ve-amerikan-universiteleri-arasinda-karsilastirma",
+    "optik-bilgisayarlar",
+    "ibnun-nefis",
+    "hicret-ekseni",
+    "yuksek-sicaklikta-hayat",
+    "cole-katre-nefesi",
+    "kudret-eli-su-ustune-yazinca",
+    "gunumuz-bati-dunyasinda-bilim-ve-din",
+    "sirlarin-perde-onu",
+    "kitaplar-arasinda",
+    "tarih-perspektifi",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze",
+    "1789"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

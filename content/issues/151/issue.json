@@ -1,0 +1,46 @@
+{
+  "number": 151,
+  "volume": 13,
+  "year": 1991,
+  "month": 8,
+  "label": "Ağustos 1991",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 822
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 922
+    }
+  },
+  "articles": [
+    "milletin-yolunu-kesen-kanli-kabus",
+    "bir-kazanin-dusundurdukleri",
+    "modern-bilimin-yanlislari",
+    "tefekkur-tablolari-4",
+    "olus-sirrina-esselam",
+    "sulari-temizleyen-tohumlar",
+    "olumun-uzerine-yurumek",
+    "akdeniz-foklari",
+    "yananlar",
+    "ask",
+    "mehter",
+    "ucma-sanatindaki-zirve-bocekler",
+    "cesaret-serabi",
+    "kuslarda-biyolojik-koruma",
+    "mechul-kahraman-varna-mucahidi-karaca-pasa",
+    "cok-yonlu-madde-aerosil",
+    "soru-sorma-teknigi",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

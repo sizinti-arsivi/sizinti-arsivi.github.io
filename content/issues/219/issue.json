@@ -1,0 +1,42 @@
+{
+  "number": 219,
+  "volume": 19,
+  "year": 1997,
+  "month": 4,
+  "label": "Nisan 1997",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 555,
+      "height": 812
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 557,
+      "height": 800
+    }
+  },
+  "articles": [
+    "kaosun-otesindeki-dunya",
+    "balik-etinin-faydalari",
+    "zarkisiden-kutlubaya",
+    "genetik-kopyalama-nasil-carpitildi",
+    "internet-ahlaki",
+    "gormeye-dayali-bilginin-yukselisi",
+    "kelebek-etkisi",
+    "surpriz-veda",
+    "hayat",
+    "organlari-saran-omurlar",
+    "mucit-olmak-ister-misiniz",
+    "genetik-kopyalamanin-arka-plani",
+    "431",
+    "cikmaz-sokagin-basinda"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

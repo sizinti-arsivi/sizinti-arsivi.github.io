@@ -1,0 +1,44 @@
+{
+  "number": 157,
+  "volume": 14,
+  "year": 1992,
+  "month": 2,
+  "label": "Şubat 1992",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 771,
+      "height": 1087
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 767,
+      "height": 1095
+    }
+  },
+  "articles": [
+    "isik-evler-2-tulua-dogru",
+    "genlerin-dunyasinda",
+    "napolyonun-akka-kabusu",
+    "deniz-hayvanlarinda-seramik-uretimi",
+    "bin-gemle-baglanan-yagiz-at",
+    "saati-durdurmak",
+    "yeniden-dogus",
+    "sizinti-14-yasinda",
+    "gecer",
+    "murakabe",
+    "termonukleer-reaksiyonlar-ve-plazma-fizigi",
+    "degisik-egitim-sistemleri-ve-ornek-gecmisimiz",
+    "metallerde-yorulur",
+    "birlesme-ufkunda-bir-olcu",
+    "teknolojinin-bugunu",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

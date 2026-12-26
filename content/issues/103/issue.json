@@ -1,0 +1,45 @@
+{
+  "number": 103,
+  "volume": 9,
+  "year": 1987,
+  "month": 8,
+  "label": "Ağustos 1987",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 781,
+      "height": 1098
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 771,
+      "height": 1101
+    }
+  },
+  "articles": [
+    "kozmik-perde",
+    "ogle-uykusuyla-acilan-bir-perde",
+    "yeniden-hayata-donus",
+    "bitkiler-ilkbaharin-geldigini-anliyorlar",
+    "kopek-besleminin-getirdikleri",
+    "balda-tedavi-rekoru",
+    "sulh-ve-fetih-anlayisi",
+    "ezeli-yemin",
+    "yollarin-ayrimindaki-zatla",
+    "kaya-kirlangiclari",
+    "osmanlida-anaokullari",
+    "biyoloji-muhendisliginin-buudlari",
+    "damlalar",
+    "gazneli-mahmud",
+    "isik-toplari-garip-ama-gercek",
+    "ayak-sesi",
+    "lazerle-kaynasan-yaralar"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

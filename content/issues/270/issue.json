@@ -1,0 +1,42 @@
+{
+  "number": 270,
+  "volume": 23,
+  "year": 2001,
+  "month": 7,
+  "label": "Temmuz 2001",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 805
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 808
+    }
+  },
+  "articles": [
+    "ozundeki-sihriyle-bizim-dunya",
+    "sosyal-sermaye",
+    "analitik-dusunceden-sistem-dusuncesine",
+    "ruhun-sedasi",
+    "atmosferde-bir-yolculuk",
+    "akrep-gezgin-robota-rehber-oluyor",
+    "yalnizligin-kollarinda",
+    "evvel-ahir-zahir-batin-i",
+    "bakis-acisinin-gucu",
+    "belimizi-taniyalim-ve-koruyalim",
+    "bizim-kiz",
+    "ben-hasanin-sinir-sistemiyim",
+    "his-ve-dusunce-ufku",
+    "diyalog-kosesi"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "number": 128,
+  "volume": 11,
+  "year": 1989,
+  "month": 9,
+  "label": "Eylül 1989",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 767,
+      "height": 1110
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 764,
+      "height": 1097
+    }
+  },
+  "articles": [
+    "cedlerimizle-yuzyuze",
+    "bozulan-denge",
+    "dinya-hayati",
+    "tarihte-bulasici-hastaliklar",
+    "billurlasma-krizi-ve-sonrasi",
+    "renkli-gorme-mucizesi",
+    "zafer-tuglarinin-gokten-inisi",
+    "kopugun-kurtardigi-hayat",
+    "beklenen-nevbahar",
+    "isikdan-muvazeneler-veya-mesnevi-bahcesinde",
+    "beyindeki-faaliyetden-goruntuler",
+    "evrimin-fosillerinden-yaratilisin-guzelligine",
+    "istanbul",
+    "kozmik-kabarciklar-ve-yuzuk-halkasi",
+    "belgeler-gercekleri-konusuyor",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

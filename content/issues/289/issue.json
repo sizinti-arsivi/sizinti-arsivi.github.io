@@ -1,0 +1,41 @@
+{
+  "number": 289,
+  "volume": 25,
+  "year": 2003,
+  "month": 2,
+  "label": "Şubat 2003",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 814
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 818
+    }
+  },
+  "articles": [
+    "muminin-ufkunda-zaman",
+    "yediklerimiz-ilaclarimizdir",
+    "yahya-kemal-mehmet-akif-ve-tevfik-fikretin-eserlerinde-ezan",
+    "kurandan-bir-hakikat-daha-sirt-omuriligi-ureme-baglantisi",
+    "sultan-ii-muradi-hatirlamak",
+    "bilgisayarlar-ve-suni-sinir-aglari",
+    "ruh-ve-otesi-iv",
+    "kaybolan-isilti",
+    "isinlanmis-gidalar",
+    "goklerin-cagrisi",
+    "orumcegin-agindan",
+    "damlalar",
+    "ritaline-farkli-bir-bakis"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

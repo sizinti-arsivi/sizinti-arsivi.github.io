@@ -1,0 +1,43 @@
+{
+  "number": 147,
+  "volume": 13,
+  "year": 1991,
+  "month": 4,
+  "label": "Nisan 1991",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 823
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 795
+    }
+  },
+  "articles": [
+    "zamanla-gelen-surprizler",
+    "spor-bir-ihtiyac-mi",
+    "taslara-ruh-veren-buyuk-dahi-sermimaran-i-hassa-koca-sinan",
+    "mikroplar-iz-pesinde",
+    "tarihin-seref-tablolari-ve-yuksek-mefkureleri",
+    "dev-galaksi-duvari",
+    "sevk-yolu",
+    "sekine-ve-tumanine-veya-itminan",
+    "salahat-tacinin-isiktan-sorgucu",
+    "radon-problem-mi",
+    "azamet-devrinde-osmanli-devletinin-dunya-siyaseti",
+    "cocuklarin-dunyasinda-bilinmeyen-tehlike-2",
+    "penceredeki-adam",
+    "benim-kaderim",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

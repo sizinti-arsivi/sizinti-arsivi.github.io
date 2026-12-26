@@ -1,0 +1,44 @@
+{
+  "number": 189,
+  "volume": 16,
+  "year": 1994,
+  "month": 10,
+  "label": "Ekim 1994",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 760,
+      "height": 1118
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 773,
+      "height": 1100
+    }
+  },
+  "articles": [
+    "sitem-ve-baklenti",
+    "hayat-elementlerinin-sirli-sinamigi",
+    "egitim-ve-sosyal-degisim",
+    "biyoritm-3-vucudumuzda-bir-gun",
+    "zitlijklarin-isiginda-hayatin-anlami",
+    "toz-metalurjisine-dogru",
+    "anneme-mektup",
+    "gurbet",
+    "sofi",
+    "fizik-penceresinden-kainata-bakis",
+    "muhasebe",
+    "vucut-ve-zaman-5-saniyeler-icinde-vucutta-olup-bitenler",
+    "sehid",
+    "bilgisayar-destekli-tercume",
+    "bbiyomimetik",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

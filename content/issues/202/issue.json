@@ -1,0 +1,48 @@
+{
+  "number": 202,
+  "volume": 17,
+  "year": 1995,
+  "month": 11,
+  "label": "Kasım 1995",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 814
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 795
+    }
+  },
+  "articles": [
+    "hurriyet",
+    "karbon-devr-i-daiminde-arz-sema-isbirligi",
+    "anlamak-veya-anlamamak",
+    "kisiye-ozel-kimlik-ses",
+    "super-ogrencilerin-yetistirilmesi",
+    "herkes-dunyayi-kendi-aynasinda-gorur",
+    "ben-uzerine",
+    "genclige-mesaj",
+    "yagmur-musikisi",
+    "zevk-atas",
+    "maceraci-gezginler-gocmen-kuslar",
+    "ayni-anda-iki-isi-yapmak",
+    "galaksiler-arasinda-galaksimiz-samanyolu",
+    "sigara-gencleri-baska-kotuluklere-de-itiyor",
+    "deniz-yildizlari",
+    "sirlarin-perde-onu",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze",
+    "1893"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

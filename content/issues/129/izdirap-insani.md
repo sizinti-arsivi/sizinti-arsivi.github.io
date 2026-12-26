@@ -1,0 +1,28 @@
+---
+id: 4752
+source: cd-11-15
+title: Izdırap İnsanı
+slug: izdirap-insani
+issue: 129
+volume: 11
+year: 1989
+month: 10
+page: 19
+page_end: 19
+section: null
+category: siir
+author: m-fethullah-gulen
+author_title: null
+byline: Sızıntı
+images:
+- izdirap-insani-1.webp
+glosses: {}
+first_published_in: null
+republished_in: []
+audio: null
+sources:
+  category: cd
+  author: epub
+---
+
+![](izdirap-insani-1.webp){.opening width=763 height=1090}

@@ -1,0 +1,42 @@
+{
+  "number": 104,
+  "volume": 9,
+  "year": 1987,
+  "month": 9,
+  "label": "Eylül 1987",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 754,
+      "height": 1101
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 763,
+      "height": 1101
+    }
+  },
+  "articles": [
+    "bir-devre-daha-kapanirken",
+    "mikroalemde-savas-timleri",
+    "kultur-bunalimi-ve-gunumuzdeki-intiharlarin-yorumu",
+    "harika-metal-titan",
+    "buyuk-patlamadan-gunumuze",
+    "hayallerdeki-manalar",
+    "yollarin-ayrimindaki-zatla",
+    "tarihte-ilim-anlayisi",
+    "ve-beyinde-muafiyet-sistemi",
+    "mukemmele-sicramak",
+    "termometre-kullanan-bitkiler",
+    "erenlerin-bagindan",
+    "bu-da-tabiattaki-muhendislik",
+    "peygamberlik-aleminden-bulasici-hastaliklara-karsi"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

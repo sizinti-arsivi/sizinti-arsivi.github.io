@@ -1,0 +1,44 @@
+{
+  "number": 175,
+  "volume": 15,
+  "year": 1993,
+  "month": 8,
+  "label": "Ağustos 1993",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 549,
+      "height": 793
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 553,
+      "height": 784
+    }
+  },
+  "articles": [
+    "yeniden-yeseren-dusunceler",
+    "cansuyu-projesi",
+    "sorgulama",
+    "iletisim-cagi",
+    "egitimde-entropi",
+    "batidan-cok-once",
+    "dil-planlamasi-ve-sosyal-degisim",
+    "anne",
+    "ibadet-ve-ubudiyet",
+    "manevi-girdaplar",
+    "enerji-tasarrufunda-farkli-bir-metod-hava-depolamasi",
+    "insanlik-icin",
+    "teknolojinin-bugunu",
+    "bir-garip-mezad",
+    "annemle-sohber",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

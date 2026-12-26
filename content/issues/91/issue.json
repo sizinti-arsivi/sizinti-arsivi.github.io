@@ -1,0 +1,45 @@
+{
+  "number": 91,
+  "volume": 8,
+  "year": 1986,
+  "month": 8,
+  "label": "Ağustos 1986",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 575,
+      "height": 809
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 575,
+      "height": 851
+    }
+  },
+  "articles": [
+    "gel",
+    "sadece-zahiri-guzellik-mi",
+    "gelecegi-avlayan",
+    "yuzde-onsekizi-farkedenler",
+    "bu-da-kuslara-atilan-iftira",
+    "nicin-uzaylilar-seruveni",
+    "orumcek-agi-ve-suni-lifler",
+    "akinci-turkusu",
+    "penceredeki-isaretciler",
+    "zurafa-ve-agac-yilanlari",
+    "seccade",
+    "modern-bilgisayarlarla-beyin-arasinda-bir-mukayese",
+    "kitap-okuma-ve-biz",
+    "maden-aramada-yeni-bir-sirli-kapi",
+    "aks-i-sedalar",
+    "moral-ve-stres",
+    "sen"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

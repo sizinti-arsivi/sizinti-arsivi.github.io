@@ -1,0 +1,43 @@
+{
+  "number": 190,
+  "volume": 16,
+  "year": 1994,
+  "month": 11,
+  "label": "Kasım 1994",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 767,
+      "height": 1109
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 747,
+      "height": 1105
+    }
+  },
+  "articles": [
+    "kollektif-suur",
+    "alerji-ve-bagisiksil-sistemi",
+    "medeniyet-farki",
+    "risklere-karsi-emniyet-faktoru",
+    "saglikoi-ve-sagliksiz-egitimin-karsilastirilmasi",
+    "yemeklik-yaglarin-saglik-acisindan-guvenilirligi",
+    "insan-ve-ufuk",
+    "riyazet",
+    "collerin-esrarengiz-kamburu",
+    "bir-levent-icin",
+    "kainat-kitabi",
+    "yaratilis-mucizesi",
+    "gidalari-ciledir-onlarin",
+    "sinak-kurtlari-ile-tedavi",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

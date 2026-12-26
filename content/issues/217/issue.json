@@ -1,0 +1,38 @@
+{
+  "number": 217,
+  "volume": 19,
+  "year": 1997,
+  "month": 2,
+  "label": "Şubat 1997",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 542,
+      "height": 796
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 549,
+      "height": 795
+    }
+  },
+  "articles": [
+    "buhran-ve-kahramanlar",
+    "hayatin-legolari-molekul-dunyasinda-muhtesem-icraat",
+    "insan-vucudundaki-hazine-mineral-maddeler",
+    "sinasinin-bir-kasidesi-ve-mustafa-resit-pasa",
+    "ikbal-yildizi",
+    "musahede",
+    "ibadet-vucut-diyalogu-namazla-butunlesen-kaslar",
+    "bir-temmuz-gunu",
+    "hayvanlar-aleminden-rekorlar-baliklar-dunyasindan",
+    "hizli-trenlerdeki-yeni-gelismeler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

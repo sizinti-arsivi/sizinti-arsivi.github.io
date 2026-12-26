@@ -1,0 +1,40 @@
+{
+  "number": 8,
+  "volume": 1,
+  "year": 1979,
+  "month": 9,
+  "label": "Eylül 1979",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 383,
+      "height": 561
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 389,
+      "height": 537
+    }
+  },
+  "articles": [
+    "gozyaslari",
+    "icgudu-mu",
+    "ruh-hastaliklari-tedavisindeki-prensipler",
+    "maddeciligin-kargasadaki-rolu",
+    "canli-barometreler",
+    "4424",
+    "ona-isaretler",
+    "yeniden-dogus",
+    "hafiza-kuvveti",
+    "bionik-teknigin-emrinde",
+    "muhabbet",
+    "sorular-ve-cevaplar"
+  ],
+  "olcu": "olculer-ve-guzel-sozler",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

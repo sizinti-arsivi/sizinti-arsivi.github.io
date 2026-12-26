@@ -1,0 +1,44 @@
+{
+  "number": 140,
+  "volume": 12,
+  "year": 1990,
+  "month": 9,
+  "label": "Eylül 1990",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 837
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 825
+    }
+  },
+  "articles": [
+    "millet-ruhunun-gurbet-yillari-veya-bati-tutkusu",
+    "orumcek-agindaki-esrarengiz-yumak",
+    "enderun-mektebi",
+    "anne-baba-munasebetlerinde-rahmet-buudu",
+    "islam-ilim-tarihinde-jeoloji",
+    "agaclarin-kullaniminda-yeni-ufuklar",
+    "bir-ses-duyuyormusunuz",
+    "gonullerde-yeseren-bahar",
+    "mescid-i-aksa",
+    "genler-sasirtilirsa",
+    "varligin-sirli-ahengi",
+    "esrarengiz-bir-gezegen-uranus",
+    "kultur-ve-medeniyet-acisindan-bati-ve-biz",
+    "ilimde-yeni-gelismeler",
+    "ikra-rotasi",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

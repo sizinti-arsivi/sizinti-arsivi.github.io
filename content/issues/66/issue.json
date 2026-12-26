@@ -1,0 +1,42 @@
+{
+  "number": 66,
+  "volume": 6,
+  "year": 1984,
+  "month": 7,
+  "label": "Temmuz 1984",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 729,
+      "height": 1065
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 722,
+      "height": 1064
+    }
+  },
+  "articles": [
+    "ilim",
+    "su-asrin-leylasina",
+    "harika-bir-mimari",
+    "gecenin-koynundakiler",
+    "firinci-kusu-ve-uzmanligi",
+    "dosta-baglilik",
+    "son-tren",
+    "penceredeki-isaretciler",
+    "gece-kuslari-ve-yaniltmayan-radarlar",
+    "fen-ve-teknoloji-dunyasindan",
+    "ebediyet-vadeden-soluklar",
+    "bir-bilmece-daha-sinir-sisteminin-tesekkulu",
+    "sevgili-sizintiya",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

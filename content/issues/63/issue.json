@@ -1,0 +1,42 @@
+{
+  "number": 63,
+  "volume": 6,
+  "year": 1984,
+  "month": 4,
+  "label": "Nisan 1984",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 730,
+      "height": 1067
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 741,
+      "height": 1056
+    }
+  },
+  "articles": [
+    "nesillerin-maarifinden-bakledikleri",
+    "isiyla-catisan-bunyeler",
+    "gor-dusun-ibret-al",
+    "fezadaki-ifrit-gozler",
+    "mantarlardaki-bas-dondurucu-ahenk",
+    "cirpinma",
+    "bitkilerdeki-yardimlasma-ve-fotosentez",
+    "penceredeki-isaretciler",
+    "mavi-ruya",
+    "varolma-mucadelesindeki-ahenk",
+    "colle-kucaklasan-solucan",
+    "yeni-ogrendiklerimiz",
+    "olu-denizden-canli-mesajlar",
+    "okuyucudan-his-ve-heyecan-tufani"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

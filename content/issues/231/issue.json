@@ -1,0 +1,45 @@
+{
+  "number": 231,
+  "volume": 20,
+  "year": 1998,
+  "month": 4,
+  "label": "Nisan 1998",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 479,
+      "height": 772
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 795
+    }
+  },
+  "articles": [
+    "mulahazalarimizin-yesil-kubbesi",
+    "evrim-teorisi-neden-bilimsel-degil",
+    "bilim-kurgu-ve-yaratici-hayalin-aczi",
+    "uzat-ellerini-ogretmenim",
+    "ustun-zeka",
+    "miraca-davet",
+    "azotlu-gubreler-ve-krilenme",
+    "ey-nebi",
+    "vucud-2",
+    "modern-fizik-isiginda-kainat-1-tesaduf-ve-kuantum-dunyasi",
+    "ilim-sahibi-hayvanlar-mi-yoksa",
+    "saat-ve-pusula",
+    "internetten-saglik-haberleri",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze",
+    "1645"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

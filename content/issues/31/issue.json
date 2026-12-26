@@ -1,0 +1,39 @@
+{
+  "number": 31,
+  "volume": 3,
+  "year": 1981,
+  "month": 8,
+  "label": "Ağustos 1981",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 782
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 807
+    }
+  },
+  "articles": [
+    "yollar",
+    "tefekkur-mevsimi",
+    "yuvaya-donus",
+    "gencligin-problemleri",
+    "gevher-nesibe-sifahanesi",
+    "his",
+    "onu-arayan-seyyah",
+    "tereddutler-etrafinda",
+    "soguga-karsi-korunmada-penguenler",
+    "nizamul-mulk",
+    "olcu-veya-yoldaki-isiklar-2"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

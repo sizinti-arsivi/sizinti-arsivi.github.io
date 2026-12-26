@@ -1,0 +1,43 @@
+{
+  "number": 248,
+  "volume": 21,
+  "year": 1999,
+  "month": 9,
+  "label": "Eylül 1999",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 743,
+      "height": 1055
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 745,
+      "height": 1044
+    }
+  },
+  "articles": [
+    "insani-sevmek",
+    "hucrelerden-vucuda",
+    "varlik-yokluk",
+    "ben-hasanin-kalbiyim",
+    "tilsim",
+    "kacinilmaz-son",
+    "daussila",
+    "seyr-u-sulukte-bir-baska-cizgi-2",
+    "performans-kavrami",
+    "kuranin-uslubu-ve-gunesin-hareketi",
+    "beklenen-insan",
+    "biz-platypuslar",
+    "internetten-saglik-haberleri",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

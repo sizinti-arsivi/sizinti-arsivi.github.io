@@ -1,0 +1,48 @@
+{
+  "number": 203,
+  "volume": 17,
+  "year": 1995,
+  "month": 12,
+  "label": "Aralık 1995",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 794
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 489,
+      "height": 675
+    }
+  },
+  "articles": [
+    "kuvvetin-cilginligi",
+    "bilimin-hangi-yonu-elestirilmeli",
+    "hayvanlarin-dilini-anlamaya-dogru",
+    "aktif-dusunebilmek",
+    "turkiyede-astronomi-calismalari",
+    "akademik-arastirmalarda-ahlaki-problemler",
+    "robotlarda-vucut-dili-ve-insanlar",
+    "hazan",
+    "kalak",
+    "hayat-veren-karinca-nefesi",
+    "abdulhamid-han-ve-fotografcilik",
+    "bir-bobrek-hastasinin-tefekkuru",
+    "ideal-universiteye-dogru",
+    "hayvanlar-aleminde-baba-sefkati",
+    "beddua",
+    "sirlarin-perde-onu",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze",
+    "1915"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

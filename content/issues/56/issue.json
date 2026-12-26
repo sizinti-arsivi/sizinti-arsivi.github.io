@@ -1,0 +1,41 @@
+{
+  "number": 56,
+  "volume": 5,
+  "year": 1983,
+  "month": 9,
+  "label": "Eylül 1983",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 732,
+      "height": 1071
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 754,
+      "height": 1055
+    }
+  },
+  "articles": [
+    "gevseyen-gerilim",
+    "akdelikler",
+    "talihine-tebessum-eden-ruhlar",
+    "rumendeki-esrarli-faaliyet",
+    "zindanin-boylesi",
+    "vahsete-susamislik",
+    "penceredeki-isaretciler",
+    "en-mahir-fakat-en-eceriksiz",
+    "feza-hadiseleriyle-insan-hareketlerindeki-paralellik",
+    "mecburi-istikamet-veya-mutluluk-cikmazi",
+    "dil-dramimiz",
+    "boyle-dediler",
+    "bir-gun"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

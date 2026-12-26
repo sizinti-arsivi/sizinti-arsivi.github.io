@@ -1,0 +1,44 @@
+{
+  "number": 145,
+  "volume": 13,
+  "year": 1991,
+  "month": 2,
+  "label": "Şubat 1991",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 818
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 852
+    }
+  },
+  "articles": [
+    "13-yila-girerken",
+    "kanin-yenilenmesi",
+    "bilim-ve-gercek",
+    "cocuk-dunyasinda-bilinmeyen-tehlike",
+    "oklidden-sabit-bin-kurraya",
+    "batinin-uyanis-yillari",
+    "yatay-sondaj-teknigi",
+    "eski-gunler",
+    "irade-murid-ve-murad",
+    "bakterilerde-harika-filtreler",
+    "zirve-ve-erozyon",
+    "tabiatta-kristal-muhendisligi",
+    "ilim-damlalari",
+    "temel-bazi-hususiyetleriyle-insan",
+    "dogu-ve-guneydogu-hadiselerinin-gercek-recetesi-2",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

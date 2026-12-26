@@ -1,0 +1,47 @@
+{
+  "number": 204,
+  "volume": 17,
+  "year": 1996,
+  "month": 1,
+  "label": "Ocak 1996",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 825
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 535,
+      "height": 731
+    }
+  },
+  "articles": [
+    "zamani-bir-baska-duyus",
+    "insan-vucudunda-azami-tasarruf",
+    "enformasyon-stratejisi",
+    "insanin-saglik-sigortasi-duzenli-egzersiz",
+    "kabiliyetlerin-yeserme-ortami",
+    "hidrotermal-kaynaklarda-hayat",
+    "seher-kusu",
+    "ufuk",
+    "gayret",
+    "vucudun-erken-uyari-sistemi-agri-duyusu",
+    "manevi-hekim",
+    "hekim-gozuyle",
+    "bunlari-biliyor-muydunuz",
+    "dinleme-sanati",
+    "sirlarin-perde-onu",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze",
+    "1935"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

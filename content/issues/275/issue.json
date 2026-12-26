@@ -1,0 +1,43 @@
+{
+  "number": 275,
+  "volume": 23,
+  "year": 2001,
+  "month": 12,
+  "label": "Aralık 2001",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 567,
+      "height": 794
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 567,
+      "height": 794
+    }
+  },
+  "articles": [
+    "tevbe-kahramani",
+    "insanin-gelisimi-uzerine-bazi-tespitler",
+    "mehmet-akifin-sairligi",
+    "karbon-14-metodu-ve-soru-isaretleri",
+    "nere-gider",
+    "supersicimler-ve-esir",
+    "ulu-bir-nazarla-sari-cicek",
+    "yolculuk-nereye",
+    "bir-filin-hortumundan",
+    "muhendislik-perspektifinden-kosma-hareketinin-incelenmesi",
+    "gece-ve-hormonlar",
+    "sevgiye-dair",
+    "his-ve-dusunce-ufku",
+    "diyalog-kosesi",
+    "internetten-saglik-haberleri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

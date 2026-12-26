@@ -1,0 +1,35 @@
+{
+  "number": 48,
+  "volume": 4,
+  "year": 1983,
+  "month": 1,
+  "label": "Ocak 1983",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 738,
+      "height": 1056
+    },
+    "back": null
+  },
+  "articles": [
+    "gelecegin-fikir-iscileri",
+    "denizin-derinliklerindeki-hayat",
+    "karar-verme-teknigi",
+    "ucusun-sirlari",
+    "ben-anamin-besigini-sallar-iken",
+    "alkol-vecenin",
+    "gen-muhendisligi",
+    "hersey-onu-anlatiyor",
+    "fezadan-gelen-isinlar",
+    "buyuk-veteriner-ebu-bekr-ibn-bedreddin-el-baytar",
+    "tek-hucreden-canliya",
+    "vantuz-baligi"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

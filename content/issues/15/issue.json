@@ -1,0 +1,40 @@
+{
+  "number": 15,
+  "volume": 2,
+  "year": 1980,
+  "month": 4,
+  "label": "Nisan 1980",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 393,
+      "height": 547
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 389,
+      "height": 559
+    }
+  },
+  "articles": [
+    "dunya-muvazenesinde-bir-millet",
+    "silisyum-devri-daimi",
+    "tufan",
+    "canlilarda-muvazene",
+    "rehbersiz-ne-vardir",
+    "onun-sahitleri",
+    "sayilarin-diliyle",
+    "garip-yavru",
+    "calisan-dinc-kalir",
+    "bas-donduren-program",
+    "sorular-ve-cevaplar",
+    "goncanin-uyanisi"
+  ],
+  "olcu": "olculer-ve-guzel-sozler",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

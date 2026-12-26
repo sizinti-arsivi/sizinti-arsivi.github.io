@@ -1,0 +1,47 @@
+{
+  "number": 133,
+  "volume": 12,
+  "year": 1990,
+  "month": 2,
+  "label": "Şubat 1990",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 694,
+      "height": 1069
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 705,
+      "height": 1040
+    }
+  },
+  "articles": [
+    "yeniden-varolma",
+    "patlayici-artiklarina-karsi-mikroplar",
+    "olum-uzerine-dusunceler",
+    "modern-ilim-ve-kainatta-intizam",
+    "gunes-sistemimiz-uzayda-yeganedir",
+    "panorama-nesil",
+    "beyin-ve-suni-modeller",
+    "cilesi-ve-izdirabiyla-buyuk-dogus",
+    "safak-garipligi",
+    "inkisar",
+    "karbon-veya-birseyden-her-sey",
+    "kopek-sevgisi-ve-neticeleri",
+    "mikrofotografcilik-ve-bir-yarisma",
+    "ilimde-yeni-gelismeler",
+    "batida-son-gayret-biyoloji-felsefesi",
+    "450-yillik-cevre-nizamnamesinin-dusundurdukleri",
+    "fen-ve-teknoloji-sozlugu",
+    "sizden-gelenler",
+    "sizinti"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

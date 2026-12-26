@@ -1,0 +1,47 @@
+{
+  "number": 211,
+  "volume": 18,
+  "year": 1996,
+  "month": 8,
+  "label": "Ağustos 1996",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 544,
+      "height": 768
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 546,
+      "height": 768
+    }
+  },
+  "articles": [
+    "ilahi-gunleri-dusunurken",
+    "hayvanlar-aleminden",
+    "universitelerde-yasanan-ahlaki-problemler",
+    "deniz-kulaklarinda-malzeme-teknolojisi",
+    "istanbula-mektup",
+    "bir-varmis-bir-yokmus",
+    "yagma-sofrasi",
+    "yagma-sofrasi-2",
+    "yeseren-umitler",
+    "vakt",
+    "sigaranin-dusmani-elma",
+    "nicin-ortadogu",
+    "asirlarca-once-mujdelenen-sifali-bitki-corek-otu",
+    "medya-ve-toplum",
+    "anneme",
+    "fen-ve-teknoloji-dunyasindan",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "number": 95,
+  "volume": 8,
+  "year": 1986,
+  "month": 12,
+  "label": "Aralık 1986",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 575,
+      "height": 841
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 575,
+      "height": 842
+    }
+  },
+  "articles": [
+    "yararli-ruhlar-veya-vicdan-toplulugu",
+    "yer-cekimi-de-bir-nimet",
+    "edebiyat-denince-2",
+    "gozden-gecirilmesi-gereken-bir-tedavi-kan-alma",
+    "buyuk-bir-medeniyetin-aci-sonu",
+    "kemiklerdeki-mikrokainatlar",
+    "muzdarip-sair",
+    "kaloriferli-cicekler",
+    "dertli-sineler",
+    "penceredeki-isaretciler",
+    "kar-bitkileri-ve-hayvanlari-nasil-muhafaza-eder",
+    "bir-seckin-ruha",
+    "kontak-lensler-hakkinda-bilmediklerimiz",
+    "fitrat-ve-giyim-tibbi",
+    "kunduzlarda-muhendislik-ve-sanat",
+    "oze-dogru",
+    "arat",
+    "kitaplar"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

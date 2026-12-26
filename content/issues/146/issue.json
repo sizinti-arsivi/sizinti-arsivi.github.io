@@ -1,0 +1,42 @@
+{
+  "number": 146,
+  "volume": 13,
+  "year": 1991,
+  "month": 3,
+  "label": "Mart 1991",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 819
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 569,
+      "height": 815
+    }
+  },
+  "articles": [
+    "yeni-insan",
+    "sismanlik",
+    "tarihi-suura-dogru",
+    "ilacla-uyusturuculuk",
+    "kis-mersiye-ve-kasideleri",
+    "cocuk-terbiyesi-ve-iktisadi-olculer",
+    "harika-molekul-endofrin",
+    "mazi",
+    "basiret-ve-firaset",
+    "ecelin-habercisi-alkol",
+    "daldaki-cagrisimlar",
+    "sigaranin-sisli-dumanli-iklimi",
+    "dogu-ve-guneydogu-hadiselerinin-gercek-recetesi",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

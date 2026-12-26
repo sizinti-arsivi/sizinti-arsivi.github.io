@@ -1,0 +1,40 @@
+{
+  "number": 7,
+  "volume": 1,
+  "year": 1979,
+  "month": 8,
+  "label": "Ağustos 1979",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 380,
+      "height": 559
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 391,
+      "height": 556
+    }
+  },
+  "articles": [
+    "huzur-toplulugu",
+    "fidanlar",
+    "tabii-kulucka-makinasi",
+    "universite-imtahanlari",
+    "temizlik-iscileri",
+    "umide-fer",
+    "asrin-kavgasi",
+    "ona-isaretler",
+    "tikanma",
+    "perhiz",
+    "soru-ve-cevaplar",
+    "mechul-ogretmen"
+  ],
+  "olcu": "olculer-ve-guzel-sozler",
+  "sources": {
+    "cd": "cd-01-05",
+    "epub": "epub-1979-1983"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "number": 62,
+  "volume": 6,
+  "year": 1984,
+  "month": 3,
+  "label": "Mart 1984",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 751,
+      "height": 974
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 726,
+      "height": 1069
+    }
+  },
+  "articles": [
+    "maarifin-vadettikleri",
+    "guvercinin-kullandigi-pusula-ve-harita",
+    "nikotin-yeniden-mahkemede",
+    "varliklarda-mucedele-ve-varlik-kusagi",
+    "kontekst",
+    "coplerdeki-gizli-guzellik",
+    "penceredeki-isaretciler",
+    "yeni-buudlariyla-hipnotizma",
+    "okuyucudan-his-ve-heyecan-tufani",
+    "on-asir-yasayan-hekim-ebulkasim-zehravi",
+    "suur",
+    "onun-yolunda"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

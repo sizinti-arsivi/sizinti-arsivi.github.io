@@ -1,0 +1,43 @@
+{
+  "number": 98,
+  "volume": 9,
+  "year": 1987,
+  "month": 3,
+  "label": "Mart 1987",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 750,
+      "height": 1091
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 752,
+      "height": 1069
+    }
+  },
+  "articles": [
+    "sevgi",
+    "bir-metod-kominikasyon",
+    "geceyi-dolduran-hayat-armonisi",
+    "tarihte-gida-kontrolu",
+    "tahrip-etmeyen-silahlar",
+    "dunden-bugune-matematik-ve-omer-hayyam",
+    "isaret-ve-isaretcilerden-sonra",
+    "gozler",
+    "dusuncenin-musikisi",
+    "iyilestiren-gozyaslari",
+    "batililarin-gozunde-modern-ailenin-cikmazlari",
+    "muhtesem-toplanti",
+    "sigara-dumaninin-icmeyenlere-zararlari",
+    "yagmur",
+    "gozlerinde-kan"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

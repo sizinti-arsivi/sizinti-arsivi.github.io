@@ -1,0 +1,44 @@
+{
+  "number": 141,
+  "volume": 12,
+  "year": 1990,
+  "month": 10,
+  "label": "Ekim 1990",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 570,
+      "height": 838
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 570,
+      "height": 830
+    }
+  },
+  "articles": [
+    "magdur-ulkeler",
+    "beslenme-ve-kanser",
+    "haber-aglari-ve-hipnoz-edilen-insanimiz-1",
+    "voyager-2-ve-izafiyete-yeni-bir-bakis",
+    "izdirap-yumagi",
+    "zeytinyagi-ve-kolesterol",
+    "perdelerin-ardinda-2",
+    "oldurucu-tirtillar",
+    "bulbul-otmesin",
+    "hal",
+    "malzeme-teknolojisinde-tabiati-taklit",
+    "tevfik-fikret",
+    "tefekkur-tablolari",
+    "guneydogu-anadoluya-gelen-bereket-gap",
+    "dilimiz-ve-neslimiz",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-11-15",
+    "epub": "epub-1989-1993"
+  }
+}

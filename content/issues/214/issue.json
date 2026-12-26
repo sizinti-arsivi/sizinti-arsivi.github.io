@@ -1,0 +1,48 @@
+{
+  "number": 214,
+  "volume": 18,
+  "year": 1996,
+  "month": 11,
+  "label": "Kasım 1996",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 550,
+      "height": 768
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 544,
+      "height": 768
+    }
+  },
+  "articles": [
+    "ruh-ufku-veya-metafizik-dusunce",
+    "gunes-isigi-ve-deri-kanseri",
+    "marsta-hayat-var-mi",
+    "vucudumuzdaki-asit-baz-dengesi",
+    "semamizin-gozbebegi",
+    "tolstoydan-necip-fazila-varlik-muammasi",
+    "piranalar-vejateryan-mi",
+    "verimli-calisma-teknikleri",
+    "alternatif-dolgu-maddesi-sedef",
+    "isik-belde",
+    "telvin-ve-temkin",
+    "hurmanin-bilesimi-ve-biyolojik-onemi",
+    "projeli-calisma-dusuncesi",
+    "vucudumuz-ve-hareket",
+    "dunya-atmosferinin-korunmasi",
+    "kipirdanislarini-hissediyorum",
+    "fen-ve-teknoloji-dunyasindan",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku",
+    "sizlerle-yuzyuze"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}

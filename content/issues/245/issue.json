@@ -1,0 +1,43 @@
+{
+  "number": 245,
+  "volume": 21,
+  "year": 1999,
+  "month": 6,
+  "label": "Haziran 1999",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 749,
+      "height": 1029
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 748,
+      "height": 1044
+    }
+  },
+  "articles": [
+    "islamin-buyusu",
+    "biyolojik-bagimlilik",
+    "bilim-kurgu-ve-spekulasyon",
+    "hassas-bitkiler",
+    "derin-denizlerde-aydinlatma-teknolojisi",
+    "osmanli-tarihini-nasil-okumaliyiz",
+    "bir-isik-sun",
+    "cile-1",
+    "yaratilis-mucizelerinden-kandaki-proteinler",
+    "hasret-ve-kurtulus",
+    "biyolojide-hayat-problemi",
+    "biz-zebralar",
+    "internetten-saglik-haberleri",
+    "kitaplar-arasinda",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-21-25",
+    "epub": "epub-1999-2003"
+  }
+}

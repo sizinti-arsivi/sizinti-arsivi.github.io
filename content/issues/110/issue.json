@@ -1,0 +1,55 @@
+{
+  "number": 110,
+  "volume": 10,
+  "year": 1988,
+  "month": 3,
+  "label": "Mart 1988",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 447,
+      "height": 619
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 464,
+      "height": 634
+    }
+  },
+  "articles": [
+    "erozyonlar-ve-millet-ruhu",
+    "bira-ve-kanser",
+    "sigara-icenlerde-damar-sisteminin-durumu",
+    "bekleyis",
+    "ve-baliklar-da-isitiyor",
+    "zamanla-butunlesme",
+    "sigara-ve-kulak-burun-bogaz-hastaliklari",
+    "bahcivan",
+    "domuz-eti-ve-siroz",
+    "sigara-ve-gebelik",
+    "dusunce-perspektifi",
+    "hasret-ve-inkisar",
+    "yollarin-ayrimindaki-zatla",
+    "kanser-icin-yeni-bir-umit-mi",
+    "safak",
+    "insan-sagliginin-en-tehlikeli-dusmani-sigara",
+    "cile-sairi-ve-cilesi",
+    "elveda-sigara-merhaba-hayat",
+    "acilarimiz",
+    "yeni-bir-guc-kaynagi-mikroplar",
+    "ekolojik-denge-ve-bir-bocek",
+    "peygamberimiz-ve-kalb-hastaliklari",
+    "vagon-ve-lokomatif",
+    "akaryakit-yiyen-bakteriler",
+    "sevgi-uzerine-dusunceler",
+    "sigaraya-nicin-alisilir",
+    "sizden-gelenler"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

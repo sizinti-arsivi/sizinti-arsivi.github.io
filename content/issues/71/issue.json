@@ -1,0 +1,43 @@
+{
+  "number": 71,
+  "volume": 6,
+  "year": 1984,
+  "month": 12,
+  "label": "Aralık 1984",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 751,
+      "height": 1070
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 731,
+      "height": 1058
+    }
+  },
+  "articles": [
+    "dusunce-helezonunda-insan",
+    "yasayan-fosiller-konusuyor",
+    "sirlarin-cozuldugu-an",
+    "hucrelerin-anormal-buyumelerine-karsi-gizli-ceperler",
+    "kimin-mahkumlari",
+    "bitkilerin-sirli-dunyasi",
+    "sebnem",
+    "dalgiclar-ve-urpertici-derinliklerdeki-yumusak-iklim",
+    "penceredeki-isaretciler",
+    "atesten-sinler",
+    "bitkilerin-sir-ceperi",
+    "hayvanlarda-gruplasma",
+    "pascal-dunya-gorusu-ve-sahsiyeti",
+    "bir-suur",
+    "nur-ustasi-ve-nur-iscileri"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-06-10",
+    "epub": "epub-1984-1988"
+  }
+}

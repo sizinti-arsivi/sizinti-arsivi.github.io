@@ -1,0 +1,41 @@
+{
+  "number": 186,
+  "volume": 16,
+  "year": 1994,
+  "month": 7,
+  "label": "Temmuz 1994",
+  "covers": {
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 773,
+      "height": 1107
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 777,
+      "height": 1103
+    }
+  },
+  "articles": [
+    "namaz",
+    "kimlik-problemi-ve-dusundurdukleri",
+    "vuut-ve-zaman-2-enzimler-ve-zaman",
+    "esnek-dusunebilmek",
+    "tohum-dagitiminda-karincalarin-rolu",
+    "ask",
+    "riza",
+    "her-gunun-yarini",
+    "topraktaki-solucan-yolu",
+    "amerikadan-bir-mektup",
+    "tatli-sularin-devleri",
+    "buyuk-isalm-astronomu-abdurrahman-es-sufi",
+    "his-ve-dusunce-ufku"
+  ],
+  "olcu": "olcu-veya-yoldaki-isiklar",
+  "sources": {
+    "cd": "cd-16-20",
+    "epub": "epub-1994-1998"
+  }
+}
