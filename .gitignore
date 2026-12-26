@@ -1,0 +1,24 @@
+# Source material: too big for git (one RAR is 244 MB; GitHub rejects files over 100 MB).
+# sources/manifest.json and sources/README.md record exactly what these are (sizes, SHA-256).
+sources/archives/
+sources/extracted/
+
+# Dependencies and build output
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+site/build/
+site/.svelte-kit/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Generated review pages (link to local sources)
+pipeline/review/

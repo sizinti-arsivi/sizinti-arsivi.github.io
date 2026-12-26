@@ -1,0 +1,55 @@
+# Deploy
+
+The site is plain files in `site/build/`. They run on any static host. The project uses **GitHub Pages**, built and deployed by GitHub Actions on every push to `main`.
+
+## One-time setup
+
+1. **Organization.** Create a GitHub organization, e.g. `sizinti-arsivi`. Use an organization, not a personal account, so the project can be handed over (docs/handover.md).
+2. **Site repository.** In the organization, create a **public** repository named exactly `<organization>.github.io`, e.g. `sizinti-arsivi.github.io`.
+   - The site is served from the domain root (`/sayi/252/`, not `/repo/sayi/252/`), and its links are root-absolute. A repository with any other name is served under a sub-path and its links would break, unless it has a custom domain (below).
+3. **Push** this repository to it:
+
+   ```
+   git remote add origin git@github.com:sizinti-arsivi/sizinti-arsivi.github.io.git
+   git push -u origin main
+   ```
+
+4. **Pages.** In the repository, open Settings → Pages → Build and deployment → Source, and choose **GitHub Actions**.
+5. **Sources repository.** Create a **private** repository, e.g. `sizinti-arsivi/sources`. Make a release (e.g. `v1`) and attach the 13 archives listed in `sources/README.md`. Release assets can be up to 2 GB each.
+
+## Every deploy
+
+Push to `main`. The workflow `.github/workflows/deploy.yml`:
+
+1. installs the site's packages (`npm ci`)
+2. type-checks (`npm run check`)
+3. builds the pages and the search index (`npm run build`)
+4. checks every internal link and image (`npm run check:links`)
+5. publishes `site/build/` to GitHub Pages
+
+If any step fails, nothing is published and the live site stays as it was. Watch it under the repository's **Actions** tab. A run can also be started by hand there (**Run workflow**).
+
+A separate workflow, `.github/workflows/pipeline-tests.yml`, runs the pipeline's tests when `pipeline/` changes. Tests that need the source files skip themselves, because the sources are not in the repository.
+
+## Going back
+
+- Revert the bad commit and push: the previous version is rebuilt and published.
+- Or, under Actions, open the last good "Deploy site" run and choose **Re-run all jobs**.
+
+## Custom domain (later)
+
+When the rights holder has a domain (e.g. `sizinti-arsivi.org`):
+
+1. In Settings → Pages → Custom domain, enter the domain and save.
+2. At the domain's DNS provider, point it to GitHub Pages:
+   - an apex domain gets `A` records for GitHub Pages' IP addresses
+   - a `www` or other subdomain gets a `CNAME` to `<organization>.github.io`
+   - see GitHub's "Managing a custom domain for your GitHub Pages site" for the current addresses
+3. Tick **Enforce HTTPS** once the certificate is ready.
+
+GitHub then redirects `<organization>.github.io` to the new domain, keeping the path. Links shared before the move keep working.
+
+## Limits
+
+- GitHub Pages: published site up to 1 GB; about 100 GB of traffic per month (soft limit). The pilot is 4.6 MB; the whole run is estimated at 0.6–0.8 GB.
+- If the site outgrows 1 GB, move the images to a second repository or site. Image URLs are built in one place (`imageUrl` in `site/src/lib/format.ts`).

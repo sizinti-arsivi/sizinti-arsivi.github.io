@@ -1,0 +1,74 @@
+@import 'tailwindcss';
+
+/* Design tokens: Direction A, "print character" (notes/design.md). */
+:root {
+	--paper: #f5efe3;
+	--paper-2: #ebe3d3;
+	--ink: #1f1b16;
+	--muted: #6e6457;
+	--rule: #d8cdb9;
+	--red: #b0101a; /* masthead red #F7040A, deepened for contrast */
+	--red-ink: #ffffff;
+	--blue: #1c7bb0;
+	--display: 'Fraunces Variable', Georgia, serif;
+	--text: 'Source Serif 4 Variable', Georgia, serif;
+	color-scheme: light;
+}
+@media (prefers-color-scheme: dark) {
+	:root {
+		--paper: #1b1814;
+		--paper-2: #26211b;
+		--ink: #ece4d4;
+		--muted: #a99f8f;
+		--rule: #3b342b;
+		--red: #e0464b;
+		--red-ink: #1b1814;
+		--blue: #5fb3e3;
+		color-scheme: dark;
+	}
+}
+
+html {
+	background: var(--paper);
+	color: var(--ink);
+	font-family: var(--text);
+}
+body {
+	font-size: 1.125rem;
+	line-height: 1.6;
+	min-height: 100vh;
+}
+
+/* Keep the page still while a popup (e.g. a cover) is open. */
+html:has(dialog[open]) {
+	overflow: hidden;
+}
+
+/* Shared page furniture (names chosen not to clash with Tailwind utilities). */
+.page-wrap {
+	max-width: 72rem;
+	margin: 0 auto;
+	padding: 2rem 1rem 0;
+}
+.page-narrow {
+	max-width: 46rem;
+}
+.page-kicker {
+	margin: 0;
+	font-family: var(--display);
+	font-variant: small-caps;
+	letter-spacing: 0.12em;
+	color: var(--red);
+}
+.page-title {
+	margin: 0.2rem 0 0.4rem;
+	font-family: var(--display);
+	font-weight: 700;
+	font-size: clamp(2rem, 5vw, 3rem);
+	line-height: 1.08;
+	letter-spacing: -0.015em;
+}
+.page-lede {
+	margin: 0 0 1.75rem;
+	color: var(--muted);
+}

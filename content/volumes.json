@@ -1,0 +1,2437 @@
+{
+  "1": {
+    "volume": 1,
+    "issues": [
+      {
+        "number": 1,
+        "label": "Şubat 1979",
+        "imported": false
+      },
+      {
+        "number": 2,
+        "label": "Mart 1979",
+        "imported": false
+      },
+      {
+        "number": 3,
+        "label": "Nisan 1979",
+        "imported": false
+      },
+      {
+        "number": 4,
+        "label": "Mayıs 1979",
+        "imported": false
+      },
+      {
+        "number": 5,
+        "label": "Haziran 1979",
+        "imported": false
+      },
+      {
+        "number": 6,
+        "label": "Temmuz 1979",
+        "imported": false
+      },
+      {
+        "number": 7,
+        "label": "Ağustos 1979",
+        "imported": false
+      },
+      {
+        "number": 8,
+        "label": "Eylül 1979",
+        "imported": false
+      },
+      {
+        "number": 9,
+        "label": "Ekim 1979",
+        "imported": false
+      },
+      {
+        "number": 10,
+        "label": "Kasım 1979",
+        "imported": false
+      },
+      {
+        "number": 11,
+        "label": "Aralık 1979",
+        "imported": false
+      },
+      {
+        "number": 12,
+        "label": "Ocak 1980",
+        "imported": false
+      }
+    ]
+  },
+  "2": {
+    "volume": 2,
+    "issues": [
+      {
+        "number": 13,
+        "label": "Şubat 1980",
+        "imported": false
+      },
+      {
+        "number": 14,
+        "label": "Mart 1980",
+        "imported": false
+      },
+      {
+        "number": 15,
+        "label": "Nisan 1980",
+        "imported": false
+      },
+      {
+        "number": 16,
+        "label": "Mayıs 1980",
+        "imported": false
+      },
+      {
+        "number": 17,
+        "label": "Haziran 1980",
+        "imported": false
+      },
+      {
+        "number": 18,
+        "label": "Temmuz 1980",
+        "imported": false
+      },
+      {
+        "number": 19,
+        "label": "Ağustos 1980",
+        "imported": false
+      },
+      {
+        "number": 20,
+        "label": "Eylül 1980",
+        "imported": false
+      },
+      {
+        "number": 21,
+        "label": "Ekim 1980",
+        "imported": false
+      },
+      {
+        "number": 22,
+        "label": "Kasım 1980",
+        "imported": false
+      },
+      {
+        "number": 23,
+        "label": "Aralık 1980",
+        "imported": false
+      },
+      {
+        "number": 24,
+        "label": "Ocak 1981",
+        "imported": false
+      }
+    ]
+  },
+  "3": {
+    "volume": 3,
+    "issues": [
+      {
+        "number": 25,
+        "label": "Şubat 1981",
+        "imported": false
+      },
+      {
+        "number": 26,
+        "label": "Mart 1981",
+        "imported": false
+      },
+      {
+        "number": 27,
+        "label": "Nisan 1981",
+        "imported": false
+      },
+      {
+        "number": 28,
+        "label": "Mayıs 1981",
+        "imported": false
+      },
+      {
+        "number": 29,
+        "label": "Haziran 1981",
+        "imported": false
+      },
+      {
+        "number": 30,
+        "label": "Temmuz 1981",
+        "imported": false
+      },
+      {
+        "number": 31,
+        "label": "Ağustos 1981",
+        "imported": false
+      },
+      {
+        "number": 32,
+        "label": "Eylül 1981",
+        "imported": false
+      },
+      {
+        "number": 33,
+        "label": "Ekim 1981",
+        "imported": false
+      },
+      {
+        "number": 34,
+        "label": "Kasım 1981",
+        "imported": false
+      },
+      {
+        "number": 35,
+        "label": "Aralık 1981",
+        "imported": false
+      },
+      {
+        "number": 36,
+        "label": "Ocak 1982",
+        "imported": false
+      }
+    ]
+  },
+  "4": {
+    "volume": 4,
+    "issues": [
+      {
+        "number": 37,
+        "label": "Şubat 1982",
+        "imported": false
+      },
+      {
+        "number": 38,
+        "label": "Mart 1982",
+        "imported": false
+      },
+      {
+        "number": 39,
+        "label": "Nisan 1982",
+        "imported": false
+      },
+      {
+        "number": 40,
+        "label": "Mayıs 1982",
+        "imported": false
+      },
+      {
+        "number": 41,
+        "label": "Haziran 1982",
+        "imported": false
+      },
+      {
+        "number": 42,
+        "label": "Temmuz 1982",
+        "imported": false
+      },
+      {
+        "number": 43,
+        "label": "Ağustos 1982",
+        "imported": false
+      },
+      {
+        "number": 44,
+        "label": "Eylül 1982",
+        "imported": false
+      },
+      {
+        "number": 45,
+        "label": "Ekim 1982",
+        "imported": false
+      },
+      {
+        "number": 46,
+        "label": "Kasım 1982",
+        "imported": false
+      },
+      {
+        "number": 47,
+        "label": "Aralık 1982",
+        "imported": false
+      },
+      {
+        "number": 48,
+        "label": "Ocak 1983",
+        "imported": false
+      }
+    ]
+  },
+  "5": {
+    "volume": 5,
+    "issues": [
+      {
+        "number": 49,
+        "label": "Şubat 1983",
+        "imported": false
+      },
+      {
+        "number": 50,
+        "label": "Mart 1983",
+        "imported": false
+      },
+      {
+        "number": 51,
+        "label": "Nisan 1983",
+        "imported": false
+      },
+      {
+        "number": 52,
+        "label": "Mayıs 1983",
+        "imported": false
+      },
+      {
+        "number": 53,
+        "label": "Haziran 1983",
+        "imported": false
+      },
+      {
+        "number": 54,
+        "label": "Temmuz 1983",
+        "imported": false
+      },
+      {
+        "number": 55,
+        "label": "Ağustos 1983",
+        "imported": false
+      },
+      {
+        "number": 56,
+        "label": "Eylül 1983",
+        "imported": false
+      },
+      {
+        "number": 57,
+        "label": "Ekim 1983",
+        "imported": false
+      },
+      {
+        "number": 58,
+        "label": "Kasım 1983",
+        "imported": false
+      },
+      {
+        "number": 59,
+        "label": "Aralık 1983",
+        "imported": false
+      },
+      {
+        "number": 60,
+        "label": "Ocak 1984",
+        "imported": false
+      }
+    ]
+  },
+  "6": {
+    "volume": 6,
+    "issues": [
+      {
+        "number": 61,
+        "label": "Şubat 1984",
+        "imported": false
+      },
+      {
+        "number": 62,
+        "label": "Mart 1984",
+        "imported": false
+      },
+      {
+        "number": 63,
+        "label": "Nisan 1984",
+        "imported": false
+      },
+      {
+        "number": 64,
+        "label": "Mayıs 1984",
+        "imported": false
+      },
+      {
+        "number": 65,
+        "label": "Haziran 1984",
+        "imported": false
+      },
+      {
+        "number": 66,
+        "label": "Temmuz 1984",
+        "imported": false
+      },
+      {
+        "number": 67,
+        "label": "Ağustos 1984",
+        "imported": false
+      },
+      {
+        "number": 68,
+        "label": "Eylül 1984",
+        "imported": false
+      },
+      {
+        "number": 69,
+        "label": "Ekim 1984",
+        "imported": false
+      },
+      {
+        "number": 70,
+        "label": "Kasım 1984",
+        "imported": false
+      },
+      {
+        "number": 71,
+        "label": "Aralık 1984",
+        "imported": false
+      },
+      {
+        "number": 72,
+        "label": "Ocak 1985",
+        "imported": false
+      }
+    ]
+  },
+  "7": {
+    "volume": 7,
+    "issues": [
+      {
+        "number": 73,
+        "label": "Şubat 1985",
+        "imported": false
+      },
+      {
+        "number": 74,
+        "label": "Mart 1985",
+        "imported": false
+      },
+      {
+        "number": 75,
+        "label": "Nisan 1985",
+        "imported": false
+      },
+      {
+        "number": 76,
+        "label": "Mayıs 1985",
+        "imported": false
+      },
+      {
+        "number": 77,
+        "label": "Haziran 1985",
+        "imported": false
+      },
+      {
+        "number": 78,
+        "label": "Temmuz 1985",
+        "imported": false
+      },
+      {
+        "number": 79,
+        "label": "Ağustos 1985",
+        "imported": false
+      },
+      {
+        "number": 80,
+        "label": "Eylül 1985",
+        "imported": false
+      },
+      {
+        "number": 81,
+        "label": "Ekim 1985",
+        "imported": false
+      },
+      {
+        "number": 82,
+        "label": "Kasım 1985",
+        "imported": false
+      },
+      {
+        "number": 83,
+        "label": "Aralık 1985",
+        "imported": false
+      },
+      {
+        "number": 84,
+        "label": "Ocak 1986",
+        "imported": false
+      }
+    ]
+  },
+  "8": {
+    "volume": 8,
+    "issues": [
+      {
+        "number": 85,
+        "label": "Şubat 1986",
+        "imported": false
+      },
+      {
+        "number": 86,
+        "label": "Mart 1986",
+        "imported": false
+      },
+      {
+        "number": 87,
+        "label": "Nisan 1986",
+        "imported": false
+      },
+      {
+        "number": 88,
+        "label": "Mayıs 1986",
+        "imported": false
+      },
+      {
+        "number": 89,
+        "label": "Haziran 1986",
+        "imported": false
+      },
+      {
+        "number": 90,
+        "label": "Temmuz 1986",
+        "imported": false
+      },
+      {
+        "number": 91,
+        "label": "Ağustos 1986",
+        "imported": false
+      },
+      {
+        "number": 92,
+        "label": "Eylül 1986",
+        "imported": false
+      },
+      {
+        "number": 93,
+        "label": "Ekim 1986",
+        "imported": false
+      },
+      {
+        "number": 94,
+        "label": "Kasım 1986",
+        "imported": false
+      },
+      {
+        "number": 95,
+        "label": "Aralık 1986",
+        "imported": false
+      },
+      {
+        "number": 96,
+        "label": "Ocak 1987",
+        "imported": false
+      }
+    ]
+  },
+  "9": {
+    "volume": 9,
+    "issues": [
+      {
+        "number": 97,
+        "label": "Şubat 1987",
+        "imported": false
+      },
+      {
+        "number": 98,
+        "label": "Mart 1987",
+        "imported": false
+      },
+      {
+        "number": 99,
+        "label": "Nisan 1987",
+        "imported": false
+      },
+      {
+        "number": 100,
+        "label": "Mayıs 1987",
+        "imported": false
+      },
+      {
+        "number": 101,
+        "label": "Haziran 1987",
+        "imported": false
+      },
+      {
+        "number": 102,
+        "label": "Temmuz 1987",
+        "imported": false
+      },
+      {
+        "number": 103,
+        "label": "Ağustos 1987",
+        "imported": false
+      },
+      {
+        "number": 104,
+        "label": "Eylül 1987",
+        "imported": false
+      },
+      {
+        "number": 105,
+        "label": "Ekim 1987",
+        "imported": false
+      },
+      {
+        "number": 106,
+        "label": "Kasım 1987",
+        "imported": false
+      },
+      {
+        "number": 107,
+        "label": "Aralık 1987",
+        "imported": false
+      },
+      {
+        "number": 108,
+        "label": "Ocak 1988",
+        "imported": false
+      }
+    ]
+  },
+  "10": {
+    "volume": 10,
+    "issues": [
+      {
+        "number": 109,
+        "label": "Şubat 1988",
+        "imported": false
+      },
+      {
+        "number": 110,
+        "label": "Mart 1988",
+        "imported": false
+      },
+      {
+        "number": 111,
+        "label": "Nisan 1988",
+        "imported": false
+      },
+      {
+        "number": 112,
+        "label": "Mayıs 1988",
+        "imported": false
+      },
+      {
+        "number": 113,
+        "label": "Haziran 1988",
+        "imported": false
+      },
+      {
+        "number": 114,
+        "label": "Temmuz 1988",
+        "imported": false
+      },
+      {
+        "number": 115,
+        "label": "Ağustos 1988",
+        "imported": false
+      },
+      {
+        "number": 116,
+        "label": "Eylül 1988",
+        "imported": false
+      },
+      {
+        "number": 117,
+        "label": "Ekim 1988",
+        "imported": false
+      },
+      {
+        "number": 118,
+        "label": "Kasım 1988",
+        "imported": false
+      },
+      {
+        "number": 119,
+        "label": "Aralık 1988",
+        "imported": false
+      },
+      {
+        "number": 120,
+        "label": "Ocak 1989",
+        "imported": false
+      }
+    ]
+  },
+  "11": {
+    "volume": 11,
+    "issues": [
+      {
+        "number": 121,
+        "label": "Şubat 1989",
+        "imported": false
+      },
+      {
+        "number": 122,
+        "label": "Mart 1989",
+        "imported": false
+      },
+      {
+        "number": 123,
+        "label": "Nisan 1989",
+        "imported": false
+      },
+      {
+        "number": 124,
+        "label": "Mayıs 1989",
+        "imported": false
+      },
+      {
+        "number": 125,
+        "label": "Haziran 1989",
+        "imported": false
+      },
+      {
+        "number": 126,
+        "label": "Temmuz 1989",
+        "imported": false
+      },
+      {
+        "number": 127,
+        "label": "Ağustos 1989",
+        "imported": false
+      },
+      {
+        "number": 128,
+        "label": "Eylül 1989",
+        "imported": false
+      },
+      {
+        "number": 129,
+        "label": "Ekim 1989",
+        "imported": false
+      },
+      {
+        "number": 130,
+        "label": "Kasım 1989",
+        "imported": false
+      },
+      {
+        "number": 131,
+        "label": "Aralık 1989",
+        "imported": false
+      },
+      {
+        "number": 132,
+        "label": "Ocak 1990",
+        "imported": false
+      }
+    ]
+  },
+  "12": {
+    "volume": 12,
+    "issues": [
+      {
+        "number": 133,
+        "label": "Şubat 1990",
+        "imported": false
+      },
+      {
+        "number": 134,
+        "label": "Mart 1990",
+        "imported": false
+      },
+      {
+        "number": 135,
+        "label": "Nisan 1990",
+        "imported": false
+      },
+      {
+        "number": 136,
+        "label": "Mayıs 1990",
+        "imported": false
+      },
+      {
+        "number": 137,
+        "label": "Haziran 1990",
+        "imported": false
+      },
+      {
+        "number": 138,
+        "label": "Temmuz 1990",
+        "imported": false
+      },
+      {
+        "number": 139,
+        "label": "Ağustos 1990",
+        "imported": false
+      },
+      {
+        "number": 140,
+        "label": "Eylül 1990",
+        "imported": false
+      },
+      {
+        "number": 141,
+        "label": "Ekim 1990",
+        "imported": false
+      },
+      {
+        "number": 142,
+        "label": "Kasım 1990",
+        "imported": false
+      },
+      {
+        "number": 143,
+        "label": "Aralık 1990",
+        "imported": false
+      },
+      {
+        "number": 144,
+        "label": "Ocak 1991",
+        "imported": false
+      }
+    ]
+  },
+  "13": {
+    "volume": 13,
+    "issues": [
+      {
+        "number": 145,
+        "label": "Şubat 1991",
+        "imported": false
+      },
+      {
+        "number": 146,
+        "label": "Mart 1991",
+        "imported": false
+      },
+      {
+        "number": 147,
+        "label": "Nisan 1991",
+        "imported": false
+      },
+      {
+        "number": 148,
+        "label": "Mayıs 1991",
+        "imported": false
+      },
+      {
+        "number": 149,
+        "label": "Haziran 1991",
+        "imported": false
+      },
+      {
+        "number": 150,
+        "label": "Temmuz 1991",
+        "imported": false
+      },
+      {
+        "number": 151,
+        "label": "Ağustos 1991",
+        "imported": false
+      },
+      {
+        "number": 152,
+        "label": "Eylül 1991",
+        "imported": false
+      },
+      {
+        "number": 153,
+        "label": "Ekim 1991",
+        "imported": false
+      },
+      {
+        "number": 154,
+        "label": "Kasım 1991",
+        "imported": false
+      },
+      {
+        "number": 155,
+        "label": "Aralık 1991",
+        "imported": false
+      },
+      {
+        "number": 156,
+        "label": "Ocak 1992",
+        "imported": false
+      }
+    ]
+  },
+  "14": {
+    "volume": 14,
+    "issues": [
+      {
+        "number": 157,
+        "label": "Şubat 1992",
+        "imported": false
+      },
+      {
+        "number": 158,
+        "label": "Mart 1992",
+        "imported": false
+      },
+      {
+        "number": 159,
+        "label": "Nisan 1992",
+        "imported": false
+      },
+      {
+        "number": 160,
+        "label": "Mayıs 1992",
+        "imported": false
+      },
+      {
+        "number": 161,
+        "label": "Haziran 1992",
+        "imported": false
+      },
+      {
+        "number": 162,
+        "label": "Temmuz 1992",
+        "imported": false
+      },
+      {
+        "number": 163,
+        "label": "Ağustos 1992",
+        "imported": false
+      },
+      {
+        "number": 164,
+        "label": "Eylül 1992",
+        "imported": false
+      },
+      {
+        "number": 165,
+        "label": "Ekim 1992",
+        "imported": false
+      },
+      {
+        "number": 166,
+        "label": "Kasım 1992",
+        "imported": false
+      },
+      {
+        "number": 167,
+        "label": "Aralık 1992",
+        "imported": false
+      },
+      {
+        "number": 168,
+        "label": "Ocak 1993",
+        "imported": false
+      }
+    ]
+  },
+  "15": {
+    "volume": 15,
+    "issues": [
+      {
+        "number": 169,
+        "label": "Şubat 1993",
+        "imported": false
+      },
+      {
+        "number": 170,
+        "label": "Mart 1993",
+        "imported": false
+      },
+      {
+        "number": 171,
+        "label": "Nisan 1993",
+        "imported": false
+      },
+      {
+        "number": 172,
+        "label": "Mayıs 1993",
+        "imported": false
+      },
+      {
+        "number": 173,
+        "label": "Haziran 1993",
+        "imported": false
+      },
+      {
+        "number": 174,
+        "label": "Temmuz 1993",
+        "imported": false
+      },
+      {
+        "number": 175,
+        "label": "Ağustos 1993",
+        "imported": false
+      },
+      {
+        "number": 176,
+        "label": "Eylül 1993",
+        "imported": false
+      },
+      {
+        "number": 177,
+        "label": "Ekim 1993",
+        "imported": false
+      },
+      {
+        "number": 178,
+        "label": "Kasım 1993",
+        "imported": false
+      },
+      {
+        "number": 179,
+        "label": "Aralık 1993",
+        "imported": false
+      },
+      {
+        "number": 180,
+        "label": "Ocak 1994",
+        "imported": false
+      }
+    ]
+  },
+  "16": {
+    "volume": 16,
+    "issues": [
+      {
+        "number": 181,
+        "label": "Şubat 1994",
+        "imported": false
+      },
+      {
+        "number": 182,
+        "label": "Mart 1994",
+        "imported": false
+      },
+      {
+        "number": 183,
+        "label": "Nisan 1994",
+        "imported": false
+      },
+      {
+        "number": 184,
+        "label": "Mayıs 1994",
+        "imported": false
+      },
+      {
+        "number": 185,
+        "label": "Haziran 1994",
+        "imported": false
+      },
+      {
+        "number": 186,
+        "label": "Temmuz 1994",
+        "imported": false
+      },
+      {
+        "number": 187,
+        "label": "Ağustos 1994",
+        "imported": false
+      },
+      {
+        "number": 188,
+        "label": "Eylül 1994",
+        "imported": false
+      },
+      {
+        "number": 189,
+        "label": "Ekim 1994",
+        "imported": false
+      },
+      {
+        "number": 190,
+        "label": "Kasım 1994",
+        "imported": false
+      },
+      {
+        "number": 191,
+        "label": "Aralık 1994",
+        "imported": false
+      },
+      {
+        "number": 192,
+        "label": "Ocak 1995",
+        "imported": false
+      }
+    ]
+  },
+  "17": {
+    "volume": 17,
+    "issues": [
+      {
+        "number": 193,
+        "label": "Şubat 1995",
+        "imported": false
+      },
+      {
+        "number": 194,
+        "label": "Mart 1995",
+        "imported": false
+      },
+      {
+        "number": 195,
+        "label": "Nisan 1995",
+        "imported": false
+      },
+      {
+        "number": 196,
+        "label": "Mayıs 1995",
+        "imported": false
+      },
+      {
+        "number": 197,
+        "label": "Haziran 1995",
+        "imported": false
+      },
+      {
+        "number": 198,
+        "label": "Temmuz 1995",
+        "imported": false
+      },
+      {
+        "number": 199,
+        "label": "Ağustos 1995",
+        "imported": false
+      },
+      {
+        "number": 200,
+        "label": "Eylül 1995",
+        "imported": false
+      },
+      {
+        "number": 201,
+        "label": "Ekim 1995",
+        "imported": false
+      },
+      {
+        "number": 202,
+        "label": "Kasım 1995",
+        "imported": false
+      },
+      {
+        "number": 203,
+        "label": "Aralık 1995",
+        "imported": false
+      },
+      {
+        "number": 204,
+        "label": "Ocak 1996",
+        "imported": false
+      }
+    ]
+  },
+  "18": {
+    "volume": 18,
+    "issues": [
+      {
+        "number": 205,
+        "label": "Şubat 1996",
+        "imported": false
+      },
+      {
+        "number": 206,
+        "label": "Mart 1996",
+        "imported": false
+      },
+      {
+        "number": 207,
+        "label": "Nisan 1996",
+        "imported": false
+      },
+      {
+        "number": 208,
+        "label": "Mayıs 1996",
+        "imported": false
+      },
+      {
+        "number": 209,
+        "label": "Haziran 1996",
+        "imported": false
+      },
+      {
+        "number": 210,
+        "label": "Temmuz 1996",
+        "imported": false
+      },
+      {
+        "number": 211,
+        "label": "Ağustos 1996",
+        "imported": false
+      },
+      {
+        "number": 212,
+        "label": "Eylül 1996",
+        "imported": false
+      },
+      {
+        "number": 213,
+        "label": "Ekim 1996",
+        "imported": false
+      },
+      {
+        "number": 214,
+        "label": "Kasım 1996",
+        "imported": false
+      },
+      {
+        "number": 215,
+        "label": "Aralık 1996",
+        "imported": false
+      },
+      {
+        "number": 216,
+        "label": "Ocak 1997",
+        "imported": false
+      }
+    ]
+  },
+  "19": {
+    "volume": 19,
+    "issues": [
+      {
+        "number": 217,
+        "label": "Şubat 1997",
+        "imported": false
+      },
+      {
+        "number": 218,
+        "label": "Mart 1997",
+        "imported": false
+      },
+      {
+        "number": 219,
+        "label": "Nisan 1997",
+        "imported": false
+      },
+      {
+        "number": 220,
+        "label": "Mayıs 1997",
+        "imported": false
+      },
+      {
+        "number": 221,
+        "label": "Haziran 1997",
+        "imported": false
+      },
+      {
+        "number": 222,
+        "label": "Temmuz 1997",
+        "imported": false
+      },
+      {
+        "number": 223,
+        "label": "Ağustos 1997",
+        "imported": false
+      },
+      {
+        "number": 224,
+        "label": "Eylül 1997",
+        "imported": false
+      },
+      {
+        "number": 225,
+        "label": "Ekim 1997",
+        "imported": false
+      },
+      {
+        "number": 226,
+        "label": "Kasım 1997",
+        "imported": false
+      },
+      {
+        "number": 227,
+        "label": "Aralık 1997",
+        "imported": false
+      },
+      {
+        "number": 228,
+        "label": "Ocak 1998",
+        "imported": false
+      }
+    ]
+  },
+  "20": {
+    "volume": 20,
+    "issues": [
+      {
+        "number": 229,
+        "label": "Şubat 1998",
+        "imported": false
+      },
+      {
+        "number": 230,
+        "label": "Mart 1998",
+        "imported": false
+      },
+      {
+        "number": 231,
+        "label": "Nisan 1998",
+        "imported": false
+      },
+      {
+        "number": 232,
+        "label": "Mayıs 1998",
+        "imported": false
+      },
+      {
+        "number": 233,
+        "label": "Haziran 1998",
+        "imported": false
+      },
+      {
+        "number": 234,
+        "label": "Temmuz 1998",
+        "imported": false
+      },
+      {
+        "number": 235,
+        "label": "Ağustos 1998",
+        "imported": false
+      },
+      {
+        "number": 236,
+        "label": "Eylül 1998",
+        "imported": false
+      },
+      {
+        "number": 237,
+        "label": "Ekim 1998",
+        "imported": false
+      },
+      {
+        "number": 238,
+        "label": "Kasım 1998",
+        "imported": false
+      },
+      {
+        "number": 239,
+        "label": "Aralık 1998",
+        "imported": false
+      },
+      {
+        "number": 240,
+        "label": "Ocak 1999",
+        "imported": false
+      }
+    ]
+  },
+  "21": {
+    "volume": 21,
+    "issues": [
+      {
+        "number": 241,
+        "label": "Şubat 1999",
+        "imported": false
+      },
+      {
+        "number": 242,
+        "label": "Mart 1999",
+        "imported": false
+      },
+      {
+        "number": 243,
+        "label": "Nisan 1999",
+        "imported": false
+      },
+      {
+        "number": 244,
+        "label": "Mayıs 1999",
+        "imported": false
+      },
+      {
+        "number": 245,
+        "label": "Haziran 1999",
+        "imported": false
+      },
+      {
+        "number": 246,
+        "label": "Temmuz 1999",
+        "imported": false
+      },
+      {
+        "number": 247,
+        "label": "Ağustos 1999",
+        "imported": false
+      },
+      {
+        "number": 248,
+        "label": "Eylül 1999",
+        "imported": false
+      },
+      {
+        "number": 249,
+        "label": "Ekim 1999",
+        "imported": false
+      },
+      {
+        "number": 250,
+        "label": "Kasım 1999",
+        "imported": false
+      },
+      {
+        "number": 251,
+        "label": "Aralık 1999",
+        "imported": false
+      },
+      {
+        "number": 252,
+        "label": "Ocak 2000",
+        "imported": true
+      }
+    ]
+  },
+  "22": {
+    "volume": 22,
+    "issues": [
+      {
+        "number": 253,
+        "label": "Şubat 2000",
+        "imported": false
+      },
+      {
+        "number": 254,
+        "label": "Mart 2000",
+        "imported": false
+      },
+      {
+        "number": 255,
+        "label": "Nisan 2000",
+        "imported": false
+      },
+      {
+        "number": 256,
+        "label": "Mayıs 2000",
+        "imported": false
+      },
+      {
+        "number": 257,
+        "label": "Haziran 2000",
+        "imported": false
+      },
+      {
+        "number": 258,
+        "label": "Temmuz 2000",
+        "imported": false
+      },
+      {
+        "number": 259,
+        "label": "Ağustos 2000",
+        "imported": false
+      },
+      {
+        "number": 260,
+        "label": "Eylül 2000",
+        "imported": false
+      },
+      {
+        "number": 261,
+        "label": "Ekim 2000",
+        "imported": false
+      },
+      {
+        "number": 262,
+        "label": "Kasım 2000",
+        "imported": false
+      },
+      {
+        "number": 263,
+        "label": "Aralık 2000",
+        "imported": false
+      },
+      {
+        "number": 264,
+        "label": "Ocak 2001",
+        "imported": false
+      }
+    ]
+  },
+  "23": {
+    "volume": 23,
+    "issues": [
+      {
+        "number": 265,
+        "label": "Şubat 2001",
+        "imported": false
+      },
+      {
+        "number": 266,
+        "label": "Mart 2001",
+        "imported": false
+      },
+      {
+        "number": 267,
+        "label": "Nisan 2001",
+        "imported": false
+      },
+      {
+        "number": 268,
+        "label": "Mayıs 2001",
+        "imported": false
+      },
+      {
+        "number": 269,
+        "label": "Haziran 2001",
+        "imported": false
+      },
+      {
+        "number": 270,
+        "label": "Temmuz 2001",
+        "imported": false
+      },
+      {
+        "number": 271,
+        "label": "Ağustos 2001",
+        "imported": false
+      },
+      {
+        "number": 272,
+        "label": "Eylül 2001",
+        "imported": false
+      },
+      {
+        "number": 273,
+        "label": "Ekim 2001",
+        "imported": false
+      },
+      {
+        "number": 274,
+        "label": "Kasım 2001",
+        "imported": false
+      },
+      {
+        "number": 275,
+        "label": "Aralık 2001",
+        "imported": false
+      },
+      {
+        "number": 276,
+        "label": "Ocak 2002",
+        "imported": false
+      }
+    ]
+  },
+  "24": {
+    "volume": 24,
+    "issues": [
+      {
+        "number": 277,
+        "label": "Şubat 2002",
+        "imported": false
+      },
+      {
+        "number": 278,
+        "label": "Mart 2002",
+        "imported": false
+      },
+      {
+        "number": 279,
+        "label": "Nisan 2002",
+        "imported": false
+      },
+      {
+        "number": 280,
+        "label": "Mayıs 2002",
+        "imported": false
+      },
+      {
+        "number": 281,
+        "label": "Haziran 2002",
+        "imported": false
+      },
+      {
+        "number": 282,
+        "label": "Temmuz 2002",
+        "imported": false
+      },
+      {
+        "number": 283,
+        "label": "Ağustos 2002",
+        "imported": false
+      },
+      {
+        "number": 284,
+        "label": "Eylül 2002",
+        "imported": false
+      },
+      {
+        "number": 285,
+        "label": "Ekim 2002",
+        "imported": false
+      },
+      {
+        "number": 286,
+        "label": "Kasım 2002",
+        "imported": false
+      },
+      {
+        "number": 287,
+        "label": "Aralık 2002",
+        "imported": false
+      },
+      {
+        "number": 288,
+        "label": "Ocak 2003",
+        "imported": false
+      }
+    ]
+  },
+  "25": {
+    "volume": 25,
+    "issues": [
+      {
+        "number": 289,
+        "label": "Şubat 2003",
+        "imported": false
+      },
+      {
+        "number": 290,
+        "label": "Mart 2003",
+        "imported": false
+      },
+      {
+        "number": 291,
+        "label": "Nisan 2003",
+        "imported": false
+      },
+      {
+        "number": 292,
+        "label": "Mayıs 2003",
+        "imported": false
+      },
+      {
+        "number": 293,
+        "label": "Haziran 2003",
+        "imported": false
+      },
+      {
+        "number": 294,
+        "label": "Temmuz 2003",
+        "imported": false
+      },
+      {
+        "number": 295,
+        "label": "Ağustos 2003",
+        "imported": false
+      },
+      {
+        "number": 296,
+        "label": "Eylül 2003",
+        "imported": false
+      },
+      {
+        "number": 297,
+        "label": "Ekim 2003",
+        "imported": false
+      },
+      {
+        "number": 298,
+        "label": "Kasım 2003",
+        "imported": false
+      },
+      {
+        "number": 299,
+        "label": "Aralık 2003",
+        "imported": false
+      },
+      {
+        "number": 300,
+        "label": "Ocak 2004",
+        "imported": false
+      }
+    ]
+  },
+  "26": {
+    "volume": 26,
+    "issues": [
+      {
+        "number": 301,
+        "label": "Şubat 2004",
+        "imported": false
+      },
+      {
+        "number": 302,
+        "label": "Mart 2004",
+        "imported": false
+      },
+      {
+        "number": 303,
+        "label": "Nisan 2004",
+        "imported": false
+      },
+      {
+        "number": 304,
+        "label": "Mayıs 2004",
+        "imported": false
+      },
+      {
+        "number": 305,
+        "label": "Haziran 2004",
+        "imported": false
+      },
+      {
+        "number": 306,
+        "label": "Temmuz 2004",
+        "imported": false
+      },
+      {
+        "number": 307,
+        "label": "Ağustos 2004",
+        "imported": false
+      },
+      {
+        "number": 308,
+        "label": "Eylül 2004",
+        "imported": false
+      },
+      {
+        "number": 309,
+        "label": "Ekim 2004",
+        "imported": false
+      },
+      {
+        "number": 310,
+        "label": "Kasım 2004",
+        "imported": false
+      },
+      {
+        "number": 311,
+        "label": "Aralık 2004",
+        "imported": false
+      },
+      {
+        "number": 312,
+        "label": "Ocak 2005",
+        "imported": false
+      }
+    ]
+  },
+  "27": {
+    "volume": 27,
+    "issues": [
+      {
+        "number": 313,
+        "label": "Şubat 2005",
+        "imported": false
+      },
+      {
+        "number": 314,
+        "label": "Mart 2005",
+        "imported": false
+      },
+      {
+        "number": 315,
+        "label": "Nisan 2005",
+        "imported": false
+      },
+      {
+        "number": 316,
+        "label": "Mayıs 2005",
+        "imported": false
+      },
+      {
+        "number": 317,
+        "label": "Haziran 2005",
+        "imported": false
+      },
+      {
+        "number": 318,
+        "label": "Temmuz 2005",
+        "imported": false
+      },
+      {
+        "number": 319,
+        "label": "Ağustos 2005",
+        "imported": false
+      },
+      {
+        "number": 320,
+        "label": "Eylül 2005",
+        "imported": false
+      },
+      {
+        "number": 321,
+        "label": "Ekim 2005",
+        "imported": false
+      },
+      {
+        "number": 322,
+        "label": "Kasım 2005",
+        "imported": false
+      },
+      {
+        "number": 323,
+        "label": "Aralık 2005",
+        "imported": false
+      },
+      {
+        "number": 324,
+        "label": "Ocak 2006",
+        "imported": false
+      }
+    ]
+  },
+  "28": {
+    "volume": 28,
+    "issues": [
+      {
+        "number": 325,
+        "label": "Şubat 2006",
+        "imported": false
+      },
+      {
+        "number": 326,
+        "label": "Mart 2006",
+        "imported": false
+      },
+      {
+        "number": 327,
+        "label": "Nisan 2006",
+        "imported": false
+      },
+      {
+        "number": 328,
+        "label": "Mayıs 2006",
+        "imported": false
+      },
+      {
+        "number": 329,
+        "label": "Haziran 2006",
+        "imported": false
+      },
+      {
+        "number": 330,
+        "label": "Temmuz 2006",
+        "imported": false
+      },
+      {
+        "number": 331,
+        "label": "Ağustos 2006",
+        "imported": false
+      },
+      {
+        "number": 332,
+        "label": "Eylül 2006",
+        "imported": false
+      },
+      {
+        "number": 333,
+        "label": "Ekim 2006",
+        "imported": false
+      },
+      {
+        "number": 334,
+        "label": "Kasım 2006",
+        "imported": false
+      },
+      {
+        "number": 335,
+        "label": "Aralık 2006",
+        "imported": false
+      },
+      {
+        "number": 336,
+        "label": "Ocak 2007",
+        "imported": false
+      }
+    ]
+  },
+  "29": {
+    "volume": 29,
+    "issues": [
+      {
+        "number": 337,
+        "label": "Şubat 2007",
+        "imported": false
+      },
+      {
+        "number": 338,
+        "label": "Mart 2007",
+        "imported": false
+      },
+      {
+        "number": 339,
+        "label": "Nisan 2007",
+        "imported": false
+      },
+      {
+        "number": 340,
+        "label": "Mayıs 2007",
+        "imported": false
+      },
+      {
+        "number": 341,
+        "label": "Haziran 2007",
+        "imported": false
+      },
+      {
+        "number": 342,
+        "label": "Temmuz 2007",
+        "imported": false
+      },
+      {
+        "number": 343,
+        "label": "Ağustos 2007",
+        "imported": false
+      },
+      {
+        "number": 344,
+        "label": "Eylül 2007",
+        "imported": false
+      },
+      {
+        "number": 345,
+        "label": "Ekim 2007",
+        "imported": false
+      },
+      {
+        "number": 346,
+        "label": "Kasım 2007",
+        "imported": false
+      },
+      {
+        "number": 347,
+        "label": "Aralık 2007",
+        "imported": false
+      },
+      {
+        "number": 348,
+        "label": "Ocak 2008",
+        "imported": false
+      }
+    ]
+  },
+  "30": {
+    "volume": 30,
+    "issues": [
+      {
+        "number": 349,
+        "label": "Şubat 2008",
+        "imported": false
+      },
+      {
+        "number": 350,
+        "label": "Mart 2008",
+        "imported": false
+      },
+      {
+        "number": 351,
+        "label": "Nisan 2008",
+        "imported": false
+      },
+      {
+        "number": 352,
+        "label": "Mayıs 2008",
+        "imported": false
+      },
+      {
+        "number": 353,
+        "label": "Haziran 2008",
+        "imported": false
+      },
+      {
+        "number": 354,
+        "label": "Temmuz 2008",
+        "imported": false
+      },
+      {
+        "number": 355,
+        "label": "Ağustos 2008",
+        "imported": false
+      },
+      {
+        "number": 356,
+        "label": "Eylül 2008",
+        "imported": false
+      },
+      {
+        "number": 357,
+        "label": "Ekim 2008",
+        "imported": false
+      },
+      {
+        "number": 358,
+        "label": "Kasım 2008",
+        "imported": false
+      },
+      {
+        "number": 359,
+        "label": "Aralık 2008",
+        "imported": false
+      },
+      {
+        "number": 360,
+        "label": "Ocak 2009",
+        "imported": false
+      }
+    ]
+  },
+  "31": {
+    "volume": 31,
+    "issues": [
+      {
+        "number": 361,
+        "label": "Şubat 2009",
+        "imported": false
+      },
+      {
+        "number": 362,
+        "label": "Mart 2009",
+        "imported": false
+      },
+      {
+        "number": 363,
+        "label": "Nisan 2009",
+        "imported": false
+      },
+      {
+        "number": 364,
+        "label": "Mayıs 2009",
+        "imported": false
+      },
+      {
+        "number": 365,
+        "label": "Haziran 2009",
+        "imported": false
+      },
+      {
+        "number": 366,
+        "label": "Temmuz 2009",
+        "imported": false
+      },
+      {
+        "number": 367,
+        "label": "Ağustos 2009",
+        "imported": false
+      },
+      {
+        "number": 368,
+        "label": "Eylül 2009",
+        "imported": false
+      },
+      {
+        "number": 369,
+        "label": "Ekim 2009",
+        "imported": false
+      },
+      {
+        "number": 370,
+        "label": "Kasım 2009",
+        "imported": false
+      },
+      {
+        "number": 371,
+        "label": "Aralık 2009",
+        "imported": false
+      },
+      {
+        "number": 372,
+        "label": "Ocak 2010",
+        "imported": false
+      }
+    ]
+  },
+  "32": {
+    "volume": 32,
+    "issues": [
+      {
+        "number": 373,
+        "label": "Şubat 2010",
+        "imported": false
+      },
+      {
+        "number": 374,
+        "label": "Mart 2010",
+        "imported": false
+      },
+      {
+        "number": 375,
+        "label": "Nisan 2010",
+        "imported": false
+      },
+      {
+        "number": 376,
+        "label": "Mayıs 2010",
+        "imported": false
+      },
+      {
+        "number": 377,
+        "label": "Haziran 2010",
+        "imported": false
+      },
+      {
+        "number": 378,
+        "label": "Temmuz 2010",
+        "imported": false
+      },
+      {
+        "number": 379,
+        "label": "Ağustos 2010",
+        "imported": false
+      },
+      {
+        "number": 380,
+        "label": "Eylül 2010",
+        "imported": false
+      },
+      {
+        "number": 381,
+        "label": "Ekim 2010",
+        "imported": false
+      },
+      {
+        "number": 382,
+        "label": "Kasım 2010",
+        "imported": false
+      },
+      {
+        "number": 383,
+        "label": "Aralık 2010",
+        "imported": false
+      },
+      {
+        "number": 384,
+        "label": "Ocak 2011",
+        "imported": false
+      }
+    ]
+  },
+  "33": {
+    "volume": 33,
+    "issues": [
+      {
+        "number": 385,
+        "label": "Şubat 2011",
+        "imported": false
+      },
+      {
+        "number": 386,
+        "label": "Mart 2011",
+        "imported": false
+      },
+      {
+        "number": 387,
+        "label": "Nisan 2011",
+        "imported": false
+      },
+      {
+        "number": 388,
+        "label": "Mayıs 2011",
+        "imported": false
+      },
+      {
+        "number": 389,
+        "label": "Haziran 2011",
+        "imported": false
+      },
+      {
+        "number": 390,
+        "label": "Temmuz 2011",
+        "imported": false
+      },
+      {
+        "number": 391,
+        "label": "Ağustos 2011",
+        "imported": false
+      },
+      {
+        "number": 392,
+        "label": "Eylül 2011",
+        "imported": false
+      },
+      {
+        "number": 393,
+        "label": "Ekim 2011",
+        "imported": false
+      },
+      {
+        "number": 394,
+        "label": "Kasım 2011",
+        "imported": false
+      },
+      {
+        "number": 395,
+        "label": "Aralık 2011",
+        "imported": false
+      },
+      {
+        "number": 396,
+        "label": "Ocak 2012",
+        "imported": false
+      }
+    ]
+  },
+  "34": {
+    "volume": 34,
+    "issues": [
+      {
+        "number": 397,
+        "label": "Şubat 2012",
+        "imported": false
+      },
+      {
+        "number": 398,
+        "label": "Mart 2012",
+        "imported": false
+      },
+      {
+        "number": 399,
+        "label": "Nisan 2012",
+        "imported": false
+      },
+      {
+        "number": 400,
+        "label": "Mayıs 2012",
+        "imported": false
+      },
+      {
+        "number": 401,
+        "label": "Haziran 2012",
+        "imported": false
+      },
+      {
+        "number": 402,
+        "label": "Temmuz 2012",
+        "imported": false
+      },
+      {
+        "number": 403,
+        "label": "Ağustos 2012",
+        "imported": false
+      },
+      {
+        "number": 404,
+        "label": "Eylül 2012",
+        "imported": false
+      },
+      {
+        "number": 405,
+        "label": "Ekim 2012",
+        "imported": false
+      },
+      {
+        "number": 406,
+        "label": "Kasım 2012",
+        "imported": false
+      },
+      {
+        "number": 407,
+        "label": "Aralık 2012",
+        "imported": false
+      },
+      {
+        "number": 408,
+        "label": "Ocak 2013",
+        "imported": false
+      }
+    ]
+  },
+  "35": {
+    "volume": 35,
+    "issues": [
+      {
+        "number": 409,
+        "label": "Şubat 2013",
+        "imported": false
+      },
+      {
+        "number": 410,
+        "label": "Mart 2013",
+        "imported": false
+      },
+      {
+        "number": 411,
+        "label": "Nisan 2013",
+        "imported": false
+      },
+      {
+        "number": 412,
+        "label": "Mayıs 2013",
+        "imported": false
+      },
+      {
+        "number": 413,
+        "label": "Haziran 2013",
+        "imported": false
+      },
+      {
+        "number": 414,
+        "label": "Temmuz 2013",
+        "imported": false
+      },
+      {
+        "number": 415,
+        "label": "Ağustos 2013",
+        "imported": false
+      },
+      {
+        "number": 416,
+        "label": "Eylül 2013",
+        "imported": false
+      },
+      {
+        "number": 417,
+        "label": "Ekim 2013",
+        "imported": false
+      },
+      {
+        "number": 418,
+        "label": "Kasım 2013",
+        "imported": false
+      },
+      {
+        "number": 419,
+        "label": "Aralık 2013",
+        "imported": false
+      },
+      {
+        "number": 420,
+        "label": "Ocak 2014",
+        "imported": false
+      }
+    ]
+  },
+  "36": {
+    "volume": 36,
+    "issues": [
+      {
+        "number": 421,
+        "label": "Şubat 2014",
+        "imported": false
+      },
+      {
+        "number": 422,
+        "label": "Mart 2014",
+        "imported": false
+      },
+      {
+        "number": 423,
+        "label": "Nisan 2014",
+        "imported": false
+      },
+      {
+        "number": 424,
+        "label": "Mayıs 2014",
+        "imported": false
+      },
+      {
+        "number": 425,
+        "label": "Haziran 2014",
+        "imported": false
+      },
+      {
+        "number": 426,
+        "label": "Temmuz 2014",
+        "imported": false
+      },
+      {
+        "number": 427,
+        "label": "Ağustos 2014",
+        "imported": false
+      },
+      {
+        "number": 428,
+        "label": "Eylül 2014",
+        "imported": false
+      },
+      {
+        "number": 429,
+        "label": "Ekim 2014",
+        "imported": false
+      },
+      {
+        "number": 430,
+        "label": "Kasım 2014",
+        "imported": false
+      },
+      {
+        "number": 431,
+        "label": "Aralık 2014",
+        "imported": false
+      },
+      {
+        "number": 432,
+        "label": "Ocak 2015",
+        "imported": false
+      }
+    ]
+  },
+  "37": {
+    "volume": 37,
+    "issues": [
+      {
+        "number": 433,
+        "label": "Şubat 2015",
+        "imported": false
+      },
+      {
+        "number": 434,
+        "label": "Mart 2015",
+        "imported": false
+      },
+      {
+        "number": 435,
+        "label": "Nisan 2015",
+        "imported": false
+      },
+      {
+        "number": 436,
+        "label": "Mayıs 2015",
+        "imported": false
+      },
+      {
+        "number": 437,
+        "label": "Haziran 2015",
+        "imported": false
+      },
+      {
+        "number": 438,
+        "label": "Temmuz 2015",
+        "imported": false
+      },
+      {
+        "number": 439,
+        "label": "Ağustos 2015",
+        "imported": false
+      },
+      {
+        "number": 440,
+        "label": "Eylül 2015",
+        "imported": false
+      },
+      {
+        "number": 441,
+        "label": "Ekim 2015",
+        "imported": false
+      },
+      {
+        "number": 442,
+        "label": "Kasım 2015",
+        "imported": false
+      },
+      {
+        "number": 443,
+        "label": "Aralık 2015",
+        "imported": false
+      },
+      {
+        "number": 444,
+        "label": "Ocak 2016",
+        "imported": false
+      }
+    ]
+  },
+  "38": {
+    "volume": 38,
+    "issues": [
+      {
+        "number": 445,
+        "label": "Şubat 2016",
+        "imported": false
+      },
+      {
+        "number": 446,
+        "label": "Mart 2016",
+        "imported": false
+      },
+      {
+        "number": 447,
+        "label": "Nisan 2016",
+        "imported": false
+      },
+      {
+        "number": 448,
+        "label": "Mayıs 2016",
+        "imported": false
+      },
+      {
+        "number": 449,
+        "label": "Haziran 2016",
+        "imported": false
+      }
+    ]
+  }
+}

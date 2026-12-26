@@ -1,0 +1,46 @@
+{
+  "biyoteknoloji": {
+    "name": "Biyoteknoloji",
+    "parent": "konular"
+  },
+  "din-ve-ahlak": {
+    "name": "Din Ve Ahlâk",
+    "parent": "konular"
+  },
+  "edebiyat": {
+    "name": "Edebiyat",
+    "parent": "konular"
+  },
+  "ictimai": {
+    "name": "İçtimai",
+    "parent": "konular"
+  },
+  "inceleme": {
+    "name": "İnceleme",
+    "parent": "konular"
+  },
+  "kalbin-zumrut-tepelerinde": {
+    "name": "KALBİN ZÜMRÜT TEPELERİNDE",
+    "parent": "konular"
+  },
+  "konular": {
+    "name": "KONULAR",
+    "parent": null
+  },
+  "olcu": {
+    "name": "ÖLÇÜ",
+    "parent": null
+  },
+  "siir": {
+    "name": "Şiir",
+    "parent": "konular"
+  },
+  "tip": {
+    "name": "Tıp",
+    "parent": "konular"
+  },
+  "zooloji": {
+    "name": "Zooloji",
+    "parent": "konular"
+  }
+}

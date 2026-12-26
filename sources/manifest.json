@@ -1,0 +1,106 @@
+[
+ {
+  "archive": "SIZINTI - 11-15.rar",
+  "size": 250076392,
+  "sha256": "a7c7b4684b60b28d27d28502edff8f7c1a68ace625d5918693e8f3619aa8d593",
+  "extracted": "cd-11-15",
+  "files": 3160,
+  "extracted_size": 348953589
+ },
+ {
+  "archive": "SIZINTI - 16-20.rar",
+  "size": 176221341,
+  "sha256": "4a6be09fd12ad15152a2741fa314e8132408951c7f0ba460ef742b141a264047",
+  "extracted": "cd-16-20",
+  "files": 3366,
+  "extracted_size": 266789447
+ },
+ {
+  "archive": "SIZINTI - 21-25.rar",
+  "size": 244084382,
+  "sha256": "8e103ece45837425d2e5836760e67601b2fd7ab3cdf404e16ca7783c3a56fe8d",
+  "extracted": "cd-21-25",
+  "files": 3112,
+  "extracted_size": 339496657
+ },
+ {
+  "archive": "SIZINTI - 6-10.rar",
+  "size": 208351462,
+  "sha256": "829efe334f2f07f5a0181e35e100488a0727e1dcebbbb260a258d1256b4d88b0",
+  "extracted": "cd-06-10",
+  "files": 3014,
+  "extracted_size": 311843732
+ },
+ {
+  "archive": "SIZINTI -1-5.rar",
+  "size": 155519674,
+  "sha256": "b71d386e89b78a7eda6ccd39936a2af556b408402680aa079d73dee91854c029",
+  "extracted": "cd-01-05",
+  "files": 2267,
+  "extracted_size": 252128085
+ },
+ {
+  "archive": "Sizinti_1979-1983.epub",
+  "size": 46606779,
+  "sha256": "aa460bddf8ffa47d108c44caceb47cdc25e5d3fa8257cd4df46bd8ac89d3da3d",
+  "extracted": "epub-1979-1983",
+  "files": 1960,
+  "extracted_size": 50021243
+ },
+ {
+  "archive": "Sizinti_1984-1988.epub",
+  "size": 73558654,
+  "sha256": "206bda0a85081b76a3dcdbec19be743b6f92b7cf7fb7cd778c6ca0d5997e3855",
+  "extracted": "epub-1984-1988",
+  "files": 2828,
+  "extracted_size": 77939303
+ },
+ {
+  "archive": "Sizinti_1989-1993.epub",
+  "size": 98296959,
+  "sha256": "4e3583d480231109ad3505cc63718aeeed033a36bcd846c0500250d2c79b56a0",
+  "extracted": "epub-1989-1993",
+  "files": 3071,
+  "extracted_size": 104456223
+ },
+ {
+  "archive": "Sizinti_1994-1998.epub",
+  "size": 68979103,
+  "sha256": "683361ebcf7b6376f70606a8be8ff239ac5fce0ee4224951233726229685a248",
+  "extracted": "epub-1994-1998",
+  "files": 3391,
+  "extracted_size": 75103196
+ },
+ {
+  "archive": "Sizinti_1999-2003.epub",
+  "size": 65606248,
+  "sha256": "78e358b085e4536e7d26dca2ee75ce003da19d75703a213e62bd131166de86ae",
+  "extracted": "epub-1999-2003",
+  "files": 2923,
+  "extracted_size": 73896042
+ },
+ {
+  "archive": "Sizinti_2004-2008.epub",
+  "size": 9684826,
+  "sha256": "08c96a4b3f94fb82559558797a7de9e61f4389619af3b1fdd7dfdf0804a63ce0",
+  "extracted": "epub-2004-2008",
+  "files": 1191,
+  "extracted_size": 15682909
+ },
+ {
+  "archive": "Sizinti_2009-2013.epub",
+  "size": 25967787,
+  "sha256": "fe3ab52d344265bb7629fcec1311b78c8a314308b2176d1ef65b6e245c6ad5ce",
+  "extracted": "epub-2009-2013",
+  "files": 1984,
+  "extracted_size": 32343442
+ },
+ {
+  "archive": "Sizinti_2014-2016.epub",
+  "size": 9389583,
+  "sha256": "28356d0b007ebe223b94e4cb745180ac1aeac0f6145c62b5ab2a24aea5e7683e",
+  "extracted": "epub-2014-2016",
+  "files": 664,
+  "extracted_size": 12355402
+ }
+]

@@ -1,0 +1,41 @@
+// Small display helpers shared by both server and components.
+
+/** "s. 2–6", or "s. 42" for one page or an unknown end. */
+export function formatPages(start: number | null, end: number | null): string | null {
+	if (!start) return null;
+	return end && end > start ? `s. ${start}–${end}` : `s. ${start}`;
+}
+
+/** Content images are served from /img/<issue>/ (static/img links to ../content/images). */
+export function imageUrl(issue: number, name: string): string {
+	return `/img/${issue}/${name}`;
+}
+
+/** "Prof.Dr." → "Prof. Dr." for display; the data keeps what the source wrote. */
+export function formatTitle(title: string | null): string | null {
+	return title ? title.replace(/\.(?=\S)/g, '. ').replace(/\s+/g, ' ').trim() : null;
+}
+
+export const SECTIONS: Record<string, string> = {
+	basyazi: 'Başyazı',
+	olcu: 'Ölçü',
+	'kalbin-zumrut-tepeleri': 'Kalbin Zümrüt Tepelerinde'
+};
+
+/** What the byline note says when the printed byline differs from the author. */
+export function bylineNote(byline: string | null): string | null {
+	if (!byline) return null;
+	return byline === '* * *'
+		? 'Dergide imzasız yayımlandı'
+		: `Dergide “${byline}” imzasıyla yayımlandı`;
+}
+
+const AYLAR = ['Ocak', 'Şubat', 'Mart', 'Nisan', 'Mayıs', 'Haziran', 'Temmuz', 'Ağustos', 'Eylül', 'Ekim', 'Kasım', 'Aralık'];
+
+/** Issue number → "Ocak 2000". Volumes run February → January; issue 1 = Şubat 1979. */
+export function issueLabel(number: number): string {
+	const volume = Math.floor((number - 1) / 12);
+	const month = (((number - 1) % 12) + 1) % 12 + 1;
+	const year = 1979 + volume + (month === 1 ? 1 : 0);
+	return `${AYLAR[month - 1]} ${year}`;
+}

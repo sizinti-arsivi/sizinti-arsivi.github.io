@@ -1,0 +1,163 @@
+# Sources
+
+Inventory of the source material we have, and what we learned about it. Files live in `sources/` (see `sources/README.md`).
+
+## Overview
+
+| Source | Covers | Text | Page numbers | Images | Authors |
+|---|---|---|---|---|---|
+| 5 CDs (`cd-01-05` … `cd-21-25`) | volumes 1–25 = issues 1–300 = Feb 1979 – Jan 2004 | ✅ original | ✅ | ✅ full set, incl. covers | partly ("SIZINTI" byline, some IDs missing) |
+| 8 EPUBs (`epub-1979-1983` … `epub-2014-2016`) | Feb 1979 – Jun 2016, 449 issues | ✅ identical to CDs for 1979–2003 | ❌ | partial; covers only to 2003 | better (real names) |
+
+**Volumes run February → January** (cilt 1 = Feb 1979–Jan 1980; issue 252 = Jan 2000). The EPUBs are split by calendar year instead.
+
+## CDs: volumes 1–25
+
+All five CDs have the same structure and database schema (8 tables). Totals: 300 issues, 4,868 articles, 10,107 image references in article text.
+
+| CD | Volumes | Issues | Articles | No page | Unknown author IDs | Ölçü | Contents scans |
+|---|---|---|---|---|---|---|---|
+| cd-01-05 | 1–5 | 60 | 734 | 56 | 0 | 34 | 12 |
+| cd-06-10 | 6–10 | 60 | 1,048 | 55 | 0 | 55 | 12 |
+| cd-11-15 | 11–15 | 60 | 1,031 | 48 | 0 | 49 | 35 |
+| cd-16-20 | 16–20 | 60 | 1,061 | 60 | 0 | 60 | 24 |
+| cd-21-25 | 21–25 | 60 (+1 typo) | 994 | 61 | 60 | 60 | 24 |
+
+- **Contents scans** (`resimler/<vol>/<n>/içindekiler.jpg` or `icindekiler.jpg`): 107 scans of printed contents pages, with titles, authors and page numbers. Checked for issue 277: the database matches the printed page exactly (titles, order, page numbers).
+- **Ölçü is not in the printed contents** (checked on 277), and not on the back cover. It was most likely printed on an inside cover. That's why it has no page number.
+
+### Files (each CD)
+
+| Path | What |
+|---|---|
+| `SIZINTI.exe` | 2006 Windows reader app (autorun) |
+| `sizinti.mdb` | Access DB, all text and metadata for that CD |
+| `resimler/<vol>/<issue>/` | article images, covers (`1.jpg` front, `2.jpg` back), contents scans |
+| `resimler/*.jpg` | UI backgrounds and logos of the old app |
+| `ses/` | intro video and music of the old app |
+| `yardim.chm` | help file of the old app |
+
+### Database tables
+
+Row counts are for cd-21-25; the other CDs are the same shape.
+
+| Table | Rows | Notes |
+|---|---|---|
+| `yazilar` | 994 | articles of this CD's volumes |
+| `sayilar` | 300 | issue list for volumes 1–25; front/back cover paths (`ONKAPAK`, `ARKAKAPAK`) |
+| `ciltler` | 25 | volume → year (cilt 1 = 1979) |
+| `yazarlar` | 968 | authors for the whole series (968–969 on every CD); no bios |
+| `kategoriler` | 48 | two levels: 18 top-level, 30 under `KONULAR` (via `ust`) |
+| `resimler` | 1,487 | volume-level images for volumes 1–25 |
+| `Hakkinda` | 1 | "About" HTML (publisher address etc.) |
+| `Paste Errors` | 19 | leftover from an old import; ignore |
+
+`yazilar` columns: `ID, YAZAR, USTMENU, SAYFA, KATEGORI, SAYI, AY, YIL, BASLIK, FON_RESMI, METIN, SES, CILTNO`.
+- `SAYFA` is the printed page number. Ordering by it gives the printed table of contents (0 = unknown, i.e. Ölçü).
+- `USTMENU` is the section (Başyazı, Şiirler, Ölçü, Yazarlar, Konular). It's empty for all of volume 21, so sections can't be relied on.
+- `kategoriler` top level (`ust = 0`) mixes real sections (BAŞYAZI 1, ŞİİRLER 3, ÖLÇÜ 4, KONULAR 5) with topics that belong under KONULAR (e.g. Din Ve Ahlâk 44, Biyoloji, Matematik, Sağlık).
+- Article IDs are unique within a CD, not across CDs (the same ID can appear on two CDs).
+
+### Content (cd-21-25)
+
+- 60 issues, 14–19 articles each, about 1.2M words.
+- Front and back covers present for all 60 issues.
+- Biggest categories: Edebiyat 269, Tıp 118, Ölçü 60, Biyoloji 56, Kalbin Zümrüt Tepelerinde 51.
+- Text (`METIN`) is HTML: ~780 articles use `<br>` only, ~210 use `<p>`, 22 have `<font>`, 1 is Word HTML.
+- 2,198 image references; mixed `\` and `/`, mixed case (`Resimler/` vs `resimler\`).
+
+### Data problems (cd-21-25)
+
+| Problem | Records |
+|---|---|
+| Issue typo 522 → should be 252 | article 5368 "Ölçü veya Yoldaki Işıklar" (252 has no other Ölçü) |
+| Author ID missing from `yazarlar` | ID 4 (21 articles, incl. all 12 "Diyalog Köşesi"); IDs 158–184 (39 articles). Missing on every CD, and the EPUB has no author for them either |
+| Category ID missing from `kategoriler` | IDs 56, 57, 60, 61, 62, 64, 65, 67 (14 articles, issues 253–274) |
+| Duplicate article | "Damlalar" in issue 283: IDs 190 and 569, identical text |
+| Stray record | ID 571 "uıo", issue 277, page 555: a copy of "Hisablaşma" (issue 25 Başyazı, cd-01-05 ID 572). Its image path `resimler/3/1/3.jpg` is volume 3, issue 1 = issue 25 |
+| Poems stored only as images | IDs 3686, 3717, 3737, 3750, 3800, 3844, 3847 (no searchable text) |
+| Title typos and inconsistencies | see `notes/title-typos.md` (decided) |
+| Fake nulls | `SES` holds the string "NULL" in 957 rows |
+| Missing audio | 33 Başyazı articles reference `MM_VV.mp3` (e.g. `01_22.mp3`); no MP3s on the CD |
+
+The other four CDs haven't been checked for these problems yet.
+
+### Reading the DB
+
+- Python `access-parser`: works; numeric columns come back as 17-byte raw values (`int.from_bytes(b[13:17], 'little')`), some others as strings with a trailing dot (`'252.'`).
+- Node `mdb-reader`: also works, cleaner types. Used only for quick checks.
+
+## EPUBs: 1979–2016
+
+- 8 files, generated 2026-10-26 with Ebook-lib (Python) **from a website**: the article HTML still carries that site's Tailwind classes (`prose`, `max-w-[43rem]`, `--color-ink-muted`). **Origin unknown — to ask.**
+- Structure: `EPUB/toc.ncx` lists issues ("Ocak 2000" → `sayi_2000_01.xhtml`) and their articles (`yazi_00001.xhtml`…), images in `EPUB/images/<md5>.jpg`.
+- Issue page: cover image (1979–2003 only) and the list of article titles.
+- Article page: `<h1>` title, `<header>` with "Author · Section" and sometimes "Bu yazı Ocak 2014 sayısında yeniden yayımlandı." (republication links), then `#article-body`.
+
+| EPUB | Issues | Articles | Covers |
+|---|---|---|---|
+| 1979–1983 | 59 (from Feb 1979) | 722 | 59 |
+| 1984–1988 | 60 | 1,046 | 60 |
+| 1989–1993 | 60 | 1,030 | 60 |
+| 1994–1998 | 60 | 1,058 | 60 |
+| 1999–2003 | 60 | 996 | 60 |
+| 2004–2008 | 60 | 773 | 1 |
+| 2009–2013 | 60 | 877 | 0 |
+| 2014–2016 | 30 (to Jun 2016) | 426 | 0 |
+| **Total** | **449** | **6,928** | |
+
+Compared with cd-21-25 (issue 252 article by article, and 990 of 994 articles matched by month and title):
+- **Text is identical.** The source site was built from the same CD databases, including their typos ("Süşmanlar", "uıo") and the missing 522 Ölçü.
+- **Authors**: the CD's "SIZINTI" byline becomes **M. Fethullah Gülen on 160 articles** (29 stay "Sızıntı"). The 60 unknown-author articles have no author in the EPUB either.
+- **Sections** are clean labels (BAŞYAZI, KALBİN ZÜMRÜT TEPELERİ, Edebiyat…).
+- **Glosses**: Ottoman words are marked `<span class="gloss" data-gloss="meşakkat">`, but the definitions are **not** in the EPUB.
+- **Images**: same resolution, but small graphics are dropped (e.g. 150×27 title strips), and the poem stored as an image ("Sır Burcu") is **missing**.
+- **No page numbers.** Ölçü is always listed last, probably just because those records were entered last (highest IDs).
+
+## Covers and Ölçü
+
+Cover texts are quotations, not the Ölçü column. Checked on 8 covers or wallpapers:
+
+| Cover | Text | Source |
+|---|---|---|
+| 252 front (Jan 2000) | "Ölümsüz ruhlar, her mevsimde canlılığını korur…" | Gülen Başyazı "Ölümsüz Ruhlar", Mar 1982 (also one of the aphorisms in 252's Ölçü) |
+| 252 back | "Yer yer yuvalarını sarsıp geçen açlıklar…" | Gülen Başyazı "İmtihan", Jul 1982 |
+| 277 front (Feb 2002, anniversary) | "Sıza sıza göl olur / Akar akar yol olur…" | the magazine's motto verse; also quoted in "13. Yıla Girerken" (Feb 1991) and "Sızıntı 14 Yaşında" (Feb 1992) |
+| 277 back | "Sinelerde koklanıp okşanacak tomurcuk…" | not found in any article |
+| 388 front / back (May 2011) | "Onu ele geçirme peşinde ziftli eller…" / "Canları dişte zamana karşı yarıştılar…" | not found |
+| 326 wallpapers (Mar 2006, fgulen.com) | "İçiyorsan onu, tetiği çekmişsin bile…" / "Varolmak için…" | not found |
+
+- Ölçü records hold 4–6 aphorisms each, more than a cover carries. Only one cover line matched an Ölçü aphorism. Where Ölçü was printed is still unknown (not in the printed contents of 277, not on its covers).
+- Ölçü exists only in 1979–2004 (none in the 2009–2016 EPUBs or in the May 2011 scan).
+- Cover texts only exist inside the cover images; capturing them (OCR or by hand) would make them searchable.
+- Pagination: 2002 issues are numbered per issue (277: pages 2–49); by 2011 pages run continuously through the volume (388's editorial starts on page 158).
+
+## Printed bylines
+
+- The printed contents credit the Başyazı to **"Sızıntı"** (issue 85, Feb 1986; issue 325, Feb 2006), and Kalbin Zümrüt Tepelerinde to **"* * *"** (325).
+- The EPUBs' "M. Fethullah Gülen" for these is an attribution added later, not what was printed.
+
+## Yumpu: page-by-page scans
+
+- May 2011, issue 388 — https://www.yumpu.com/tr/document/read/51435093/mays-2011-sznt/1 (52 pages: cover, content pages from p. 158, ads, back cover).
+- Feb 2006, issue 325 — https://www.yumpu.com/tr/document/read/9476202/kapak-ve-reklamlarqxd-sznt (52 pages despite the name "kapak ve reklamlar"). Cover; Başyazı on p. 2; contents page at the back with page numbers 2–46, including a "Bulmaca" page; full-page verse fillers inside (e.g. "Dünya ve Adam" next to the end of an article on p. 8); ad; back cover with text. No Ölçü.
+- The HTML pages block scripts (HTTP 202 bot check), but page images load directly: `https://img.yumpu.com/51435093/<page>/<size>/mays-2011-sznt.jpg`, sizes up to `1000x1280`.
+- Could supply what the EPUBs lack for 2004–2016: covers, page numbers (printed in page footers), and the real layout as a design reference. Not yet known how many issues are on Yumpu.
+- The EPUB's May 2011 issue has 14 articles, no cover, no Ölçü.
+
+## fgulen.com gallery
+
+- `https://fgulen.com/images/tr-TR/gallery/sizinti-<year>/<issue>_<n>_1280x1024.jpg`: landscape wallpapers (875×700) made from cover artwork, not cover scans. Partial: 289, 301, 313 and 326 exist; 325, 337, 362 and 445 don't.
+
+## SoundCloud: sizintidergisi
+
+- https://soundcloud.com/sizintidergisi — 15 tracks, all uploaded 2016-03-12.
+- Sets: "Mart 2011" (7 tracks), "Kasım 2013" (8 tracks, incl. "Baş Yazı").
+- None match articles from volumes 21–25. More audio may exist on other accounts.
+- Listing works with `yt-dlp --flat-playlist -J <url>` (the pages need JavaScript, so plain fetching fails).
+
+## Not yet found
+
+- The website the EPUBs were generated from, and its gloss definitions.
+- Covers and full images for 2004–2016.
+- Page numbers for 2004–2016.

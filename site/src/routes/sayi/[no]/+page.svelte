@@ -1,0 +1,257 @@
+<script lang="ts">
+	import { href } from '#lib/href.js';
+	import CoverDialog from '#lib/components/CoverDialog.svelte';
+	import type { PageProps } from './$types';
+
+	let { data }: PageProps = $props();
+	let { issue, covers, contents, olcu } = $derived(data);
+
+	const articleHref = (slug: string) =>
+		href('/sayi/[no]/[slug]', { no: String(data.issue.number), slug });
+	const range = (pages: string | null) => (pages ? pages.replace('s. ', '') : '');
+	const thumbHeight = (c: { full: { width: number; height: number } }) =>
+		Math.round((400 * c.full.height) / c.full.width);
+</script>
+
+<svelte:head>
+	<title>Sayı {issue.number} · {issue.label} · Sızıntı Arşivi</title>
+</svelte:head>
+
+<main class="issue">
+	<p class="dateline">{issue.label}<span>·</span>Yıl {issue.volume}<span>·</span>Sayı {issue.number}</p>
+
+	<div class="layout">
+		<section class="covers" aria-label="Kapaklar">
+			{#if covers.front}
+				<figure class="cover">
+					<CoverDialog id="kapak-on" cover={covers.front} label="Ön kapak, {issue.label}">
+						<img
+							src={covers.front.thumb}
+							width="400"
+							height={thumbHeight(covers.front)}
+							alt="Ön kapak, {issue.label}"
+						/>
+					</CoverDialog>
+					<figcaption>Ön kapak</figcaption>
+				</figure>
+			{/if}
+			{#if covers.back}
+				<figure class="cover">
+					<CoverDialog id="kapak-arka" cover={covers.back} label="Arka kapak, {issue.label}">
+						<img
+							src={covers.back.thumb}
+							width="400"
+							height={thumbHeight(covers.back)}
+							alt="Arka kapak, {issue.label}"
+						/>
+					</CoverDialog>
+					<figcaption>Arka kapak</figcaption>
+				</figure>
+			{/if}
+		</section>
+
+		<section class="toc" aria-labelledby="contents-title">
+			<h2 id="contents-title">İçindekiler</h2>
+			<ol>
+				{#each contents as c (c.slug)}
+					<li>
+						<a href={articleHref(c.slug)}>
+							<span class="pages" aria-label={c.pages ?? ''}>{range(c.pages)}</span>
+							<span class="entry">
+								{#if c.section}<span class="section">{c.section}</span>{/if}
+								<span class="title">{c.title}</span>
+								<span class="author">{c.authorTitle ? `${c.authorTitle} ` : ''}{c.author}</span>
+							</span>
+						</a>
+					</li>
+				{/each}
+			</ol>
+		</section>
+
+		{#if olcu}
+			<aside class="olcu" aria-labelledby="olcu-title">
+				<h2 id="olcu-title"><a href={articleHref(olcu.slug)}>{olcu.title}</a></h2>
+				{#each olcu.aphorisms as aphorism, i (i)}
+					<!-- trusted: rendered at build time from our own content files -->
+					<div class="aphorism">{@html aphorism}</div>
+				{/each}
+				<p class="signature">{olcu.author}</p>
+			</aside>
+		{/if}
+	</div>
+</main>
+
+<style>
+	.issue {
+		max-width: 72rem;
+		margin: 0 auto;
+		padding: 1.25rem 1rem 0;
+	}
+	.dateline {
+		font-family: var(--display);
+		font-variant: small-caps;
+		letter-spacing: 0.12em;
+		font-size: 1.05rem;
+		color: var(--red);
+		margin: 0 0 1rem;
+	}
+	.dateline span {
+		margin: 0 0.5em;
+		color: var(--muted);
+	}
+	/* Phone: covers, contents, Ölçü. Desktop: covers and Ölçü on the left, contents beside them. */
+	.layout {
+		display: grid;
+		gap: 1.75rem;
+		grid-template-areas: 'covers' 'toc' 'olcu';
+	}
+	@media (min-width: 52rem) {
+		.layout {
+			grid-template-columns: minmax(16rem, 2fr) 3fr;
+			grid-template-areas: 'covers toc' 'olcu toc';
+			grid-template-rows: auto 1fr;
+			column-gap: 2.5rem;
+			align-items: start;
+		}
+	}
+	.covers {
+		grid-area: covers;
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 0.85rem;
+		max-width: 26rem;
+	}
+	.cover {
+		margin: 0;
+	}
+	.cover img {
+		display: block;
+		width: 100%;
+		height: auto;
+		box-shadow:
+			0 1px 2px rgb(0 0 0 / 0.15),
+			0 6px 18px rgb(0 0 0 / 0.18);
+		transition: transform 0.15s ease;
+	}
+	.cover:hover img,
+	.cover:focus-within img {
+		transform: translateY(-3px);
+	}
+	.cover figcaption {
+		margin-top: 0.45rem;
+		font-family: var(--display);
+		font-variant: small-caps;
+		letter-spacing: 0.08em;
+		font-size: 0.85rem;
+		color: var(--muted);
+	}
+	.toc {
+		grid-area: toc;
+	}
+	.toc h2 {
+		font-family: var(--display);
+		font-weight: 700;
+		font-size: clamp(1.9rem, 4.5vw, 2.6rem);
+		letter-spacing: -0.01em;
+		line-height: 1.1;
+		margin: 0 0 0.75rem;
+		color: var(--red);
+	}
+	.toc ol {
+		list-style: none;
+		margin: 0;
+		padding: 0;
+		border-top: 2px solid var(--ink);
+	}
+	.toc li {
+		border-bottom: 1px solid var(--rule);
+	}
+	.toc a {
+		display: grid;
+		grid-template-columns: 4.25rem 1fr;
+		gap: 1rem;
+		align-items: start;
+		padding: 0.7rem 0;
+		color: inherit;
+		text-decoration: none;
+	}
+	.toc a:hover .title {
+		color: var(--red);
+	}
+	.pages {
+		background: var(--red);
+		color: var(--red-ink);
+		font-family: var(--display);
+		font-weight: 700;
+		font-variant-numeric: lining-nums tabular-nums;
+		text-align: center;
+		padding: 0.15rem 0.25rem;
+		font-size: 1rem;
+		line-height: 1.5;
+	}
+	.entry {
+		display: flex;
+		flex-direction: column;
+	}
+	.section {
+		font-family: var(--display);
+		font-variant: small-caps;
+		letter-spacing: 0.08em;
+		font-size: 0.85rem;
+		color: var(--red);
+	}
+	.title {
+		font-family: var(--display);
+		font-weight: 600;
+		font-size: 1.15rem;
+		line-height: 1.3;
+	}
+	.author {
+		font-style: italic;
+		color: var(--muted);
+		font-size: 0.98rem;
+	}
+	.olcu {
+		grid-area: olcu;
+		border-top: 3px solid var(--red);
+		background: var(--paper-2);
+		padding: 1.25rem 1.4rem 1rem;
+	}
+	.olcu h2 {
+		margin: 0 0 1rem;
+		font-family: var(--display);
+		font-weight: 600;
+		font-size: 1.3rem;
+		line-height: 1.2;
+	}
+	.olcu h2 a {
+		color: inherit;
+		text-decoration: none;
+	}
+	.aphorism {
+		font-style: italic;
+		font-size: 1rem;
+		line-height: 1.55;
+	}
+	.aphorism :global(p) {
+		margin: 0;
+	}
+	.aphorism + .aphorism::before {
+		content: '✻';
+		display: block;
+		text-align: center;
+		color: var(--red);
+		font-style: normal;
+		margin: 0.6rem 0;
+		font-size: 0.85rem;
+	}
+	.signature {
+		margin: 1rem 0 0;
+		text-align: right;
+		font-family: var(--display);
+		font-variant: small-caps;
+		letter-spacing: 0.06em;
+		color: var(--muted);
+		font-size: 0.95rem;
+	}
+</style>

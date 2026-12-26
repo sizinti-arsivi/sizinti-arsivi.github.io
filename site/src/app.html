@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="tr">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<meta name="text-scale" content="scale" />
+		<script>
+			// Fallback for browsers without HTML invoker commands (commandfor/command) or
+			// <dialog closedby>. Used by the cover popup (src/lib/components/CoverDialog.svelte).
+			(function () {
+				var hasCommand = 'command' in HTMLButtonElement.prototype;
+				var hasClosedBy = 'closedBy' in HTMLDialogElement.prototype;
+				if (hasCommand && hasClosedBy) return;
+				document.addEventListener('click', function (e) {
+					var t = e.target;
+					if (!hasCommand && t.closest) {
+						var b = t.closest('button[commandfor]');
+						if (b) {
+							var d = document.getElementById(b.getAttribute('commandfor'));
+							var c = b.getAttribute('command');
+							if (d && c === 'show-modal') d.showModal();
+							if (d && c === 'close') d.close();
+							return;
+						}
+					}
+					if (!hasClosedBy && t instanceof HTMLDialogElement && t.open && t.getAttribute('closedby') === 'any') {
+						t.close();
+					}
+				});
+			})();
+		</script>
+		%sveltekit.head%
+	</head>
+	<body data-sveltekit-preload-data="hover">
+		<div style="display: contents">%sveltekit.body%</div>
+	</body>
+</html>

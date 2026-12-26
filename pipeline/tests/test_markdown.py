@@ -1,0 +1,115 @@
+import re
+from pathlib import Path
+
+import pytest
+
+from sizinti.cd import Cd
+from sizinti.fixes import Fixes
+from sizinti.markdown import html_to_markdown
+
+SRC = Path(__file__).resolve().parents[2] / "sources" / "extracted"
+
+
+def fake(src):
+    if "missing" in src:
+        return None
+    return (Path(src.replace("\\", "/")).stem.lower() + ".webp", 300, 100)
+
+
+def md(html):
+    return html_to_markdown(html, fake).markdown
+
+
+def test_paragraphs_and_entities():
+    assert md('<p style="text-indent: 35px">A &quot;b&quot; c</p><p>&nbsp;</p><p>D</p>') == 'A "b" c\n\nD\n'
+
+
+def test_br_lines_and_paragraphs():
+    # single <br> = line break (poems), double <br> = new paragraph
+    assert (
+        md("Bir an bile<br>görmek için<br><br>İkinci kıta") == "Bir an bile\\\ngörmek için\n\nİkinci kıta\n"
+    )
+
+
+def test_separator_becomes_thematic_break():
+    assert md("a<br><br>* * *<br><br>b") == "a\n\n* * *\n\nb\n"
+
+
+def test_bold_italic_whitespace():
+    assert md("<b> BİRİ VARDIR </b>") == "**BİRİ VARDIR**\n"
+    assert md("x <i>y</i>z") == "x *y*z\n"
+    assert md('<p><b><font size="4">SAMT</font></b></p>') == "**SAMT**\n"
+
+
+def test_escaping():
+    assert md("2*3 = _6_ [not a link] <yarat>") == "2\\*3 = \\_6\\_ \\[not a link\\]\n"
+    assert md("1999. yılında") == "1999\\. yılında\n"
+    assert md("# not a heading") == "\\# not a heading\n"
+
+
+def test_unknown_tag_is_reported():
+    r = html_to_markdown("a <yarat foo>b</yarat>", fake)
+    assert r.warnings == ["unknown tag <yarat> unwrapped"]
+
+
+def test_image_roles():
+    out = md(
+        '<p><img src="Resimler/21/12/A.jpg" alt="A.jpg"></p>'
+        '<p>Söz <img src="r/b.jpg"> devam.</p>'
+        '<p><img align="left" src="r/c.jpg">Metin</p>'
+        '<p><img width="700" src="r/d.jpg"></p>'
+        '<p><img src="r/e.jpg"></p>'
+    )
+    assert out.splitlines()[0] == "![](a.webp){.opening width=300 height=100}"
+    assert "Söz ![](b.webp){.inline width=300 height=100} devam." in out
+    assert "![](c.webp){.left width=300 height=100}Metin" in out
+    assert "![](d.webp){.wide width=300 height=100}" in out
+    assert "![](e.webp){width=300 height=100}" in out
+
+
+def test_missing_image_reported():
+    r = html_to_markdown('<p>x <img src="missing.jpg"></p>', fake)
+    assert r.markdown == "x\n" and r.warnings == ["missing image: missing.jpg"]
+
+
+def test_center_sup_table_link():
+    assert md("<center>Ortada</center>") == "::: center\n\nOrtada\n\n:::\n"
+    assert md("H<sub>2</sub>O ve x<sup>2</sup>") == "H<sub>2</sub>O ve x<sup>2</sup>\n"
+    assert (
+        md('<table border="1"><tr><td width="5">a</td></tr></table>')
+        == "<table><tr><td>a</td></tr></table>\n"
+    )
+    assert md('<a href="http://x.org">site</a>') == "[site](http://x.org)\n"
+
+
+def test_word_markup_dropped():
+    html = (
+        '<p class="MsoNormal" style="mso-layout-grid-align:none">'
+        '<span style="color:red">Metin<o:p></o:p></span></p>'
+    )
+    assert md(html) == "Metin\n"
+
+
+needs_src = pytest.mark.skipif(not (SRC / "cd-21-25").exists(), reason="sources not extracted")
+ALLOWED_HTML = re.compile(r"</?(sup|sub|table|tr|td|th|tbody|thead)>")
+
+
+@needs_src
+def test_issue_252_converts_cleanly():
+    cd = Cd(SRC / "cd-21-25")
+    arts, _ = Fixes(Path(__file__).resolve().parents[1] / "fixes.yaml").apply_articles(
+        "cd-21-25", cd.articles
+    )
+    arts = [a for a in arts if a.issue == 252]
+    assert len(arts) == 16
+
+    def resolve(src):
+        p = cd.find_file(src)
+        return (p.stem + ".webp", 1, 1) if p else None
+
+    for a in arts:
+        r = html_to_markdown(a.html, resolve)
+        assert not r.warnings, (a.id, r.warnings)
+        leftover = [t for t in re.findall(r"</?[a-zA-Z][^>]*>", r.markdown) if not ALLOWED_HTML.fullmatch(t)]
+        assert not leftover, (a.id, leftover[:3])
+        assert r.markdown.strip(), a.id

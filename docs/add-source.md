@@ -1,0 +1,63 @@
+# Add a source or an issue
+
+How to bring more of the magazine into the archive: another issue from a CD we already have, a new CD, or (later) issues that exist only in the EPUBs.
+
+## Import another issue from a CD we have
+
+1. Make sure the sources are extracted (docs/build.md, step 1).
+2. Dry run, to see which CD and EPUB the pipeline will use:
+
+   ```
+   cd pipeline
+   uv run sizinti-import --issue 253 --dry-run
+   ```
+
+3. Import with a review page:
+
+   ```
+   uv run sizinti-import --issue 253 --review
+   ```
+
+4. Read `content/reports/253.md`:
+   - **Fixes applied**: check they are right for this issue.
+   - **Warnings**: missing images, unknown tags, authors the CD and EPUB disagree on.
+   - **EPUB articles without a CD match**: titles that didn't line up.
+5. Open `pipeline/review/253.html` in a browser and compare the original with the converted text, especially poems, images inside sentences, and articles that are only an image.
+6. Build the site and look at the issue (docs/build.md, steps 3–4).
+7. Commit `content/` (and `pipeline/fixes.yaml` if you changed it).
+
+## Correcting data
+
+**Article text is never edited.** Only metadata is corrected, and only in `pipeline/fixes.yaml`, each entry with a reason:
+
+```yaml
+cds:
+  cd-21-25:
+    articles:
+      5368: {issue: 252, reason: "Issue typo in source (522); issue 252 has no other Ölçü"}
+      3843: {title: "Evdeki Sinsi Düşmanlar", reason: "Title typo"}
+      571: {drop: true, reason: "Stray copy of an article from issue 25"}
+```
+
+- Per-article fields: `issue`, `title`, `drop`, `author` + `byline`.
+- Spellings that should be the same everywhere go under `title_variants`.
+- Article IDs are unique **per CD only**, so fixes are listed under the CD's folder name.
+- Decisions are the project owner's (after handover, the rights holder's). Show the evidence and a suggestion first. Record the decision in `notes/` as well as in `fixes.yaml`.
+
+After changing `fixes.yaml`, re-import the issues it affects.
+
+## A new CD
+
+1. Add the archive to the sources folder and run `python3 sources/extract.py <folder>`.
+2. Add it to `sources/README.md` with its size and SHA-256, and to the private `sources` repository's release.
+3. Check the new database for problems before importing. Look at what `notes/sources.md` lists for the other CDs:
+   - missing author or category IDs
+   - wrong issue numbers
+   - duplicate articles
+   - typos in titles
+   - images referenced but missing
+4. Add the findings to `notes/sources.md`, decide the fixes, and import issue by issue as above.
+
+## EPUB-only issues (2004–2016)
+
+Not supported by the pipeline yet: `sizinti-import` stops when no CD covers the issue. These issues have no page numbers and few images or covers in the EPUBs, so they need their own import path (specs/TECH-SPEC.md, "Sources and merging"). The Yumpu scans (`notes/sources.md`) may provide covers and page numbers.

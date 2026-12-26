@@ -1,0 +1,90 @@
+# Metadata corrections for the source data. Article text is never changed here.
+# Every entry has a reason. The decisions are documented in notes/title-typos.md and notes/sources.md.
+#
+# Rules applied in code to every source (pipeline/src/sizinti/fixes.py):
+#   - titles are trimmed and runs of spaces collapsed
+#   - author IDs missing from the CD's author table become "bilinmiyor" (ID 4 and 158–184 on every CD)
+#
+# Per-article fields: issue, title, drop, author + byline (overrides the merged author; byline = what was printed).
+#
+# Every change ends up in the pipeline report (content/reports/<issue>.md).
+
+# Exact title (after trimming) → corrected title, applied to every article in every source.
+title_variants:
+  # C1: one spelling for the recurring column
+  "Internet'ten Sağlık Haberleri": "İnternetten Sağlık Haberleri"
+  "İnternet'ten Sağlık Haberleri": "İnternetten Sağlık Haberleri"
+  "İnternetten Sağlık haberleri": "İnternetten Sağlık Haberleri"
+  # C2: one spelling for the recurring column
+  "His Ve Düşünce Ufku": "His ve Düşünce Ufku"
+  "his ve Düşünce Ufku": "His ve Düşünce Ufku"
+  "His ve düşünce Ufku": "His ve Düşünce Ufku"
+
+cds:
+  cd-21-25:
+    categories:
+      # Topics that sit at the top level next to the real sections (Başyazı, Şiirler, Ölçü, Konular).
+      move_under_konular:
+        ids: [40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+        reason: "Topic placed at the top level of the category tree; belongs under KONULAR"
+
+    articles:
+      # Issue numbers and records
+      5368: {issue: 252, author: "M. Fethullah Gülen", byline: "Sızıntı", reason: "Issue typo in source (522); issue 252 has no other Ölçü. Author as the EPUB gives for all 257 other Ölçü columns (this one has no EPUB copy because of the typo)"}
+      569: {drop: true, reason: "Duplicate of ID 190 (\"Damlalar\", issue 283), identical text"}
+      571: {drop: true, reason: "Stray copy of \"Hisablaşma\" (issue 25 Başyazı, cd-01-05 ID 572); page 555, not in the printed contents of 277"}
+
+      # A. Clear title typos
+      3843: {title: "Evdeki Sinsi Düşmanlar", reason: "Title typo (A)"}
+      3840: {title: "bugün.dün.yarın.", reason: "Title typo (A); text says \"bugün\""}
+      3849: {title: "Oğlun.. Kazakistan'dan...", reason: "Title typo (A); a letter signed \"oğlun\""}
+      3839: {title: "Biyoteknoloji İdeolojilere Alet mi Oluyor?", reason: "Title typo (A)"}
+      3668: {title: "Üçüncü Dünya Gerçeği", reason: "Title typo (A)"}
+      3672: {title: "Günümüzde Çoğunlukla İhmal Edilen El Temizliği", reason: "Title typo (A)"}
+      3689: {title: "Organ Naklinde Yeni Bir Boyut", reason: "Title typo (A)"}
+      3696: {title: "Yeri ve Sorumluluklarıyla İnsan", reason: "Title typo (A)"}
+      3700: {title: "Koku Almanın Sırları Çözülüyor mu?", reason: "Title typo (A)"}
+      3702: {title: "Öyle Ağır Bir Acı ki...", reason: "Title typo (A)"}
+      3731: {title: "Derin Denizlerde Aydınlatma Teknolojisi", reason: "Title typo (A)"}
+      3744: {title: "Genlerin Sihirli Dünyası", reason: "Title typo (A)"}
+      3764: {title: "Hızlı Yüzmek İçin Örnek Bir Tasarım: Ton Balığı", reason: "Title typo (A)"}
+      3794: {title: "Bilim ve Din Münasebeti Açısından Zelzele", reason: "Title typo (A)"}
+      3817: {title: "21. Yüzyılda Hz. Muhammed (S.A.S.) Gerçeği", reason: "Title typo (A)"}
+      3833: {title: "Türkiye'nin Buhranlı Günlerinde Mehmet Akif Ersoy", reason: "Title typo (A)"}
+      2562: {title: "Çocuk Eğitimi mi, Anne-Baba Eğitimi mi?", reason: "Title typo (A)"}
+      2693: {title: "İğneyle Kazılan Kuyu: İnsan Genomu", reason: "Title typo (A)"}
+      2798: {title: "Hz. Peygamberimiz ve Hendek Savaşı", reason: "Title typo (A)"}
+      2829: {title: "Kur’an’dan Bir Hakikat Daha: Sırt Omuriliği-Üreme Bağlantısı", reason: "Title typo (A)"}
+      2872: {title: "İnternet Kontrolü Niçin Gerekli", reason: "Title typo (A)"}
+
+      # B. Possibly intentional, decided to fix ("Gözüyaşlı", ID 2436, is kept)
+      2714: {title: "Son Yolcuya Serenat", reason: "Title spelling (B)"}
+      2607: {title: "Beyin Fırtınası ve Think Tank'lar", reason: "Title spelling (B); text writes \"Think\""}
+      2746: {title: "Okul Öncesi Altın Çağ Eğitimi", reason: "Title spelling (B)"}
+      2753: {title: "Tuhaf Rastlantılar", reason: "Title spelling (B)"}
+
+      # C3. Lowercase "ve" / "veya"
+      52: {title: "Kelimelerin Azizliği ve İki Abdullah", reason: "Title consistency (C3)"}
+      2621: {title: "Feyz, Tecelli ve Vahdet-i Vücud, Vahdet-i Şühud Meslekleri", reason: "Title consistency (C3)"}
+      2631: {title: "Mabedlerin Büyülü Dünyası veya Mabed Medeniyeti", reason: "Title consistency (C3)"}
+      2689: {title: "Genetik Hastalıklar ve İnsan Genom Projesi", reason: "Title consistency (C3)"}
+      2706: {title: "Belimizi Tanıyalım ve Koruyalım", reason: "Title consistency (C3)"}
+      2723: {title: "Dizlerimizi Tanıyalım ve Koruyalım", reason: "Title consistency (C3)"}
+      2783: {title: "Karbon 14 Metodu ve Soru İşaretleri", reason: "Title consistency (C3)"}
+
+      # C4. Title case
+      28: {title: "Hollywood Nereye Gidiyor?", reason: "Title consistency (C4)"}
+      2838: {title: "Ritalin'e Farklı Bir Bakış", reason: "Title consistency (C4)"}
+      3685: {title: "Niçin Diyalog", reason: "Title consistency (C4)"}
+      3720: {title: "Kan Ver Uzun Yaşa", reason: "Title consistency (C4)"}
+      3733: {title: "Bir Işık Sun", reason: "Title consistency (C4)"}
+      3782: {title: "Kaçınılmaz Son", reason: "Title consistency (C4)"}
+      3795: {title: "Güzel Sözün Tesiri", reason: "Title consistency (C4)"}
+      3835: {title: "Biz Toprak Solucanları", reason: "Title consistency (C4)"}
+      3816: {title: "Biyoetik Açısından Tartışılan Yeni Bir Konu: Genetik Müşavirlik", reason: "Title consistency (C4, C5)"}
+
+      # C5. Spacing around colons
+      36: {title: "Yitik Gelenek veya Sosyal Sermaye: DİYALOG", reason: "Title consistency (C5)"}
+      2649: {title: "İşletmelerin Toplumla Bütünleşme Stratejisi: Halkla İlişkiler", reason: "Title consistency (C5)"}
+      2963: {title: "Görünenin Üstündeki Görünmez Yazı: Matematik-2", reason: "Title consistency (C5)"}
+      3832: {title: "Kulak Asmadığımız Bedenimizin Sinyalleri: Erken Uyarı Sistemi", reason: "Title consistency (C5)"}
