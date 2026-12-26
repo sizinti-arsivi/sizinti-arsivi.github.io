@@ -1,7 +1,7 @@
 ---
 id: 775
 source: cd-06-10
-title: 'Kudret Mucizesi : Ağız Sütü'
+title: 'Kudret Mucizesi: Ağız Sütü'
 slug: kudret-mucizesi-agiz-sutu
 issue: 111
 volume: 10
@@ -29,6 +29,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

@@ -1,7 +1,7 @@
 ---
 id: 824
 source: cd-06-10
-title: Dua Ve Yakarıştaki Güç
+title: Dua ve Yakarıştaki Güç
 slug: dua-ve-yakaristaki-guc
 issue: 114
 volume: 10
@@ -36,6 +36,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   section: epub

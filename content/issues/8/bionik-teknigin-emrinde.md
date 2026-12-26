@@ -11,8 +11,8 @@ page: 19
 page_end: 21
 section: null
 category: biyoloji
-author: hamit-ispirlioglu-dr
-author_title: null
+author: hamit-ispirlioglu
+author_title: Dr.
 byline: null
 images:
 - bionik-teknigin-emrinde-1.webp
@@ -36,6 +36,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

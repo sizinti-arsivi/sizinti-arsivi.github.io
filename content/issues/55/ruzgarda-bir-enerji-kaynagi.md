@@ -11,8 +11,8 @@ page: 5
 page_end: 6
 section: null
 category: tabiat
-author: ahmet-meric-dr
-author_title: null
+author: ahmet-meric
+author_title: Dr.
 byline: null
 images:
 - ruzgarda-bir-enerji-kaynagi-1.webp
@@ -32,6 +32,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

@@ -1,7 +1,7 @@
 ---
 id: 1858
 source: cd-16-20
-title: Bosna-Hersek Ve Balkanlar
+title: Bosna-Hersek ve Balkanlar
 slug: bosna-hersek-ve-balkanlar
 issue: 201
 volume: 17
@@ -41,6 +41,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

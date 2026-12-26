@@ -1,7 +1,7 @@
 ---
 id: 769
 source: cd-06-10
-title: Akın Ve Akıncı Ruhu
+title: Akın ve Akıncı Ruhu
 slug: akin-ve-akinci-ruhu
 issue: 111
 volume: 10
@@ -37,6 +37,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

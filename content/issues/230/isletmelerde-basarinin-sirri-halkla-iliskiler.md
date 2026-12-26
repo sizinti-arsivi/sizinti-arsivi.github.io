@@ -1,7 +1,7 @@
 ---
 id: 240
 source: cd-16-20
-title: İşletmelerde Başarının Sırrı:Halkla İlişkiler
+title: 'İşletmelerde Başarının Sırrı: Halkla İlişkiler'
 slug: isletmelerde-basarinin-sirri-halkla-iliskiler
 issue: 230
 volume: 20
@@ -27,6 +27,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

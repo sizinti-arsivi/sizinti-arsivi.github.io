@@ -1,7 +1,7 @@
 ---
 id: 4529
 source: cd-16-20
-title: 'Balıklarda Gizli Zehir : Civa'
+title: 'Balıklarda Gizli Zehir: Civa'
 slug: baliklarda-gizli-zehir-civa
 issue: 187
 volume: 16
@@ -28,6 +28,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

@@ -1,7 +1,7 @@
 ---
 id: 1906
 source: cd-16-20
-title: Abdülhamid Han Ve Fotoğrafçılık
+title: Abdülhamid Han ve Fotoğrafçılık
 slug: abdulhamid-han-ve-fotografcilik
 issue: 203
 volume: 17
@@ -34,6 +34,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

@@ -1,7 +1,7 @@
 ---
 id: 554
 source: cd-16-20
-title: Kaos Ve Ramazanlaşan Ruhlar
+title: Kaos ve Ramazanlaşan Ruhlar
 slug: kaos-ve-ramazanlasan-ruhlar
 issue: 228
 volume: 19
@@ -49,6 +49,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   section: epub

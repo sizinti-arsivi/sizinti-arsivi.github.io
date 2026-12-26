@@ -1,7 +1,7 @@
 ---
 id: 433
 source: cd-16-20
-title: Kaos Ve Yeşeren Ümitler
+title: Kaos ve Yeşeren Ümitler
 slug: kaos-ve-yeseren-umitler
 issue: 220
 volume: 19
@@ -37,6 +37,8 @@ first_published_in: null
 republished_in:
 - 306
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   section: epub

@@ -46,6 +46,8 @@ first_published_in: null
 republished_in:
 - 372
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   section: cd

@@ -1,7 +1,7 @@
 ---
 id: 886
 source: cd-06-10
-title: İşkence Ve Psikolojik Tesirleri
+title: İşkence ve Psikolojik Tesirleri
 slug: iskence-ve-psikolojik-tesirleri
 issue: 117
 volume: 10
@@ -38,6 +38,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

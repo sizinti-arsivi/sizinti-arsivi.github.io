@@ -1,7 +1,7 @@
 ---
 id: 1776
 source: cd-16-20
-title: Üniversitelerimiz Ve Amerikan Üniversiteleri Arasında Karşılaştırma
+title: Üniversitelerimiz ve Amerikan Üniversiteleri Arasında Karşılaştırma
 slug: universitelerimiz-ve-amerikan-universiteleri-arasinda-karsilastirma
 issue: 197
 volume: 17
@@ -30,6 +30,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

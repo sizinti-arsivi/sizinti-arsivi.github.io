@@ -1,7 +1,7 @@
 ---
 id: 4008
 source: cd-06-10
-title: 'Pascal : Dünya Görüşü ve Şahsiyeti'
+title: 'Pascal: Dünya Görüşü ve Şahsiyeti'
 slug: pascal-dunya-gorusu-ve-sahsiyeti
 issue: 71
 volume: 6
@@ -52,6 +52,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

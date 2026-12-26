@@ -1,7 +1,7 @@
 ---
 id: 371
 source: cd-16-20
-title: Ben Ve dx
+title: Ben ve dx
 slug: ben-ve-dx
 issue: 239
 volume: 20
@@ -31,6 +31,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

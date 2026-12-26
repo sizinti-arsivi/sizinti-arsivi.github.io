@@ -1,7 +1,7 @@
 ---
 id: 1819
 source: cd-16-20
-title: Dehşet Ve Heyman
+title: Dehşet ve Heyman
 slug: dehset-ve-heyman
 issue: 199
 volume: 17
@@ -41,6 +41,8 @@ first_published_in: null
 republished_in:
 - 352
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   section: cd

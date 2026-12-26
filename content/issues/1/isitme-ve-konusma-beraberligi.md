@@ -1,7 +1,7 @@
 ---
 id: 3425
 source: cd-01-05
-title: İşitme Ve Konuşma Beraberliği
+title: İşitme ve Konuşma Beraberliği
 slug: isitme-ve-konusma-beraberligi
 issue: 1
 volume: 1
@@ -36,6 +36,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

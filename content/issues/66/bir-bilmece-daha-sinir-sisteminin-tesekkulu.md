@@ -1,7 +1,7 @@
 ---
 id: 3935
 source: cd-06-10
-title: 'Bir Bilmece Daha : Sinir Sisteminin Teşekkülü'
+title: 'Bir Bilmece Daha: Sinir Sisteminin Teşekkülü'
 slug: bir-bilmece-daha-sinir-sisteminin-tesekkulu
 issue: 66
 volume: 6
@@ -34,6 +34,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

@@ -29,6 +29,9 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check:
+- 'kept "Kominikasyon": the article text spells it the same way; check the printed title'
 sources:
   category: cd
   author: cd

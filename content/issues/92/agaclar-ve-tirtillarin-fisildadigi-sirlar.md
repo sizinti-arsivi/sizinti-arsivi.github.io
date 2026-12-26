@@ -1,7 +1,7 @@
 ---
 id: 5234
 source: cd-06-10
-title: Ağaçlar Ve Tırtılların Fısıldadığı Sırlar
+title: Ağaçlar ve Tırtılların Fısıldadığı Sırlar
 slug: agaclar-ve-tirtillarin-fisildadigi-sirlar
 issue: 92
 volume: 8
@@ -34,6 +34,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

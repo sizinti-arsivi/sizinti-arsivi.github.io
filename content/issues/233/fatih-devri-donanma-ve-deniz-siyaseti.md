@@ -1,7 +1,7 @@
 ---
 id: 285
 source: cd-16-20
-title: Fatih Devri Donanma Ve Deniz Siyaseti
+title: Fatih Devri Donanma ve Deniz Siyaseti
 slug: fatih-devri-donanma-ve-deniz-siyaseti
 issue: 233
 volume: 20
@@ -34,6 +34,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

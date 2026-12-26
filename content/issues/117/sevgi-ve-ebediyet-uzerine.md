@@ -1,7 +1,7 @@
 ---
 id: 897
 source: cd-06-10
-title: Sevgi Ve Ebediyet Üzerine
+title: Sevgi ve Ebediyet Üzerine
 slug: sevgi-ve-ebediyet-uzerine
 issue: 117
 volume: 10
@@ -36,6 +36,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

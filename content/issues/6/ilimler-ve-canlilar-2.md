@@ -28,6 +28,9 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check:
+- 'text starts mid-sentence ("ilimler ve canlılar ağ tabaka…"): compare with print'
 sources:
   category: cd
   author: cd

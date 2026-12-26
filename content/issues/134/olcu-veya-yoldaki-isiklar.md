@@ -9,11 +9,11 @@ year: 1990
 month: 3
 page: 82
 page_end: 83
-section: olcu
+section: null
 category: olcu
-author: m-fethullah-gulen
+author: sizinti
 author_title: null
-byline: Sızıntı
+byline: null
 images:
 - olcu-veya-yoldaki-isiklar-1.webp
 - olcu-veya-yoldaki-isiklar-2.webp
@@ -37,10 +37,13 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check:
+- check the printed author of the review
 sources:
   category: cd
-  section: cd
-  author: epub
+  section: fixes
+  author: fixes
   glosses: epub
 ---
 

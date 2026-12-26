@@ -1,7 +1,7 @@
 ---
 id: 5004
 source: cd-11-15
-title: 'Harika Bir Gıda : Süt'
+title: 'Harika Bir Gıda: Süt'
 slug: harika-bir-gida-sut
 issue: 176
 volume: 15
@@ -38,6 +38,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

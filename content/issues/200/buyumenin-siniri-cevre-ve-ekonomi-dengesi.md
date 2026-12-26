@@ -1,7 +1,7 @@
 ---
 id: 1843
 source: cd-16-20
-title: Büyümenin Sınırı "Çevre Ve Ekonomi Dengesi"
+title: Büyümenin Sınırı "Çevre ve Ekonomi Dengesi"
 slug: buyumenin-siniri-cevre-ve-ekonomi-dengesi
 issue: 200
 volume: 17
@@ -30,6 +30,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

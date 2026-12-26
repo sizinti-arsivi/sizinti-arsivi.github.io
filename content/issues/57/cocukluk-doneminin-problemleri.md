@@ -11,8 +11,8 @@ page: 16
 page_end: 19
 section: null
 category: pedagoji
-author: bulent-oran-dr
-author_title: null
+author: bulent-oran
+author_title: Dr.
 byline: null
 images:
 - cocukluk-doneminin-problemleri-1.webp
@@ -38,6 +38,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

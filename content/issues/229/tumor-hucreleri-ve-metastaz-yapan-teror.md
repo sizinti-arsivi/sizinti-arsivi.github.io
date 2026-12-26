@@ -1,7 +1,7 @@
 ---
 id: 220
 source: cd-16-20
-title: Tümör Hücreleri Ve Metastaz Yapan Terör
+title: Tümör Hücreleri ve Metastaz Yapan Terör
 slug: tumor-hucreleri-ve-metastaz-yapan-teror
 issue: 229
 volume: 20
@@ -39,6 +39,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

@@ -1,7 +1,7 @@
 ---
 id: 332
 source: cd-16-20
-title: Bir Oyun Ve Oyalanma Alanı
+title: Bir Oyun ve Oyalanma Alanı
 slug: bir-oyun-ve-oyalanma-alani
 issue: 236
 volume: 20
@@ -32,6 +32,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

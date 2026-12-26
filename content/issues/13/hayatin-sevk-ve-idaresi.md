@@ -1,7 +1,7 @@
 ---
 id: 3617
 source: cd-01-05
-title: Hayatın Sevk Ve İdaresi
+title: Hayatın Sevk ve İdaresi
 slug: hayatin-sevk-ve-idaresi
 issue: 13
 volume: 2
@@ -36,6 +36,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

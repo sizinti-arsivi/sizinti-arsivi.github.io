@@ -1,7 +1,7 @@
 ---
 id: 1813
 source: cd-16-20
-title: Gelişme Ufkunda İnsan Ve Çelik
+title: Gelişme Ufkunda İnsan ve Çelik
 slug: gelisme-ufkunda-insan-ve-celik
 issue: 199
 volume: 17
@@ -47,6 +47,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

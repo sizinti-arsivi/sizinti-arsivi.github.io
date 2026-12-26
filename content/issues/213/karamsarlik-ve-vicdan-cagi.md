@@ -1,7 +1,7 @@
 ---
 id: 2237
 source: cd-16-20
-title: Karamsarlık Ve Vicdan Çağı
+title: Karamsarlık ve Vicdan Çağı
 slug: karamsarlik-ve-vicdan-cagi
 issue: 213
 volume: 18
@@ -44,6 +44,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   section: epub

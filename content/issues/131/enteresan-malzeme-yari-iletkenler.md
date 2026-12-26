@@ -1,7 +1,7 @@
 ---
 id: 4774
 source: cd-11-15
-title: 'Enteresan Malzeme : Yarı İletkenler'
+title: 'Enteresan Malzeme: Yarı İletkenler'
 slug: enteresan-malzeme-yari-iletkenler
 issue: 131
 volume: 11
@@ -33,6 +33,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

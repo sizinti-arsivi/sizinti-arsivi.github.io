@@ -1,7 +1,7 @@
 ---
 id: 4933
 source: cd-11-15
-title: Sizinti 14 Yaşında
+title: Sızıntı 14 Yaşında
 slug: sizinti-14-yasinda
 issue: 157
 volume: 14
@@ -40,6 +40,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

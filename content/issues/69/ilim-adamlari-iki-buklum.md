@@ -11,8 +11,8 @@ page: 12
 page_end: 15
 section: null
 category: din-ve-ahlak
-author: suat-yildirim-doc-dr
-author_title: null
+author: suat-yildirim
+author_title: Doç. Dr.
 byline: null
 images:
 - ilim-adamlari-iki-buklum-1.webp
@@ -54,6 +54,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

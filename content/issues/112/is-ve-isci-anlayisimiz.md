@@ -1,7 +1,7 @@
 ---
 id: 785
 source: cd-06-10
-title: İş Ve İşçi Anlayışımız
+title: İş ve İşçi Anlayışımız
 slug: is-ve-isci-anlayisimiz
 issue: 112
 volume: 10
@@ -49,6 +49,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

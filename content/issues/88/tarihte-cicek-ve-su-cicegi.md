@@ -1,7 +1,7 @@
 ---
 id: 1476
 source: cd-06-10
-title: Tarihte Çiçek Ve Su Çiçeği
+title: Tarihte Çiçek ve Su Çiçeği
 slug: tarihte-cicek-ve-su-cicegi
 issue: 88
 volume: 8
@@ -36,6 +36,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

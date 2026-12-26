@@ -1,7 +1,7 @@
 ---
 id: 380
 source: cd-16-20
-title: Bilgisayar Ağları Ve Güvenirlik
+title: Bilgisayar Ağları ve Güvenirlik
 slug: bilgisayar-aglari-ve-guvenirlik
 issue: 240
 volume: 20
@@ -24,6 +24,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

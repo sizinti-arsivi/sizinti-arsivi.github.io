@@ -1,7 +1,7 @@
 ---
 id: 1572
 source: cd-06-10
-title: Fıtrat Ve Giyim Tıbbı
+title: Fıtrat ve Giyim Tıbbı
 slug: fitrat-ve-giyim-tibbi
 issue: 95
 volume: 8
@@ -31,6 +31,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

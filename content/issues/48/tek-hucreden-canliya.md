@@ -11,8 +11,8 @@ page: 28
 page_end: 29
 section: null
 category: biyoloji
-author: tuba-korkmaz-doc-dr
-author_title: null
+author: tuba-korkmaz
+author_title: Doç. Dr.
 byline: null
 images:
 - tek-hucreden-canliya-1.webp
@@ -38,6 +38,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

@@ -1,7 +1,7 @@
 ---
 id: 4523
 source: cd-16-20
-title: 'Vücut ve Zaman -3 : Göz Kırpma'
+title: 'Vücut ve Zaman -3: Göz Kırpma'
 slug: vucut-ve-zaman-3-goz-kirpma
 issue: 187
 volume: 16
@@ -31,6 +31,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

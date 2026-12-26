@@ -1,7 +1,7 @@
 ---
 id: 4471
 source: cd-16-20
-title: 'Ruhumuzun Topraktaki Heykeli : Mimarimiz'
+title: 'Ruhumuzun Topraktaki Heykeli: Mimarimiz'
 slug: ruhumuzun-topraktaki-heykeli-mimarimiz
 issue: 183
 volume: 16
@@ -45,6 +45,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

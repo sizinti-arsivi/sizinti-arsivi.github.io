@@ -1,7 +1,7 @@
 ---
 id: 948
 source: cd-06-10
-title: Sinan Ve Gurbetteki Eserleri
+title: Sinan ve Gurbetteki Eserleri
 slug: sinan-ve-gurbetteki-eserleri
 issue: 120
 volume: 10
@@ -62,6 +62,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

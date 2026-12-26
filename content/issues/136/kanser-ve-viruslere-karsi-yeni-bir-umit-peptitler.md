@@ -1,7 +1,7 @@
 ---
 id: 1016
 source: cd-11-15
-title: Kanser ve Virüslere Karşı Yeni Bir Ümit ::Peptitler
+title: 'Kanser ve Virüslere Karşı Yeni Bir Ümit: Peptitler'
 slug: kanser-ve-viruslere-karsi-yeni-bir-umit-peptitler
 issue: 136
 volume: 12
@@ -28,6 +28,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

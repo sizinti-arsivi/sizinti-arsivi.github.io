@@ -11,8 +11,8 @@ page: 14
 page_end: 15
 section: null
 category: zooloji
-author: kadir-namli-dr
-author_title: null
+author: kadir-namli
+author_title: Dr.
 byline: null
 images:
 - kaptan-o-olunca-1.webp
@@ -25,6 +25,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

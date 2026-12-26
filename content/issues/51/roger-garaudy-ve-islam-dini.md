@@ -11,8 +11,8 @@ page: 13
 page_end: 20
 section: null
 category: inceleme
-author: suat-yildirim-doc-dr
-author_title: null
+author: suat-yildirim
+author_title: Doç. Dr.
 byline: null
 images:
 - roger-garaudy-ve-islam-dini-1.webp
@@ -53,6 +53,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

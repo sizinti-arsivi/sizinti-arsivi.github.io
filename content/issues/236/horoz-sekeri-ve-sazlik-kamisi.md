@@ -1,7 +1,7 @@
 ---
 id: 330
 source: cd-16-20
-title: Horoz Şekeri Ve Sazlık Kamışı
+title: Horoz Şekeri ve Sazlık Kamışı
 slug: horoz-sekeri-ve-sazlik-kamisi
 issue: 236
 volume: 20
@@ -25,6 +25,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

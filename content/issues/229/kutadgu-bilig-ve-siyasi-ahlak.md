@@ -1,7 +1,7 @@
 ---
 id: 235
 source: cd-16-20
-title: Kutadgu Bilig Ve Siyasi Ahlak
+title: Kutadgu Bilig ve Siyasi Ahlak
 slug: kutadgu-bilig-ve-siyasi-ahlak
 issue: 229
 volume: 20
@@ -52,6 +52,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

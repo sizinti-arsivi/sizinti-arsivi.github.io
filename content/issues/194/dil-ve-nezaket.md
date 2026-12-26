@@ -1,7 +1,7 @@
 ---
 id: 1720
 source: cd-16-20
-title: Dil Ve Nezaket
+title: Dil ve Nezaket
 slug: dil-ve-nezaket
 issue: 194
 volume: 17
@@ -33,6 +33,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

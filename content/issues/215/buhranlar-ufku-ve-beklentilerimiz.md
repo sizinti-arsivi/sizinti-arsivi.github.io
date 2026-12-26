@@ -1,7 +1,7 @@
 ---
 id: 2197
 source: cd-16-20
-title: Buhranlar Ufku Ve Beklentilerimiz
+title: Buhranlar Ufku ve Beklentilerimiz
 slug: buhranlar-ufku-ve-beklentilerimiz
 issue: 215
 volume: 18
@@ -50,6 +50,8 @@ first_published_in: null
 republished_in:
 - 429
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   section: epub

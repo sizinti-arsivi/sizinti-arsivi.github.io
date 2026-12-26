@@ -1,7 +1,7 @@
 ---
 id: 388
 source: cd-16-20
-title: Buhran Ve Kahramanlar
+title: Buhran ve Kahramanlar
 slug: buhran-ve-kahramanlar
 issue: 217
 volume: 19
@@ -38,6 +38,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   section: epub

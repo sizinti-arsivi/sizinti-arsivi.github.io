@@ -1,7 +1,7 @@
 ---
 id: 456
 source: cd-16-20
-title: Hayatın Temel Nirengisi:DENGE
+title: 'Hayatın Temel Nirengisi: DENGE'
 slug: hayatin-temel-nirengisi-denge
 issue: 221
 volume: 19
@@ -32,6 +32,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

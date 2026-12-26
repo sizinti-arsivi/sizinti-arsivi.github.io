@@ -1,7 +1,7 @@
 ---
 id: 1839
 source: cd-16-20
-title: Stres Ve Çareleri
+title: Stres ve Çareleri
 slug: stres-ve-careleri
 issue: 200
 volume: 17
@@ -37,6 +37,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

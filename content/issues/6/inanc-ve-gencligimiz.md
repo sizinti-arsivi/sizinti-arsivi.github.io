@@ -1,7 +1,7 @@
 ---
 id: 3346
 source: cd-01-05
-title: İnanç Ve Gençliğimiz
+title: İnanç ve Gençliğimiz
 slug: inanc-ve-gencligimiz
 issue: 6
 volume: 1
@@ -35,6 +35,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

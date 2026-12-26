@@ -1,7 +1,7 @@
 ---
 id: 528
 source: cd-16-20
-title: İçi Dışı Yumuşak Omurgasız:AHTAPOT
+title: 'İçi Dışı Yumuşak Omurgasız: AHTAPOT'
 slug: ici-disi-yumusak-omurgasiz-ahtapot
 issue: 226
 volume: 19
@@ -35,6 +35,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

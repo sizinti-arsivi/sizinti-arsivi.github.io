@@ -1,7 +1,7 @@
 ---
 id: 4947
 source: cd-11-15
-title: 'Hakperest Bir Batılı : "Kur''''an Allah Kelamı"'
+title: 'Hakperest Bir Batılı: "Kur''''an Allah Kelamı"'
 slug: hakperest-bir-batili-kuran-allah-kelami
 issue: 158
 volume: 14
@@ -44,6 +44,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

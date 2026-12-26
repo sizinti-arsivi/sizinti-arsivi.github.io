@@ -1,7 +1,7 @@
 ---
 id: 230
 source: cd-16-20
-title: Diz Eklemi Ve Bağları
+title: Diz Eklemi ve Bağları
 slug: diz-eklemi-ve-baglari
 issue: 229
 volume: 20
@@ -30,6 +30,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

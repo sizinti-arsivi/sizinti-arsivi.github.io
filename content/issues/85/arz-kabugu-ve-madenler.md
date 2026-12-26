@@ -1,7 +1,7 @@
 ---
 id: 1417
 source: cd-06-10
-title: Arz Kabuğu Ve Madenler
+title: Arz Kabuğu ve Madenler
 slug: arz-kabugu-ve-madenler
 issue: 85
 volume: 8
@@ -32,6 +32,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

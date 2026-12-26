@@ -1,7 +1,7 @@
 ---
 id: 1750
 source: cd-16-20
-title: Acı Gerçekler Ve Ümit Dünyamız
+title: Acı Gerçekler ve Ümit Dünyamız
 slug: aci-gercekler-ve-umit-dunyamiz
 issue: 196
 volume: 17
@@ -38,6 +38,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   section: epub

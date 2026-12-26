@@ -1,7 +1,7 @@
 ---
 id: 1569
 source: cd-06-10
-title: Kar, Bitkileri Ve Hayvanları Nasıl Muhafaza Eder
+title: Kar, Bitkileri ve Hayvanları Nasıl Muhafaza Eder
 slug: kar-bitkileri-ve-hayvanlari-nasil-muhafaza-eder
 issue: 95
 volume: 8
@@ -29,6 +29,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

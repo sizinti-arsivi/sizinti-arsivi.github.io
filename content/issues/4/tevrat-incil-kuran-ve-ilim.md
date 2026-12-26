@@ -1,7 +1,7 @@
 ---
 id: 3466
 source: cd-01-05
-title: Tevrat,İncil, Kur'an Ve İlim
+title: Tevrat,İncil, Kur'an ve İlim
 slug: tevrat-incil-kuran-ve-ilim
 issue: 4
 volume: 1
@@ -11,8 +11,8 @@ page: 8
 page_end: 12
 section: null
 category: din-ve-ahlak
-author: suat-yildirim-doc-dr
-author_title: null
+author: suat-yildirim
+author_title: Doç. Dr.
 byline: null
 images:
 - tevrat-incil-kuran-ve-ilim-1.webp
@@ -46,6 +46,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

@@ -1,7 +1,7 @@
 ---
 id: 950
 source: cd-06-10
-title: Kansere Şifa Vücudumuzda:CİF
+title: 'Kansere Şifa Vücudumuzda: CİF'
 slug: kansere-sifa-vucudumuzda-cif
 issue: 120
 volume: 10
@@ -22,6 +22,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

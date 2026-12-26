@@ -1,7 +1,7 @@
 ---
 id: 4564
 source: cd-16-20
-title: 'Vücut ve Zaman - 5 : Saniyeler İçinde Vücutta Olup Bitenler'
+title: 'Vücut ve Zaman - 5: Saniyeler İçinde Vücutta Olup Bitenler'
 slug: vucut-ve-zaman-5-saniyeler-icinde-vucutta-olup-bitenler
 issue: 189
 volume: 16
@@ -31,6 +31,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

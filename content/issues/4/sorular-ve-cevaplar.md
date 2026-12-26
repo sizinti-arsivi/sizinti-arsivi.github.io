@@ -1,7 +1,7 @@
 ---
 id: 3461
 source: cd-01-05
-title: Sorular Ve Cevaplar
+title: Sorular ve Cevaplar
 slug: sorular-ve-cevaplar
 issue: 4
 volume: 1
@@ -47,6 +47,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

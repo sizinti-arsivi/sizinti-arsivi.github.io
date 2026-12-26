@@ -1,7 +1,7 @@
 ---
 id: 4484
 source: cd-16-20
-title: 'İktisadi Bünyenin Kanseri : FAİZ'
+title: 'İktisadi Bünyenin Kanseri: FAİZ'
 slug: iktisadi-bunyenin-kanseri-faiz
 issue: 184
 volume: 16
@@ -36,6 +36,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

@@ -1,7 +1,7 @@
 ---
 id: 581
 source: cd-01-05
-title: Zaman Ve İnsan
+title: Zaman ve İnsan
 slug: zaman-ve-insan
 issue: 25
 volume: 3
@@ -25,6 +25,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

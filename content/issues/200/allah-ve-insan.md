@@ -1,7 +1,7 @@
 ---
 id: 1841
 source: cd-16-20
-title: Allah Ve İnsan
+title: Allah ve İnsan
 slug: allah-ve-insan
 issue: 200
 volume: 17
@@ -31,6 +31,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

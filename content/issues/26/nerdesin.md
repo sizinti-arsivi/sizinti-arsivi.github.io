@@ -1,7 +1,7 @@
 ---
 id: 586
 source: cd-01-05
-title: nerdesin
+title: Nerdesin?
 slug: nerdesin
 issue: 26
 volume: 3
@@ -41,6 +41,9 @@ first_published_in: null
 republished_in:
 - 339
 audio: null
+text_missing: null
+to_check:
+- 'title unified with "Nerdesin?" (question mark added): check the printed title'
 sources:
   category: cd
   section: epub

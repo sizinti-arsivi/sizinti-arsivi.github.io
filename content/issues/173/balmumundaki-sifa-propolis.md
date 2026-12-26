@@ -1,7 +1,7 @@
 ---
 id: 5180
 source: cd-11-15
-title: 'Balmumundaki Şifa : Propolis'
+title: 'Balmumundaki Şifa: Propolis'
 slug: balmumundaki-sifa-propolis
 issue: 173
 volume: 15
@@ -32,6 +32,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

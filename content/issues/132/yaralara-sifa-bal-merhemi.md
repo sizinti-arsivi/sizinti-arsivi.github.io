@@ -1,7 +1,7 @@
 ---
 id: 4804
 source: cd-11-15
-title: 'Yaralara Şifa : Bal Merhemi'
+title: 'Yaralara Şifa: Bal Merhemi'
 slug: yaralara-sifa-bal-merhemi
 issue: 132
 volume: 11
@@ -26,6 +26,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

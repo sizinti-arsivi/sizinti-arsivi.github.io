@@ -1,7 +1,7 @@
 ---
 id: 513
 source: cd-16-20
-title: Kutup Dinozorları Ve Soru İşaretleri
+title: Kutup Dinozorları ve Soru İşaretleri
 slug: kutup-dinozorlari-ve-soru-isaretleri
 issue: 225
 volume: 19
@@ -37,6 +37,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

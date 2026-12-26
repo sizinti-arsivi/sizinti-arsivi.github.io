@@ -1,7 +1,7 @@
 ---
 id: 1654
 source: cd-16-20
-title: His Ve Düşünece Ufku
+title: His ve Düşünece Ufku
 slug: his-ve-dusunece-ufku
 issue: 229
 volume: 20
@@ -41,6 +41,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

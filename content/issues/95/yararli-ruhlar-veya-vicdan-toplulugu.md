@@ -1,7 +1,7 @@
 ---
 id: 1559
 source: cd-06-10
-title: Yararlı Ruhlar Veya Vicdan Topluluğu
+title: Yararlı Ruhlar veya Vicdan Topluluğu
 slug: yararli-ruhlar-veya-vicdan-toplulugu
 issue: 95
 volume: 8
@@ -38,6 +38,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   section: epub

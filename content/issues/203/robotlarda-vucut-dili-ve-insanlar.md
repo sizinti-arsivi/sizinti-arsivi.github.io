@@ -1,7 +1,7 @@
 ---
 id: 1902
 source: cd-16-20
-title: Robotlarda Vücut Dili Ve İnsanlar
+title: Robotlarda Vücut Dili ve İnsanlar
 slug: robotlarda-vucut-dili-ve-insanlar
 issue: 203
 volume: 17
@@ -27,6 +27,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

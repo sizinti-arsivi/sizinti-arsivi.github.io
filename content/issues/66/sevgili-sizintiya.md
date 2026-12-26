@@ -1,7 +1,7 @@
 ---
 id: 3936
 source: cd-06-10
-title: Sevgili Sızıntıya
+title: Sevgili Sızıntı'ya
 slug: sevgili-sizintiya
 issue: 66
 volume: 6
@@ -29,6 +29,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

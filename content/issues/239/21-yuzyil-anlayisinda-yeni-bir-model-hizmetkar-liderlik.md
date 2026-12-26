@@ -1,7 +1,7 @@
 ---
 id: 364
 source: cd-16-20
-title: 21.Yüzyıl Anlayışında Yeni Bir Model:Hizmetkâr Liderlik
+title: '21.Yüzyıl Anlayışında Yeni Bir Model: Hizmetkâr Liderlik'
 slug: 21-yuzyil-anlayisinda-yeni-bir-model-hizmetkar-liderlik
 issue: 239
 volume: 20
@@ -33,6 +33,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

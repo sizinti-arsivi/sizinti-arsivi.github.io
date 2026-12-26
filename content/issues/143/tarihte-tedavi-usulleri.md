@@ -1,7 +1,7 @@
 ---
 id: 1157
 source: cd-11-15
-title: Tarihte Tedâvi Usülleri
+title: Tarihte Tedâvi Usulleri
 slug: tarihte-tedavi-usulleri
 issue: 143
 volume: 12
@@ -34,6 +34,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

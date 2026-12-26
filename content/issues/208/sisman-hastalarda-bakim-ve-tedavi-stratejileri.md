@@ -1,7 +1,7 @@
 ---
 id: 2354
 source: cd-16-20
-title: Şişman Hastalarda Bakım Ve Tedavi Stratejileri
+title: Şişman Hastalarda Bakım ve Tedavi Stratejileri
 slug: sisman-hastalarda-bakim-ve-tedavi-stratejileri
 issue: 208
 volume: 18
@@ -41,6 +41,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

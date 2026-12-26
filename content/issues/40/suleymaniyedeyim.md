@@ -11,8 +11,8 @@ page: 14
 page_end: 15
 section: null
 category: siir
-author: selahaddin-bayraktar-dr
-author_title: null
+author: selahaddin-bayraktar
+author_title: Dr.
 byline: null
 images:
 - suleymaniyedeyim-1.webp
@@ -20,6 +20,8 @@ glosses: {}
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

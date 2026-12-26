@@ -1,7 +1,7 @@
 ---
 id: 4649
 source: cd-11-15
-title: 'Büyük Bir Milli Kültür Unsurumuz : Türk Musikisi'
+title: 'Büyük Bir Milli Kültür Unsurumuz: Türk Musikisi'
 slug: buyuk-bir-milli-kultur-unsurumuz-turk-musikisi
 issue: 123
 volume: 11
@@ -35,6 +35,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

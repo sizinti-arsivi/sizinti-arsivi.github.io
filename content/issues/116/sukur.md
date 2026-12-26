@@ -11,8 +11,8 @@ page: 326
 page_end: 326
 section: null
 category: edebiyat
-author: yalkin-bektore-op-dr
-author_title: null
+author: yalkin-bektore
+author_title: Op. Dr.
 byline: null
 images:
 - sukur-1.webp
@@ -24,6 +24,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

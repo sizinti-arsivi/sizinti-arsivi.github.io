@@ -1,7 +1,7 @@
 ---
 id: 735
 source: cd-06-10
-title: Erozyonlar Ve Millet Ruhu
+title: Erozyonlar ve Millet Ruhu
 slug: erozyonlar-ve-millet-ruhu
 issue: 110
 volume: 10
@@ -37,6 +37,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   section: epub

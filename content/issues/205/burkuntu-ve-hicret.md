@@ -1,7 +1,7 @@
 ---
 id: 2403
 source: cd-16-20
-title: Burkuntu Ve Hicret
+title: Burkuntu ve Hicret
 slug: burkuntu-ve-hicret
 issue: 205
 volume: 18
@@ -32,6 +32,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

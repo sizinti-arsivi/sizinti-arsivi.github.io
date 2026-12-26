@@ -1,7 +1,7 @@
 ---
 id: 4549
 source: cd-16-20
-title: 'Vücut ve Zaman - 4 : Refleksler'
+title: 'Vücut ve Zaman - 4: Refleksler'
 slug: vucut-ve-zaman-4-refleksler
 issue: 188
 volume: 16
@@ -42,6 +42,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

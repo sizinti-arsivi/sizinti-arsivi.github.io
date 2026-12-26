@@ -1,7 +1,7 @@
 ---
 id: 392
 source: cd-16-20
-title: Şinasî'nin Bir Kasidesi Ve Mustafa Reşit Paşa
+title: Şinasî'nin Bir Kasidesi ve Mustafa Reşit Paşa
 slug: sinasinin-bir-kasidesi-ve-mustafa-resit-pasa
 issue: 217
 volume: 19
@@ -56,6 +56,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

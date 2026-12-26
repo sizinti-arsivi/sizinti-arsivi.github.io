@@ -1,7 +1,7 @@
 ---
 id: 2226
 source: cd-16-20
-title: Ruh Ufku Veya Metafizik Düşünce
+title: Ruh Ufku veya Metafizik Düşünce
 slug: ruh-ufku-veya-metafizik-dusunce
 issue: 214
 volume: 18
@@ -47,6 +47,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   section: epub

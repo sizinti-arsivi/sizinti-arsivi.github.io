@@ -1,7 +1,7 @@
 ---
 id: 724
 source: cd-06-10
-title: Harika Uzuv Beyin Ve Bilgisayar
+title: Harika Uzuv Beyin ve Bilgisayar
 slug: harika-uzuv-beyin-ve-bilgisayar
 issue: 109
 volume: 10
@@ -35,6 +35,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

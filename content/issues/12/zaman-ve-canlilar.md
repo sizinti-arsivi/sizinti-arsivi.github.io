@@ -1,7 +1,7 @@
 ---
 id: 3500
 source: cd-01-05
-title: Zaman Ve Canlılar
+title: Zaman ve Canlılar
 slug: zaman-ve-canlilar
 issue: 12
 volume: 1
@@ -30,6 +30,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

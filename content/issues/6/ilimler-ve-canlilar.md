@@ -1,7 +1,7 @@
 ---
 id: 3349
 source: cd-01-05
-title: İlimler Ve Canlılar
+title: İlimler ve Canlılar
 slug: ilimler-ve-canlilar
 issue: 6
 volume: 1
@@ -32,6 +32,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

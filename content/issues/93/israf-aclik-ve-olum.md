@@ -1,7 +1,7 @@
 ---
 id: 1526
 source: cd-06-10
-title: İsraf Açlık Ve Ölüm
+title: İsraf Açlık ve Ölüm
 slug: israf-aclik-ve-olum
 issue: 93
 volume: 8
@@ -24,6 +24,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

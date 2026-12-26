@@ -1,7 +1,7 @@
 ---
 id: 1606
 source: cd-06-10
-title: Challenger Ve Düşündürdükleri
+title: Challenger ve Düşündürdükleri
 slug: challenger-ve-dusundurdukleri
 issue: 96
 volume: 8
@@ -33,6 +33,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

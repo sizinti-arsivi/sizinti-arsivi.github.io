@@ -1,5 +1,5 @@
 ---
-id: 1416
+id: 5260
 source: cd-06-10
 title: Penceredeki İşaretçiler
 slug: penceredeki-isaretciler
@@ -34,6 +34,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   section: cd
@@ -49,4 +51,8 @@ Evet, madde ve sebeblerin çeşitli terkip ve çözülmelerde birer eleman olara
 
 Yıldızların ibretli seyahatından, bulutların gayelerle yüklü tatlı tatlı gürlemelerine, fırtınaların O’na ait kokular sürünüp esmelerinden, çiçeklerin tozuyup yine O’na ait rayihalarla her yerde gezmelerine, atmosferin, bizim ve diğer canlıların hava ihtiyacına hazinedarlıkda bulunmasından, şefkatle yere inen yağmur damlalarına dayelik etmesine kadar, her yerde ve her hadiseyle çok geniş bir rahmet, bir ihsan, bir inayet ve bir hikmet müşahede edilmektedir.
 
-Demek, eşyadaki bütün bu süslü, zinetli vaziyetler, bu başdöndürücü hal ve keyfiyetler, bu birbirine tebessüm edip yardıma koşmalar o Rahmet ve Hikmeti Sonsu2a açılan birer penceredirler ki, bu pencerelerden bakar, her biri birer hikmet goncası olan O’nun sanatlarını seyreder ve vecdle kendimizden geçeriz.
+Demek, eşyadaki bütün bu süslü, zinetli vaziyetler, bu başdöndürücü hal ve keyfiyetler, bu birbirine tebessüm edip yardıma koşmalar o Rahmet ve Hikmeti Sonsua açılan birer penceredirler ki, bu pencerelerden bakar, her biri birer hikmet goncası olan O’nun sanatlarını seyreder ve vecdle kendimizden geçeriz.
+
+İnsan vücüdunda koku alan hücrelerin kapladığı saha ancak birkaç cm<sup>2</sup>'dir. Halbuki koku hassasına sahip 1.000.000 kadar madde vardır ve bunlar arasında aynı kokuya sahip iki madde yoktur. Burnumuza koku alam hassasının verilmesi ne büyük bir nimet, bunun için yeryüzünün rengarenk çiçeklerle süslenmesi ne büyük bir lütuftur.
+
+Galaksilerdeki eşsiz ahengin Sahibi, has mahlukları için bir beşik olarak yarattığı arzımızın üzerini bulutlardan yaptığı bir örtü ile muhafaza ederken, aynı zamanda yeryüzünde ellerini açmış, rahmet bekleyen nebatatın ihtiyacını da yağmur damlaları ve yıldırımlarla doyurup, yayılıp arzı endam etmeleri için rüzgarı da onların emrine musahhar kılmıştır.

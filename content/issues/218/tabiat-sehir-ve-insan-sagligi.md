@@ -1,7 +1,7 @@
 ---
 id: 401
 source: cd-16-20
-title: Tabiat,Şehir Ve İnsan Sağlığı
+title: Tabiat,Şehir ve İnsan Sağlığı
 slug: tabiat-sehir-ve-insan-sagligi
 issue: 218
 volume: 19
@@ -43,6 +43,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

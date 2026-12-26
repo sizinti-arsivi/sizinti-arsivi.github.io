@@ -1,7 +1,7 @@
 ---
 id: 1439
 source: cd-06-10
-title: Mesane Ve Ayakta İdrar
+title: Mesane ve Ayakta İdrar
 slug: mesane-ve-ayakta-idrar
 issue: 86
 volume: 8
@@ -28,6 +28,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

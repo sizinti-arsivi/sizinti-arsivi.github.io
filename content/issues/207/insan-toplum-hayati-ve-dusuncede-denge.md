@@ -1,7 +1,7 @@
 ---
 id: 2361
 source: cd-16-20
-title: İnsan,Toplum Hayatı Ve Düşüncede Denge
+title: İnsan,Toplum Hayatı ve Düşüncede Denge
 slug: insan-toplum-hayati-ve-dusuncede-denge
 issue: 207
 volume: 18
@@ -50,6 +50,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

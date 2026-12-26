@@ -1,7 +1,7 @@
 ---
 id: 818
 source: cd-06-10
-title: Enerji Ve Günlük Hayatımız
+title: Enerji ve Günlük Hayatımız
 slug: enerji-ve-gunluk-hayatimiz
 issue: 113
 volume: 10
@@ -36,6 +36,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

@@ -1,7 +1,7 @@
 ---
 id: 1921
 source: cd-16-20
-title: İnsanın Sağlık Sigortası:Düzenli Egzersiz
+title: 'İnsanın Sağlık Sigortası: Düzenli Egzersiz'
 slug: insanin-saglik-sigortasi-duzenli-egzersiz
 issue: 204
 volume: 17
@@ -36,6 +36,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

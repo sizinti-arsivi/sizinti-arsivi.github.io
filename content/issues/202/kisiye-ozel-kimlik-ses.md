@@ -1,7 +1,7 @@
 ---
 id: 1877
 source: cd-16-20
-title: Kişiye Özel Kimlik:Ses
+title: 'Kişiye Özel Kimlik: Ses'
 slug: kisiye-ozel-kimlik-ses
 issue: 202
 volume: 17
@@ -34,6 +34,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

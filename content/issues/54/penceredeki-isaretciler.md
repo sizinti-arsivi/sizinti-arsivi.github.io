@@ -1,7 +1,7 @@
 ---
 id: 3242
 source: cd-01-05
-title: Penceredeki işaretçiler
+title: Penceredeki İşaretçiler
 slug: penceredeki-isaretciler
 issue: 54
 volume: 5
@@ -21,6 +21,8 @@ glosses: {}
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   section: cd

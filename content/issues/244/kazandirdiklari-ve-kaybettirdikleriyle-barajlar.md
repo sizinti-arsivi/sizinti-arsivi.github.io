@@ -11,8 +11,8 @@ page: 5
 page_end: 9
 section: null
 category: inceleme
-author: ridvan-ozel-ins-yuk-muh
-author_title: null
+author: ridvan-ozel
+author_title: İnş.Yük.Müh.
 byline: null
 images:
 - kazandirdiklari-ve-kaybettirdikleriyle-barajlar-1.webp
@@ -41,6 +41,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

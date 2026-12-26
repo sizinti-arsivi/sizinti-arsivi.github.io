@@ -1,7 +1,7 @@
 ---
 id: 778
 source: cd-06-10
-title: Tolstoy Ve İç Hesaplaşmaları
+title: Tolstoy ve İç Hesaplaşmaları
 slug: tolstoy-ve-ic-hesaplasmalari
 issue: 111
 volume: 10
@@ -52,6 +52,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

@@ -1,7 +1,7 @@
 ---
 id: 3464
 source: cd-01-05
-title: Canlılarda Soğuk Ve Sıcağa Karşı Korunma Mekanizması
+title: Canlılarda Soğuk ve Sıcağa Karşı Korunma Mekanizması
 slug: canlilarda-soguk-ve-sicaga-karsi-korunma-mekanizmasi
 issue: 4
 volume: 1
@@ -35,6 +35,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

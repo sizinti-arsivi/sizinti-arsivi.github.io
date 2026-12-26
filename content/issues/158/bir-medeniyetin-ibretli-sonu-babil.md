@@ -1,7 +1,7 @@
 ---
 id: 4906
 source: cd-11-15
-title: 'Bir Medeniyetin İbretli Sonu : Babil'
+title: 'Bir Medeniyetin İbretli Sonu: Babil'
 slug: bir-medeniyetin-ibretli-sonu-babil
 issue: 158
 volume: 14
@@ -36,6 +36,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

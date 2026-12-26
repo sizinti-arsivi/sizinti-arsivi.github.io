@@ -11,8 +11,8 @@ page: 23
 page_end: 26
 section: null
 category: botanik
-author: tuba-ozadali-doc-dr
-author_title: null
+author: tuba-ozadali
+author_title: Doç. Dr.
 byline: null
 images:
 - sirli-bitkiler-ve-tersyuz-edilen-adaptasyon-1.webp
@@ -37,6 +37,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

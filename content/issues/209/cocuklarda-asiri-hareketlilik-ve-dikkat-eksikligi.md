@@ -1,7 +1,7 @@
 ---
 id: 2336
 source: cd-16-20
-title: Çocuklarda Aşırı Hareketlilik Ve Dikkat Eksikliği
+title: Çocuklarda Aşırı Hareketlilik ve Dikkat Eksikliği
 slug: cocuklarda-asiri-hareketlilik-ve-dikkat-eksikligi
 issue: 209
 volume: 18
@@ -28,6 +28,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

@@ -1,7 +1,7 @@
 ---
 id: 4470
 source: cd-16-20
-title: 'Arzın Derinliklerine Doğru : Ateş Çukurları'
+title: 'Arzın Derinliklerine Doğru: Ateş Çukurları'
 slug: arzin-derinliklerine-dogru-ates-cukurlari
 issue: 183
 volume: 16
@@ -30,6 +30,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

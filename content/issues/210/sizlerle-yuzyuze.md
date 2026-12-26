@@ -1,7 +1,7 @@
 ---
 id: 2317
 source: cd-16-20
-title: Sizlerle YüzYüze
+title: Sizlerle Yüzyüze
 slug: sizlerle-yuzyuze
 issue: 210
 volume: 18
@@ -31,6 +31,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

@@ -1,7 +1,7 @@
 ---
 id: 301
 source: cd-16-20
-title: Akupunktur Ve Çin Tıbbının Tarihi Gelişimi
+title: Akupunktur ve Çin Tıbbının Tarihi Gelişimi
 slug: akupunktur-ve-cin-tibbinin-tarihi-gelisimi
 issue: 234
 volume: 20
@@ -44,6 +44,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

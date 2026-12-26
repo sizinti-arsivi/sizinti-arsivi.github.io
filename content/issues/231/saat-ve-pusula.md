@@ -1,7 +1,7 @@
 ---
 id: 267
 source: cd-16-20
-title: Saat Ve Pusula
+title: Saat ve Pusula
 slug: saat-ve-pusula
 issue: 231
 volume: 20
@@ -32,6 +32,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

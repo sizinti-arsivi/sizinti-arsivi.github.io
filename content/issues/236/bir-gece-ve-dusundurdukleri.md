@@ -1,7 +1,7 @@
 ---
 id: 333
 source: cd-16-20
-title: Bir Gece Ve Düşündürdükleri
+title: Bir Gece ve Düşündürdükleri
 slug: bir-gece-ve-dusundurdukleri
 issue: 236
 volume: 20
@@ -37,6 +37,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

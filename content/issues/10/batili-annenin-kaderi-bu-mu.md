@@ -11,8 +11,8 @@ page: 4
 page_end: 4
 section: null
 category: inceleme
-author: paul-ernest-adolphe-prof-dr
-author_title: null
+author: paul-ernest-adolphe
+author_title: Prof. Dr.
 byline: null
 images:
 - batili-annenin-kaderi-bu-mu-1.webp
@@ -20,6 +20,8 @@ glosses: {}
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

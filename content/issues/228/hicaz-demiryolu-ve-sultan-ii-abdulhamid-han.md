@@ -1,7 +1,7 @@
 ---
 id: 557
 source: cd-16-20
-title: Hicaz Demiryolu Ve Sultan II.Abdülhamid Han
+title: Hicaz Demiryolu ve Sultan II.Abdülhamid Han
 slug: hicaz-demiryolu-ve-sultan-ii-abdulhamid-han
 issue: 228
 volume: 19
@@ -44,6 +44,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

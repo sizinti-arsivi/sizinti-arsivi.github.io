@@ -1,7 +1,7 @@
 ---
 id: 1816
 source: cd-16-20
-title: Yakup Kadri,Yaban Ve Türk Köylüsü
+title: Yakup Kadri,Yaban ve Türk Köylüsü
 slug: yakup-kadri-yaban-ve-turk-koylusu
 issue: 199
 volume: 17
@@ -51,6 +51,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

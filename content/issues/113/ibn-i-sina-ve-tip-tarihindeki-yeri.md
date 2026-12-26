@@ -1,7 +1,7 @@
 ---
 id: 817
 source: cd-06-10
-title: İbn-i Sina Ve Tıp Tarihindeki Yeri
+title: İbn-i Sina ve Tıp Tarihindeki Yeri
 slug: ibn-i-sina-ve-tip-tarihindeki-yeri
 issue: 113
 volume: 10
@@ -37,6 +37,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

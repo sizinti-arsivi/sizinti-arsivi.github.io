@@ -1,7 +1,7 @@
 ---
 id: 563
 source: cd-16-20
-title: Ahmed Cevdet Paşa Ve Ruhbanlık Üzerine
+title: Ahmed Cevdet Paşa ve Ruhbanlık Üzerine
 slug: ahmed-cevdet-pasa-ve-ruhbanlik-uzerine
 issue: 228
 volume: 19
@@ -52,6 +52,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

@@ -11,8 +11,8 @@ page: 4
 page_end: 6
 section: null
 category: felsefe
-author: suat-yildirim-doc-dr
-author_title: null
+author: suat-yildirim
+author_title: Doç. Dr.
 byline: null
 images:
 - maddeciligin-kargasadaki-rolu-1.webp
@@ -47,6 +47,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

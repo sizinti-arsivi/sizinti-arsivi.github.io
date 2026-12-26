@@ -1,7 +1,7 @@
 ---
 id: 1065
 source: cd-11-15
-title: Ufol'ar Ne Zaman Görülür
+title: Ufo'lar Ne Zaman Görülür
 slug: ufolar-ne-zaman-gorulur
 issue: 138
 volume: 12
@@ -32,6 +32,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

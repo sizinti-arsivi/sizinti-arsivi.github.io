@@ -1,7 +1,7 @@
 ---
 id: 248
 source: cd-16-20
-title: Zekâ Ve Akıl Üzerine
+title: Zekâ ve Akıl Üzerine
 slug: zeka-ve-akil-uzerine
 issue: 230
 volume: 20
@@ -53,6 +53,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

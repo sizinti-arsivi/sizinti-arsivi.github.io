@@ -11,8 +11,8 @@ page: 18
 page_end: 18
 section: null
 category: tip
-author: kadir-namli-dr
-author_title: null
+author: kadir-namli
+author_title: Dr.
 byline: null
 images:
 - hafiza-kuvveti-1.webp
@@ -26,6 +26,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

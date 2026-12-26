@@ -53,6 +53,8 @@ republished_in:
 - 263
 - 425
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   section: cd

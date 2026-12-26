@@ -1,7 +1,7 @@
 ---
 id: 4813
 source: cd-11-15
-title: 'Beyinsiz ve Kalpsiz Bir Canlı : Süngerler'
+title: 'Beyinsiz ve Kalpsiz Bir Canlı: Süngerler'
 slug: beyinsiz-ve-kalpsiz-bir-canli-sungerler
 issue: 164
 volume: 14
@@ -29,6 +29,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

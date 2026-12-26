@@ -1,7 +1,7 @@
 ---
 id: 914
 source: cd-06-10
-title: Tefekkürlerin Simgesi Bir Çiçek :Lâle
+title: 'Tefekkürlerin Simgesi Bir Çiçek: Lâle'
 slug: tefekkurlerin-simgesi-bir-cicek-lale
 issue: 118
 volume: 10
@@ -48,6 +48,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

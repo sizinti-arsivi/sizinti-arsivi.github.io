@@ -1,7 +1,7 @@
 ---
 id: 339
 source: cd-16-20
-title: İhmal Edilmemesi Gereken Bir Durum:Hipertansiyon
+title: 'İhmal Edilmemesi Gereken Bir Durum: Hipertansiyon'
 slug: ihmal-edilmemesi-gereken-bir-durum-hipertansiyon
 issue: 237
 volume: 20
@@ -42,6 +42,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

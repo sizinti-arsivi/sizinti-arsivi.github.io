@@ -1,7 +1,7 @@
 ---
 id: 746
 source: cd-06-10
-title: Hasret Ve İnkisar
+title: Hasret ve İnkisar
 slug: hasret-ve-inkisar
 issue: 110
 volume: 10
@@ -22,6 +22,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

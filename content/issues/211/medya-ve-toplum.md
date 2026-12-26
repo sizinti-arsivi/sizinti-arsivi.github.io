@@ -1,7 +1,7 @@
 ---
 id: 2291
 source: cd-16-20
-title: Medya Ve Toplum
+title: Medya ve Toplum
 slug: medya-ve-toplum
 issue: 211
 volume: 18
@@ -33,6 +33,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

@@ -1,7 +1,7 @@
 ---
 id: 846
 source: cd-06-10
-title: İnsan-Kâinat İkilisi Hipotez Ve Gerçekler
+title: İnsan-Kâinat İkilisi Hipotez ve Gerçekler
 slug: insan-kainat-ikilisi-hipotez-ve-gercekler
 issue: 115
 volume: 10
@@ -32,6 +32,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

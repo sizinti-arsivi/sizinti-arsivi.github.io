@@ -11,8 +11,8 @@ page: 4
 page_end: 5
 section: null
 category: tip
-author: hamit-ispirlioglu-dr
-author_title: null
+author: hamit-ispirlioglu
+author_title: Dr.
 byline: null
 images:
 - aksonlardaki-sir-1.webp
@@ -36,6 +36,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

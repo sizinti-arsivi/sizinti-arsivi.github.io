@@ -1,7 +1,7 @@
 ---
 id: 538
 source: cd-16-20
-title: Geçmiş Ve Gelecek
+title: Geçmiş ve Gelecek
 slug: gecmis-ve-gelecek
 issue: 227
 volume: 19
@@ -47,6 +47,8 @@ first_published_in: null
 republished_in:
 - 385
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   section: epub

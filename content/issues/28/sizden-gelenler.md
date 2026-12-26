@@ -1,7 +1,7 @@
 ---
 id: 623
 source: cd-01-05
-title: Sizden gelenler
+title: Sizden Gelenler
 slug: sizden-gelenler
 issue: 28
 volume: 3
@@ -22,6 +22,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

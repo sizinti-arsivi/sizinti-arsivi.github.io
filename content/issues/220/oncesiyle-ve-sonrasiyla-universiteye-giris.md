@@ -1,7 +1,7 @@
 ---
 id: 441
 source: cd-16-20
-title: Öncesiyle Ve Sonrasıyla Üniversiteye Giriş
+title: Öncesiyle ve Sonrasıyla Üniversiteye Giriş
 slug: oncesiyle-ve-sonrasiyla-universiteye-giris
 issue: 220
 volume: 19
@@ -26,6 +26,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

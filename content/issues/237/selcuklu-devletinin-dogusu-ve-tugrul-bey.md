@@ -1,7 +1,7 @@
 ---
 id: 344
 source: cd-16-20
-title: Selçuklu Devleti'nin Doğuşu VE Tuğrul Bey
+title: Selçuklu Devleti'nin Doğuşu ve Tuğrul Bey
 slug: selcuklu-devletinin-dogusu-ve-tugrul-bey
 issue: 237
 volume: 20
@@ -53,6 +53,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

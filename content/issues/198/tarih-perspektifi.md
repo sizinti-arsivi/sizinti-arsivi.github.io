@@ -1,7 +1,7 @@
 ---
 id: 1806
 source: cd-16-20
-title: tarih Perspektifi
+title: Tarih Perspektifi
 slug: tarih-perspektifi
 issue: 198
 volume: 17
@@ -29,6 +29,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

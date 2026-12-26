@@ -1,7 +1,7 @@
 ---
 id: 820
 source: cd-06-10
-title: Umuma Ait Yıkanma Yerleri Ve Sıhhi Yönü
+title: Umuma Ait Yıkanma Yerleri ve Sıhhi Yönü
 slug: umuma-ait-yikanma-yerleri-ve-sihhi-yonu
 issue: 113
 volume: 10
@@ -30,6 +30,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

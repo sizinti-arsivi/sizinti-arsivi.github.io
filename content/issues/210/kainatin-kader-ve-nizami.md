@@ -1,7 +1,7 @@
 ---
 id: 2307
 source: cd-16-20
-title: Kainatın Kader Ve Nizamı
+title: Kainatın Kader ve Nizamı
 slug: kainatin-kader-ve-nizami
 issue: 210
 volume: 18
@@ -45,6 +45,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

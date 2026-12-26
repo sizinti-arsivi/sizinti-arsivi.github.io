@@ -1,7 +1,7 @@
 ---
 id: 331
 source: cd-16-20
-title: 21.yüzyılın teknolojisi:Biyoteknoloji
+title: '21.yüzyılın teknolojisi: Biyoteknoloji'
 slug: 21-yuzyilin-teknolojisi-biyoteknoloji
 issue: 236
 volume: 20
@@ -51,6 +51,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

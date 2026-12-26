@@ -1,7 +1,7 @@
 ---
 id: 256
 source: cd-16-20
-title: Bilim Kurgu Ve Yaratıcı(!) Hayalin Aczi
+title: Bilim Kurgu ve Yaratıcı(!) Hayalin Aczi
 slug: bilim-kurgu-ve-yaratici-hayalin-aczi
 issue: 231
 volume: 20
@@ -24,6 +24,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

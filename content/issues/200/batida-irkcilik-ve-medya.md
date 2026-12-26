@@ -1,7 +1,7 @@
 ---
 id: 1837
 source: cd-16-20
-title: Batı'da Irkçılık Ve Medya
+title: Batı'da Irkçılık ve Medya
 slug: batida-irkcilik-ve-medya
 issue: 200
 volume: 17
@@ -35,6 +35,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

@@ -1,7 +1,7 @@
 ---
 id: 2325
 source: cd-16-20
-title: Fen Ve Teknoloji Dünyasından
+title: Fen ve Teknoloji Dünyasından
 slug: fen-ve-teknoloji-dunyasindan
 issue: 209
 volume: 18
@@ -22,6 +22,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

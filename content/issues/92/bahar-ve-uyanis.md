@@ -1,7 +1,7 @@
 ---
 id: 5228
 source: cd-06-10
-title: Bahar Ve Uyanış
+title: Bahar ve Uyanış
 slug: bahar-ve-uyanis
 issue: 92
 volume: 8
@@ -33,6 +33,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

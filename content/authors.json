@@ -248,8 +248,8 @@
   "ahmet-marasligil": {
     "name": "Ahmet Maraşlıgil"
   },
-  "ahmet-meric-dr": {
-    "name": "Ahmet Meriç Dr."
+  "ahmet-meric": {
+    "name": "Ahmet Meriç"
   },
   "ahmet-necati-bigali": {
     "name": "Ahmet Necati Bigalı"
@@ -364,9 +364,6 @@
   },
   "arif-yilmaz": {
     "name": "Arif Yılmaz"
-  },
-  "arif-yilmaz-y-doc-dr": {
-    "name": "Arif Yılmaz Y.Doç.Dr."
   },
   "arslan-mayda": {
     "name": "Arslan Mayda"
@@ -524,8 +521,8 @@
   "bulent-kacar": {
     "name": "Bülent Kaçar"
   },
-  "bulent-oran-dr": {
-    "name": "Bülent Oran Dr."
+  "bulent-oran": {
+    "name": "Bülent Oran"
   },
   "bulent-turker": {
     "name": "Bülent Türker"
@@ -584,8 +581,8 @@
   "cetin-sungur": {
     "name": "Çetin Sungur"
   },
-  "cevat-babuna-prof-dr": {
-    "name": "Cevat Babuna Prof. Dr."
+  "cevat-babuna": {
+    "name": "Cevat Babuna"
   },
   "cevdet-nergiz": {
     "name": "Cevdet Nergiz"
@@ -956,8 +953,8 @@
   "hamdi-iscan": {
     "name": "Hamdi İşcan"
   },
-  "hamit-ispirlioglu-dr": {
-    "name": "Hamit İspirlioğlu Dr."
+  "hamit-ispirlioglu": {
+    "name": "Hamit İspirlioğlu"
   },
   "hamza-aydinli": {
     "name": "Hamza Aydınlı"
@@ -1181,8 +1178,8 @@
   "kadir-can": {
     "name": "Kadir Can"
   },
-  "kadir-namli-dr": {
-    "name": "Kadir Namlı Dr."
+  "kadir-namli": {
+    "name": "Kadir Namlı"
   },
   "kamer-durmus": {
     "name": "Kamer Durmuş"
@@ -1346,11 +1343,11 @@
   "m-ramazanoglu": {
     "name": "M. Ramazanoğlu"
   },
+  "m-resid": {
+    "name": "M. Reşid"
+  },
   "m-resid-soylu": {
     "name": "M. Reşid Soylu"
-  },
-  "m-resid-stj-dr": {
-    "name": "M. Reşid Stj. Dr."
   },
   "m-resit": {
     "name": "M.Reşit"
@@ -1967,9 +1964,6 @@
   "osman-karagoz": {
     "name": "Osman Karagöz"
   },
-  "osman-karagoz-yuk-muh": {
-    "name": "Osman Karagöz Yük. Müh."
-  },
   "osman-karatay": {
     "name": "Osman  Karatay"
   },
@@ -1991,8 +1985,8 @@
   "ovgu-atalay": {
     "name": "Övgü Atalay"
   },
-  "paul-ernest-adolphe-prof-dr": {
-    "name": "Paul Ernest Adolphe Prof. Dr."
+  "paul-ernest-adolphe": {
+    "name": "Paul Ernest Adolphe"
   },
   "polat-has": {
     "name": "Polat Has"
@@ -2047,9 +2041,6 @@
   },
   "ridvan-ozel": {
     "name": "Rıdvan Özel"
-  },
-  "ridvan-ozel-ins-yuk-muh": {
-    "name": "Rıdvan Özel İnş.Yük.Müh."
   },
   "rifat-pirim": {
     "name": "Rifat Pirim"
@@ -2204,8 +2195,8 @@
   "sedat-demirtas": {
     "name": "Sedat Demirtaş"
   },
-  "selahaddin-bayraktar-dr": {
-    "name": "Selahaddin Bayraktar Dr."
+  "selahaddin-bayraktar": {
+    "name": "Selahaddin Bayraktar"
   },
   "selahaddin-toprak": {
     "name": "Selahaddin Toprak"
@@ -2336,8 +2327,8 @@
   "suat-karabulut": {
     "name": "Suat Karabulut"
   },
-  "suat-yildirim-doc-dr": {
-    "name": "Suat Yıldırım Doç. Dr."
+  "suat-yildirim": {
+    "name": "Suat Yıldırım"
   },
   "sukru-kologlu": {
     "name": "Şükrü Koloğlu"
@@ -2447,11 +2438,11 @@
   "torul-mol": {
     "name": "Torul Mol"
   },
-  "tuba-korkmaz-doc-dr": {
-    "name": "Tuba Korkmaz Doç. Dr."
+  "tuba-korkmaz": {
+    "name": "Tuba Korkmaz"
   },
-  "tuba-ozadali-doc-dr": {
-    "name": "Tuba Özadalı Doç. Dr."
+  "tuba-ozadali": {
+    "name": "Tuba Özadalı"
   },
   "tuba-pinar": {
     "name": "Tuba Pınar"
@@ -2558,8 +2549,8 @@
   "yakup-velioglu": {
     "name": "Yakup Velioğlu"
   },
-  "yalkin-bektore-op-dr": {
-    "name": "Yalkın Bektöre Op. Dr."
+  "yalkin-bektore": {
+    "name": "Yalkın Bektöre"
   },
   "yasar-karayunusoglu": {
     "name": "Yaşar Karayunusoğlu"

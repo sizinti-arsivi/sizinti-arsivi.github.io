@@ -1,7 +1,7 @@
 ---
 id: 764
 source: cd-06-10
-title: Geçiş Dönemleri Ve Kaoslar
+title: Geçiş Dönemleri ve Kaoslar
 slug: gecis-donemleri-ve-kaoslar
 issue: 111
 volume: 10
@@ -38,6 +38,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   section: epub

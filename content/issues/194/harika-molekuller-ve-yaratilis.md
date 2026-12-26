@@ -1,7 +1,7 @@
 ---
 id: 1714
 source: cd-16-20
-title: Harika Moleküller Ve Yaratılış
+title: Harika Moleküller ve Yaratılış
 slug: harika-molekuller-ve-yaratilis
 issue: 194
 volume: 17
@@ -38,6 +38,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

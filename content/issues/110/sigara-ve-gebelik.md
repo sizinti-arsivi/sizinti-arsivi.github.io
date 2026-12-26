@@ -1,7 +1,7 @@
 ---
 id: 744
 source: cd-06-10
-title: Sigara Ve Gebelik
+title: Sigara ve Gebelik
 slug: sigara-ve-gebelik
 issue: 110
 volume: 10
@@ -11,8 +11,8 @@ page: 64
 page_end: 65
 section: null
 category: tip
-author: cevat-babuna-prof-dr
-author_title: null
+author: cevat-babuna
+author_title: Prof. Dr.
 byline: null
 images:
 - sigara-ve-gebelik-1.webp
@@ -30,6 +30,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

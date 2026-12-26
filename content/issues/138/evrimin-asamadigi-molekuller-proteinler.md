@@ -1,7 +1,7 @@
 ---
 id: 1062
 source: cd-11-15
-title: Evrimin Aşamadığı Moleküller:Proteinler
+title: 'Evrimin Aşamadığı Moleküller: Proteinler'
 slug: evrimin-asamadigi-molekuller-proteinler
 issue: 138
 volume: 12
@@ -33,6 +33,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

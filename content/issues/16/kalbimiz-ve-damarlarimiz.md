@@ -1,7 +1,7 @@
 ---
 id: 3653
 source: cd-01-05
-title: Kalbimiz Ve Damarlarımız
+title: Kalbimiz ve Damarlarımız
 slug: kalbimiz-ve-damarlarimiz
 issue: 16
 volume: 2
@@ -34,6 +34,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

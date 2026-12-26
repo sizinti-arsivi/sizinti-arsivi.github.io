@@ -1,7 +1,7 @@
 ---
 id: 494
 source: cd-16-20
-title: Anjiyo Yapılan Kalp Ve Virüsler
+title: Anjiyo Yapılan Kalp ve Virüsler
 slug: anjiyo-yapilan-kalp-ve-virusler
 issue: 224
 volume: 19
@@ -32,6 +32,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

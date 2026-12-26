@@ -11,8 +11,8 @@ page: 28
 page_end: 29
 section: null
 category: tip
-author: m-resid-stj-dr
-author_title: null
+author: m-resid
+author_title: Stj. Dr.
 byline: null
 images:
 - sifa-cesmeleri-1.webp
@@ -37,6 +37,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

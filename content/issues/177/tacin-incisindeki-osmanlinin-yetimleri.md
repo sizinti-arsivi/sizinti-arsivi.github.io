@@ -1,7 +1,7 @@
 ---
 id: 4998
 source: cd-11-15
-title: Tacın İncisindeki Osmanlının Yetimleri
+title: Tac'ın İncisi'ndeki Osmanlı'nın Yetimleri
 slug: tacin-incisindeki-osmanlinin-yetimleri
 issue: 177
 volume: 15
@@ -55,6 +55,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

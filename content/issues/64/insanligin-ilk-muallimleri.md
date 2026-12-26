@@ -11,8 +11,8 @@ page: 7
 page_end: 10
 section: null
 category: inceleme
-author: arif-yilmaz-y-doc-dr
-author_title: null
+author: arif-yilmaz
+author_title: Y.Doç.Dr.
 byline: null
 images:
 - insanligin-ilk-muallimleri-1.webp
@@ -34,6 +34,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

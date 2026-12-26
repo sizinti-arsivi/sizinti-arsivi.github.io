@@ -11,8 +11,8 @@ page: 20
 page_end: 21
 section: null
 category: tip
-author: kadir-namli-dr
-author_title: null
+author: kadir-namli
+author_title: Dr.
 byline: null
 images:
 - hayret-veren-mekanizma-1.webp
@@ -29,6 +29,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

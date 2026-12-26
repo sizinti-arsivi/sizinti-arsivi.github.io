@@ -41,6 +41,8 @@ republished_in:
 - 344
 - 402
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   section: epub

@@ -1,7 +1,7 @@
 ---
 id: 1584
 source: cd-06-10
-title: Örümcek Ağı Ve Sun'i Lifler
+title: Örümcek Ağı ve Sun'i Lifler
 slug: orumcek-agi-ve-suni-lifler
 issue: 91
 volume: 8
@@ -26,6 +26,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

@@ -1,7 +1,7 @@
 ---
 id: 296
 source: cd-16-20
-title: Hayatın Biyolojik Temelinde Keşfedilen Senfoni:DNA ve Proteinlerin Musikisi
+title: 'Hayatın Biyolojik Temelinde Keşfedilen Senfoni: DNA ve Proteinlerin Musikisi'
 slug: hayatin-biyolojik-temelinde-kesfedilen-senfoni-dna-ve-proteinlerin-musikisi
 issue: 234
 volume: 20
@@ -37,6 +37,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

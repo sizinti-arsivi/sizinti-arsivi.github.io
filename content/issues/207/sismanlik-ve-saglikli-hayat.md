@@ -1,7 +1,7 @@
 ---
 id: 2372
 source: cd-16-20
-title: Şişmanlık Ve Sağlıklı Hayat
+title: Şişmanlık ve Sağlıklı Hayat
 slug: sismanlik-ve-saglikli-hayat
 issue: 207
 volume: 18
@@ -37,6 +37,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

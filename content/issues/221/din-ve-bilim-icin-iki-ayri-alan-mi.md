@@ -1,7 +1,7 @@
 ---
 id: 449
 source: cd-16-20
-title: Din Ve Bilim İçin İki Ayrı Alan mı?
+title: Din ve Bilim İçin İki Ayrı Alan mı?
 slug: din-ve-bilim-icin-iki-ayri-alan-mi
 issue: 221
 volume: 19
@@ -57,6 +57,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

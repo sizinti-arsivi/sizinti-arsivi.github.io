@@ -11,8 +11,8 @@ page: 18
 page_end: 21
 section: null
 category: ekoloji
-author: hamit-ispirlioglu-dr
-author_title: null
+author: hamit-ispirlioglu
+author_title: Dr.
 byline: null
 images:
 - hassas-aletlerin-onculeri-bocekler-1.webp
@@ -42,6 +42,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

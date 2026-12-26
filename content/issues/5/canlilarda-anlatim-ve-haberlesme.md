@@ -1,7 +1,7 @@
 ---
 id: 3370
 source: cd-01-05
-title: Canlılarda Anlatım Ve Haberleşme
+title: Canlılarda Anlatım ve Haberleşme
 slug: canlilarda-anlatim-ve-haberlesme
 issue: 5
 volume: 1
@@ -28,6 +28,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

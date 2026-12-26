@@ -1,7 +1,7 @@
 ---
 id: 5054
 source: cd-11-15
-title: Hızır Çesmesi
+title: Hızır Çeşmesi
 slug: hizir-cesmesi
 issue: 179
 volume: 15
@@ -20,6 +20,8 @@ glosses: {}
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: epub

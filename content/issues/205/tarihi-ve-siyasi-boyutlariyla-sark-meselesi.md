@@ -1,7 +1,7 @@
 ---
 id: 2399
 source: cd-16-20
-title: Tarihi Ve Siyasi Boyutlarıyla Şark Meselesi
+title: Tarihi ve Siyasi Boyutlarıyla Şark Meselesi
 slug: tarihi-ve-siyasi-boyutlariyla-sark-meselesi
 issue: 205
 volume: 18
@@ -39,6 +39,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

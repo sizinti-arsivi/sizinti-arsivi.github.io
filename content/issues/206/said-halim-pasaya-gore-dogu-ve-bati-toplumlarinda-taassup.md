@@ -1,7 +1,7 @@
 ---
 id: 2381
 source: cd-16-20
-title: Said Halim Paşaya Göre Doğu Ve Batı Toplumlarında Taassup
+title: Said Halim Paşaya Göre Doğu ve Batı Toplumlarında Taassup
 slug: said-halim-pasaya-gore-dogu-ve-bati-toplumlarinda-taassup
 issue: 206
 volume: 18
@@ -48,6 +48,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

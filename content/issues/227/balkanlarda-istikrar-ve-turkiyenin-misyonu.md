@@ -1,7 +1,7 @@
 ---
 id: 549
 source: cd-16-20
-title: Balkanlar'da İstikrar Ve Türkiye'nin Misyonu
+title: Balkanlar'da İstikrar ve Türkiye'nin Misyonu
 slug: balkanlarda-istikrar-ve-turkiyenin-misyonu
 issue: 227
 volume: 19
@@ -32,6 +32,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

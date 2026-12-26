@@ -1,7 +1,7 @@
 ---
 id: 1573
 source: cd-06-10
-title: Kunduzlarda Mühendislik Ve Sanat
+title: Kunduzlarda Mühendislik ve Sanat
 slug: kunduzlarda-muhendislik-ve-sanat
 issue: 95
 volume: 8
@@ -37,6 +37,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

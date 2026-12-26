@@ -1,7 +1,7 @@
 ---
 id: 756
 source: cd-06-10
-title: Peygamberimiz Ve Kalb Hastalıkları
+title: Peygamberimiz ve Kalb Hastalıkları
 slug: peygamberimiz-ve-kalb-hastaliklari
 issue: 110
 volume: 10
@@ -41,6 +41,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

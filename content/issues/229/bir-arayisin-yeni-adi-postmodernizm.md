@@ -1,7 +1,7 @@
 ---
 id: 229
 source: cd-16-20
-title: Bir Arayışın Yeni Adı:Postmodernizm
+title: 'Bir Arayışın Yeni Adı: Postmodernizm'
 slug: bir-arayisin-yeni-adi-postmodernizm
 issue: 229
 volume: 20
@@ -53,6 +53,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

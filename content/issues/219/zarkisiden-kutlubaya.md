@@ -1,7 +1,7 @@
 ---
 id: 420
 source: cd-16-20
-title: Zârkişi'den Kutlubay'A
+title: Zârkişi'den Kutlubay'a
 slug: zarkisiden-kutlubaya
 issue: 219
 volume: 19
@@ -30,6 +30,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

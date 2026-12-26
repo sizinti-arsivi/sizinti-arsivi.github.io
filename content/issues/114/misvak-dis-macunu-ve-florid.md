@@ -1,7 +1,7 @@
 ---
 id: 840
 source: cd-06-10
-title: Misvak Diş Macunu Ve Florid
+title: Misvak Diş Macunu ve Florid
 slug: misvak-dis-macunu-ve-florid
 issue: 114
 volume: 10
@@ -30,6 +30,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

@@ -50,6 +50,8 @@ republished_in:
 - 306
 - 366
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   section: cd

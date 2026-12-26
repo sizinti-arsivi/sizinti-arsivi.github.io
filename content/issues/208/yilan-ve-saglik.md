@@ -1,7 +1,7 @@
 ---
 id: 2338
 source: cd-16-20
-title: Yılan Ve Sağlık
+title: Yılan ve Sağlık
 slug: yilan-ve-saglik
 issue: 208
 volume: 18
@@ -38,6 +38,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

@@ -1,7 +1,7 @@
 ---
 id: 2218
 source: cd-16-20
-title: Güneş Işığı Ve Deri Kanseri
+title: Güneş Işığı ve Deri Kanseri
 slug: gunes-isigi-ve-deri-kanseri
 issue: 214
 volume: 18
@@ -40,6 +40,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

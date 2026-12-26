@@ -1,7 +1,7 @@
 ---
 id: 797
 source: cd-06-10
-title: Bahçıvan Ve Çiçekleri
+title: Bahçıvan ve Çiçekleri
 slug: bahcivan-ve-cicekleri
 issue: 112
 volume: 10
@@ -34,6 +34,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

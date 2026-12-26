@@ -1,7 +1,7 @@
 ---
 id: 1783
 source: cd-16-20
-title: Günümüz Batı Dünyasında Bilim Ve Din
+title: Günümüz Batı Dünyasında Bilim ve Din
 slug: gunumuz-bati-dunyasinda-bilim-ve-din
 issue: 197
 volume: 17
@@ -44,6 +44,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

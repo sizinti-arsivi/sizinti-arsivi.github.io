@@ -1,7 +1,7 @@
 ---
 id: 540
 source: cd-16-20
-title: Enflasyon Ve Çarpık İktisadî Yapı
+title: Enflasyon ve Çarpık İktisadî Yapı
 slug: enflasyon-ve-carpik-iktisadi-yapi
 issue: 227
 volume: 19
@@ -33,6 +33,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

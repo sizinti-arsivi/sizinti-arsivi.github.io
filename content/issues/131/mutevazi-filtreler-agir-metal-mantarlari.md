@@ -1,7 +1,7 @@
 ---
 id: 4787
 source: cd-11-15
-title: 'Mütevazi Filtreler : Ağır Metal Mantarları'
+title: 'Mütevazi Filtreler: Ağır Metal Mantarları'
 slug: mutevazi-filtreler-agir-metal-mantarlari
 issue: 131
 volume: 11
@@ -26,6 +26,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

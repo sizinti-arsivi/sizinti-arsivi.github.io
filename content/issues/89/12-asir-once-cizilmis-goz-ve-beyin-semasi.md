@@ -1,7 +1,7 @@
 ---
 id: 1483
 source: cd-06-10
-title: 12 Asır Önce Çizilmiş Göz Ve Beyin Şeması
+title: 12 Asır Önce Çizilmiş Göz ve Beyin Şeması
 slug: 12-asir-once-cizilmis-goz-ve-beyin-semasi
 issue: 89
 volume: 8
@@ -30,6 +30,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

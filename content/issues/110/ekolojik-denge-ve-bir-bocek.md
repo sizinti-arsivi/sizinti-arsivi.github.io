@@ -1,7 +1,7 @@
 ---
 id: 755
 source: cd-06-10
-title: Ekolojik Denge Ve Bir Böcek
+title: Ekolojik Denge ve Bir Böcek
 slug: ekolojik-denge-ve-bir-bocek
 issue: 110
 volume: 10
@@ -25,6 +25,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

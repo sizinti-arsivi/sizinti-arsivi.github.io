@@ -1,7 +1,7 @@
 ---
 id: 904
 source: cd-06-10
-title: Fütüvvet Ve Ahilik
+title: Fütüvvet ve Ahilik
 slug: futuvvet-ve-ahilik
 issue: 118
 volume: 10
@@ -56,6 +56,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   section: cd

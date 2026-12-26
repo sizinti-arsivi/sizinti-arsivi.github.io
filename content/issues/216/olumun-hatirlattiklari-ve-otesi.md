@@ -1,7 +1,7 @@
 ---
 id: 2179
 source: cd-16-20
-title: Ölümün Hatırlattıkları Ve Ötesi
+title: Ölümün Hatırlattıkları ve Ötesi
 slug: olumun-hatirlattiklari-ve-otesi
 issue: 216
 volume: 18
@@ -52,6 +52,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   section: epub

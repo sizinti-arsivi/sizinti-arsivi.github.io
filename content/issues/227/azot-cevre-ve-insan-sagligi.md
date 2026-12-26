@@ -1,7 +1,7 @@
 ---
 id: 541
 source: cd-16-20
-title: Azot Çevre Ve İnsan Sağlığı
+title: Azot Çevre ve İnsan Sağlığı
 slug: azot-cevre-ve-insan-sagligi
 issue: 227
 volume: 19
@@ -38,6 +38,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

@@ -1,7 +1,7 @@
 ---
 id: 367
 source: cd-16-20
-title: Bomba İmha Ekiplerinin Yeni Ümidi:Ispanak
+title: 'Bomba İmha Ekiplerinin Yeni Ümidi: Ispanak'
 slug: bomba-imha-ekiplerinin-yeni-umidi-ispanak
 issue: 239
 volume: 20
@@ -35,6 +35,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

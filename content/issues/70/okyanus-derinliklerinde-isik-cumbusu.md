@@ -11,8 +11,8 @@ page: 23
 page_end: 25
 section: null
 category: tabiat
-author: osman-karagoz-yuk-muh
-author_title: null
+author: osman-karagoz
+author_title: Yük. Müh.
 byline: null
 images:
 - okyanus-derinliklerinde-isik-cumbusu-1.webp
@@ -33,6 +33,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

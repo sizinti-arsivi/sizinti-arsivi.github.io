@@ -1,7 +1,7 @@
 ---
 id: 416
 source: cd-16-20
-title: Tüy Ve Tırnak yiyen Bakteriler
+title: Tüy ve Tırnak yiyen Bakteriler
 slug: tuy-ve-tirnak-yiyen-bakteriler
 issue: 218
 volume: 19
@@ -32,6 +32,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

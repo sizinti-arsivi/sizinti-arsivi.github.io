@@ -1,7 +1,7 @@
 ---
 id: 1198
 source: cd-11-15
-title: İrâde ,Mûrid ve Mûrad
+title: İrâde, Mûrid ve Mûrad
 slug: irade-murid-ve-murad
 issue: 145
 volume: 13
@@ -42,6 +42,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   section: cd

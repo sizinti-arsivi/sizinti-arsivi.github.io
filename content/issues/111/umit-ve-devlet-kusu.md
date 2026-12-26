@@ -1,7 +1,7 @@
 ---
 id: 771
 source: cd-06-10
-title: Ümit Ve Devlet Kuşu
+title: Ümit ve Devlet Kuşu
 slug: umit-ve-devlet-kusu
 issue: 111
 volume: 10
@@ -35,6 +35,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

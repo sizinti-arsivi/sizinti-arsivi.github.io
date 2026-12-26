@@ -1,7 +1,7 @@
 ---
 id: 1036
 source: cd-11-15
-title: Kâinata Açılan Yeni Bir Pencere:Hubble Teleskobu
+title: 'Kâinata Açılan Yeni Bir Pencere: Hubble Teleskobu'
 slug: kainata-acilan-yeni-bir-pencere-hubble-teleskobu
 issue: 137
 volume: 12
@@ -39,6 +39,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

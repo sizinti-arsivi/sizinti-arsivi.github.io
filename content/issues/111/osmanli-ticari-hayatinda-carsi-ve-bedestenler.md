@@ -1,7 +1,7 @@
 ---
 id: 779
 source: cd-06-10
-title: Osmanlı Ticari Hayatında Çarşı Ve Bedestenler
+title: Osmanlı Ticari Hayatında Çarşı ve Bedestenler
 slug: osmanli-ticari-hayatinda-carsi-ve-bedestenler
 issue: 111
 volume: 10
@@ -30,6 +30,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

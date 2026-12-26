@@ -1,7 +1,7 @@
 ---
 id: 831
 source: cd-06-10
-title: Yolları Ve Yolumuz
+title: Yolları ve Yolumuz
 slug: yollari-ve-yolumuz
 issue: 114
 volume: 10
@@ -28,6 +28,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

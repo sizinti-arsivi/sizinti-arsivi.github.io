@@ -11,8 +11,8 @@ page: 16
 page_end: 19
 section: null
 category: ekoloji
-author: tuba-ozadali-doc-dr
-author_title: null
+author: tuba-ozadali
+author_title: Doç. Dr.
 byline: null
 images:
 - hava-kirliligi-1.webp
@@ -42,6 +42,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

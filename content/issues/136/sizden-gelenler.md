@@ -9,8 +9,8 @@ year: 1990
 month: 5
 page: 186
 page_end: null
-section: olcu
-category: olcu
+section: null
+category: edebiyat
 author: sizinti
 author_title: null
 byline: null
@@ -35,9 +35,10 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
-  section: cd
   author: cd
   glosses: epub
 ---

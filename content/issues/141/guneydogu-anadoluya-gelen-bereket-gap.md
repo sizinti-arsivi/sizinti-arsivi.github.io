@@ -1,7 +1,7 @@
 ---
 id: 1127
 source: cd-11-15
-title: 'Güneydoğu Anadolu''ya Gelen Bereket : GAP'
+title: 'Güneydoğu Anadolu''ya Gelen Bereket: GAP'
 slug: guneydogu-anadoluya-gelen-bereket-gap
 issue: 141
 volume: 12
@@ -32,6 +32,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

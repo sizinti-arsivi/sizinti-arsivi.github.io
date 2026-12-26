@@ -1,7 +1,7 @@
 ---
 id: 1823
 source: cd-16-20
-title: Araştırmacı Ve Münekkidler Aranıyor
+title: Araştırmacı ve Münekkidler Aranıyor
 slug: arastirmaci-ve-munekkidler-araniyor
 issue: 199
 volume: 17
@@ -37,6 +37,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

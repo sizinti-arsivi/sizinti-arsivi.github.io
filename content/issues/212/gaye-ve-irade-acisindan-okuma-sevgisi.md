@@ -1,7 +1,7 @@
 ---
 id: 2275
 source: cd-16-20
-title: Gaye Ve İrade Açısından Okuma Sevgisi
+title: Gaye ve İrade Açısından Okuma Sevgisi
 slug: gaye-ve-irade-acisindan-okuma-sevgisi
 issue: 212
 volume: 18
@@ -37,6 +37,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

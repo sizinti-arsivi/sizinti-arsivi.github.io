@@ -1,7 +1,7 @@
 ---
 id: 370
 source: cd-16-20
-title: Soyutlama,Sanat Ve İslâm'ın Sanat Tasavvuru üzerine bir deneme
+title: Soyutlama,Sanat ve İslâm'ın Sanat Tasavvuru üzerine bir deneme
 slug: soyutlama-sanat-ve-islamin-sanat-tasavvuru-uzerine-bir-deneme
 issue: 239
 volume: 20
@@ -55,6 +55,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd

@@ -1,7 +1,7 @@
 ---
 id: 3537
 source: cd-01-05
-title: Alkol ve Alkolun Neticeleri
+title: Alkol ve Alkolün Neticeleri
 slug: alkol-ve-alkolun-neticeleri
 issue: 21
 volume: 2
@@ -38,6 +38,8 @@ glosses:
 first_published_in: null
 republished_in: []
 audio: null
+text_missing: null
+to_check: []
 sources:
   category: cd
   author: cd
