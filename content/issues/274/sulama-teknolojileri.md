@@ -10,7 +10,7 @@ month: 11
 page: 506
 page_end: 511
 section: null
-category: talha-turgut
+category: null
 author: talha-turgut
 author_title: null
 byline: null
@@ -31,7 +31,6 @@ audio: null
 text_missing: null
 to_check: []
 sources:
-  category: epub
   author: cd
   glosses: epub
 ---

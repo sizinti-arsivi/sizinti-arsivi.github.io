@@ -10,7 +10,7 @@ month: 10
 page: 436
 page_end: 441
 section: null
-category: prof-dr
+category: null
 author: sahin-akkaya
 author_title: Prof. Dr.
 byline: null
@@ -55,7 +55,6 @@ audio: null
 text_missing: null
 to_check: []
 sources:
-  category: epub
   author: cd
   glosses: epub
 ---

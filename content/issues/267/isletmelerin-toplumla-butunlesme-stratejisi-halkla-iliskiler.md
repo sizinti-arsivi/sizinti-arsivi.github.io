@@ -10,7 +10,7 @@ month: 4
 page: 109
 page_end: 111
 section: null
-category: selim-ayduz
+category: null
 author: selim-ayduz
 author_title: null
 byline: null
@@ -32,7 +32,6 @@ audio: null
 text_missing: null
 to_check: []
 sources:
-  category: epub
   author: cd
   glosses: epub
 ---

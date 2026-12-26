@@ -3,10 +3,6 @@
     "name": "Anatomi",
     "parent": "konular"
   },
-  "ars-gor": {
-    "name": "Arş. Gör.",
-    "parent": null
-  },
   "astronomi": {
     "name": "Astronomi",
     "parent": "konular"
@@ -115,9 +111,9 @@
     "name": "KONULAR",
     "parent": null
   },
-  "m-ali-sengul": {
-    "name": "M.Ali Şengül",
-    "parent": null
+  "makale": {
+    "name": "Makale",
+    "parent": "konular"
   },
   "matematik": {
     "name": "Matematik",
@@ -127,17 +123,9 @@
     "name": "Mühendislik",
     "parent": "konular"
   },
-  "murteza-ozdemir": {
-    "name": "Murteza Özdemir",
-    "parent": null
-  },
   "norofizyoloji": {
     "name": "Nörofizyoloji",
     "parent": "konular"
-  },
-  "nurdan-pakdemirli": {
-    "name": "Nurdan Pakdemirli",
-    "parent": null
   },
   "olcu": {
     "name": "ÖLÇÜ",
@@ -151,10 +139,6 @@
     "name": "Pedagoji",
     "parent": "konular"
   },
-  "prof-dr": {
-    "name": "Prof.Dr.",
-    "parent": null
-  },
   "psikoloji": {
     "name": "Psikoloji",
     "parent": "konular"
@@ -166,10 +150,6 @@
   "sanat": {
     "name": "Sanat",
     "parent": "konular"
-  },
-  "selim-ayduz": {
-    "name": "Selim Aydüz",
-    "parent": null
   },
   "siir": {
     "name": "Şiir",
@@ -190,10 +170,6 @@
   "tabiat": {
     "name": "Tabiat",
     "parent": "konular"
-  },
-  "talha-turgut": {
-    "name": "Talha Turgut",
-    "parent": null
   },
   "tarih": {
     "name": "Tarih",

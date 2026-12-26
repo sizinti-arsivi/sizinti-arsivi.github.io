@@ -10,7 +10,7 @@ month: 7
 page: 279
 page_end: 284
 section: null
-category: murteza-ozdemir
+category: null
 author: murteza-ozdemir
 author_title: null
 byline: null
@@ -39,7 +39,6 @@ audio: null
 text_missing: null
 to_check: []
 sources:
-  category: epub
   author: cd
   glosses: epub
 ---

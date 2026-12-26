@@ -10,7 +10,7 @@ month: 12
 page: 550
 page_end: 551
 section: null
-category: m-ali-sengul
+category: null
 author: m-ali-sengul
 author_title: null
 byline: null
@@ -26,7 +26,6 @@ audio: null
 text_missing: null
 to_check: []
 sources:
-  category: epub
   author: cd
   glosses: epub
 ---

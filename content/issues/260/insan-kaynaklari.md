@@ -10,7 +10,7 @@ month: 9
 page: 393
 page_end: 397
 section: null
-category: prof-dr
+category: null
 author: harun-avci
 author_title: Prof.Dr.
 byline: null
@@ -31,7 +31,6 @@ audio: null
 text_missing: null
 to_check: []
 sources:
-  category: epub
   author: cd
   glosses: epub
 ---

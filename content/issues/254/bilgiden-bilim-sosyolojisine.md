@@ -10,7 +10,7 @@ month: 3
 page: 58
 page_end: 63
 section: null
-category: ars-gor
+category: null
 author: muhammed-demirbilek
 author_title: Arş. Gör.
 byline: null
@@ -51,7 +51,6 @@ audio: null
 text_missing: null
 to_check: []
 sources:
-  category: epub
   author: cd
   glosses: epub
 ---

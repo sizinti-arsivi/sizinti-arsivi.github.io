@@ -10,7 +10,7 @@ month: 2
 page: 18
 page_end: 19
 section: null
-category: nurdan-pakdemirli
+category: null
 author: nurdan-pakdemirli
 author_title: null
 byline: null
@@ -41,7 +41,6 @@ audio: null
 text_missing: null
 to_check: []
 sources:
-  category: epub
   author: cd
   glosses: epub
 ---

@@ -10,7 +10,7 @@ month: 2
 page: 6
 page_end: 11
 section: null
-category: prof-dr
+category: null
 author: arif-sarsilmaz
 author_title: Prof.Dr.
 byline: null
@@ -46,7 +46,6 @@ audio: null
 text_missing: null
 to_check: []
 sources:
-  category: epub
   author: cd
   glosses: epub
 ---

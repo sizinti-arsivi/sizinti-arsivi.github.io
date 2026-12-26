@@ -1,0 +1,32 @@
+{
+  "number": 388,
+  "volume": 33,
+  "year": 2011,
+  "month": 5,
+  "label": "Mayıs 2011",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "hakka-adanmis-ruhlar",
+    "sempatik-sistem-kimi-gosteriyor",
+    "buluslara-osmanli-ilgisi",
+    "kanuni-sultan-suleymanin-belgrat-seferi",
+    "hassas-ayar-sabitesi",
+    "egitim-zayiati-veya-zayiata-donusen-egitim-kitaplik",
+    "bir-huzur-cesmesi-tefvizname",
+    "canli-davranislarinda-bir-motif-levy-ucusu",
+    "zulm-ile-abad-olanlar",
+    "himmet",
+    "komur-elmas-ve-insan",
+    "calisan-anneler-ve-onlarin-cocuklari",
+    "bilim-yaratilis-diyor-7",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}
