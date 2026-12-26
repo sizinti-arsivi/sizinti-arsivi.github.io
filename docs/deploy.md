@@ -7,15 +7,22 @@ The site is plain files in `site/build/`. They run on any static host. The proje
 1. **Organization.** Create a GitHub organization, e.g. `sizinti-arsivi`. Use an organization, not a personal account, so the project can be handed over (docs/handover.md).
 2. **Site repository.** In the organization, create a **public** repository named exactly `<organization>.github.io`, e.g. `sizinti-arsivi.github.io`.
    - The site is served from the domain root (`/sayi/252/`, not `/repo/sayi/252/`), and its links are root-absolute. A repository with any other name is served under a sub-path and its links would break, unless it has a custom domain (below).
-3. **Push** this repository to it:
+3. **Push** this repository to it. The project pushes over HTTPS with the GitHub CLI, so it doesn't depend on which SSH keys a computer has:
 
    ```
-   git remote add origin git@github.com:sizinti-arsivi/sizinti-arsivi.github.io.git
+   gh auth login --hostname github.com --git-protocol https --web   # sign in as the organization's admin
+   git config --local credential.https://github.com.helper ''
+   git config --local --add credential.https://github.com.helper '!gh auth git-credential'
+   git remote add origin https://github.com/sizinti-arsivi/sizinti-arsivi.github.io.git
    git push -u origin main
    ```
 
-4. **Pages.** In the repository, open Settings → Pages → Build and deployment → Source, and choose **GitHub Actions**.
-5. **Sources repository.** Create a **private** repository, e.g. `sizinti-arsivi/sources`. Make a release (e.g. `v1`) and attach the 13 archives listed in `sources/README.md`. Release assets can be up to 2 GB each.
+   Commits are authored with a neutral name and the account's GitHub noreply address (repository-local `git config user.name` / `user.email`). Personal names and e-mail addresses stay out of the public history.
+
+4. **Pages.** In the repository, open Settings → Pages → Build and deployment → Source, and choose **GitHub Actions**. (Or: `gh api -X POST repos/sizinti-arsivi/sizinti-arsivi.github.io/pages -f build_type=workflow`.)
+5. **Sources repository.** Create a **private** repository, e.g. `sizinti-arsivi/sources`. Make a release (e.g. `v1`) and attach the 13 archives listed in `sources/README.md`. Release assets can be up to 2 GB each. GitHub turns spaces in asset names into dots, so upload the CD archives without spaces (`SIZINTI-01-05.rar`).
+
+The current setup: organization `sizinti-arsivi`; site repository `sizinti-arsivi.github.io` (live at https://sizinti-arsivi.github.io/); private `sources` with release `v1`.
 
 ## Every deploy
 

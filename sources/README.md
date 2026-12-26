@@ -43,4 +43,6 @@ python3 sources/extract.py "/mnt/c/Users/<you>/Downloads"
 
 - GitHub rejects files over 100 MB (`SIZINTI - 11-15.rar` is 250 MB), and repositories should stay under about 1 GB. These archives total 1.4 GB.
 - Git LFS on a free plan allows 1 GB of storage and 1 GB of downloads a month. A single clone would use most of that.
-- **Plan**: keep the archives as release assets in a separate **private** repository in the GitHub organization (e.g. `sizinti-arsivi/sources`). Release assets can be up to 2 GB each, they're free, they move with the organization at handover, and they stay private while the site repository is public.
+- **Where they are**: release **v1** of the private repository **`sizinti-arsivi/sources`**. Release assets can be up to 2 GB each, cost nothing, move with the organization at handover, and stay private while the site repository is public.
+- GitHub turns spaces in asset names into dots, so the CD archives are attached without spaces: `SIZINTI-01-05.rar`, `SIZINTI-06-10.rar`, `SIZINTI-11-15.rar`, `SIZINTI-16-20.rar`, `SIZINTI-21-25.rar`. Same files, same checksums; `extract.py` accepts both names.
+- To get them: `gh release download v1 -R sizinti-arsivi/sources -D <folder>`, then `python3 sources/extract.py <folder>`.
