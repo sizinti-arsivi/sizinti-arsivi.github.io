@@ -1,6 +1,7 @@
 from pathlib import Path
 
 import pytest
+from bs4 import BeautifulSoup
 
 from sizinti.cd import Cd, CdArticle, CdCategory
 from sizinti.epub import Epub, EpubArticle, parse_header
@@ -41,15 +42,24 @@ def test_issue_number_roundtrip():
     assert parse_label("Foo 2000") is None
 
 
+def _p(html: str):
+    return BeautifulSoup(f"<p>{html}</p>", "html.parser").p
+
+
 def test_parse_header():
-    assert parse_header("M. Fethullah Gülen · BAŞYAZI") == ("M. Fethullah Gülen", None, "BAŞYAZI")
-    assert parse_header("Arif Sarsılmaz · Prof.Dr. · Biyoteknoloji") == (
+    dot = '<span class="muted"> · </span>'
+    assert parse_header(_p(f"M. Fethullah Gülen{dot}BAŞYAZI")) == ("M. Fethullah Gülen", None, "BAŞYAZI")
+    title = '<span class="muted"> · <!-- -->Prof.Dr.</span>'
+    assert parse_header(_p(f"Arif Sarsılmaz{title}{dot}Biyoteknoloji")) == (
         "Arif Sarsılmaz",
         "Prof.Dr.",
         "Biyoteknoloji",
     )
-    assert parse_header("Edebiyat") == (None, None, "Edebiyat")
-    assert parse_header("") == (None, None, None)
+    assert parse_header(_p(f"{dot}Edebiyat")) == (None, None, "Edebiyat")
+    # author and title, no section: the title must not become a category (issue 253)
+    assert parse_header(_p(f"Şahin Akkaya{title}")) == ("Şahin Akkaya", "Prof.Dr.", None)
+    assert parse_header(_p("Talha Turgut")) == ("Talha Turgut", None, None)
+    assert parse_header(None) == (None, None, None)
 
 
 def test_parse_notes():

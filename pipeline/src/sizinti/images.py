@@ -34,7 +34,7 @@ class Rename:
 
 @dataclass
 class IssueImages:
-    cd: Cd
+    cd: Cd | None  # None for EPUB-only issues: their paths resolve inside the EPUB (`root`)
     out_dir: Path
     renames: list[Rename] = field(default_factory=list)
 
@@ -47,7 +47,7 @@ class IssueImages:
 
         def find(src: str) -> Path | None:
             if root is None:
-                return self.cd.find_file(src)
+                return self.cd.find_file(src) if self.cd else None
             path = (root / src).resolve()
             return path if path.is_file() and path.is_relative_to(root.resolve()) else None
 

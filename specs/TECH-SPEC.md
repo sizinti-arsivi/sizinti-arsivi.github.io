@@ -41,7 +41,12 @@ Merge rules:
   - the section label (BAŞYAZI, KALBİN ZÜMRÜT TEPELERİ…)
   - the republication note ("Bu yazı … yeniden yayımlandı")
   - gloss markers on Ottoman words, stored as a front matter map `glosses: {fâikiyetlerini: faikiyet, …}` (word as written → gloss key). The text comes from the CD, so the EPUB's inline spans aren't copied. Words get marked in the text later, once definitions exist.
-- **2004–2016: the EPUB is the only source.** No page numbers; the contents follow the EPUB order.
+- **2004–2016: the EPUB is the only source** (`_gather_epub` in `importer.py`):
+  - articles in EPUB order, which is the printed order; `page: null`; covers `null`; IDs are the EPUB file numbers (`yazi_00557` → 557), `source` is the EPUB folder
+  - author and academic title from the header (a trailing title in the name is split off), section from the label (BAŞYAZI, KALBİN ZÜMRÜT TEPELERİ), category from the label (the CD category of that name, else a new topic under Konular; Başyazı gets no topic)
+  - images resolve inside the EPUB; images standing between paragraphs become block images
+  - corrections go under `epubs:` in `fixes.yaml`, with the same fields as for CDs
+  - the issue page says the covers and page numbers are missing; the to-recover list gets one row per issue for each
 - Every merged field records its source, so a wrong attribution can be traced.
 
 ### Pipeline (`pipeline/`)

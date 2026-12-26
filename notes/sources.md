@@ -131,6 +131,17 @@ Compared with cd-21-25 (issue 252 article by article, and 990 of 994 articles ma
 - **Glosses**: Ottoman words are marked `<span class="gloss" data-gloss="meşakkat">`, but the definitions are **not** in the EPUB.
 - **Images**: same resolution, but small graphics are dropped (e.g. 150×27 title strips), and the poem stored as an image ("Sır Burcu") is **missing**.
 - **No page numbers.** Ölçü is always listed last, probably just because those records were entered last (highest IDs).
+- **Article order is the printed order**: in 103 sampled issues of 1979–2003, the EPUB order matched the CD page numbers every time (Ölçü aside).
+- **Header line structure**: `Author<span> · Title</span><span> · </span>Section`. Six headers have only "Author · Title" and six only a name; splitting the text on "·" read those titles and names as sections, which made bogus topics ("Prof. Dr.", "Talha Turgut") for 11 articles of 2000–2002. The pipeline now reads the structure.
+
+### 2004–2016 (EPUB only, found while starting the rollout)
+
+- All 149 issues are there: 2,061 articles, 10–18 per issue, with authors, titles, sections and glosses.
+- **No covers** (the EPUBs' `cover.jpg` is the e-book's own cover) and **no Ölçü**. If Ölçü was still printed, only the paper copies have it.
+- **Images**: 1,559, all present in the files, but **2007 has one image for the whole year**: that year's images were lost on the source site.
+- **Text** is flat: paragraphs, gloss spans, a few bold or italic words. Subheadings are plain paragraphs, and the print hyphenation survives ("ka-ranlık"). Kept as is.
+- Titles have spacing quirks ("Kucakta ?", "Sayı : Pi", "(Şubat 2004)" after a recurring column name): to decide with the project owner.
+- Possible extra sources: the fgulen.com gallery has covers for these years; Yumpu has some full issues (e.g. Mayıs 2011).
 
 ## Covers and Ölçü
 

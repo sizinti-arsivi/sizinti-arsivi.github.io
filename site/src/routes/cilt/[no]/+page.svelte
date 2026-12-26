@@ -21,6 +21,8 @@
 					<a class="issue" href={href('/sayi/[no]', { no: String(issue.number) })}>
 						{#if issue.cover}
 							<img src={issue.cover.src} width={issue.cover.width} height={issue.cover.height} alt="" />
+						{:else}
+							<span class="frame no-cover" aria-hidden="true">{issue.number}</span>
 						{/if}
 						<span class="name">{issue.label}</span>
 						<span class="number">Sayı {issue.number}</span>
@@ -71,6 +73,12 @@
 	}
 	a.issue:hover img {
 		transform: translateY(-3px);
+	}
+	/* loaded, but the sources have no cover (2004–2016) */
+	.frame.no-cover {
+		border-style: solid;
+		background: var(--paper-2);
+		color: var(--muted);
 	}
 	.frame {
 		display: grid;

@@ -48,6 +48,7 @@ class Fixes:
         data = yaml.safe_load(Path(path).read_text(encoding="utf-8")) or {}
         self.title_variants: dict[str, str] = data.get("title_variants") or {}
         self.cds: dict[str, dict] = data.get("cds") or {}
+        self.epubs: dict[str, dict] = data.get("epubs") or {}  # corrections to EPUB-only issues (2004–2016)
         self.categories: dict = data.get("categories") or {}
         self.title_rules: dict[str, dict] = data.get("title_rules") or {}
         unknown = set(self.title_rules) - set(TITLE_RULES)
@@ -74,7 +75,24 @@ class Fixes:
         return [check] if isinstance(check, str) else list(check or [])
 
     def _cd(self, source: str) -> dict:
-        return self.cds.get(source) or {}
+        return self.cds.get(source) or self.epubs.get(source) or {}
+
+    def fix_title(self, source: str, article_id: int, title: str) -> tuple[str, list[Change]]:
+        """Trim, then title_variants, the article's own title fix, and the title rules, in that order."""
+        rec, fix, changes = f"article {article_id}", self.article_fix(source, article_id), []
+        title = normalize_title(title)
+        if title in self.title_variants:
+            new = self.title_variants[title]
+            changes.append(Change(source, rec, "title", title, new, "Title variant (title_variants)"))
+            title = new
+        if "title" in fix and fix["title"] != title:
+            changes.append(Change(source, rec, "title", title, fix["title"], fix["reason"]))
+            title = fix["title"]
+        styled, reasons = self.style_title(title)
+        if reasons:
+            changes.append(Change(source, rec, "title", title, styled, "; ".join(reasons)))
+            title = styled
+        return title, changes
 
     def apply_articles(self, source: str, articles: list[CdArticle]) -> tuple[list[CdArticle], list[Change]]:
         per_id = {int(k): v for k, v in (self._cd(source).get("articles") or {}).items()}
@@ -85,18 +103,8 @@ class Fixes:
             if fix.get("drop"):
                 changes.append(Change(source, rec, "dropped", a.title.strip(), None, fix["reason"]))
                 continue
-            title = normalize_title(a.title)
-            if title in self.title_variants:
-                new = self.title_variants[title]
-                changes.append(Change(source, rec, "title", title, new, "Title variant (title_variants)"))
-                title = new
-            if "title" in fix and fix["title"] != title:
-                changes.append(Change(source, rec, "title", title, fix["title"], fix["reason"]))
-                title = fix["title"]
-            styled, reasons = self.style_title(title)
-            if reasons:
-                changes.append(Change(source, rec, "title", title, styled, "; ".join(reasons)))
-                title = styled
+            title, title_changes = self.fix_title(source, a.id, a.title)
+            changes += title_changes
             issue = a.issue
             if "issue" in fix and fix["issue"] != issue:
                 changes.append(Change(source, rec, "issue", issue, fix["issue"], fix["reason"]))

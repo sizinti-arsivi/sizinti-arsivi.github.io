@@ -55,9 +55,20 @@ def collect(content: Path) -> dict[str, list[Gap]]:
             continue
         n = int(folder.name)
         meta = json.loads((folder / "issue.json").read_text(encoding="utf-8"))
-        for side in ("front", "back"):
-            if not meta.get("covers", {}).get(side):
-                gaps["cover"].append(Gap(n, None, "", "", "ön kapak" if side == "front" else "arka kapak"))
+        epub_only = not (meta.get("sources") or {}).get("cd")  # 2004–2016: no pages, covers or Ölçü
+        missing = [side for side in ("front", "back") if not (meta.get("covers") or {}).get(side)]
+        if missing:
+            names = {"front": "ön kapak", "back": "arka kapak"}
+            gaps["cover"].append(Gap(n, None, "", "", " ve ".join(names[x] for x in missing)))
+        if epub_only:
+            gaps["page"].append(
+                Gap(n, None, "", "", "no page numbers in the EPUB (articles are in printed order)")
+            )
+            gaps["text"].append(
+                Gap(n, None, "", "", "no Ölçü veya Yoldaki Işıklar in the EPUB (if it was printed)")
+            )
+            if not any((folder.parent.parent / "images" / folder.name).glob("[!c]*.webp")):
+                gaps["image"].append(Gap(n, None, "", "", "no images in the EPUB for this issue"))
         articles = {}
         for md in sorted(folder.glob("*.md")):
             fm, body = _front_matter(md)
@@ -66,7 +77,7 @@ def collect(content: Path) -> dict[str, list[Gap]]:
                 gaps["title"].append(_gap(n, fm, "no title in the sources"))
             if fm.get("author") == UNKNOWN_AUTHOR:
                 gaps["author"].append(_gap(n, fm, "no author in the sources"))
-            if fm.get("page") is None and fm.get("section") != "olcu":
+            if fm.get("page") is None and fm.get("section") != "olcu" and not epub_only:
                 gaps["page"].append(_gap(n, fm, "no page number"))
             for check in fm.get("to_check") or []:
                 gaps["check"].append(_gap(n, fm, check))

@@ -13,7 +13,8 @@ def _article(folder: Path, slug: str, body: str, **fm) -> None:
 def test_collects_what_the_sources_lack(tmp_path: Path):
     folder = tmp_path / "issues" / "48"
     folder.mkdir(parents=True)
-    (folder / "issue.json").write_text(json.dumps({"covers": {"front": {"src": "f"}, "back": None}}))
+    meta = {"covers": {"front": {"src": "f"}, "back": None}, "sources": {"cd": "cd-01-05", "epub": None}}
+    (folder / "issue.json").write_text(json.dumps(meta))
     _article(folder, "tam", "Metin var.")
     _article(
         folder, "siir", "![](siir-1.webp){width=1 height=1}", images=["siir-1.webp"], author="bilinmiyor"
@@ -39,3 +40,16 @@ def test_collects_what_the_sources_lack(tmp_path: Path):
         "| 48 (Ocak 1983) | s. 5 | [Siir](https://sizinti-arsivi.github.io/sayi/48/siir/) | only images (1) |"
         in out.read_text()
     )
+
+
+def test_epub_only_issue_gets_one_row_per_gap(tmp_path: Path):
+    folder = tmp_path / "issues" / "388"
+    folder.mkdir(parents=True)
+    meta = {"covers": {"front": None, "back": None}, "sources": {"cd": None, "epub": "epub-2009-2013"}}
+    (folder / "issue.json").write_text(json.dumps(meta))
+    _article(folder, "a", "Metin.", page=None)
+    _article(folder, "b", "Metin.", page=None)
+    g = gaps.collect(tmp_path)
+    assert [x.detail for x in g["cover"]] == ["ön kapak ve arka kapak"]
+    assert [x.detail for x in g["page"]] == ["no page numbers in the EPUB (articles are in printed order)"]
+    assert [x.detail for x in g["image"]] == ["no images in the EPUB for this issue"]

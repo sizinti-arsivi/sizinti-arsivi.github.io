@@ -27,7 +27,7 @@
 
 	<section aria-labelledby="volumes-title">
 		<h2 id="volumes-title">Ciltler</h2>
-		<p class="section-note">Her cilt şubat sayısıyla başlar, ocak sayısıyla biter. Yüklenen ciltler kapağıyla görünür.</p>
+		<p class="section-note">Her cilt şubat sayısıyla başlar, ocak sayısıyla biter. Kesik çizgili ciltler henüz yüklenmedi.</p>
 		<ul class="volumes">
 			{#each data.volumes as v (v.volume)}
 				<li>
@@ -35,6 +35,8 @@
 						<a class="volume" href={href('/cilt/[no]', { no: String(v.volume) })}>
 							{#if v.cover}
 								<img src={v.cover.src} width={v.cover.width} height={v.cover.height} alt="" />
+							{:else}
+								<span class="frame no-cover" aria-hidden="true">{v.volume}</span>
 							{/if}
 							<span class="name">Cilt {v.volume}</span>
 							<span class="years">{v.years}{v.imported < v.total ? ` · ${v.imported}/${v.total} sayı` : ''}</span>
@@ -120,6 +122,12 @@
 	}
 	a.volume:hover img {
 		transform: translateY(-3px);
+	}
+	/* loaded, but the sources have no cover (2004–2016) */
+	.frame.no-cover {
+		border-style: solid;
+		background: var(--paper-2);
+		color: var(--muted);
 	}
 	.frame {
 		display: grid;

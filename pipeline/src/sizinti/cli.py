@@ -4,7 +4,7 @@ from pathlib import Path
 
 from . import gaps
 from .cd import Cd
-from .importer import import_issue, prune_authors
+from .importer import import_issue, prune_indexes
 from .issues import cd_folder, epub_folder, issue
 from .review import write_review
 
@@ -79,8 +79,8 @@ def main(argv: list[str] | None = None) -> int:
         if args.review:
             out = write_review(n, Cd(cd), args.content, ROOT / "pipeline" / "review" / f"{n}.html")
             print(f"Review: {out}")
-    if not args.dry_run and (dropped := prune_authors(args.content)):
-        print(f"Authors no article uses any more, dropped from the index: {', '.join(dropped) or repr('')}")
+    if not args.dry_run and (dropped := prune_indexes(args.content)):
+        print(f"No article uses these any more, dropped from the indexes: {', '.join(dropped)}")
     if not args.dry_run:
         print(f"To recover from print: {gaps.write(args.content)}")
     if not single and not args.dry_run:

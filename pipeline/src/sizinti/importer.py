@@ -15,11 +15,13 @@ from .fixes import Change, Fixes, normalize_title
 from .images import IssueImages
 from .issues import cd_folder, epub_folder, issue
 from .markdown import html_to_markdown
-from .merge import Article, match_epub, merge
+from .merge import Article, epub_article, match_epub, merge
 from .pages import format_pages, page_ends
 from .slugs import slugify, unique
 
 UNKNOWN = "bilinmiyor"
+# EPUB section labels whose category on the CDs has another name
+LABEL_CATEGORY = {"KALBİN ZÜMRÜT TEPELERİ": "kalbin-zumrut-tepelerinde"}
 LAST_VOLUME = 38  # cilt 38 = Feb 2016 – Jun 2016, the last issues
 
 
@@ -60,14 +62,38 @@ def _fixes(path: Path) -> Fixes:
     return Fixes(path)
 
 
-def import_issue(number: int, sources: Path, content: Path, fixes_path: Path) -> ImportResult:
-    iss = issue(number)
-    cd_dir = cd_folder(sources, iss.volume)
-    if cd_dir is None:
-        raise SystemExit(f"No CD for cilt {iss.volume}; EPUB-only import is not implemented yet.")
-    ep_dir = epub_folder(sources, iss.year)
-    cd, fixes = _cd(cd_dir), _fixes(fixes_path)
+@dataclass
+class Gathered:
+    """One issue's articles from its sources, corrected and in printed order, ready to be written."""
 
+    source: str  # the CD (or, for 2004–2016, the EPUB) folder: key in fixes.yaml, "source" in front matter
+    articles: list[Article]
+    changes: list[Change]
+    cd: Cd | None = None
+    cd_name: str | None = None
+    epub_dir: Path | None = None
+    categories: dict = field(default_factory=dict)  # CD category ID → CdCategory
+    covers: tuple[Path | None, Path | None] = (None, None)
+    text_root: Path | None = None  # where image paths in the article text resolve (the EPUB, when EPUB-only)
+    supplied: dict[int, list[str]] = field(default_factory=dict)  # print checks the pipeline adds itself
+    unmatched: list[str] = field(default_factory=list)  # EPUB articles without a CD match
+
+
+def import_issue(number: int, sources: Path, content: Path, fixes_path: Path) -> ImportResult:
+    iss, fixes = issue(number), _fixes(fixes_path)
+    cd_dir, ep_dir = cd_folder(sources, iss.volume), epub_folder(sources, iss.year)
+    if cd_dir:
+        g = _gather_cd(number, cd_dir, ep_dir, fixes)
+    elif ep_dir:
+        g = _gather_epub(number, ep_dir, fixes)
+    else:
+        raise SystemExit(f"No source covers issue {number}.")
+    return _write_issue(number, g, content, fixes)
+
+
+def _gather_cd(number: int, cd_dir: Path, ep_dir: Path | None, fixes: Fixes) -> Gathered:
+    """1979–2003: the CD is primary (text, pages, images, covers); the EPUB adds authors, sections."""
+    iss, cd = issue(number), _cd(cd_dir)
     raw_titles = {a.id: a.title for a in cd.articles}  # the EPUB keeps the CD's original titles
     fixed, changes = fixes.apply_articles(cd_dir.name, cd.articles)
     categories, cat_changes = fixes.apply_categories(cd_dir.name, cd.categories)
@@ -76,31 +102,65 @@ def import_issue(number: int, sources: Path, content: Path, fixes_path: Path) ->
     epub_articles = _epub(ep_dir).articles_for(iss.label) if ep_dir else []
     matched = match_epub({a.id: raw_titles[a.id] for a in in_issue}, epub_articles)
     articles = [merge(a, cd.authors, categories, matched.get(a.id)) for a in in_issue]
-    for a in articles:
-        if o := fixes.author_override(cd_dir.name, a.id):
-            changes.append(
-                Change(cd_dir.name, f"article {a.id}", "author", a.author, o["author"], o["reason"])
-            )
+    g = Gathered(
+        cd_dir.name, articles, changes, cd=cd, cd_name=cd_dir.name, epub_dir=ep_dir, categories=categories
+    )
+    _apply_article_fixes(g, fixes)
+    articles.sort(key=lambda a: (a.page is None, a.page or 0, a.id))
+    cd_issue = cd.issues.get(number)
+    g.covers = (cd_issue.cover_front, cd_issue.cover_back) if cd_issue else (None, None)
+    used_cats = {f"category {a.category_id}" for a in articles}
+    g.changes += [c for c in cat_changes if c.record in used_cats]
+    g.unmatched = [e.title for e in epub_articles if e not in matched.values()]
+    return g
+
+
+def _gather_epub(number: int, ep_dir: Path, fixes: Fixes) -> Gathered:
+    """2004–2016: the EPUB is the only source. No page numbers or covers; its order is the printed order."""
+    iss, ep = issue(number), _epub(ep_dir)
+    articles, changes = [], []
+    for e in ep.articles_for(iss.label):
+        a = epub_article(e, ep.body_html(e.file), number)
+        if fix := fixes.article_fix(ep_dir.name, a.id):
+            if fix.get("drop"):
+                changes.append(
+                    Change(ep_dir.name, f"article {a.id}", "dropped", a.title, None, fix["reason"])
+                )
+                continue
+        a.title, title_changes = fixes.fix_title(ep_dir.name, a.id, a.title)
+        changes += title_changes
+        articles.append(a)
+    g = Gathered(ep_dir.name, articles, changes, epub_dir=ep_dir, text_root=ep.root)
+    _apply_article_fixes(g, fixes)
+    return g
+
+
+def _apply_article_fixes(g: Gathered, fixes: Fixes) -> None:
+    """Author and section overrides from fixes.yaml, and titles for untitled articles."""
+    for a in g.articles:
+        rec = f"article {a.id}"
+        if o := fixes.author_override(g.source, a.id):
+            g.changes.append(Change(g.source, rec, "author", a.author, o["author"], o["reason"]))
             a.author, a.byline, a.author_title, a.sources["author"] = o["author"], o["byline"], None, "fixes"
-    supplied: dict[int, list[str]] = {}  # print checks the pipeline adds itself
-    for a in articles:
-        fix, rec = fixes.article_fix(cd_dir.name, a.id), f"article {a.id}"
+        fix = fixes.article_fix(g.source, a.id)
         if "section" in fix and fix["section"] != a.section:
-            changes.append(Change(cd_dir.name, rec, "section", a.section, fix["section"], fix["reason"]))
+            g.changes.append(Change(g.source, rec, "section", a.section, fix["section"], fix["reason"]))
             a.section, a.sources["section"] = fix["section"], "fixes"
         if not a.title.strip():
-            cat = categories[a.category_id].name if a.category_id in categories else a.category_name
+            cat = g.categories[a.category_id].name if a.category_id in g.categories else a.category_name
             if cat:
                 title, _ = fixes.style_title(normalize_title(cat))
                 reason = "Untitled in the sources: named after its category, as the EPUB does (decision D)"
-                changes.append(Change(cd_dir.name, rec, "title", "", title, reason))
+                g.changes.append(Change(g.source, rec, "title", "", title, reason))
                 a.title = title
-                supplied[a.id] = [
+                g.supplied[a.id] = [
                     f"no title in the sources, named after its category ({title}): check the printed title"
                 ]
-    articles.sort(key=lambda a: (a.page is None, a.page or 0, a.id))
-    ends = dict(zip([a.id for a in articles], page_ends([a.page for a in articles]), strict=True))
 
+
+def _write_issue(number: int, g: Gathered, content: Path, fixes: Fixes) -> ImportResult:
+    iss, articles = issue(number), g.articles
+    ends = dict(zip([a.id for a in articles], page_ends([a.page for a in articles]), strict=True))
     taken: set[str] = set()
     slugs = {}
     for a in articles:
@@ -112,50 +172,47 @@ def import_issue(number: int, sources: Path, content: Path, fixes_path: Path) ->
     for d in (issue_dir, image_dir):
         shutil.rmtree(d, ignore_errors=True)
         d.mkdir(parents=True)
-    images = IssueImages(cd, image_dir)
-
-    cd_issue = cd.issues.get(number)
-    covers = {
-        "front": images.cover(cd_issue.cover_front if cd_issue else None, "front"),
-        "back": images.cover(cd_issue.cover_back if cd_issue else None, "back"),
-    }
+    images = IssueImages(g.cd, image_dir)
+    covers = {"front": images.cover(g.covers[0], "front"), "back": images.cover(g.covers[1], "back")}
 
     warnings: dict[int, list[str]] = {}
     category_slugs: dict[str, dict] = {}
+    known_categories = _load_json(content / "categories.json")
 
     def category_entry(a: Article) -> str | None:
-        if a.category_id in categories:
-            c = categories[a.category_id]
+        if a.category_id in g.categories:
+            c = g.categories[a.category_id]
             slug = slugify(c.name)
-            parent = categories.get(c.parent_id) if c.parent_id else None
+            parent = g.categories.get(c.parent_id) if c.parent_id else None
             category_slugs[slug] = {"name": c.name, "parent": slugify(parent.name) if parent else None}
             if parent:
                 category_slugs.setdefault(slugify(parent.name), {"name": parent.name, "parent": None})
             return slug
-        if a.category_name:
-            slug = slugify(a.category_name)
-            category_slugs.setdefault(slug, {"name": a.category_name, "parent": None})
+        if a.category_name:  # an EPUB label: the CD category of that name, or a new topic under Konular
+            slug = LABEL_CATEGORY.get(a.category_name) or slugify(a.category_name)
+            entry = known_categories.get(slug) or {"name": a.category_name, "parent": "konular"}
+            category_slugs.setdefault(slug, entry)
             return slug
         return None
 
     authors: dict[str, dict] = {}
     for a in articles:
         slug = slugs[a.id]
-        fix, rec = fixes.article_fix(cd_dir.name, a.id), f"article {a.id}"
-        html, resolver, text_missing = a.html, images.resolver(slug), None
+        fix, rec = fixes.article_fix(g.source, a.id), f"article {a.id}"
+        html, resolver, text_missing = a.html, images.resolver(slug, g.text_root), None
         if fix.get("text") == "missing":
             html, text_missing = "", fix["reason"]
-            changes.append(
-                Change(cd_dir.name, rec, "text", "text of another article", "missing", fix["reason"])
+            g.changes.append(
+                Change(g.source, rec, "text", "text of another article", "missing", fix["reason"])
             )
-        elif fix.get("text") == "epub" and a.epub_file and ep_dir:
-            ep = _epub(ep_dir)
+        elif fix.get("text") == "epub" and a.epub_file and g.epub_dir and g.cd:
+            ep = _epub(g.epub_dir)
             html, resolver, a.sources["text"] = (
                 ep.body_html(a.epub_file),
                 images.resolver(slug, ep.root),
                 "epub",
             )
-            changes.append(Change(cd_dir.name, rec, "text", "CD", f"EPUB {a.epub_file}", fix["reason"]))
+            g.changes.append(Change(g.source, rec, "text", "CD", f"EPUB {a.epub_file}", fix["reason"]))
         elif fix.get("text"):
             a.warnings.append(f"fixes.yaml asks for text {fix['text']!r}, but it is not available")
         result = html_to_markdown(html, resolver)
@@ -164,7 +221,7 @@ def import_issue(number: int, sources: Path, content: Path, fixes_path: Path) ->
         authors[author_slug] = {"name": a.author or "Yazarı bilinmiyor"}
         front = {
             "id": a.id,
-            "source": cd_dir.name,
+            "source": g.source,
             "title": a.title,
             "slug": slug,
             "issue": number,
@@ -184,13 +241,14 @@ def import_issue(number: int, sources: Path, content: Path, fixes_path: Path) ->
             "republished_in": a.republished_in,
             "audio": None,
             "text_missing": text_missing,  # why the text is missing, when the sources hold another article's
-            "to_check": fixes.checks(cd_dir.name, a.id) + supplied.get(a.id, []),  # against the printed issue
+            "to_check": fixes.checks(g.source, a.id) + g.supplied.get(a.id, []),  # against the printed issue
             "sources": a.sources,
         }
         fm = yaml.safe_dump(front, sort_keys=False, allow_unicode=True, width=1000)
         (issue_dir / f"{slug}.md").write_text(f"---\n{fm}---\n\n{result.markdown}", encoding="utf-8")
 
     olcu = next((slugs[a.id] for a in articles if a.section == "olcu"), None)
+    epub_name = g.epub_dir.name if g.epub_dir else None
     _dump_json(
         issue_dir / "issue.json",
         {
@@ -202,35 +260,54 @@ def import_issue(number: int, sources: Path, content: Path, fixes_path: Path) ->
             "covers": covers,
             "articles": [slugs[a.id] for a in articles if slugs[a.id] != olcu],
             "olcu": olcu,
-            "sources": {"cd": cd_dir.name, "epub": ep_dir.name if ep_dir else None},
+            "sources": {"cd": g.cd_name, "epub": epub_name},
         },
     )
 
     _update_indexes(content, authors, category_slugs)
 
     used = {f"article {a.id}" for a in articles}
-    used_cats = {f"category {a.category_id}" for a in articles}
-    relevant = [c for c in changes if c.record in used] + [c for c in cat_changes if c.record in used_cats]
-    unmatched = [e.title for e in epub_articles if e not in matched.values()]
-    result = ImportResult(number, articles, slugs, relevant, images, unmatched, warnings, ends)
-    _write_report(content / "reports" / f"{number}.md", result, cd_dir.name, ep_dir.name if ep_dir else None)
+    relevant = [c for c in g.changes if c.record in used] + [
+        c for c in g.changes if c.record.startswith("category ")
+    ]
+    result = ImportResult(number, articles, slugs, relevant, images, g.unmatched, warnings, ends)
+    _write_report(content / "reports" / f"{number}.md", result, g.cd_name, epub_name)
     return result
 
 
 _AUTHOR_LINE = re.compile(r"^author: *(.*)$", re.M)
 
 
-def prune_authors(content: Path) -> list[str]:
-    """Drop authors no article uses any more (a fix or a source change removed them). Run after a batch."""
-    used = set()
+_CATEGORY_LINE = re.compile(r"^category: *(.*)$", re.M)
+
+
+def prune_indexes(content: Path) -> list[str]:
+    """Drop authors and categories no article uses any more (a fix or a source change removed them).
+
+    Categories stay when an article uses them or a category under them. Run after a batch.
+    """
+    used_authors, used_categories = set(), set()
     for md in (content / "issues").glob("*/*.md"):
         head = md.read_text(encoding="utf-8").split("\n---", 1)[0]
         if m := _AUTHOR_LINE.search(head):
-            used.add(m[1].strip().strip("'\""))
+            used_authors.add(m[1].strip().strip("'\""))
+        if (m := _CATEGORY_LINE.search(head)) and m[1].strip() != "null":
+            used_categories.add(m[1].strip().strip("'\""))
+    dropped = []
     a = _load_json(content / "authors.json")
-    dropped = sorted(k for k in a if k not in used)
-    if dropped:
-        _dump_json(content / "authors.json", {k: v for k, v in a.items() if k in used})
+    if gone := sorted(k for k in a if k not in used_authors):
+        _dump_json(content / "authors.json", {k: v for k, v in a.items() if k in used_authors})
+        dropped += [f"author {k}" for k in gone]
+    c = _load_json(content / "categories.json")
+    keep = set(used_categories)
+    for slug in used_categories:  # and their parents
+        parent = (c.get(slug) or {}).get("parent")
+        while parent and parent not in keep:
+            keep.add(parent)
+            parent = (c.get(parent) or {}).get("parent")
+    if gone := sorted(k for k in c if k not in keep):
+        _dump_json(content / "categories.json", {k: v for k, v in c.items() if k in keep})
+        dropped += [f"category {k}" for k in gone]
     return dropped
 
 
@@ -255,10 +332,10 @@ def _update_indexes(content: Path, authors: dict, categories: dict) -> None:
     _dump_json(content / "volumes.json", volumes)
 
 
-def _write_report(path: Path, r: ImportResult, cd_name: str, epub_name: str | None) -> None:
+def _write_report(path: Path, r: ImportResult, cd_name: str | None, epub_name: str | None) -> None:
     iss = issue(r.issue)
     L = [f"# Import report: issue {r.issue} ({iss.label}, cilt {iss.volume})", ""]
-    L.append(f"Sources: `{cd_name}`, `{epub_name or 'no EPUB'}`. Articles: {len(r.articles)}.")
+    L.append(f"Sources: `{cd_name or 'no CD'}`, `{epub_name or 'no EPUB'}`. Articles: {len(r.articles)}.")
     L += ["", "## Articles", "", "| Page | Title | Author | Section | Sources |", "|---|---|---|---|---|"]
     for a in r.articles:
         who = a.author or "bilinmiyor"

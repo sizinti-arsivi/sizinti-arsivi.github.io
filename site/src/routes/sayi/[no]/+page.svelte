@@ -5,6 +5,7 @@
 
 	let { data }: PageProps = $props();
 	let { issue, covers, contents, olcu } = $derived(data);
+	let hasPages = $derived(contents.some((c) => c.pages));
 
 	const articleHref = (slug: string) =>
 		href('/sayi/[no]/[slug]', { no: String(data.issue.number), slug });
@@ -22,6 +23,12 @@
 
 	<div class="layout">
 		<section class="covers" aria-label="Kapaklar">
+			{#if !covers.front && !covers.back}
+				<div class="no-covers">
+					<span class="frame" aria-hidden="true">{issue.label}</span>
+					<p>Bu sayının kapakları kaynaklarımızda yok; basılı nüshadan eklenecek.</p>
+				</div>
+			{/if}
 			{#if covers.front}
 				<figure class="cover">
 					<CoverDialog id="kapak-on" cover={covers.front} label="Ön kapak, {issue.label}">
@@ -52,11 +59,14 @@
 
 		<section class="toc" aria-labelledby="contents-title">
 			<h2 id="contents-title">İçindekiler</h2>
-			<ol>
+			{#if !hasPages}
+				<p class="toc-note">Sayfa numaraları kaynaklarımızda yok; yazılar dergideki sırasıyla.</p>
+			{/if}
+			<ol class={{ 'no-pages': !hasPages }}>
 				{#each contents as c (c.slug)}
 					<li>
 						<a href={articleHref(c.slug)}>
-							<span class="pages" aria-label={c.pages ?? ''}>{range(c.pages)}</span>
+							{#if hasPages}<span class="pages" aria-label={c.pages ?? ''}>{range(c.pages)}</span>{/if}
 							<span class="entry">
 								{#if c.section}<span class="section">{c.section}</span>{/if}
 								<span class="title">{c.title}</span>
@@ -174,6 +184,42 @@
 		padding: 0.7rem 0;
 		color: inherit;
 		text-decoration: none;
+	}
+	.no-pages a {
+		grid-template-columns: 1fr;
+	}
+	.toc-note {
+		margin: -0.25rem 0 0.75rem;
+		font-size: 0.9rem;
+		font-style: italic;
+		color: var(--muted);
+	}
+	.no-covers {
+		grid-column: 1 / -1;
+		display: grid;
+		grid-template-columns: 1fr 1fr;
+		gap: 0.85rem;
+		align-items: center;
+	}
+	.no-covers .frame {
+		display: grid;
+		place-items: center;
+		aspect-ratio: 400 / 576;
+		border: 1px dashed var(--rule);
+		font-family: var(--display);
+		font-size: 1.1rem;
+		color: var(--muted);
+		text-align: center;
+		padding: 0.5rem;
+	}
+	.no-covers p {
+		margin: 0;
+		font-size: 0.9rem;
+		font-style: italic;
+		color: var(--muted);
+	}
+	.pages:empty {
+		background: none;
 	}
 	.toc a:hover .title {
 		color: var(--red);

@@ -115,6 +115,8 @@ def merge(
     elif e and e.label:
         out.category_name, src["category"] = e.label, "epub"
         out.warnings.append(f"category ID {a.category_id} missing on CD; EPUB says {e.label!r}")
+    else:
+        out.warnings.append(f"category ID {a.category_id} missing on CD and in the EPUB")
 
     # Section: from the CD category when it is a section, else the EPUB label.
     if a.category_id in SECTION_BY_CATEGORY:
@@ -145,4 +147,33 @@ def merge(
         out.first_published_in, out.republished_in = parse_notes(e.notes)
         if out.glosses:
             src["glosses"] = "epub"
+    return out
+
+
+def epub_id(file: str) -> int:
+    """ "yazi_00557.xhtml" → 557: the article's number in its EPUB (unique per EPUB, like CD IDs per CD)."""
+    return int(re.search(r"\d+", file)[0])
+
+
+def epub_article(e: EpubArticle, html: str, issue: int) -> Article:
+    """An article of an EPUB-only issue (2004–2016): everything comes from the EPUB; no page number."""
+    out = Article(id=epub_id(e.file), title=e.title, issue=issue, page=None, html=html, audio=None)
+    src = out.sources
+    src["text"] = "epub"
+    name, title = e.author, e.author_title
+    if name and not title:
+        name, split_title = split_trailing_title(name)
+        title = split_title or None
+    if name and name.upper() == "SIZINTI":
+        name = HOUSE
+    out.author, out.author_title, src["author"] = name, title, "epub" if name else "none"
+    if e.label in SECTION_BY_LABEL:
+        out.section, src["section"] = SECTION_BY_LABEL[e.label], "epub"
+    if e.label and e.label != "BAŞYAZI":  # Başyazı is a section, not a topic
+        out.category_name, src["category"] = e.label, "epub"
+    out.epub_file = e.file
+    out.glosses = dict(e.glosses)
+    if out.glosses:
+        src["glosses"] = "epub"
+    out.first_published_in, out.republished_in = parse_notes(e.notes)
     return out
