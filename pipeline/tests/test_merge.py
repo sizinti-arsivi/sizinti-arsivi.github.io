@@ -117,3 +117,19 @@ def test_issue_252_matches_epub():
 
 def test_cd_author_without_letters_is_no_author():
     assert split_cd_author(".") == (None, None)
+
+
+def test_cd_author_with_trailing_title_and_no_comma():
+    assert split_cd_author("Suat Yıldırım Doç. Dr.") == ("Suat Yıldırım", "Doç. Dr.")
+    assert split_cd_author("Rıdvan Özel İnş.Yük.Müh.") == ("Rıdvan Özel", "İnş.Yük.Müh.")
+    assert split_cd_author("Dr. Polat Has") == ("Dr. Polat Has", None)
+    assert split_cd_author("B.N.") == ("B.N.", None)
+
+
+def test_epub_author_with_trailing_title():
+    # the EPUB writes the CD's comma-less "Suat Yıldırım Doç. Dr." as one name: no false warning
+    e = EpubArticle("y.xhtml", "T", "Suat Yıldırım Doç. Dr.", None, "Tıp")
+    m = merge(cd_art(), {1: "Suat Yıldırım Doç. Dr."}, CATS, e)
+    assert (m.author, m.author_title, m.warnings) == ("Suat Yıldırım", "Doç. Dr.", [])
+    m = merge(cd_art(author_id=7), {7: "SIZINTI"}, CATS, e)
+    assert (m.author, m.author_title, m.byline) == ("Suat Yıldırım", "Doç. Dr.", "Sızıntı")

@@ -40,6 +40,8 @@ export interface ArticleMeta {
 	first_published_in: number | null;
 	republished_in: number[];
 	audio: string | null;
+	text_missing: string | null; // why the text is missing (the sources hold another article's text)
+	to_check: string[]; // what to compare with the printed issue (content/reports/to-recover.md)
 	sources: Record<string, string>;
 }
 

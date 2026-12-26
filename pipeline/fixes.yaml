@@ -1,11 +1,17 @@
-# Metadata corrections for the source data. Article text is never changed here.
-# Every entry has a reason. The decisions are documented in notes/title-typos.md and notes/sources.md.
+# Metadata corrections for the source data. The words of an article are never changed here: an entry can
+# only pick which source's text to show (text: epub) or say the sources lack it (text: missing).
+# Every entry has a reason. The decisions are documented in notes/title-typos.md (volumes 21–25),
+# notes/title-typos-1979-1999.md (volumes 1–20) and notes/sources.md.
 #
-# Rules applied in code to every source (pipeline/src/sizinti/fixes.py):
+# Rules applied in code to every source (pipeline/src/sizinti/):
 #   - titles are trimmed and runs of spaces collapsed
 #   - author IDs missing from the CD's author table become "bilinmiyor" (ID 4 and 158–184 on every CD)
+#   - an author name with a title after it and no comma ("Suat Yıldırım Doç. Dr.") is split into name and title
+#   - an article without a title is named after its category, as the EPUB does, and listed for a print check
 #
-# Per-article fields: issue, title, drop, author + byline (overrides the merged author; byline = what was printed).
+# Per-article fields: issue, title, category (CD category ID), drop, author + byline (overrides the merged author; byline = what was printed),
+# section (overrides the section, e.g. null), text (missing | epub), check (what to compare with the printed
+# issue; listed in content/reports/to-recover.md).
 #
 # Every change ends up in the pipeline report (content/reports/<issue>.md).
 
@@ -19,6 +25,27 @@ title_variants:
   "His Ve Düşünce Ufku": "His ve Düşünce Ufku"
   "his ve Düşünce Ufku": "His ve Düşünce Ufku"
   "His ve düşünce Ufku": "His ve Düşünce Ufku"
+  # Volumes 1–20, decision C in notes/title-typos-1979-1999.md
+  "Ölçü veya yoldaki Işıklar": "Ölçü veya Yoldaki Işıklar"
+  "Sizden gelenler": "Sizden Gelenler"
+  "Penceredeki işaretçiler": "Penceredeki İşaretçiler"
+  "Sizlerle YüzYüze": "Sizlerle Yüzyüze"
+  "Onu Arayan Seyyah": "O'nu Arayan Seyyah"
+  "Fen Ve teknoloji Dünyasından": "Fen ve Teknoloji Dünyasından"
+  "Ona İşaretler": "O'na İşaretler"
+  "tarih Perspektifi": "Tarih Perspektifi"
+  "Herşey Onu anlatıyor": "Herşey Onu Anlatıyor"
+  "Her Şey Onu Anlatıyor": "Herşey Onu Anlatıyor"
+  "Bunları Biliyormuydunuz?": "Bunları Biliyor muydunuz?"
+  "Bunları Biliyor Muydunuz?": "Bunları Biliyor muydunuz?"
+  "nerdesin": "Nerdesin?"
+  "Sevgili Sızıntıya": "Sevgili Sızıntı'ya"
+  "Tacın İncisindeki Osmanlının Yetimleri": "Tac'ın İncisi'ndeki Osmanlı'nın Yetimleri"
+
+# Style rules applied to every title after the corrections above (decision C; remove a line to switch it off).
+title_rules:
+  lowercase_ve: {reason: "Title consistency (C): lowercase \"ve\" / \"veya\"; ALL-CAPS titles kept as printed"}
+  colon_spacing: {reason: "Title consistency (C): no space before a colon, one after"}
 
 # Category tree corrections for every CD (the category IDs are the same on all five).
 categories:
@@ -89,3 +116,177 @@ cds:
       2649: {title: "İşletmelerin Toplumla Bütünleşme Stratejisi: Halkla İlişkiler", reason: "Title consistency (C5)"}
       2963: {title: "Görünenin Üstündeki Görünmez Yazı: Matematik-2", reason: "Title consistency (C5)"}
       3832: {title: "Kulak Asmadığımız Bedenimizin Sinyalleri: Erken Uyarı Sistemi", reason: "Title consistency (C5)"}
+
+  cd-01-05:
+    articles:
+      # A. Clear title typos
+      3478: {title: "Bu Zatı Tanıyor musunuz?", reason: "Title typo (A)"}
+      3395: {title: "Üniversite İmtihanları", reason: "Title typo (A)"}
+      3537: {title: "Alkol ve Alkolün Neticeleri", reason: "Title typo (A)"}
+      628: {title: "Doğru Diye Bildiklerimiz", reason: "Title typo (A)"}
+      672: {title: "Tereddütler Etrafında", reason: "Title typo (A)"}
+      691: {title: "Gençliğin Problemleri", reason: "Title typo (A)"}
+      695: {title: "İbn-i Batûta Dünyayı Dolaşan Seyyah", reason: "Title typo (A)"}
+      3095: {title: "Kız Çocuklarıyla Alakalı Küçük Bir Mütalaa", reason: "Title typo (A)"}
+      3096: {title: "Maltus Yanılıyor mu", reason: "Title typo (A)"}
+      3146: {title: "Süleymaniye Şiiriyle Y.K.B.", reason: "Title typo (A)"}
+      3162: {title: "Feza Enerji İstasyonları", reason: "Title typo (A)"}
+      3171: {title: "Alkol ve Cenin", reason: "Title typo (A)"}
+      3274: {title: "En Mahir Fakat En Beceriksiz", reason: "Title typo (A)"}
+      3284: {title: "Pamuk Beyaz Altın mı", reason: "Title typo (A)"}
+      3298: {title: "Göklerdeki İbret", reason: "Title typo (A)"}
+      3307: {title: "Sürpriz Üstüne Sürpriz", reason: "Title typo (A)"}
+      3319: {title: "Bakalım Evrim Böceklerle Başa Çıkabilecek mi?", reason: "Title typo (A)"}
+      # B. Possibly intentional, decided to fix
+      3297: {title: "Cousteau ve Yeldeğirmeni Gemisi", reason: "Title spelling (B); Jacques Cousteau"}
+      # C. Consistency
+      586: {check: "title unified with \"Nerdesin?\" (question mark added): check the printed title", reason: "To check in print"}
+      # E. Duplicates
+      5193: {drop: true, reason: "Duplicate of ID 3489 (\"Dişler Kadrini Bilmediğimiz Uzuv\", issue 3), same text (E)"}
+      5243: {drop: true, reason: "Duplicate of ID 662 (\"Ölçü veya Yoldaki Işıklar\", issue 31), same text (E); 5243 is a scanned copy with OCR errors"}
+      # G. Other findings
+      4422: {check: "text starts mid-sentence (\"ilimler ve canlılar ağ tabaka…\"): compare with print", reason: "To check in print"}
+
+  cd-06-10:
+    articles:
+      # A. Clear title typos
+      3870: {title: "Varlıklarda Mücadele ve Varlık Kuşağı", reason: "Title typo (A)"}
+      3880: {title: "Nesillerin Maarifinden Bekledikleri", reason: "Title typo (A)"}
+      3942: {title: "Kolibri'nin Sırları", reason: "Title typo (A)"}
+      3946: {title: "Zararlılarla Mücadelede Yeni Bir Buud", reason: "Title typo (A)"}
+      3948: {title: "Bildiklerimizle İlim Kuşağında Buluşma", reason: "Title typo (A)"}
+      3956: {title: "Dünya Ufkunda Oksijen", reason: "Title typo (A)"}
+      4005: {title: "Ateşten Sineler", reason: "Title typo (A); the EPUB has \"Ateşten Sineler\""}
+      4025: {title: "Haykırırken Akşama! Akşam Türbede...", reason: "Title typo (A)"}
+      4066: {title: "Ortaçağda Tababet", reason: "Title typo (A)"}
+      4027: {title: "Mücadele Ruhu", reason: "Title typo (A)"}
+      4109: {title: "Öteler", reason: "Title typo (A); the EPUB has \"Öteler\""}
+      4119: {title: "Her An Af Yürürlüktedir", reason: "Title typo (A)"}
+      4156: {title: "Basit Görülen İşlerdeki Harikuladelik", reason: "Title typo (A)"}
+      4159: {title: "Güllerin Başdöndürücü Dünyası", reason: "Title typo (A)"}
+      4168: {title: "Geçen Sayıdaki Bulmacanın Çözümü", reason: "Title typo (A)"}
+      4176: {title: "Sudan Silah Olur mu", reason: "Title typo (A)"}
+      4178: {title: "Penceredeki İşaretçiler", reason: "Title typo (A)"}
+      4210: {title: "Dünyanın En Derin Sondajı", reason: "Title typo (A)"}
+      4217: {title: "Dünya Bir Beşik mi?", reason: "Title typo (A)"}
+      1478: {title: "Bizde Matbaa ve Gizlenmiş Gerçekler", reason: "Title typo (A)"}
+      1479: {title: "Masum Çocuk", reason: "Title typo (A)"}
+      1528: {title: "Penceredeki İşaretçiler", reason: "Title typo (A)"}
+      1538: {title: "Evrim Anaforu Üzerine Bir Tedkik", reason: "Title typo (A)"}
+      1546: {title: "Kozmozun Kitabına", reason: "Title typo (A)"}
+      1547: {title: "Mutasyonlar Üzerine Bir Değerlendirme", reason: "Title typo (A)"}
+      1549: {title: "Getirdikleri ve Götürdükleriyle Erozyon", reason: "Title typo (A)"}
+      1551: {title: "Deniz Yılanları Hakkında Son Tespitler", reason: "Title typo (A)"}
+      1601: {title: "Jeolojik Şaheser", reason: "Title typo (A)"}
+      4228: {title: "Bir Yabancının Kaleminden Osmanlı İnsanı", reason: "Title typo (A)"}
+      4318: {title: "Müteradifler (Eş Anlamlı Kelimeler)", reason: "Title typo (A)"}
+      4326: {title: "Köpek Beslemenin Getirdikleri", reason: "Title typo (A)"}
+      4371: {title: "Bu da Bitkilerden Mesaj", reason: "Title typo (A)"}
+      4374: {title: "Çocukları Kavramaya Doğru", reason: "Title typo (A)"}
+      4398: {title: "Ölümsüzlük Hakkında Düşünceler", reason: "Title typo (A)"}
+      4411: {title: "Dünyada Beslenme Tarzı Değişiyor mu?", reason: "Title typo (A)"}
+      757: {title: "Vagon ve Lokomotif", reason: "Title typo (A)"}
+      794: {title: "Bitkiler Otomat mı?", reason: "Title typo (A)"}
+      935: {title: "Kayıp Çocukları Bulan Bilgisayar Programı", reason: "Title typo (A)"}
+      # A. Kept: the article text has the same spelling
+      4242: {check: "kept \"Kominikasyon\": the article text spells it the same way; check the printed title", reason: "To check in print"}
+      # B. Possibly intentional, decided to fix
+      4144: {title: "Necd Çöllerinden", reason: "Title spelling (B); Najd is written Necd"}
+      # E. Duplicates
+      1416: {drop: true, reason: "Duplicate of ID 5260 (\"Penceredeki İşaretçiler\", issue 85), same text (E); 5260 has one more paragraph"}
+
+  cd-11-15:
+    articles:
+      # Category
+      1028: {category: 21, section: null, reason: "\"Sizden Gelenler\" (readers' letters, p. 186) filed under ÖLÇÜ; the other 22 on this CD are Edebiyat"}
+      # A. Clear title typos
+      4641: {title: "Tuba Dallarıyla Örülen Yuva", reason: "Title typo (A)"}
+      4647: {title: "Başıboş", reason: "Title typo (A)"}
+      4680: {title: "İslam Hukukunda İnsan Hak ve Hürriyetlerinin Tarihi Gelişimi (2)", reason: "Title typo (A)"}
+      4703: {title: "Işıkdan Muvazeneler veya Mevlana Bahçesinde", reason: "Title typo (A)"}
+      4722: {title: "Işıkdan Muvazeneler veya Mevlana Bahçesinde", reason: "Title typo (A)"}
+      4731: {title: "Dünya Hayatı", reason: "Title typo (A)"}
+      4762: {title: "Bulaşıcı Hastalıkların Tarihi ve Sosyolojik Yönü", reason: "Title typo (A)"}
+      4798: {title: "Işıkdan Muvazeneler veya Mesnevi Bahçesinde", reason: "Title typo (A)"}
+      4800: {title: "Ölüme Çare Bulunacak mı?", reason: "Title typo (A)"}
+      1063: {title: "Bilim ve Tefekkür", reason: "Title typo (A)"}
+      1065: {title: "Ufo'lar Ne Zaman Görülür", reason: "Title typo (A)"}
+      1103: {title: "Bir Ses Duyuyor musunuz?", reason: "Title typo (A)"}
+      1157: {title: "Tarihte Tedâvi Usulleri", reason: "Title typo (A)"}
+      1198: {title: "İrâde, Mûrid ve Mûrad", reason: "Title typo (A)"}
+      1214: {title: "Harika Molekül Endorfin", reason: "Title typo (A)"}
+      1265: {title: "Bunları Biliyor muydunuz?", reason: "Title typo (A)"}
+      4933: {title: "Sızıntı 14 Yaşında", reason: "Title typo (A)"}
+      4923: {title: "Bir Konferanstan Enteresan Tesbitler", reason: "Title typo (A)"}
+      4986: {title: "Cahit Sıtkı'nın Şiirlerinde Allah ve Öte Duygusu", reason: "Title typo (A)"}
+      4990: {title: "Arz Tarihinde Madenleri Günümüze Taşıyan Farklı Motorlar", reason: "Title typo (A)"}
+      5035: {title: "Annemle Sohbet", reason: "Title typo (A)"}
+      5054: {title: "Hızır Çeşmesi", reason: "Title typo (A)"}
+      5087: {title: "Çocuklar Ölmesin Ama Sadece Bedenleri Değil, Ruhları da...", reason: "Title typo (A)"}
+      # E. Duplicates
+      1057: {drop: true, reason: "Duplicate of ID 1030 (\"Ölçü veya Yoldaki Işıklar\", issue 136), same text (E)"}
+      # F. Wrong text under a second title
+      4699: {text: "missing", check: "text missing: copy it from print", reason: "The sources hold the text of \"Uçaklarda Yakıt Tasarrufu\" (p. 5) under this title too (F)"}
+      1014: {text: "missing", check: "text missing: copy it from print", reason: "The sources hold the text of \"Beklenen Gençlik 2\" (p. 146) under this title too (F)"}
+      1295: {text: "missing", check: "text missing: copy it from print; also confirm which of the two owns the text", reason: "The sources hold the text of \"Prensiplerin Işık Buudlarında\" (p. 280) under this title too (F)"}
+      1307: {text: "epub", check: "text taken from the EPUB: compare with print", reason: "The CD holds the poem \"Yananlar\" (p. 311) here; the EPUB has the real text of \"Aşk\" (F)"}
+      # G. Other findings
+      985: {section: null, author: "Sızıntı", byline: null, check: "check the printed author of the review", reason: "A review of the book \"Ölçü veya Yoldaki Işıklar\" (p. 82), not the Ölçü column; author as printed (G)"}
+
+  cd-16-20:
+    articles:
+      # A. Clear title typos
+      4450: {title: "Çanakkale Şehitlerine", reason: "Title typo (A)"}
+      4465: {title: "Böcek Larvalarındaki Sır", reason: "Title typo (A)"}
+      4474: {title: "Mahir Robot", reason: "Title typo (A)"}
+      4475: {title: "Bir Askerin Not Defterinden", reason: "Title typo (A)"}
+      4480: {title: "İnanmak veya İnanmamak", reason: "Title typo (A)"}
+      4482: {title: "Dünyada Dahi Yetiştiren Merkezler", reason: "Title typo (A)"}
+      4485: {title: "Tabiat Eczahanesinden", reason: "Title typo (A)"}
+      4505: {title: "Rahmet ve Nimet Ufkunda Seyreder Güneş", reason: "Title typo (A)"}
+      4511: {title: "Vücut ve Zaman - 2: Enzimler ve Zaman", reason: "Title typo (A)"}
+      4520: {title: "Büyük İslam Astronomu Abdurrahman Es-Sufi", reason: "Title typo (A)"}
+      4522: {title: "Sürat Çağı veya Tekarb-i Zaman", reason: "Title typo (A)"}
+      4540: {title: "Balıklar Uyur mu?", reason: "Title typo (A)"}
+      4553: {title: "Sitem ve Beklenti", reason: "Title typo (A)"}
+      4554: {title: "Hayat Elementlerinin Sırlı Dinamiği", reason: "Title typo (A)"}
+      4557: {title: "Zıtlıkların Işığında Hayatın Anlamı", reason: "Title typo (A)"}
+      4567: {title: "Biyomimetik", reason: "Title typo (A)"}
+      4570: {title: "Alerji ve Bağışıklık Sistemi", reason: "Title typo (A)"}
+      4573: {title: "Sağlıklı ve Sağlıksız Eğitimin Karşılaştırılması", reason: "Title typo (A)"}
+      4582: {title: "Sinek Kurtları İle Tedavi", reason: "Title typo (A)"}
+      4597: {title: "Bunları Biliyor muydunuz?", reason: "Title typo (A)"}
+      4612: {title: "Dezenformasyon", reason: "Title typo (A)"}
+      1740: {title: "Tarih Perspektifinde Batı Taassubu", reason: "Title typo (A)"}
+      1804: {title: "Osmanlı Hanedanının Serencamesi", reason: "Title typo (A)"}
+      2409: {title: "Hülyalı Mavilikleriyle Geceler", reason: "Title typo (A)"}
+      2258: {title: "Kendi Ruhumuzu Ararken", reason: "Title typo (A)"}
+      2238: {title: "Darwin Şiirden Anlar mıydı?", reason: "Title typo (A)"}
+      2247: {title: "Tabii Seçim mi Dengeli Mücadele mi?", reason: "Title typo (A)"}
+      2223: {title: "Piranalar Vejetaryen mı?", reason: "Title typo (A)"}
+      420: {title: "Zârkişi'den Kutlubay'a", reason: "Title typo (A)"}
+      444: {title: "Ses ve Taklid Üstadları Kuşlar", reason: "Title typo (A)"}
+      448: {title: "Başdöndürücü Laboratuar: Hücre", reason: "Title typo (A)"}
+      480: {title: "Fıtrî Zırhımız DERİ", reason: "Title typo (A)"}
+      491: {title: "Metal Yiyen Bitkiler", reason: "Title typo (A)"}
+      237: {title: "Eskimeyen Elbise", reason: "Title typo (A)"}
+      252: {title: "Beynimiz ve İkinci Lisan", reason: "Title typo (A)"}
+      260: {title: "Azotlu Gübreler ve Kirlenme", reason: "Title typo (A)"}
+      278: {title: "Modern Fizik Işığında Kâinat-2 (Belirsizlikler ve Determinizm)", reason: "Title typo (A)"}
+      315: {title: "Her Yerde Cemâlin", reason: "Title typo (A)"}
+      344: {title: "Selçuklu Devleti'nin Doğuşu ve Tuğrul Bey", reason: "Title typo (A)"}
+      # A. Kept: the article text has the same spelling
+      4449: {check: "kept \"Bioremeditasyon\": the article text spells it the same way; check the printed title", reason: "To check in print"}
+      # B. Possibly intentional, decided to fix
+      4490: {title: "Avare Günlerle Gelen Uyarı", reason: "Title spelling (B); the text: \"Avare ve başıboş günlerde\""}
+      # D. Untitled
+      4460: {title: "Sahibi Var Özü Yok", check: "no title in the sources, title supplied: check the printed title", reason: "Untitled in the sources (D); the poem's text starts with \"SAHİBİ VAR ÖZÜ YOK\""}
+      4596: {title: "Bir Okur Mektubu", check: "no title in the sources, title supplied: check the printed title", reason: "Untitled in the sources (D); a reader's letter (\"KIYMETLİ SIZINTI DERGİSİ YÖNETİCİLERİ…\")"}
+      # E. Duplicates
+      2297: {drop: true, reason: "Duplicate of ID 2295 (\"Yağma Sofrası\", issue 211), same text (E)"}
+      570: {drop: true, reason: "Duplicate of ID 533 (\"Bilgisayar mı Üstün İnsan mı?\", issue 226), same text (E)"}
+      1672: {drop: true, reason: "Duplicate of ID 1671 (\"Kitaplar Arasında\", issue 238), same text (E)"}
+      # F. Wrong text under a second title
+      1742: {text: "missing", check: "text missing: copy it from print", reason: "The sources hold the text of \"Bir Katilin Portresi: Grip\" (p. 129) under this title too (F)"}
+      2262: {title: "His ve Düşünce Ufku", text: "missing", check: "text missing: copy it from print; also confirm which of the two owns the text", reason: "The sources hold the text of \"Kitaplar Arasında\" (p. 377) under this title too (F); Title typo"}
+      2277: {text: "missing", check: "text missing: copy it from print", reason: "The sources hold the text of \"Erkek Adam Ağlar\" (p. 375) under this title too (F)"}

@@ -46,12 +46,30 @@ class Article:
     warnings: list[str] = field(default_factory=list)
 
 
+# Academic and professional titles written after a name without the usual comma ("Suat Yıldırım Doç. Dr.").
+_TRAILING_TITLE = re.compile(
+    r"^(?P<name>.*?[^\W\d_]{2,}\.?)\s+(?P<title>(?:(?:Prof|Doç|Y\.\s?Doç|Dr|Op|Uzm|Stj|Yük|Müh|İnş|Yrd)\.\s*)+)$"
+)
+
+
+def split_trailing_title(name: str) -> tuple[str, str]:
+    """ "Suat Yıldırım Doç. Dr." → ("Suat Yıldırım", "Doç. Dr."); other names → (name, "")."""
+    m = _TRAILING_TITLE.match(name)
+    return (m["name"], m["title"].strip()) if m else (name, "")
+
+
 def split_cd_author(raw: str | None) -> tuple[str | None, str | None]:
-    """ "Arif Sarsılmaz, Prof.Dr." → ("Arif Sarsılmaz", "Prof.Dr."); "SIZINTI" → ("Sızıntı", None)."""
+    """ "Arif Sarsılmaz, Prof.Dr." → ("Arif Sarsılmaz", "Prof.Dr."); "SIZINTI" → ("Sızıntı", None).
+
+    Also "Suat Yıldırım Doç. Dr." (no comma) → ("Suat Yıldırım", "Doç. Dr."): decision H in
+    notes/title-typos-1979-1999.md.
+    """
     if not raw or not raw.strip():
         return None, None
     name, _, title = raw.strip().partition(",")
     name = name.strip()
+    if not title:
+        name, title = split_trailing_title(name)
     if not any(c.isalpha() for c in name):  # author ID 0 on every CD is "."
         return None, None
     if name.upper() == "SIZINTI":
@@ -106,11 +124,14 @@ def merge(
 
     # Author: the CD's, unless it is missing or the house byline and the EPUB names someone.
     cd_name, cd_title = split_cd_author(authors.get(a.author_id))
-    ep_name = e.author if e else None
+    ep_name, ep_title = (e.author, e.author_title) if e else (None, None)
+    if ep_name and not ep_title:  # the EPUB writes "Suat Yıldırım Doç. Dr." as one name too
+        ep_name, ep_title = split_trailing_title(ep_name)
+        ep_title = ep_title or None
     if cd_name is None and ep_name:
-        out.author, out.author_title, src["author"] = ep_name, e.author_title, "epub"
+        out.author, out.author_title, src["author"] = ep_name, ep_title, "epub"
     elif cd_name == HOUSE and ep_name and ep_name != HOUSE:
-        out.author, out.author_title, out.byline, src["author"] = ep_name, e.author_title, HOUSE, "epub"
+        out.author, out.author_title, out.byline, src["author"] = ep_name, ep_title, HOUSE, "epub"
     elif cd_name:
         out.author, out.author_title, src["author"] = cd_name, cd_title, "cd"
         if ep_name and match_key(ep_name) != match_key(cd_name):

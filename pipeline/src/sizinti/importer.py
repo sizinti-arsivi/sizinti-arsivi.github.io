@@ -11,7 +11,7 @@ import yaml
 
 from .cd import Cd
 from .epub import Epub
-from .fixes import Change, Fixes
+from .fixes import Change, Fixes, normalize_title
 from .images import IssueImages
 from .issues import cd_folder, epub_folder, issue
 from .markdown import html_to_markdown
@@ -82,6 +82,22 @@ def import_issue(number: int, sources: Path, content: Path, fixes_path: Path) ->
                 Change(cd_dir.name, f"article {a.id}", "author", a.author, o["author"], o["reason"])
             )
             a.author, a.byline, a.author_title, a.sources["author"] = o["author"], o["byline"], None, "fixes"
+    supplied: dict[int, list[str]] = {}  # print checks the pipeline adds itself
+    for a in articles:
+        fix, rec = fixes.article_fix(cd_dir.name, a.id), f"article {a.id}"
+        if "section" in fix and fix["section"] != a.section:
+            changes.append(Change(cd_dir.name, rec, "section", a.section, fix["section"], fix["reason"]))
+            a.section, a.sources["section"] = fix["section"], "fixes"
+        if not a.title.strip():
+            cat = categories[a.category_id].name if a.category_id in categories else a.category_name
+            if cat:
+                title, _ = fixes.style_title(normalize_title(cat))
+                reason = "Untitled in the sources: named after its category, as the EPUB does (decision D)"
+                changes.append(Change(cd_dir.name, rec, "title", "", title, reason))
+                a.title = title
+                supplied[a.id] = [
+                    f"no title in the sources, named after its category ({title}): check the printed title"
+                ]
     articles.sort(key=lambda a: (a.page is None, a.page or 0, a.id))
     ends = dict(zip([a.id for a in articles], page_ends([a.page for a in articles]), strict=True))
 
@@ -125,7 +141,24 @@ def import_issue(number: int, sources: Path, content: Path, fixes_path: Path) ->
     authors: dict[str, dict] = {}
     for a in articles:
         slug = slugs[a.id]
-        result = html_to_markdown(a.html, images.resolver(slug))
+        fix, rec = fixes.article_fix(cd_dir.name, a.id), f"article {a.id}"
+        html, resolver, text_missing = a.html, images.resolver(slug), None
+        if fix.get("text") == "missing":
+            html, text_missing = "", fix["reason"]
+            changes.append(
+                Change(cd_dir.name, rec, "text", "text of another article", "missing", fix["reason"])
+            )
+        elif fix.get("text") == "epub" and a.epub_file and ep_dir:
+            ep = _epub(ep_dir)
+            html, resolver, a.sources["text"] = (
+                ep.body_html(a.epub_file),
+                images.resolver(slug, ep.root),
+                "epub",
+            )
+            changes.append(Change(cd_dir.name, rec, "text", "CD", f"EPUB {a.epub_file}", fix["reason"]))
+        elif fix.get("text"):
+            a.warnings.append(f"fixes.yaml asks for text {fix['text']!r}, but it is not available")
+        result = html_to_markdown(html, resolver)
         warnings[a.id] = a.warnings + result.warnings
         author_slug = slugify(a.author) if a.author else UNKNOWN
         authors[author_slug] = {"name": a.author or "Yazarı bilinmiyor"}
@@ -150,6 +183,8 @@ def import_issue(number: int, sources: Path, content: Path, fixes_path: Path) ->
             "first_published_in": a.first_published_in,
             "republished_in": a.republished_in,
             "audio": None,
+            "text_missing": text_missing,  # why the text is missing, when the sources hold another article's
+            "to_check": fixes.checks(cd_dir.name, a.id) + supplied.get(a.id, []),  # against the printed issue
             "sources": a.sources,
         }
         fm = yaml.safe_dump(front, sort_keys=False, allow_unicode=True, width=1000)

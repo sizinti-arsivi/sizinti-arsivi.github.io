@@ -56,6 +56,8 @@ Merge rules:
   - duplicate "Damlalar" dropped; stray record 571 "uıo" (a copy of issue 25's "Hisablaşma") dropped
   - titles trimmed
   - title typos, as decided in `notes/title-typos.md`
+  - volumes 1–20 (`notes/title-typos-1979-1999.md`): title typos and one spelling per recurring column; the rules `lowercase_ve` and `colon_spacing` (`title_rules`) for every title; untitled articles named after their category; author names with a trailing title split ("Suat Yıldırım Doç. Dr."); duplicates dropped; `text: missing` where the sources hold another article's text, `text: epub` where only the EPUB has the right one; `section: null` for a book review titled like the Ölçü column
+  - `check:` notes on anything uncertain; they go to the article's `to_check` and the to-recover list
 - Converts article HTML → Markdown (see "Article body format").
 - After every import, writes `content/reports/to-recover.md`: everything the sources lack (missing images, image-only texts, unknown authors, missing titles, categories, page numbers, covers), by issue and page, for checking against the printed issues. Articles whose text is known to be missing carry `text_missing` in their front matter.
 - Images: Pillow → WebP quality 80, max 1600 px wide. Covers are written as `cover-front.webp` and `cover-back.webp`, plus 400 px thumbnails (`-tn`); article images get no thumbnails (most are under 700 px).
@@ -85,6 +87,8 @@ glosses: {asgarî: asgar, biyokimyevî: biyokimyevi}  # word as written → glos
 first_published_in: null # issue number, when this is a reprint
 republished_in: []       # issue numbers where it was printed again
 audio: null              # SoundCloud URL, later
+text_missing: null       # why the text is missing, when the sources hold another article's text (page says so)
+to_check: []             # what to compare with the printed issue; listed in content/reports/to-recover.md
 sources: {author: cd, category: cd, glosses: epub}   # where each merged field came from (cd / epub / fixes)
 ```
 - Images are renamed `<article-slug>-<n>.webp`, because the source names (`tmp6D-16.jpg`) mean nothing. The pipeline report keeps the old → new mapping.

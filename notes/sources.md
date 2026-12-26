@@ -90,6 +90,7 @@ The other four CDs are cleaner: all 300 issues have articles and both covers, no
 | Articles without a title | 32, mostly the "Kitaplar" page; the EPUB titles them with their category name ("Kitaplar", "Bulmaca", "ŞİİRLER") |
 | Same article entered twice | 7 pairs (e.g. issue 31 Ölçü: 5243 is a scanned copy with OCR errors). The EPUB has only one copy |
 | Wrong text under a second title | 7 pairs: two articles share one text, the other's text is missing. Same in the EPUB, except "Aşk" (issue 151) |
+| Article filed under the wrong section | cd-11-15 1028 "Sizden Gelenler" (issue 136) has category ÖLÇÜ; the other 22 are Edebiyat |
 | A book review titled "Ölçü veya Yoldaki Işıklar" | cd-11-15 985, issue 134 p. 82: not the Ölçü block; the EPUB credits it to M. Fethullah Gülen |
 | Garbled tag names | cd-21-25, 14 articles: `<±Ğ>` = sup, `<±Ñ ±Ò="…">` = word with gloss, `<±Ó>` = table, `<±Î>` = line break. The EPUB shows them as text |
 | Missing images | ~20 references: most point to Word temp files on the typist's PC (`file:///C:\DOCUME~1\…\clip_image001.gif`), never on the CD; a few path typos are handled by the importer |

@@ -27,12 +27,51 @@ def normalize_title(title: str) -> str:
     return re.sub(r"\s+", " ", title).strip()
 
 
+def lowercase_ve(title: str) -> str:
+    """ "Vagon Ve Lokomotif" → "Vagon ve Lokomotif". ALL-CAPS titles are kept as printed."""
+    if title.upper() == title:
+        return title
+    return re.sub(r"(?<=\S )(Ve|VE|Veya|VEYA)(?= \S)", lambda m: m[1].lower(), title)
+
+
+def colon_spacing(title: str) -> str:
+    """ "Kudret Mucizesi : Ağız Sütü", "Alternatif Bitki:Bambu" → "word: Word"; "10:30" stays."""
+    title = re.sub(r"\s*:(?:\s*:)*", ":", title)  # "Ümit ::Peptitler" has two
+    return re.sub(r":(?=[^\s\d])", ": ", title)
+
+
+TITLE_RULES = {"lowercase_ve": lowercase_ve, "colon_spacing": colon_spacing}
+
+
 class Fixes:
     def __init__(self, path: Path):
         data = yaml.safe_load(Path(path).read_text(encoding="utf-8")) or {}
         self.title_variants: dict[str, str] = data.get("title_variants") or {}
         self.cds: dict[str, dict] = data.get("cds") or {}
         self.categories: dict = data.get("categories") or {}
+        self.title_rules: dict[str, dict] = data.get("title_rules") or {}
+        unknown = set(self.title_rules) - set(TITLE_RULES)
+        if unknown:
+            raise ValueError(f"fixes.yaml: unknown title rules {sorted(unknown)}")
+
+    def style_title(self, title: str) -> tuple[str, list[str]]:
+        """Apply the title rules switched on in fixes.yaml; returns the title and the reasons that applied."""
+        reasons = []
+        for name, rule in self.title_rules.items():
+            new = TITLE_RULES[name](title)
+            if new != title:
+                title = new
+                reasons.append(rule["reason"])
+        return title, reasons
+
+    def article_fix(self, source: str, article_id: int) -> dict:
+        """The fixes.yaml entry of one article ({} when there is none)."""
+        return (self._cd(source).get("articles") or {}).get(article_id) or {}
+
+    def checks(self, source: str, article_id: int) -> list[str]:
+        """What to check against the printed issue for this article ("check" in fixes.yaml)."""
+        check = self.article_fix(source, article_id).get("check")
+        return [check] if isinstance(check, str) else list(check or [])
 
     def _cd(self, source: str) -> dict:
         return self.cds.get(source) or {}
@@ -54,16 +93,24 @@ class Fixes:
             if "title" in fix and fix["title"] != title:
                 changes.append(Change(source, rec, "title", title, fix["title"], fix["reason"]))
                 title = fix["title"]
+            styled, reasons = self.style_title(title)
+            if reasons:
+                changes.append(Change(source, rec, "title", title, styled, "; ".join(reasons)))
+                title = styled
             issue = a.issue
             if "issue" in fix and fix["issue"] != issue:
                 changes.append(Change(source, rec, "issue", issue, fix["issue"], fix["reason"]))
                 issue = fix["issue"]
-            out.append(replace(a, title=title, issue=issue))
+            category_id = a.category_id
+            if "category" in fix and fix["category"] != category_id:
+                changes.append(Change(source, rec, "category", category_id, fix["category"], fix["reason"]))
+                category_id = fix["category"]
+            out.append(replace(a, title=title, issue=issue, category_id=category_id))
         return out, changes
 
     def author_override(self, source: str, article_id: int) -> dict | None:
         """{"author", "byline", "reason"} when fixes.yaml sets the author of an article."""
-        fix = (self._cd(source).get("articles") or {}).get(article_id) or {}
+        fix = self.article_fix(source, article_id)
         if "author" not in fix:
             return None
         return {"author": fix["author"], "byline": fix.get("byline"), "reason": fix["reason"]}

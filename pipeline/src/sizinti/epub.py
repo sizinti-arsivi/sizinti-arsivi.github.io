@@ -77,5 +77,11 @@ class Epub:
             glosses=dict(sorted(glosses.items())),
         )
 
+    def body_html(self, file: str) -> str:
+        """The article text as HTML (inside #article-body), for when the CD holds the wrong text."""
+        soup = BeautifulSoup((self.root / file).read_text(encoding="utf-8"), "html.parser")
+        body = soup.find(id="article-body")
+        return body.decode_contents() if body else ""
+
     def articles_for(self, label: str) -> list[EpubArticle]:
         return [self.article(f) for _, f in self.issues.get(label, [])]

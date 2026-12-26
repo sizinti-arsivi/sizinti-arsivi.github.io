@@ -62,6 +62,8 @@
 				<div class="aphorism">{@html aphorism}</div>
 			{/each}
 		</div>
+	{:else if article.textMissing}
+		<p class="missing">Bu yazının metni kaynaklarımızda eksik. Basılı nüshadan tamamlanacak.</p>
 	{:else}
 		<!-- trusted: rendered at build time from our own content files -->
 		<div class="body">{@html html}</div>
@@ -171,6 +173,14 @@
 	.meta a:hover {
 		color: var(--red);
 		text-decoration: underline;
+	}
+	.missing {
+		margin: 2rem 0;
+		padding: 1rem 1.25rem;
+		border-left: 3px solid var(--red);
+		background: var(--paper-2);
+		font-style: italic;
+		color: var(--muted);
 	}
 	.note {
 		margin: 0.15rem 0 0;

@@ -38,7 +38,12 @@ export interface IssuePage {
 
 export interface ArticlePage {
 	issue: IssueInfo;
-	article: ContentsEntry & { categorySlug: string | null; republishedIn: number[]; firstPublishedIn: number | null };
+	article: ContentsEntry & {
+		categorySlug: string | null;
+		republishedIn: number[];
+		firstPublishedIn: number | null;
+		textMissing: boolean;
+	};
 	isOlcu: boolean;
 	opening: Image | null;
 	html: string;
@@ -142,7 +147,8 @@ export function articlePage(number: number, slug: string): ArticlePage | undefin
 			...entry(a),
 			categorySlug: a.category,
 			republishedIn: a.republished_in,
-			firstPublishedIn: a.first_published_in
+			firstPublishedIn: a.first_published_in,
+			textMissing: Boolean(a.text_missing)
 		},
 		isOlcu,
 		opening,

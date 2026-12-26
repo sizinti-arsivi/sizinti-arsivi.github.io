@@ -38,12 +38,21 @@ class IssueImages:
     out_dir: Path
     renames: list[Rename] = field(default_factory=list)
 
-    def resolver(self, slug: str):
-        """Image resolver for one article: names images <slug>-1.webp, -2… in order of first appearance."""
+    def resolver(self, slug: str, root: Path | None = None):
+        """Image resolver for one article: names images <slug>-1.webp, -2… in order of first appearance.
+
+        `root` resolves paths inside another folder instead of the CD (an EPUB, for text taken from it).
+        """
         seen: dict[str, tuple[str, int, int]] = {}
 
+        def find(src: str) -> Path | None:
+            if root is None:
+                return self.cd.find_file(src)
+            path = (root / src).resolve()
+            return path if path.is_file() and path.is_relative_to(root.resolve()) else None
+
         def resolve(src: str) -> tuple[str, int, int] | None:
-            path = self.cd.find_file(src)
+            path = find(src)
             if path is None:
                 return None
             key = str(path)

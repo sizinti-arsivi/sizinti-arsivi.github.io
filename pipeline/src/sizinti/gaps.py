@@ -68,8 +68,12 @@ def collect(content: Path) -> dict[str, list[Gap]]:
                 gaps["author"].append(_gap(n, fm, "no author in the sources"))
             if fm.get("page") is None and fm.get("section") != "olcu":
                 gaps["page"].append(_gap(n, fm, "no page number"))
+            for check in fm.get("to_check") or []:
+                gaps["check"].append(_gap(n, fm, check))
             text = _IMAGE.sub("", body)
-            if not re.search(r"[^\W\d_]", text):
+            if fm.get("text_missing"):
+                pass  # listed below with its reason
+            elif not re.search(r"[^\W\d_]", text):
                 images = len(fm.get("images") or [])
                 gaps["text"].append(_gap(n, fm, f"only images ({images})" if images else "empty"))
             if fm.get("text_missing"):  # set by a fix when the sources hold another article's text
@@ -86,6 +90,7 @@ def collect(content: Path) -> dict[str, list[Gap]]:
 
 
 KINDS = {
+    "check": "Corrections and guesses to check in print",
     "image": "Images missing from the CD",
     "text": "Text missing (or only as images, so not searchable)",
     "author": "Author unknown",

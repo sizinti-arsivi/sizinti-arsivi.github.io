@@ -78,3 +78,35 @@ def test_author_override():
     o = f.author_override("cd-21-25", 5368)
     assert o["author"] == "M. Fethullah Gülen" and o["byline"] == "Sızıntı" and o["reason"]
     assert f.author_override("cd-21-25", 3842) is None
+
+
+def test_title_rules_apply_after_corrections():
+    f = Fixes(FIXES)
+    out, changes = f.apply_articles(
+        "cd-06-10",
+        [art(1, "Vagon Ve Lokomotif"), art(2, "Kudret Mucizesi : Ağız Sütü"), art(3, "VÜCÛD VE RUH")],
+    )
+    assert [a.title for a in out] == ["Vagon ve Lokomotif", "Kudret Mucizesi: Ağız Sütü", "VÜCÛD VE RUH"]
+    assert [c.field for c in changes] == ["title", "title"]
+
+
+def test_volume_1_20_decisions():
+    f = Fixes(FIXES)
+    out, changes = f.apply_articles(
+        "cd-16-20",
+        [
+            art(2262, "His Ve Düşüne Ufku", 212),
+            art(2297, "Yağma Sofrası", 211),
+            art(4490, "Avae Günlerle Gelen Uyarı"),
+        ],
+    )
+    assert [(a.id, a.title) for a in out] == [
+        (2262, "His ve Düşünce Ufku"),
+        (4490, "Avare Günlerle Gelen Uyarı"),
+    ]
+    assert f.article_fix("cd-16-20", 2262)["text"] == "missing"
+    assert f.checks("cd-16-20", 2262) == [
+        "text missing: copy it from print; also confirm which of the two owns the text"
+    ]
+    assert f.article_fix("cd-11-15", 985)["section"] is None
+    assert f.checks("cd-16-20", 1) == []
