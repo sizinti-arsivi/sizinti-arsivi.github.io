@@ -8,7 +8,7 @@ Guiding principle (BRD): **magazine character, modern reading**.
 Sources: CD covers and contents scans (`sources/extracted/cd-*/resimler/`), Yumpu scans of issues 325 (Feb 2006) and 388 (May 2011), fgulen.com wallpapers. Details in `notes/sources.md`.
 
 - **Masthead**: the word "Sızıntı" in a blackletter face, white on a red box (sampled `#F7040A`), with a cyan-blue drip running off the last letter (`#228DC7`). Under it: "Aylık İlim-Kültür Dergisi". Year, issue and ISSN sit in a small line next to it ("Ocak 2000 Yıl:21 Sayı:252").
-  - The logo is the publisher's mark: **don't reproduce it until Çağlayan agrees.** Use a typeset wordmark meanwhile.
+  - The logo is the publisher's mark. Until 2026-12-26 the site used a typeset wordmark instead; **the project owner then chose to use the masthead itself** (a redrawn version, `tools/logo/source.png`), traced to `site/src/lib/assets/logo.svg` by `tools/logo/trace.py`. The favicon is its "S". If Çağlayan objects, the typeset wordmark is in git history (`site/src/routes/+layout.svelte` before the logo).
 - **Covers**: a full-bleed photograph or illustration, with 3–5 cover lines (✔ bullets or ribbons) and a short text set large on the image: an aphorism from an old Başyazı, a verse quatrain, or the magazine's motto verse ("Sıza sıza göl olur…"). Back covers: another photo with a verse or prose passage.
 - **Contents page ("İçindekiler")**:
   - 2002: large pastel heading, title in italic serif with dotted leaders to the page number, author on the next line, small images at the edge, the masthead and publisher block in a left column.
@@ -71,10 +71,10 @@ Implementation: `site/src/routes/+layout.svelte` (frame), `site/src/routes/sayi/
 | `--rule` | `#d8cdb9` | `#3b342b` | dividers |
 | `--red` | `#b0101a` | `#e0464b` | accent: page boxes, section labels, links (masthead red `#F7040A`, deepened for contrast) |
 | `--red-ink` | `#ffffff` | `#1b1814` | text on red |
-| `--blue` | `#1c7bb0` | `#5fb3e3` | the drip on the wordmark only |
+| `--blue` | `#1c7bb0` | `#5fb3e3` | was the wordmark's drip; the logo now carries its own blue (`#0285e6`) |
 
 - **Fonts** (self-hosted with @fontsource, SIL Open Font License):
-  - Fraunces Variable for display: wordmark, titles, contents, small caps labels.
+  - Fraunces Variable for display: titles, contents, small caps labels (the masthead is the logo SVG).
   - Source Serif 4 Variable for text. Both cover Turkish.
 - **Type scale**:
   - body 1.125rem (article body 1.2rem, line-height 1.62)
@@ -88,6 +88,6 @@ Implementation: `site/src/routes/+layout.svelte` (frame), `site/src/routes/sayi/
   - red drop cap on the first paragraph
   - "* * *" separators drawn as ✻ ✻ ✻ in red
 - **Signature elements**:
-  - the red wordmark box with a blue drip (a nod to the masthead, not the logo)
+  - the masthead logo (red box, blackletter, blue drip), as on the covers
   - red page-range boxes in the contents, as in the 2006 print contents
   - the printed opening banner leading each article

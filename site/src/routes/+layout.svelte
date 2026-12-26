@@ -5,6 +5,7 @@
 	import '@fontsource-variable/source-serif-4';
 	import '@fontsource-variable/source-serif-4/standard-italic.css';
 	import favicon from '#lib/assets/favicon.svg';
+	import logo from '#lib/assets/logo.svg';
 	import { href } from '#lib/href.js';
 	import { page } from '$app/state';
 	import type { LayoutProps } from './$types';
@@ -29,7 +30,7 @@
 
 <header class="masthead">
 	<div class="brand">
-		<a class="wordmark" href={href('/')}>Sızıntı</a>
+		<a class="wordmark" href={href('/')}><img src={logo} alt="Sızıntı" width="132" height="56" /></a>
 		<span class="tagline">Aylık İlim-Kültür Dergisi · Arşiv</span>
 	</div>
 	<nav aria-label="Ana menü">
@@ -62,36 +63,22 @@
 	}
 	.brand {
 		display: flex;
-		align-items: baseline;
+		align-items: flex-end;
 		gap: 1.1rem 1rem;
 		flex-wrap: wrap;
 	}
+	/* the masthead logo (tools/logo/); the drip hangs below the red box, about a fifth of its height */
 	.wordmark {
-		position: relative;
-		background: var(--red);
-		color: var(--red-ink);
-		font-family: var(--display);
-		font-style: italic;
-		font-weight: 800;
-		font-size: 1.9rem;
-		line-height: 1;
-		padding: 0.2em 0.45em 0.25em;
-		text-decoration: none;
-		letter-spacing: -0.01em;
+		display: block;
+		line-height: 0;
 	}
-	/* a nod to the masthead's drip, not a copy of the logo */
-	/* the drip runs down the red box just after the last letter, and out below it */
-	.wordmark::after {
-		content: '';
-		position: absolute;
-		right: 0.2em;
-		top: 40%;
-		width: 3px;
-		height: 1.2em;
-		border-radius: 0 0 3px 3px;
-		background: var(--blue);
+	.wordmark img {
+		display: block;
+		height: 3.5rem;
+		width: auto;
 	}
 	.tagline {
+		padding-bottom: 0.9rem; /* level with the bottom of the red box, not the drip */
 		font-family: var(--display);
 		font-variant: small-caps;
 		letter-spacing: 0.08em;
