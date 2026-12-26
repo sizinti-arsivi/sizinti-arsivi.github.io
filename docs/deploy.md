@@ -43,6 +43,10 @@ A separate workflow, `.github/workflows/pipeline-tests.yml`, runs the pipeline's
 - Revert the bad commit and push: the previous version is rebuilt and published.
 - Or, under Actions, open the last good "Deploy site" run and choose **Re-run all jobs**.
 
+## Search engines
+
+The site is kept out of search results for now: every page carries `<meta name="robots" content="noindex, nofollow">` (in `site/src/app.html`). `robots.txt` still allows crawling, so crawlers can read that tag. When the rights holder agrees to public listing, delete the meta line and deploy.
+
 ## Custom domain (later)
 
 When the rights holder has a domain (e.g. `sizinti-arsivi.org`):
@@ -58,5 +62,5 @@ GitHub then redirects `<organization>.github.io` to the new domain, keeping the 
 
 ## Limits
 
-- GitHub Pages: published site up to 1 GB; about 100 GB of traffic per month (soft limit). The pilot is 4.6 MB; the whole run is estimated at 0.6–0.8 GB.
+- GitHub Pages: published site up to 1 GB; about 100 GB of traffic per month (soft limit). With issues 1–300 the build is 519 MB (images 330 MB, pages ~95 MB, search index 58 MB); all 449 issues are estimated at 0.6–0.7 GB.
 - If the site outgrows 1 GB, move the images to a second repository or site. Image URLs are built in one place (`imageUrl` in `site/src/lib/format.ts`).

@@ -32,6 +32,7 @@ class Fixes:
         data = yaml.safe_load(Path(path).read_text(encoding="utf-8")) or {}
         self.title_variants: dict[str, str] = data.get("title_variants") or {}
         self.cds: dict[str, dict] = data.get("cds") or {}
+        self.categories: dict = data.get("categories") or {}
 
     def _cd(self, source: str) -> dict:
         return self.cds.get(source) or {}
@@ -70,7 +71,9 @@ class Fixes:
     def apply_categories(
         self, source: str, categories: dict[int, CdCategory]
     ) -> tuple[dict[int, CdCategory], list[Change]]:
-        move = (self._cd(source).get("categories") or {}).get("move_under_konular") or {}
+        move = (self._cd(source).get("categories") or {}).get("move_under_konular") or (
+            self.categories.get("move_under_konular") or {}
+        )
         ids, reason = set(move.get("ids") or []), move.get("reason", "")
         out, changes = {}, []
         for cid, c in categories.items():

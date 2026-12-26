@@ -17,29 +17,17 @@
 			Aylık ilim-kültür dergisi Sızıntı, 1979’dan 2016’ya kadar 38 cilt, 449 sayı yayımlandı. Bu arşiv, bütün
 			sayıları yazıları, kapakları ve görselleriyle yeniden okunabilir hâle getiriyor.
 		</p>
-		<p class="pilot-note">Pilot sürüm: şimdilik yalnızca Ocak 2000 sayısı yüklü.</p>
-	</section>
-
-	<section aria-labelledby="issues-title">
-		<h2 id="issues-title">Arşivdeki sayılar</h2>
-		<ul class="issues">
-			{#each data.issues as issue (issue.number)}
-				<li>
-					<a class="volume" href={href('/sayi/[no]', { no: String(issue.number) })}>
-						{#if issue.cover}
-							<img src={issue.cover.src} width={issue.cover.width} height={issue.cover.height} alt="" />
-						{/if}
-						<span class="name">{issue.label}</span>
-						<span class="years">Cilt {issue.volume} · Sayı {issue.number}</span>
-					</a>
-				</li>
-			{/each}
-		</ul>
+		{#if data.status.imported < data.status.total}
+			<p class="status-note">
+				Şimdilik {data.status.total} sayının {data.status.imported} tanesi yüklü ({data.status.first} – {data.status.last}).
+				Diğer sayılar hazırlanıyor.
+			</p>
+		{/if}
 	</section>
 
 	<section aria-labelledby="volumes-title">
 		<h2 id="volumes-title">Ciltler</h2>
-		<p class="section-note">1979’dan 2016’ya 38 cilt. İçeriği yüklenen ciltler kapağıyla görünür.</p>
+		<p class="section-note">Her cilt şubat sayısıyla başlar, ocak sayısıyla biter. Yüklenen ciltler kapağıyla görünür.</p>
 		<ul class="volumes">
 			{#each data.volumes as v (v.volume)}
 				<li>
@@ -49,7 +37,7 @@
 								<img src={v.cover.src} width={v.cover.width} height={v.cover.height} alt="" />
 							{/if}
 							<span class="name">Cilt {v.volume}</span>
-							<span class="years">{v.years} · {v.imported} sayı</span>
+							<span class="years">{v.years}{v.imported < v.total ? ` · ${v.imported}/${v.total} sayı` : ''}</span>
 						</a>
 					{:else}
 						<div class="volume pending">
@@ -84,7 +72,7 @@
 	.intro p {
 		margin: 0 0 0.75rem;
 	}
-	.pilot-note {
+	.status-note {
 		font-style: italic;
 		color: var(--muted);
 	}
@@ -95,16 +83,12 @@
 		font-size: 1.8rem;
 		color: var(--red);
 	}
-	.issues,
 	.volumes {
 		list-style: none;
 		margin: 0;
 		padding: 0;
 		display: grid;
 		gap: 1.5rem 1rem;
-	}
-	.issues {
-		grid-template-columns: repeat(auto-fill, minmax(10rem, 13rem));
 	}
 	.volumes {
 		grid-template-columns: repeat(auto-fill, minmax(6rem, 1fr));

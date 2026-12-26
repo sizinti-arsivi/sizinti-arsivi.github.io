@@ -165,25 +165,22 @@ export function articleEntries() {
 	});
 }
 
-export interface IssueCard {
-	number: number;
-	label: string;
-	volume: number;
-	cover: { src: string; width: number; height: number } | null; // thumbnail
+export interface ArchiveStatus {
+	imported: number;
+	total: number;
+	first: string | null; // label of the first imported issue
+	last: string | null;
 }
 
-/** Every imported issue, newest last, with its front cover thumbnail. */
-export function issueCards(): IssueCard[] {
-	return issueNumbers().map((n) => {
-		const issue = getIssue(n)!;
-		const c = issue.covers.front;
-		return {
-			number: n,
-			label: issue.label,
-			volume: issue.volume,
-			cover: c ? { src: imageUrl(n, c.thumb), width: 400, height: Math.round((400 * c.height) / c.width) } : null
-		};
-	});
+/** How much of the archive is on the site, for the home page note. */
+export function archiveStatus(): ArchiveStatus {
+	const numbers = issueNumbers();
+	return {
+		imported: numbers.length,
+		total: volumes.reduce((sum, v) => sum + v.issues.length, 0),
+		first: numbers.length ? getIssue(numbers[0])!.label : null,
+		last: numbers.length ? getIssue(numbers[numbers.length - 1])!.label : null
+	};
 }
 
 // --- Browsing: volumes, authors, categories ---------------------------------------------------
@@ -215,6 +212,7 @@ export interface VolumeCard {
 	volume: number;
 	years: string;
 	imported: number; // how many of its issues have content
+	total: number; // issues in the volume (12; the last has 5)
 	cover: { src: string; width: number; height: number } | null;
 }
 
@@ -225,6 +223,7 @@ export function volumeCards(): VolumeCard[] {
 			volume: v.volume,
 			years: volumeYears(v.issues.map((i) => i.label)),
 			imported: imported.length,
+			total: v.issues.length,
 			cover: imported.length ? thumb(imported[0].number) : null
 		};
 	});

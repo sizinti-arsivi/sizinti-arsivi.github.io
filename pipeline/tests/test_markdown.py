@@ -42,14 +42,39 @@ def test_bold_italic_whitespace():
 
 
 def test_escaping():
-    assert md("2*3 = _6_ [not a link] <yarat>") == "2\\*3 = \\_6\\_ \\[not a link\\]\n"
+    assert md("2*3 = _6_ [not a link]") == "2\\*3 = \\_6\\_ \\[not a link\\]\n"
     assert md("1999. yılında") == "1999\\. yılında\n"
     assert md("# not a heading") == "\\# not a heading\n"
 
 
-def test_unknown_tag_is_reported():
-    r = html_to_markdown("a <yarat foo>b</yarat>", fake)
-    assert r.warnings == ["unknown tag <yarat> unwrapped"]
+def test_pseudo_tags_kept_as_text():
+    # the source has words in angle brackets; read as tags they would vanish
+    r = html_to_markdown("Bütün <yaratılmışlar> ve <işığa> doğru", fake)
+    assert r.markdown == "Bütün \\<yaratılmışlar> ve \\<işığa> doğru\n"
+    assert r.warnings == ["kept as text: <yaratılmışlar>", "kept as text: <işığa>"]
+
+
+def test_garbled_footnote_and_gloss_tags_restored():
+    # cd-21-25 poems: <±Ñ ±Ò="gloss">word<±Ğ>1</±Ğ></±Ñ>, sometimes closed with </±Ò>
+    src = 'Yazı <±Ñ ±Ò="Meyveli">beherlidir<±Ğ>1</±Ğ></±Ò>, kışı<±Î>sonra'
+    r = html_to_markdown(src, fake)
+    assert r.markdown == 'Yazı <abbr title="Meyveli">beherlidir<sup>1</sup></abbr>, kışı\\\nsonra\n'
+    assert r.warnings == []
+
+
+def test_word_processing_instruction_dropped():
+    src = 'noktalanır.<?xml:namespace prefix = o ns = "urn:schemas-microsoft-com:office:office" /><o:p></o:p>'
+    assert html_to_markdown(src, fake).markdown == "noktalanır.\n"
+
+
+def test_word_tags_unwrapped_and_style_dropped():
+    r = html_to_markdown("<st1:place>Ankara</st1:place> ve <style>p{color:red}</style>metin", fake)
+    assert r.markdown == "Ankara ve metin\n" and r.warnings == []
+
+
+def test_unknown_plain_tag_is_kept_as_text_and_reported():
+    r = html_to_markdown("a <marquee>b</marquee>", fake)
+    assert r.markdown == "a \\<marquee>b\\</marquee>\n" and r.warnings == ["kept as text: <marquee>"]
 
 
 def test_image_roles():
@@ -113,3 +138,36 @@ def test_issue_252_converts_cleanly():
         leftover = [t for t in re.findall(r"</?[a-zA-Z][^>]*>", r.markdown) if not ALLOWED_HTML.fullmatch(t)]
         assert not leftover, (a.id, leftover[:3])
         assert r.markdown.strip(), a.id
+
+
+def test_in_page_links_kept_only_when_the_target_exists():
+    src = (
+        'metin<a href="#_ftn1" name="_ftnref1">[1]</a> ve<a href="#_ftn2">[2]</a>'
+        '<p><a name="_ftn1" href="#_ftnref1">[1]</a> Not.</p>'
+    )
+    r = html_to_markdown(src, fake)
+    assert r.markdown == (
+        'metin<a id="_ftnref1"></a>[\\[1\\]](#_ftn1) ve\\[2\\]\n\n'
+        '<a id="_ftn1"></a>[\\[1\\]](#_ftnref1) Not.\n'
+    )
+
+
+def test_table_keeps_structure_and_drops_word_markup():
+    src = (
+        "<table border=1><tr><td><p><o:p></o:p></p></td><td><font size=2><b>378</b></font></td></tr></table>"
+    )
+    assert (
+        html_to_markdown(src, fake).markdown
+        == "<table><tr><td><p></p></td><td><b>378</b></td></tr></table>\n"
+    )
+
+
+def test_asp_directive_dropped():
+    src = '<%@ Page CodeBehind="x.aspx.cs" Language="c#" %>Metin'
+    assert html_to_markdown(src, fake).markdown == "Metin\n"
+
+
+def test_missing_local_image_reported_without_the_users_folder():
+    src = '<img src="file:///C:\\DOCUME~1\\SOMEONE\\LOCALS~1\\Temp\\msohtml1\\01\\clip_image002.jpg">'
+    r = html_to_markdown(src, lambda s: None)
+    assert r.warnings == ["missing image: (Word temp file on the typist's PC) clip_image002.jpg"]

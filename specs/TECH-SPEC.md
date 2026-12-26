@@ -57,6 +57,7 @@ Merge rules:
   - titles trimmed
   - title typos, as decided in `notes/title-typos.md`
 - Converts article HTML → Markdown (see "Article body format").
+- After every import, writes `content/reports/to-recover.md`: everything the sources lack (missing images, image-only texts, unknown authors, missing titles, categories, page numbers, covers), by issue and page, for checking against the printed issues. Articles whose text is known to be missing carry `text_missing` in their front matter.
 - Images: Pillow → WebP quality 80, max 1600 px wide. Covers are written as `cover-front.webp` and `cover-back.webp`, plus 400 px thumbnails (`-tn`); article images get no thumbnails (most are under 700 px).
 - Writes a report of everything it changed or couldn't resolve: old → new titles and image names, missing images, unknown IDs.
 - Libraries: `access-parser`, `beautifulsoup4` (custom HTML → Markdown converter), `Pillow`, `PyYAML`, `markdown-it-py` + `mdit-py-plugins` (review page); `zeyrek` (optional) for checking titles.
@@ -95,7 +96,7 @@ sources: {author: cd, category: cd, glosses: epub}   # where each merged field c
 ### Article body format
 The source holds no print layout (columns, fonts, pull quotes). It's flowing text with floated images, so the magazine look comes from the site's templates, not from the content.
 
-Measured across all 994 articles, the source HTML uses only a small set of features. Each maps to Markdown like this:
+Measured on volumes 21–25 (994 articles) and checked against all 4,866 articles of volumes 1–25, the source HTML uses only a small set of features. Each maps to Markdown like this:
 
 | Source HTML | Used in | Markdown |
 |---|---|---|
@@ -106,6 +107,9 @@ Measured across all 994 articles, the source HTML uses only a small set of featu
 | `<sup>`, `<sub>` | 6 articles | kept as inline HTML |
 | `<table>` | 2 articles | kept as inline HTML |
 | `<a href>` | 9 articles | Markdown links |
+| Garbled tags `<±Ğ>`, `<±Ñ ±Ò="…">`, `<±Ó>`, `<±Î>` (cd-21-25, 14 articles; the EPUBs have them too) | footnote numbers, glossed words in Azerbaijani poems, one table | restored as `<sup>`, `<abbr title="gloss">`, `<table>`, `<br>` |
+| Text in angle brackets (`<yaratılmışlar>`) | ~10 articles | escaped and kept as text; listed in the report |
+| `<style>`, `<script>`, Word's `o:`/`st1:`/`v:`/`w:` tags | Word HTML | `<style>`/`<script>` dropped; Word tags unwrapped |
 | `<font>`, `<span>`, `style`, Word `mso-*` | ~250 articles | dropped; the site's CSS does the styling |
 | "* * *" on its own line | most columns | Markdown thematic break, shown as "* * *" |
 
@@ -118,6 +122,8 @@ Measured across all 994 articles, the source HTML uses only a small set of featu
 - Loads content at build time (`import.meta.glob` in `src/lib/server/`, server-only) and renders Markdown with markdown-it. No content is fetched at runtime.
 - Images: `site/static/img` is a symlink to `../../content/images`, so they're served at `/img/<issue>/<file>` and copied into `build/` by the static adapter.
 - Reading pages ship no JavaScript (`csr = false`). Only `/ara/` (search) turns it on.
+- Search engines: `noindex, nofollow` on every page until the rights holder agrees (see `docs/deploy.md`).
+- Every link is a full page load (`data-sveltekit-reload` on `<body>`), so the build deletes the `__data.json` files SvelteKit writes for client-side navigation (`scripts/drop-page-data.mjs`; ~75 MB at 300 issues).
 - **Search** (Pagefind, built after `vite build`):
   - Only article pages are indexed (`data-pagefind-body`), with meta (title, issue, author, pages), filters (yıl, kategori, bölüm, yazar) and a sort by issue.
   - **Turkish without Turkish letters**: Pagefind ignores the marks on ç ğ ö ş ü â î û, but treats ı as its own letter and lowercases I to i. So each article carries a hidden ASCII copy of its text after a "⸻" marker (weight 0.1). The search page searches the query as typed and in ASCII. It always builds the excerpt from the original text, mapping a match in the copy back to the same word occurrence in the original.

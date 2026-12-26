@@ -20,14 +20,15 @@ title_variants:
   "his ve Düşünce Ufku": "His ve Düşünce Ufku"
   "His ve düşünce Ufku": "His ve Düşünce Ufku"
 
+# Category tree corrections for every CD (the category IDs are the same on all five).
+categories:
+  # Topics that sit at the top level next to the real sections (Başyazı, Şiirler, Ölçü, Konular).
+  move_under_konular:
+    ids: [40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+    reason: "Topic placed at the top level of the category tree; belongs under KONULAR"
+
 cds:
   cd-21-25:
-    categories:
-      # Topics that sit at the top level next to the real sections (Başyazı, Şiirler, Ölçü, Konular).
-      move_under_konular:
-        ids: [40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
-        reason: "Topic placed at the top level of the category tree; belongs under KONULAR"
-
     articles:
       # Issue numbers and records
       5368: {issue: 252, author: "M. Fethullah Gülen", byline: "Sızıntı", reason: "Issue typo in source (522); issue 252 has no other Ölçü. Author as the EPUB gives for all 257 other Ölçü columns (this one has no EPUB copy because of the typo)"}

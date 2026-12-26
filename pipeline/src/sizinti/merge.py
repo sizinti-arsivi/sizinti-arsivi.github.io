@@ -52,6 +52,8 @@ def split_cd_author(raw: str | None) -> tuple[str | None, str | None]:
         return None, None
     name, _, title = raw.strip().partition(",")
     name = name.strip()
+    if not any(c.isalpha() for c in name):  # author ID 0 on every CD is "."
+        return None, None
     if name.upper() == "SIZINTI":
         name = HOUSE
     return name, (title.strip() or None)

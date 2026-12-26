@@ -46,7 +46,6 @@
 		<strong>Sızıntı Arşivi</strong> · Aylık ilim-kültür dergisi Sızıntı’nın 1979–2016 yılları arasında yayımlanan
 		sayıları. Yazılar dergide yayımlandığı gibidir.
 	</p>
-	<p>Pilot sürüm: şimdilik Ocak 2000 sayısı.</p>
 </footer>
 
 <style>

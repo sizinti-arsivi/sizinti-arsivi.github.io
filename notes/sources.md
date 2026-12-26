@@ -80,7 +80,24 @@ Row counts are for cd-21-25; the other CDs are the same shape.
 | Fake nulls | `SES` holds the string "NULL" in 957 rows |
 | Missing audio | 33 Başyazı articles reference `MM_VV.mp3` (e.g. `01_22.mp3`); no MP3s on the CD |
 
-The other four CDs haven't been checked for these problems yet.
+### Data problems (all CDs, found in the rollout)
+
+The other four CDs are cleaner: all 300 issues have articles and both covers, no wrong issue numbers, no missing author or category IDs outside volumes 21–25, and >99% of articles match an EPUB entry. Problems found (decisions: `notes/title-typos-1979-1999.md`):
+
+| Problem | Records |
+|---|---|
+| Author ID 0 is "." on every CD | 2 articles (cd-11-15 5218, cd-16-20 4565): treated as no author |
+| Articles without a title | 32, mostly the "Kitaplar" page; the EPUB titles them with their category name ("Kitaplar", "Bulmaca", "ŞİİRLER") |
+| Same article entered twice | 7 pairs (e.g. issue 31 Ölçü: 5243 is a scanned copy with OCR errors). The EPUB has only one copy |
+| Wrong text under a second title | 7 pairs: two articles share one text, the other's text is missing. Same in the EPUB, except "Aşk" (issue 151) |
+| A book review titled "Ölçü veya Yoldaki Işıklar" | cd-11-15 985, issue 134 p. 82: not the Ölçü block; the EPUB credits it to M. Fethullah Gülen |
+| Garbled tag names | cd-21-25, 14 articles: `<±Ğ>` = sup, `<±Ñ ±Ò="…">` = word with gloss, `<±Ó>` = table, `<±Î>` = line break. The EPUB shows them as text |
+| Missing images | ~20 references: most point to Word temp files on the typist's PC (`file:///C:\DOCUME~1\…\clip_image001.gif`), never on the CD; a few path typos are handled by the importer |
+| Title typos | ~125 across volumes 1–20, see the decision note |
+
+**What the sources can't give us** (missing images, texts only as images, unknown authors, missing titles, categories, page numbers, covers) is listed per issue and page in `content/reports/to-recover.md`. The pipeline regenerates it after every import. Printed copies of all issues are available, so each row can be checked against print and corrected later through `pipeline/fixes.yaml`.
+
+IDs 5193–5260 on cd-01-05 and cd-06-10 look like a later batch re-entered from scans: several duplicate an earlier record.
 
 ### Reading the DB
 

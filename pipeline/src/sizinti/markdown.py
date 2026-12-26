@@ -11,15 +11,114 @@ Images get a class from their role:
   .inline   inside a line of text (e.g. an Arabic verse mid-sentence)
 """
 
+import html
 import re
 from collections.abc import Callable
 from dataclasses import dataclass, field
 
-from bs4 import BeautifulSoup, Comment, NavigableString, Tag
+from bs4 import BeautifulSoup, Comment, Declaration, Doctype, NavigableString, ProcessingInstruction, Tag
 
 BR = "\x00BR\x00"  # hard line break marker while assembling a paragraph
 BLOCK_TAGS = {"p", "div", "li", "blockquote", "h1", "h2", "h3", "h4", "h5", "h6", "dd", "dt"}
-UNWRAP_TAGS = {"html", "body", "font", "span", "o:p", "u", "small", "big", "ul", "ol", "dl", "nobr"}
+UNWRAP_TAGS = {
+    "html",
+    "body",
+    "font",
+    "span",
+    "o:p",
+    "u",
+    "small",
+    "big",
+    "ul",
+    "ol",
+    "dl",
+    "nobr",
+    "tbody",
+    "tr",
+    "td",
+    "th",
+}
+# Elements whose content is not article text (Word's style sheets, scripts, head matter).
+DROP_TAGS = {"style", "script", "head", "title", "meta", "link", "xml"}
+# Kept inside tables (which are copied as HTML); anything else in a table is unwrapped.
+TABLE_TAGS = {"table", "thead", "tbody", "tr", "td", "th", "caption", "colgroup", "col", "p", "br"}
+TABLE_TAGS |= {"b", "strong", "i", "em", "sup", "sub"}
+# Real markup in the source: HTML, plus Word's namespaced tags (o:p, st1:…, v:…, w:…).
+KNOWN_TAGS = (
+    BLOCK_TAGS
+    | UNWRAP_TAGS
+    | DROP_TAGS
+    | {
+        "br",
+        "b",
+        "strong",
+        "i",
+        "em",
+        "img",
+        "sup",
+        "sub",
+        "abbr",
+        "a",
+        "center",
+        "table",
+        "thead",
+        "hr",
+        "pre",
+        "tt",
+        "s",
+        "strike",
+        "caption",
+        "col",
+        "colgroup",
+        "dl",
+    }
+)
+_PSEUDO_TAG = re.compile(r"<(/?)([^\s<>/!]+)")
+
+# Some cd-21-25 articles have tag and attribute names garbled into "±" + a letter (the EPUBs show the
+# same text). The structure gives them away: ±Ğ wraps footnote numbers, ±Ñ ±Ò="…" wraps a word with
+# its gloss, ±Ó border="1" wraps table rows, ±Î stands alone where a line break goes.
+_GARBLED = [
+    (re.compile(r"<±Ñ\s+±Ò=(\"[^\"]*\"|'[^']*')\s*>"), r"<abbr title=\1>"),
+    (re.compile(r"</±[ÑÒ]>"), "</abbr>"),
+    (re.compile(r"<(/?)±Ğ>"), r"<\1sup>"),
+    (re.compile(r"<(/?)±Ó\b"), r"<\1table"),
+    (re.compile(r"<±Î>"), "<br>"),
+]
+
+
+def _restore_garbled_tags(html: str) -> str:
+    html = re.sub(r"<%.*?%>", "", html, flags=re.S)  # ASP.NET page directives pasted with the text
+    for pattern, repl in _GARBLED:
+        html = pattern.sub(repl, html)
+    return html
+
+
+def _escape_pseudo_tags(html: str) -> tuple[str, list[str]]:
+    """Text like "<yaratılmışlar>" in the source would be read as a tag and its word lost: escape it.
+
+    Returns the HTML and the names that were kept as text, for the report.
+    """
+    kept: list[str] = []
+
+    def fix(m: re.Match) -> str:
+        name = m.group(2).lower()
+        if name in KNOWN_TAGS or ":" in name:
+            return m.group(0)
+        if not m.group(1):
+            kept.append(m.group(2))
+        return "&lt;" + m.group(1) + m.group(2)
+
+    return _PSEUDO_TAG.sub(fix, html), kept
+
+
+def _public_path(src: str) -> str:
+    """A local Windows path names the typist's account (C:\\DOCUME~1\\<user>\\…): keep the file name only."""
+    if re.match(r"(?i)^(file:|[a-z]:\\)", src):
+        name = re.split(r"[\\/]", src)[-1]
+        return f"(Word temp file on the typist's PC) {name}"
+    return src
+
 
 # Image callback: original src → (new file name, width, height), or None when the file is missing.
 ImageResolver = Callable[[str], tuple[str, int, int] | None]
@@ -62,6 +161,7 @@ class _Converter:
         self.current: list[str] = []
         self.warnings: list[str] = []
         self.seen_content = False  # anything emitted yet (for detecting the opening image)
+        self.anchors: set[str] = set()  # in-page link targets that exist in the article
 
     # --- blocks -------------------------------------------------------------------------------------
     def flush(self):
@@ -96,7 +196,7 @@ class _Converter:
             return ""
         resolved = self.resolve_image(src)
         if resolved is None:
-            self.warnings.append(f"missing image: {src}")
+            self.warnings.append(f"missing image: {_public_path(src)}")
             return ""
         name, w, h = resolved
         container = img.find_parent(["p", "div", "center", "li", "td"]) or img.parent
@@ -118,7 +218,8 @@ class _Converter:
         return f"![]({name}){{{attrs}}}"
 
     def walk(self, node):
-        if isinstance(node, Comment):
+        # Word writes <?xml:namespace prefix = o ?> before its tags; bs4 reads it as a kind of text
+        if isinstance(node, (Comment, ProcessingInstruction, Declaration, Doctype)):
             return
         if isinstance(node, NavigableString):
             text = _clean(str(node))
@@ -129,6 +230,8 @@ class _Converter:
         if not isinstance(node, Tag):
             return
         tag = node.name.lower()
+        if tag in DROP_TAGS:
+            return
         if tag == "br":
             self.current.append(BR)
         elif tag in BLOCK_TAGS:
@@ -141,8 +244,17 @@ class _Converter:
             self.current.append(self.image(node))
         elif tag in ("sup", "sub"):
             self.current.append(f"<{tag}>{self.inline(node).strip()}</{tag}>")
+        elif tag == "abbr":
+            title = html.escape(_clean(node.get("title") or "").strip(), quote=True)
+            inner = self.inline(node)
+            self.current.append(f'<abbr title="{title}">{inner}</abbr>' if title else inner)
         elif tag == "a":
             inner, href = self.inline(node), (node.get("href") or "").strip()
+            name = node.get("name") or node.get("id")
+            if name in self.anchors:
+                self.current.append(f'<a id="{html.escape(name, quote=True)}"></a>')
+            if href.startswith("#") and href[1:] not in self.anchors:
+                href = ""  # Word footnote links whose footnote text was not copied in
             self.current.append(f"[{inner.strip()}]({href})" if href and inner.strip() else inner)
         elif tag == "center":
             self.flush()
@@ -151,8 +263,13 @@ class _Converter:
             self.blocks.append(":::")
         elif tag == "table":
             self.flush()
+            for x in node.find_all(string=lambda x: isinstance(x, (Comment, ProcessingInstruction))):
+                x.extract()
             for t in node.find_all(True):
-                t.attrs = {}
+                if t.name.lower() in TABLE_TAGS:
+                    t.attrs = {}
+                else:
+                    t.unwrap()  # <font>, <span>, Word's <o:p>
             node.attrs = {}
             self.blocks.append(_clean(str(node)).replace("> <", "><"))
             self.seen_content = True
@@ -160,7 +277,7 @@ class _Converter:
             self.flush()
             self.blocks.append("* * *")
         else:
-            if tag not in UNWRAP_TAGS:
+            if tag not in UNWRAP_TAGS and ":" not in tag:  # Word's st1:/o:/v:/w: tags are harmless
                 self.warnings.append(f"unknown tag <{tag}> unwrapped")
             for child in node.children:
                 self.walk(child)
@@ -186,8 +303,14 @@ def _fix_line_starts(block: str) -> str:
 
 
 def html_to_markdown(html: str, resolve_image: ImageResolver) -> Result:
-    soup = BeautifulSoup(html, "html.parser")
+    escaped, kept = _escape_pseudo_tags(_restore_garbled_tags(html))
+    soup = BeautifulSoup(escaped, "html.parser")
     conv = _Converter(resolve_image)
+    links = {
+        a["href"].strip()[1:] for a in soup.find_all("a", href=True) if a["href"].strip().startswith("#")
+    }
+    conv.anchors = links & {a.get("name") or a.get("id") for a in soup.find_all("a")}
+    conv.warnings.extend(f"kept as text: <{name}>" for name in kept)
     for child in list(soup.children):
         conv.walk(child)
     conv.flush()

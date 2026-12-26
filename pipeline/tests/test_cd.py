@@ -85,3 +85,13 @@ def test_find_file_ignores_case_and_slashes(cd):
 def test_categories_parent(cd):
     assert cd.categories[38].parent_id == 5  # Tıp under KONULAR
     assert cd.categories[1].parent_id is None  # BAŞYAZI top level
+
+
+@pytest.mark.skipif(not (SRC_ROOT := CD_21_25.parent).exists(), reason="sources not extracted")
+def test_find_file_tolerates_path_typos():
+    # real references from the CDs: a doubled slash, and a zero-padded folder
+    assert Cd(SRC_ROOT / "cd-11-15").find_file("resimler//13/9/6.jpg") is not None
+    assert Cd(SRC_ROOT / "cd-06-10").find_file("resimler/10/01/16.JPG") is not None
+    assert Cd(SRC_ROOT / "cd-16-20").find_file("http://localhost/Cilt18-2/resimler/18/4/66.JPG") is not None
+    ref = "Resimler/15/01/TEKNOLOJININ BUGUNU-GELECEGIN ISIK KAYNAGI E- LAMBA.JPG"  # file has two spaces
+    assert Cd(SRC_ROOT / "cd-11-15").find_file(ref) is not None

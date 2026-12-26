@@ -10,7 +10,7 @@ The pilot live on GitHub Pages with automated deploys and first how-to docs, the
 - [x] Pilot live at https://sizinti-arsivi.github.io/, built and deployed by GitHub Actions on every push to `main`
 - [x] The build fails if any internal link or image is broken
 - [x] `docs/` explains build, deploy, adding a source and handover (first versions)
-- [ ] Pilot reviewed; decision on rolling out to 1979–2003 recorded
+- [x] Pilot reviewed; decision on rolling out to 1979–2003 recorded
 
 ## Related Requirements
 - BRD: guiding principle "Transferable", delivery approach

@@ -113,3 +113,7 @@ def test_issue_252_matches_epub():
     assert samt.section == "kalbin-zumrut-tepeleri" and samt.republished_in == [420]
     sorgu = merge(by_title["Bir Sorgulama"], cd.authors, cd.categories, matched[by_title["Bir Sorgulama"].id])
     assert sorgu.section == "basyazi" and sorgu.glosses
+
+
+def test_cd_author_without_letters_is_no_author():
+    assert split_cd_author(".") == (None, None)

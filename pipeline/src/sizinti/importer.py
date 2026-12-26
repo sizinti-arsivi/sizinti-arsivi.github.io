@@ -1,8 +1,10 @@
 """Import one issue: sources → content/issues/<n>/, content/images/<n>/, shared indexes, report."""
 
 import json
+import re
 import shutil
 from dataclasses import dataclass, field
+from functools import cache
 from pathlib import Path
 
 import yaml
@@ -42,20 +44,36 @@ def _load_json(path: Path) -> dict:
     return json.loads(path.read_text(encoding="utf-8")) if path.exists() else {}
 
 
+# Sources are read once per run and shared by all issues imported in it.
+@cache
+def _cd(path: Path) -> Cd:
+    return Cd(path)
+
+
+@cache
+def _epub(path: Path) -> Epub:
+    return Epub(path)
+
+
+@cache
+def _fixes(path: Path) -> Fixes:
+    return Fixes(path)
+
+
 def import_issue(number: int, sources: Path, content: Path, fixes_path: Path) -> ImportResult:
     iss = issue(number)
     cd_dir = cd_folder(sources, iss.volume)
     if cd_dir is None:
         raise SystemExit(f"No CD for cilt {iss.volume}; EPUB-only import is not implemented yet.")
     ep_dir = epub_folder(sources, iss.year)
-    cd, fixes = Cd(cd_dir), Fixes(fixes_path)
+    cd, fixes = _cd(cd_dir), _fixes(fixes_path)
 
     raw_titles = {a.id: a.title for a in cd.articles}  # the EPUB keeps the CD's original titles
     fixed, changes = fixes.apply_articles(cd_dir.name, cd.articles)
     categories, cat_changes = fixes.apply_categories(cd_dir.name, cd.categories)
     in_issue = [a for a in fixed if a.issue == number]
 
-    epub_articles = Epub(ep_dir).articles_for(iss.label) if ep_dir else []
+    epub_articles = _epub(ep_dir).articles_for(iss.label) if ep_dir else []
     matched = match_epub({a.id: raw_titles[a.id] for a in in_issue}, epub_articles)
     articles = [merge(a, cd.authors, categories, matched.get(a.id)) for a in in_issue]
     for a in articles:
@@ -162,6 +180,23 @@ def import_issue(number: int, sources: Path, content: Path, fixes_path: Path) ->
     result = ImportResult(number, articles, slugs, relevant, images, unmatched, warnings, ends)
     _write_report(content / "reports" / f"{number}.md", result, cd_dir.name, ep_dir.name if ep_dir else None)
     return result
+
+
+_AUTHOR_LINE = re.compile(r"^author: *(.*)$", re.M)
+
+
+def prune_authors(content: Path) -> list[str]:
+    """Drop authors no article uses any more (a fix or a source change removed them). Run after a batch."""
+    used = set()
+    for md in (content / "issues").glob("*/*.md"):
+        head = md.read_text(encoding="utf-8").split("\n---", 1)[0]
+        if m := _AUTHOR_LINE.search(head):
+            used.add(m[1].strip().strip("'\""))
+    a = _load_json(content / "authors.json")
+    dropped = sorted(k for k in a if k not in used)
+    if dropped:
+        _dump_json(content / "authors.json", {k: v for k, v in a.items() if k in used})
+    return dropped
 
 
 def _update_indexes(content: Path, authors: dict, categories: dict) -> None:

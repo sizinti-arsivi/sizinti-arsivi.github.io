@@ -50,6 +50,12 @@ def clean_text(value) -> str | None:
     return None if s in ("", "0") or s.upper() == "NULL" else s
 
 
+def _loose(key: str) -> str:
+    """Path key with zero-padded folder numbers ("21/01/" → "21/1/") and repeated spaces collapsed."""
+    key = re.sub(r"\s+", " ", key)
+    return "/".join(p.lstrip("0") or "0" if p.isdigit() else p for p in key.split("/"))
+
+
 @dataclass(frozen=True)
 class CdArticle:
     id: int
@@ -154,6 +160,19 @@ class Cd:
         return index
 
     def find_file(self, ref: str) -> Path | None:
-        """Resolve a path as written in the data to the real file, ignoring slashes and case."""
-        key = re.sub(r"^\./", "", ref.strip().replace("\\", "/")).lower()
-        return self._files.get(key)
+        """Resolve a path as written in the data to the real file.
+
+        Ignores slash direction and letter case, repeated slashes ("resimler//13/9/6.jpg") and leading
+        zeros in folder names ("10/01/16.JPG" for "10/1/16.JPG"), repeated spaces in file names, and a web
+        server prefix ("http://localhost/Cilt18-2/resimler/18/4/66.JPG").
+        """
+        key = re.sub(r"/+", "/", re.sub(r"^\./", "", ref.strip().replace("\\", "/"))).lower()
+        key = re.sub(r"^https?:/[^/]*/(?:[^/]+/)*?(?=resimler/)", "", key)
+        if key in self._files:
+            return self._files[key]
+        return self._files.get(_loose(key)) or self._loose_index.get(_loose(key))
+
+    @cached_property
+    def _loose_index(self) -> dict[str, Path]:
+        """The file index keyed by `_loose` paths."""
+        return {_loose(k): v for k, v in self._files.items()}
