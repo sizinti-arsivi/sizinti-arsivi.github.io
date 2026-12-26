@@ -81,14 +81,14 @@
 		letter-spacing: -0.01em;
 	}
 	/* a nod to the masthead's drip, not a copy of the logo */
-	/* the drip starts on the last letter, inside the red box, and runs out below it */
+	/* the drip runs down the red box just after the last letter, and out below it */
 	.wordmark::after {
 		content: '';
 		position: absolute;
-		right: 0.5em;
-		top: 62%;
+		right: 0.2em;
+		top: 40%;
 		width: 3px;
-		height: 1em;
+		height: 1.2em;
 		border-radius: 0 0 3px 3px;
 		background: var(--blue);
 	}
