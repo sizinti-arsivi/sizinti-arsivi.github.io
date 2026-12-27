@@ -1,5 +1,6 @@
 """Import one issue: sources → content/issues/<n>/, content/images/<n>/, shared indexes, report."""
 
+import csv
 import json
 import re
 import shutil
@@ -13,7 +14,7 @@ from .cd import Cd
 from .epub import Epub
 from .fixes import Change, Fixes, normalize_title
 from .images import IssueImages
-from .issues import cd_folder, epub_folder, issue
+from .issues import cd_folder, cover_folder, epub_folder, issue
 from .markdown import html_to_markdown
 from .merge import Article, epub_article, match_epub, merge
 from .pages import format_pages, page_ends
@@ -74,6 +75,7 @@ class Gathered:
     epub_dir: Path | None = None
     categories: dict = field(default_factory=dict)  # CD category ID → CdCategory
     covers: tuple[Path | None, Path | None] = (None, None)
+    cover_notes: tuple[str | None, str | None] = (None, None)  # "thumbnail" / "mockup": weak images
     text_root: Path | None = None  # where image paths in the article text resolve (the EPUB, when EPUB-only)
     supplied: dict[int, list[str]] = field(default_factory=dict)  # print checks the pipeline adds itself
     unmatched: list[str] = field(default_factory=list)  # EPUB articles without a CD match
@@ -86,6 +88,7 @@ def import_issue(number: int, sources: Path, content: Path, fixes_path: Path) ->
         g = _gather_cd(number, cd_dir, ep_dir, fixes)
     elif ep_dir:
         g = _gather_epub(number, ep_dir, fixes)
+        g.covers, g.cover_notes = _recovered_front_cover(number, cover_folder(sources))
     else:
         raise SystemExit(f"No source covers issue {number}.")
     return _write_issue(number, g, content, fixes)
@@ -135,6 +138,22 @@ def _gather_epub(number: int, ep_dir: Path, fixes: Fixes) -> Gathered:
     return g
 
 
+@cache
+def _cover_index(folder: Path) -> dict[int, dict]:
+    with open(folder / "index.csv", encoding="utf-8") as f:
+        return {int(r["issue"]): r for r in csv.DictReader(f)}
+
+
+def _recovered_front_cover(number: int, folder: Path | None) -> tuple[tuple, tuple]:
+    """Front cover of an EPUB-only issue from the recovered covers (no back covers were found)."""
+    path = folder / f"{number}.webp" if folder else None
+    if not path or not path.exists():
+        return (None, None), (None, None)
+    quality = (_cover_index(folder).get(number) or {}).get("quality_note", "")
+    note = "thumbnail" if "thumbnail" in quality else "mockup" if "mockup" in quality else None
+    return (path, None), (note, None)
+
+
 def _apply_article_fixes(g: Gathered, fixes: Fixes) -> None:
     """Author and section overrides from fixes.yaml, and titles for untitled articles."""
     for a in g.articles:
@@ -173,7 +192,10 @@ def _write_issue(number: int, g: Gathered, content: Path, fixes: Fixes) -> Impor
         shutil.rmtree(d, ignore_errors=True)
         d.mkdir(parents=True)
     images = IssueImages(g.cd, image_dir)
-    covers = {"front": images.cover(g.covers[0], "front"), "back": images.cover(g.covers[1], "back")}
+    covers = {
+        "front": images.cover(g.covers[0], "front", g.cover_notes[0]),
+        "back": images.cover(g.covers[1], "back", g.cover_notes[1]),
+    }
 
     warnings: dict[int, list[str]] = {}
     category_slugs: dict[str, dict] = {}

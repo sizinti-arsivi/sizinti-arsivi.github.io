@@ -102,5 +102,13 @@
   "extracted": "epub-2014-2016",
   "files": 664,
   "extracted_size": 12355402
+ },
+ {
+  "archive": "covers-2004-2016.zip",
+  "size": 5131405,
+  "sha256": "ea6044c8a74c81abcda9d242462818661879e7f873a4ae788a5554db29a6c9c8",
+  "extracted": "covers-2004-2016",
+  "files": 141,
+  "extracted_size": 5113615
  }
 ]

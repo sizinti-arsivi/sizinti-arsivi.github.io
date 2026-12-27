@@ -60,6 +60,13 @@ def collect(content: Path) -> dict[str, list[Gap]]:
         if missing:
             names = {"front": "ön kapak", "back": "arka kapak"}
             gaps["cover"].append(Gap(n, None, "", "", " ve ".join(names[x] for x in missing)))
+        weak = {"thumbnail": "only a small thumbnail", "mockup": "only a tilted photo of the magazine"}
+        for side in ("front", "back"):
+            if note := ((meta.get("covers") or {}).get(side) or {}).get("note"):
+                name = "ön kapak" if side == "front" else "arka kapak"
+                gaps["cover"].append(
+                    Gap(n, None, "", "", f"{name}: {weak.get(note, note)}, needs a better scan")
+                )
         if epub_only:
             gaps["page"].append(
                 Gap(n, None, "", "", "no page numbers in the EPUB (articles are in printed order)")

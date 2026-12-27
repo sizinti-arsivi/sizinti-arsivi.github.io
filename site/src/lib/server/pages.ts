@@ -77,9 +77,15 @@ function info(issue: Issue): IssueInfo {
 	return { number, volume, year, month, label };
 }
 
+const COVER_NOTES = { thumbnail: 'küçük görsel', mockup: 'dergi fotoğrafı' };
+
 function cover(issue: number, c: Cover | null): CoverImage | null {
 	if (!c) return null;
-	return { full: { src: imageUrl(issue, c.src), width: c.width, height: c.height }, thumb: imageUrl(issue, c.thumb) };
+	return {
+		full: { src: imageUrl(issue, c.src), width: c.width, height: c.height },
+		thumb: imageUrl(issue, c.thumb),
+		note: c.note ? COVER_NOTES[c.note] : null
+	};
 }
 
 function byline(a: Article): Byline {

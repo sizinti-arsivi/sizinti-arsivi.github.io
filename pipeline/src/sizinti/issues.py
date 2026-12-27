@@ -77,3 +77,14 @@ def epub_folder(sources: Path, year: int) -> Path | None:
         if m and int(m[1]) <= year <= int(m[2]):
             return d
     return None
+
+
+COVERS_2004_2016 = (
+    "covers-2004-2016"  # front covers of the EPUB-only issues, recovered via the Wayback Machine
+)
+
+
+def cover_folder(sources: Path) -> Path | None:
+    """sources/extracted/covers-2004-2016 (<issue>.webp + index.csv), if we have it."""
+    d = sources / COVERS_2004_2016
+    return d if d.is_dir() else None

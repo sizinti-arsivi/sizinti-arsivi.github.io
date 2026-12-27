@@ -39,8 +39,14 @@
 							alt="Ön kapak, {issue.label}"
 						/>
 					</CoverDialog>
-					<figcaption>Ön kapak</figcaption>
+					<figcaption>Ön kapak{covers.front.note ? ` · ${covers.front.note}` : ''}</figcaption>
 				</figure>
+			{/if}
+			{#if covers.front && !covers.back}
+				<div class="no-back">
+					<span class="frame" aria-hidden="true">Arka kapak</span>
+					<p>Arka kapak kaynaklarımızda yok.</p>
+				</div>
 			{/if}
 			{#if covers.back}
 				<figure class="cover">
@@ -211,6 +217,22 @@
 		color: var(--muted);
 		text-align: center;
 		padding: 0.5rem;
+	}
+	.no-back .frame {
+		display: grid;
+		place-items: center;
+		aspect-ratio: 400 / 576;
+		border: 1px dashed var(--rule);
+		font-family: var(--display);
+		font-variant: small-caps;
+		letter-spacing: 0.08em;
+		color: var(--muted);
+	}
+	.no-back p {
+		margin: 0.45rem 0 0;
+		font-size: 0.85rem;
+		font-style: italic;
+		color: var(--muted);
 	}
 	.no-covers p {
 		margin: 0;

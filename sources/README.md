@@ -27,8 +27,13 @@ sources/
 | `Sizinti_2004-2008.epub` | 9.7 MB | `08c96a4b3f94fb82…` | `extracted/epub-2004-2008/` | 1,191 files, 16 MB |
 | `Sizinti_2009-2013.epub` | 26.0 MB | `fe3ab52d344265bb…` | `extracted/epub-2009-2013/` | 1,984 files, 32 MB |
 | `Sizinti_2014-2016.epub` | 9.4 MB | `28356d0b007ebe22…` | `extracted/epub-2014-2016/` | 664 files, 12 MB |
+| `covers-2004-2016.zip` | 5.1 MB | `ea6044c8a74c81ab…` | `extracted/covers-2004-2016/` | 141 files, 5 MB |
 
 Total: 1.03 GB of CD archives, 0.40 GB of EPUBs. What's inside each, and the known data problems: `notes/sources.md`.
+
+## Covers 2004–2016
+
+`extracted/covers-2004-2016/`: front covers of 140 of the 149 EPUB-only issues (`<issue>.webp`), recovered by the project owner via the Wayback Machine from sizintiarsiv.com, the site the EPUBs were made from. `index.csv` (a copy of `covers-2004-2016.csv`, kept in git) lists each image's source address, width and a quality note: 74 usable or large, 33 tiny thumbnails, 33 tilted product photos. No back covers were found. The pipeline uses them as front covers and lists the weak ones in `content/reports/to-recover.md`. In the private release as `covers-2004-2016.zip`.
 
 ## Re-extracting
 

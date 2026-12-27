@@ -5,6 +5,7 @@ export interface Cover {
 	thumb: string;
 	width: number;
 	height: number;
+	note?: 'thumbnail' | 'mockup'; // a weak image (2004–2016) until a better scan is found
 }
 
 export interface Issue {
@@ -68,6 +69,7 @@ export interface Image {
 export interface CoverImage {
 	full: Image;
 	thumb: string;
+	note: string | null; // shown under the cover, e.g. "küçük görsel"
 }
 
 export interface Volume {

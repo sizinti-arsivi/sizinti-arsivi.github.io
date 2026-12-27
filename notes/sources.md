@@ -107,7 +107,7 @@ IDs 5193–5260 on cd-01-05 and cd-06-10 look like a later batch re-entered from
 
 ## EPUBs: 1979–2016
 
-- 8 files, generated 2026-10-26 with Ebook-lib (Python) **from a website**: the article HTML still carries that site's Tailwind classes (`prose`, `max-w-[43rem]`, `--color-ink-muted`). **Origin unknown — to ask.**
+- 8 files, generated 2026-10-26 with Ebook-lib (Python) **from a website**: the article HTML still carries that site's Tailwind classes (`prose`, `max-w-[43rem]`, `--color-ink-muted`). **Origin: very likely sizintiarsiv.com** (found 2026-12-26): its issue pages (`sizintiarsiv.com/tr/sayilar/2004-02`, title "Sızıntı Dergisi Şubat 2004 – Sayı 301, Cilt 26") use the same `--color-ink-muted` token.
 - Structure: `EPUB/toc.ncx` lists issues ("Ocak 2000" → `sayi_2000_01.xhtml`) and their articles (`yazi_00001.xhtml`…), images in `EPUB/images/<md5>.jpg`.
 - Issue page: cover image (1979–2003 only) and the list of article titles.
 - Article page: `<h1>` title, `<header>` with "Author · Section" and sometimes "Bu yazı Ocak 2014 sayısında yeniden yayımlandı." (republication links), then `#article-body`.
@@ -141,7 +141,7 @@ Compared with cd-21-25 (issue 252 article by article, and 990 of 994 articles ma
 - **Images**: 1,559, all present in the files, but **2007 has one image for the whole year**: that year's images were lost on the source site.
 - **Text** is flat: paragraphs, gloss spans, a few bold or italic words. Subheadings are plain paragraphs, and the print hyphenation survives ("ka-ranlık"). Kept as is.
 - Titles have spacing quirks ("Kucakta ?", "Sayı : Pi", "(Şubat 2004)" after a recurring column name). Decided 2026-12-26: a space before "?" stays as printed; the existing colon rule still applies.
-- Covers: only the paper copies (and the few full issues on Yumpu, e.g. Mayıs 2011). The fgulen.com gallery is not covers (see below).
+- Covers: a list from the project owner (`sizinti-covers-2004-2016.csv`, 2026-12-26) points to front covers for 140 of the 149 issues on `cdn.sizintiarsiv.com/archive/wayback/<issue>/kapak-on-<width>.webp`, apparently recovered via the Wayback Machine. Real covers (masthead, month box, contents, the cover verse); the month and issue printed on 8 legible samples match. Quality: 74 usable or large (440–1,278 px), 33 tiny thumbnails (100–170 px), 33 tilted 3D product mock-ups (247 px); 9 missing; no back covers. Other leads in the list: Yumpu scans, a Kitantik seller photo, a blog GIF. The project owner recovered them via the Wayback Machine (the site is down for them); the CDN addresses still answered on 2026-12-26. **Used as front covers** (decided 2026-12-26); the weak ones are on the to-recover list. The fgulen.com gallery is not covers (see below).
 
 ## Covers and Ölçü
 

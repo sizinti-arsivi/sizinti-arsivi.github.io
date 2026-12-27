@@ -65,11 +65,16 @@ class IssueImages:
 
         return resolve
 
-    def cover(self, path: Path | None, side: str) -> dict | None:
+    def cover(self, path: Path | None, side: str, note: str | None = None) -> dict | None:
+        """`note` marks a weak image ("thumbnail", "mockup") that a better scan should replace."""
         if path is None:
             return None
         name, thumb = f"cover-{side}.webp", f"cover-{side}-tn.webp"
         w, h = to_webp(path, self.out_dir / name)
         to_webp(path, self.out_dir / thumb, THUMB_WIDTH)
-        self.renames.append(Rename(f"cover-{side}", path.relative_to(self.cd.root).as_posix(), name, w, h))
-        return {"src": name, "thumb": thumb, "width": w, "height": h}
+        original = path.relative_to(self.cd.root).as_posix() if self.cd else f"{path.parent.name}/{path.name}"
+        self.renames.append(Rename(f"cover-{side}", original, name, w, h))
+        cover = {"src": name, "thumb": thumb, "width": w, "height": h}
+        if note:
+            cover["note"] = note
+        return cover
