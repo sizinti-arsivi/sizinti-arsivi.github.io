@@ -42,9 +42,12 @@ def colon_spacing(title: str) -> str:
 
 
 def series_number(title: str) -> str:
-    """ "Vücud -2", "VÜCÛD-1", "Meçhul-40 (Pankreas…)" → "Vücud - 2", "VÜCÛD - 1", "Meçhul - 40 (…)"."""
-    title = re.sub(r"(-\s?\d+)\(", r"\1 (", title)  # "Kâinat-1(Tesadüf…)" lacks the space
-    return re.sub(r"(?<=\S)\s?-\s?(\d+)(?=(?:\s*\([^()]*\))?$|\s*:)", r" - \1", title)
+    """ "Vücud-2", "Meçhul-40 (Pankreas…)", "(… Diyor–19)" → "Vücud - 2", "Meçhul - 40 (…)", "(… Diyor - 19)".
+
+    A number after another number is a range ("1914-1918"), not a series number.
+    """
+    title = re.sub(r"([-–]\s?\d+)\(", r"\1 (", title)  # "Kâinat-1(Tesadüf…)" lacks the space
+    return re.sub(r"(?<=[^\s\d])\s?[-–]\s?(\d+)(?=\)?$|\s*\([^()]*\)$|\s*:)", r" - \1", title)
 
 
 TITLE_RULES = {"lowercase_ve": lowercase_ve, "colon_spacing": colon_spacing, "series_number": series_number}

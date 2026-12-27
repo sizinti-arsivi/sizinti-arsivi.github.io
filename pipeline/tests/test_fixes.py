@@ -133,3 +133,16 @@ def test_series_number_rule():
     assert series_number("Vücut ve Zaman-1: Zamanlamaya Dikkat") == "Vücut ve Zaman - 1: Zamanlamaya Dikkat"
     assert series_number("Sağlık-Bilim-Teknoloji") == "Sağlık-Bilim-Teknoloji"
     assert series_number("Sitokrom P450 Enzimlerinin Sırları") == "Sitokrom P450 Enzimlerinin Sırları"
+    # inside brackets, and with an en dash
+    assert (
+        series_number("Moleküler Makineleri Kim Yapıyor ? (Bilim 'Yaratılış' Diyor-28)")
+        == "Moleküler Makineleri Kim Yapıyor ? (Bilim 'Yaratılış' Diyor - 28)"
+    )
+    assert (
+        series_number("Makroevrim (Bilim 'Yaratılış' Diyor–19)")
+        == "Makroevrim (Bilim 'Yaratılış' Diyor - 19)"
+    )
+    assert series_number("Bilim 'Yaratılış' Diyor–26") == "Bilim 'Yaratılış' Diyor - 26"
+    # number ranges are not series numbers
+    assert series_number("Birinci Dünya Savaşı (1914-1918)") == "Birinci Dünya Savaşı (1914-1918)"
+    assert series_number("Balkan Savaşı 1912–1913") == "Balkan Savaşı 1912–1913"

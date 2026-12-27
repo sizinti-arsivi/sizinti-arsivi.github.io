@@ -59,3 +59,7 @@ Not flagged as typos: Ottoman and Sufi terms (Vecd, Tecrîd, Seyr u Sülûk…),
 | EPUB | Issue | Current | Possible fix | Note | Decision |
 |---|---|---|---|---|---|
 | epub-2009-2013 | 357 | İnsan Neden Meçhul - 20 | İnsan Denen Meçhul - 20 | every other part of the series (about 40) is "İnsan Denen Meçhul" | accepted |
+
+## Series numbers, second pass (2026-12-26)
+
+The first version of the `series_number` rule missed numbers inside brackets ("(Bilim 'Yaratılış' Diyor-28)") and numbers after an en dash ("Diyor–26"). Both now follow the accepted " - 2" form: 27 titles in issues 302–419. Seven of them also got a cleaner slug ("diyor19" → "diyor-19": issues 400, 407, 411, 414, 417, 418, 419). Number ranges such as "1914-1918" are left alone.
