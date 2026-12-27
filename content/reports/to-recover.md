@@ -875,73 +875,73 @@ None.
 | 406 (Kasım 2012) | – | [sayı](https://sizinti-arsivi.github.io/sayi/406/) | ön kapak ve arka kapak |
 | 407 (Aralık 2012) | – | [sayı](https://sizinti-arsivi.github.io/sayi/407/) | ön kapak ve arka kapak |
 | 408 (Ocak 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/408/) | arka kapak |
-| 408 (Ocak 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/408/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 408 (Ocak 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/408/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 409 (Şubat 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/409/) | arka kapak |
-| 409 (Şubat 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/409/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 409 (Şubat 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/409/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 410 (Mart 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/410/) | arka kapak |
-| 410 (Mart 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/410/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 410 (Mart 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/410/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 411 (Nisan 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/411/) | arka kapak |
-| 411 (Nisan 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/411/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 411 (Nisan 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/411/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 412 (Mayıs 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/412/) | arka kapak |
-| 412 (Mayıs 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/412/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 412 (Mayıs 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/412/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 413 (Haziran 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/413/) | arka kapak |
-| 413 (Haziran 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/413/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 413 (Haziran 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/413/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 414 (Temmuz 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/414/) | arka kapak |
-| 414 (Temmuz 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/414/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 414 (Temmuz 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/414/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 415 (Ağustos 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/415/) | arka kapak |
-| 415 (Ağustos 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/415/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 415 (Ağustos 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/415/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 416 (Eylül 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/416/) | arka kapak |
-| 416 (Eylül 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/416/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 416 (Eylül 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/416/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 417 (Ekim 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/417/) | arka kapak |
-| 417 (Ekim 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/417/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 417 (Ekim 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/417/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 418 (Kasım 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/418/) | arka kapak |
-| 418 (Kasım 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/418/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 418 (Kasım 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/418/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 419 (Aralık 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/419/) | arka kapak |
-| 419 (Aralık 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/419/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 419 (Aralık 2013) | – | [sayı](https://sizinti-arsivi.github.io/sayi/419/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 420 (Ocak 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/420/) | arka kapak |
-| 420 (Ocak 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/420/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 420 (Ocak 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/420/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 421 (Şubat 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/421/) | arka kapak |
-| 421 (Şubat 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/421/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 421 (Şubat 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/421/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 422 (Mart 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/422/) | arka kapak |
-| 422 (Mart 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/422/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 422 (Mart 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/422/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 423 (Nisan 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/423/) | arka kapak |
-| 423 (Nisan 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/423/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 423 (Nisan 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/423/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 424 (Mayıs 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/424/) | arka kapak |
-| 424 (Mayıs 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/424/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 424 (Mayıs 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/424/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 425 (Haziran 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/425/) | arka kapak |
-| 425 (Haziran 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/425/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 425 (Haziran 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/425/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 426 (Temmuz 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/426/) | arka kapak |
-| 426 (Temmuz 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/426/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 426 (Temmuz 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/426/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 427 (Ağustos 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/427/) | arka kapak |
-| 427 (Ağustos 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/427/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 427 (Ağustos 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/427/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 428 (Eylül 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/428/) | arka kapak |
-| 428 (Eylül 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/428/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 428 (Eylül 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/428/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 429 (Ekim 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/429/) | arka kapak |
-| 429 (Ekim 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/429/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 429 (Ekim 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/429/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 430 (Kasım 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/430/) | arka kapak |
-| 430 (Kasım 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/430/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 430 (Kasım 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/430/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 431 (Aralık 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/431/) | arka kapak |
-| 431 (Aralık 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/431/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 431 (Aralık 2014) | – | [sayı](https://sizinti-arsivi.github.io/sayi/431/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 432 (Ocak 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/432/) | arka kapak |
-| 432 (Ocak 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/432/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 432 (Ocak 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/432/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 433 (Şubat 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/433/) | arka kapak |
-| 433 (Şubat 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/433/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 433 (Şubat 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/433/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 434 (Mart 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/434/) | ön kapak ve arka kapak |
 | 435 (Nisan 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/435/) | arka kapak |
-| 435 (Nisan 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/435/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 435 (Nisan 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/435/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 436 (Mayıs 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/436/) | arka kapak |
-| 436 (Mayıs 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/436/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 436 (Mayıs 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/436/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 437 (Haziran 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/437/) | arka kapak |
-| 437 (Haziran 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/437/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 437 (Haziran 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/437/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 438 (Temmuz 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/438/) | arka kapak |
-| 438 (Temmuz 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/438/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 438 (Temmuz 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/438/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 439 (Ağustos 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/439/) | arka kapak |
-| 439 (Ağustos 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/439/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 439 (Ağustos 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/439/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 440 (Eylül 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/440/) | arka kapak |
-| 440 (Eylül 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/440/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 440 (Eylül 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/440/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 441 (Ekim 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/441/) | ön kapak ve arka kapak |
 | 442 (Kasım 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/442/) | arka kapak |
-| 442 (Kasım 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/442/) | ön kapak: only a tilted photo of the magazine, needs a better scan |
+| 442 (Kasım 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/442/) | ön kapak: only a small photo of the magazine, straightened, needs a better scan |
 | 443 (Aralık 2015) | – | [sayı](https://sizinti-arsivi.github.io/sayi/443/) | ön kapak ve arka kapak |
 | 444 (Ocak 2016) | – | [sayı](https://sizinti-arsivi.github.io/sayi/444/) | arka kapak |
 | 445 (Şubat 2016) | – | [sayı](https://sizinti-arsivi.github.io/sayi/445/) | arka kapak |

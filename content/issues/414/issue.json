@@ -8,9 +8,9 @@
     "front": {
       "src": "cover-front.webp",
       "thumb": "cover-front-tn.webp",
-      "width": 247,
-      "height": 230,
-      "note": "mockup"
+      "width": 300,
+      "height": 400,
+      "note": "straightened"
     },
     "back": null
   },
