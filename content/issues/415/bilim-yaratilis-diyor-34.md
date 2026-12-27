@@ -1,7 +1,7 @@
 ---
 id: 815
 source: epub-2009-2013
-title: Bilim "Yaratılış" Diyor- 34
+title: Bilim 'Yaratılış' Diyor - 34
 slug: bilim-yaratilis-diyor-34
 issue: 415
 volume: 35

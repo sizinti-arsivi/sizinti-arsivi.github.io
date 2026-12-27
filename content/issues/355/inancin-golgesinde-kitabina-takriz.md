@@ -1,7 +1,7 @@
 ---
 id: 718
 source: epub-2004-2008
-title: '"İnancın Gölgesinde" Kitabına takriz'
+title: '"İnancın Gölgesinde" Kitabına Takriz'
 slug: inancin-golgesinde-kitabina-takriz
 issue: 355
 volume: 30

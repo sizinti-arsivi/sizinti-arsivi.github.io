@@ -1,8 +1,8 @@
 ---
 id: 79
 source: epub-2009-2013
-title: Hatt-ı Humayın
-slug: hatt-i-humayin
+title: Hatt-ı Hümâyun
+slug: hatt-i-humayun
 issue: 365
 volume: 31
 year: 2009
@@ -15,16 +15,16 @@ author: huseyin-ozdemir
 author_title: Dr.
 byline: null
 images:
-- hatt-i-humayin-1.webp
-- hatt-i-humayin-2.webp
-- hatt-i-humayin-3.webp
-- hatt-i-humayin-4.webp
-- hatt-i-humayin-5.webp
-- hatt-i-humayin-6.webp
-- hatt-i-humayin-7.webp
-- hatt-i-humayin-8.webp
-- hatt-i-humayin-9.webp
-- hatt-i-humayin-10.webp
+- hatt-i-humayun-1.webp
+- hatt-i-humayun-2.webp
+- hatt-i-humayun-3.webp
+- hatt-i-humayun-4.webp
+- hatt-i-humayun-5.webp
+- hatt-i-humayun-6.webp
+- hatt-i-humayun-7.webp
+- hatt-i-humayun-8.webp
+- hatt-i-humayun-9.webp
+- hatt-i-humayun-10.webp
 glosses:
   Hattat: hattat
   Meselâ: mesel
@@ -68,7 +68,7 @@ sources:
 
 Sesli Dinle
 
-![](hatt-i-humayin-1.webp){width=200 height=243}
+![](hatt-i-humayun-1.webp){width=200 height=243}
 
 Padişahların el yazılarına, yazılı emirlerine ekseriyetle 'hatt-ı hümâyun' denir. Osmanlı Arşivi belgelerinde ferman, berat, telhîs, tahrîr, arz, tahrirât, kaime, arzuhâl gibi çeşitli konulardaki belgelerle, bazı defterler üzerindeki 'hatt-ı humâyûn tahrîr olmuşdur', 'izn-i hümâyunum olmuşdur', 'mûcebince amel oluna' gibi klişeleşmiş padişah hatlı belgeler, 'hatt-ı hümâyun' olarak isimlendirilmiştir. Bu klişeleşmiş ifadeler dışında, değişik mevzularda ve farklı dönemlerde padişahların fikirlerini ve hattâ duygularını yansıtan uzun ifadelerle yazılmış hatt-ı hümâyunlar da bulunmaktadır.
 
@@ -78,7 +78,7 @@ Hatt-ı hümâyunlar ekseriyetle padişahların kendi elyazılarıdır ve belgen
 
 Hatt-ı hümâyunların bazen hangi padişaha ait olduğu anlaşılamamaktadır; çünkü hatt-ı humâyûnlar ekseriyetle tarihsizdir. Ayrıca bazı hatt-ı hümâyunlar, belgelerin işlem görmeleri esnasında dolaştırılmamaları için (hürmet duygusuyla olsa gerek), kesilerek belgelerinden ayrılıp saklanmıştır. Osmanlı Arşivi belgeleri arasında 'kesik hatt-ı hümâyunlar' olarak ayrı bir tasnif bulunmaktadır.
 
-![](hatt-i-humayin-2.webp){width=300 height=185}
+![](hatt-i-humayun-2.webp){width=300 height=185}
 
 Osmanlı Arşivi kayıtları arasında ayrı bir tasnif olarak 31 katalog içerisinde 58.385 hatt-ı hümâyun bulunmaktadır. Bu kataloglardaki hatt-ı hümâyunlar 1732–1854 tarihleri arasını içine almaktadır. Ayrıca İbnülemin tasnifi arasında iki katalogda toplanmış hatt-ı hümâyunlar bulunmaktadır ki, bunlar tarih olarak 1501 yılına kadar gitmektedir.1 Fakat en eski tarihli hatt-ı hümâyunun Cavit Baysun'dan devralınan evrak içersinde olduğu görülmektedir. 933 nolu (HSD.CB) kataloğundaki 1 nolu belge, 788h/1386 yılına ait, Sultan Murad Hüdavendigar'ın Evrenos Bey'e gönderdiği hatt-ı hümâyundur. Hatt-ı hümâyun olarak tasnifli katalogların dışında bir o kadar da çeşitli fonlar içersinde karışık olarak hatt-ı hümâyun belgeleri bulunmaktadır.
 
@@ -90,7 +90,7 @@ Misâllerle hatt-ı hümâyun çeşitleri
 
 Ferman veya beratların önemli olanlarında, tuğranın üst, sağ veya sol tarafında padişahın hattıyla 'mûcebince amel oluna' şeklindeki hattı-hümâyunlardır. Bazen 'mûcebince amel ve hareket olunup hilâfından hazer ve mucânebet oluna', 'emrim mûcebince amel oluna, kimseye müdahale etmeyeler' gibi daha uzun çeşitleri vardır.4
 
-![](hatt-i-humayin-3.webp){width=331 height=155}
+![](hatt-i-humayun-3.webp){width=331 height=155}
 
 Bilindiği gibi ferman ve beratların çoğunda hatt-ı hümâyun yoktur. Fakat bazı padişahların özelliğine veya mevzunun önemine göre ferman ve beratlar üzerine hatt-ı hümâyun çekilmiştir. Meselâ 1. Abdülhamid Han'ın 'fermanlara hatt-ı hümâyunum keşide olunup ba'del mağrib gönderirim' ifadesinden, fermanların üzerine hatt-ı hümâyun yazmak istediği anlaşılmaktadır. Başka bir ferman üzerine hatt-ı hümâyun yazılması teklif edildiğinde 'Olur olmaz fermanlara hatt-ı humâyûn keşîdesi olmaz.'5 diyerek hatt-ı hümâyun yazmamıştır.
 
@@ -100,7 +100,7 @@ Bir berat kaydı örneğinde, Halkalı suyunun Fatih Camii yanındaki Vezir Hac�
 
 2- Beyaz üzerine hatt-ı hümâyunlar
 
-![](hatt-i-humayin-4.webp){width=338 height=204}
+![](hatt-i-humayun-4.webp){width=338 height=204}
 
 Padişahın bir arz veya telhis olmadan herhangi bir mevzuda re'sen verdiği emirlere denir. Yazı bulunmayan bir kâğıt üzerine yazıldığından 'beyaz üzerine hatt-ı hümâyun' olarak isimlendirilmiştir. Bunlar devletin dâhili işleriyle olabileceği gibi yabancı bir devlet mensubuna yazılacak bir nâme de olabilir. Meselâ sadaret tevcihini bildiren beyaz üzerine yazılmış bir hatt-ı hümâyun "Sen ki vezir-i âzam ve vekil-i mutlak-ı hamiyet-alemim...Paşasın" gibi elkabla başlayıp devam eder.8
 
@@ -112,7 +112,7 @@ Arz veya arzuhaller üzerinde de ekseriyetle "Manzurum olmuşdur, izin verilmiş
 
 Hatt-ı hümâyunlardan misaller:
 
-![](hatt-i-humayin-5.webp){width=296 height=310}
+![](hatt-i-humayun-5.webp){width=296 height=310}
 
 "Belgrad valisine tekidli yazılsın! Bundan sonra elbette feth-i İslâm'ı tathire ikdam eyleyesun! Acaba Plevne nasıl oldu? Çünkü işler bu dereceyi buldu. Bundan sonra gayret ve ikdam ister. Tertibat ne suret ile olacak bir saat evvel nizam virilsun!" (Tarihsiz)10
 
@@ -124,7 +124,7 @@ Hatt-ı hümâyunlardan misaller:
 
 "Allah selâmet virsun! Hemen kalksınlar."14
 
-![](hatt-i-humayin-6.webp){width=292 height=208}
+![](hatt-i-humayun-6.webp){width=292 height=208}
 
 "Kaim-i makam Paşa, Hak Teâlâ Hazretleri imdad eyleye! Allah kerîmdir, inşallah bizi daima ağlatmaz, bir gün de mesrur eder. Başbaşa virub gece gündüz söyleşip esbab-ı zahirde kusur etmeyesiz. Her ne muktezî ise nizam veresiz."15 (Tarihsiz) Bu tür hatt-ı hümayunlarda padişahlar doğrudan o mesele hakkında fikirlerini açık bir şekilde ifade etmişlerdir.
 
@@ -136,7 +136,7 @@ Hatt-ı hümayunları diplomatika açısından misâllerle inceledikten sonra ş
 
 Büyük bir medeniyetin başmimarları olan Osmanlı padişahları bir yandan "Kanun üzere, kanuna bakılsın, şer'a uygun mu?", "Esbab-ı zahirde kusur etmeyesiz, ne lâzımsa nizam veresiz." diyerek köklü bir kanun devletinin bürokratik uygulamalarını ve denetiminin ipuçlarını gösterirlerken, diğer yandan da "İslâm mağlûb olmaz. Olsa dahî min-tarafillâh kendü kusûrumuzdur. Allâh Kerîm ve Rahîm'dir." (A. 1271); "Allâhu teâlâ ümmet-i Muhammed'e zulm eylemez. Hemen kusûr kendü isyânımızdır."18 gibi dua ve tevekkül ifadeleriyle mânevî cephelerinin çok güçlü olduğu, memurlarına ve tebaasına da bu yönde yol gösterip önder olduklarını yazdıkları hatt-ı hümâyunlarda açıkça ortaya koymaktadırlar.
 
-![](hatt-i-humayin-7.webp){width=271 height=200}
+![](hatt-i-humayun-7.webp){width=271 height=200}
 
 Dipnotlar
 
@@ -148,7 +148,7 @@ Sultanahmed'deki 3. Ahmed Çesmesi üzerindeki hatt- hümâyunu Padişah 3. Ahme
 
 Mübahat S. Kütükoğlu, Osmanlı Belgelerinin Dili, Kubbealtı Akademisi, Yay. İst-1998, s.172-173
 
-![](hatt-i-humayin-8.webp){width=281 height=222}
+![](hatt-i-humayun-8.webp){width=281 height=222}
 
 BOA (Başbakanlık Osmanlı Arşivi), A. AMD., dos. nr. 22/22; H. 54420, 54450 vb.; A. 1283.. Nakledilen yer: Fikret Sarıcaoğlu, Sultan I. Abdülhamid, s. 109-111
 
@@ -158,7 +158,7 @@ Vakıf Su Defterleri, Hatt-ı Hümâyun, s. 272
 
 Mübahat S. Kütükoğlu, Osmanlı Belgelerinin Dili, s.178-180
 
-![](hatt-i-humayin-9.webp){width=305 height=177}
+![](hatt-i-humayun-9.webp){width=305 height=177}
 
 Kütükoğlu A.g.e., s. 175
 
@@ -170,7 +170,7 @@ BOA, İE.HH, No: 374
 
 BOA, HAT, 181/8231
 
-![](hatt-i-humayin-10.webp){width=337 height=223}
+![](hatt-i-humayun-10.webp){width=337 height=223}
 
 BOA, HAT; 34/1649
 

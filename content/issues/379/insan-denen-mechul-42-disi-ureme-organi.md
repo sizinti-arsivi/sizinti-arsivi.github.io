@@ -1,7 +1,7 @@
 ---
 id: 283
 source: epub-2009-2013
-title: İnsan Denen Meçhul-42 (Dişi Üreme Organı)
+title: İnsan Denen Meçhul - 42 (Dişi Üreme Organı)
 slug: insan-denen-mechul-42-disi-ureme-organi
 issue: 379
 volume: 32

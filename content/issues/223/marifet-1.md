@@ -1,7 +1,7 @@
 ---
 id: 485
 source: cd-16-20
-title: Marifet-1
+title: Marifet - 1
 slug: marifet-1
 issue: 223
 volume: 19

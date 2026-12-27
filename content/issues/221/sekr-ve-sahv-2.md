@@ -1,7 +1,7 @@
 ---
 id: 455
 source: cd-16-20
-title: Sekr ve Sahv-2
+title: Sekr ve Sahv - 2
 slug: sekr-ve-sahv-2
 issue: 221
 volume: 19

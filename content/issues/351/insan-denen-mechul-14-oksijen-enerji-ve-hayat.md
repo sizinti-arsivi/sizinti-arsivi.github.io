@@ -1,7 +1,7 @@
 ---
 id: 661
 source: epub-2004-2008
-title: İnsan Denen Meçhul -14 (Oksijen, Enerji ve Hayat)
+title: İnsan Denen Meçhul - 14 (Oksijen, Enerji ve Hayat)
 slug: insan-denen-mechul-14-oksijen-enerji-ve-hayat
 issue: 351
 volume: 30

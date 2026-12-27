@@ -1,8 +1,8 @@
 ---
 id: 29
 source: epub-2004-2008
-title: İnternetten Sağlık Haberleri (Şubat 2004)
-slug: internetten-saglik-haberleri-subat-2004
+title: İnternetten Sağlık Haberleri
+slug: internetten-saglik-haberleri
 issue: 301
 volume: 26
 year: 2004
@@ -27,7 +27,8 @@ first_published_in: null
 republished_in: []
 audio: null
 text_missing: null
-to_check: []
+to_check:
+- the EPUB adds "(Şubat 2004)" to the title; check the printed title
 sources:
   text: epub
   author: epub

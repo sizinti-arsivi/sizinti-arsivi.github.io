@@ -1,8 +1,8 @@
 ---
 id: 769
 source: epub-2004-2008
-title: 'Bir Moleküle Pek Çok Vazife: PROSTOGLANDİNLER'
-slug: bir-molekule-pek-cok-vazife-prostoglandinler
+title: 'Bir Moleküle Pek Çok Vazife: PROSTAGLANDİNLER'
+slug: bir-molekule-pek-cok-vazife-prostaglandinler
 issue: 359
 volume: 30
 year: 2008
@@ -15,7 +15,7 @@ author: musa-ermis
 author_title: null
 byline: null
 images:
-- bir-molekule-pek-cok-vazife-prostoglandinler-1.webp
+- bir-molekule-pek-cok-vazife-prostaglandinler-1.webp
 glosses:
   Radyasyon: radyasyon
   Tromboksan: tromboksan
@@ -53,7 +53,7 @@ sources:
 
 İşletmelerde herkesin bir konuda uzmanlaşması ve belli bir görevi üstlenmesi istenir. Fakat birbiriyle bağlantılı, birden fazla kısımdan oluşan işletmelerde bazı pozisyonlar birkaç vazifeyi üstlenmeyi gerektirir. ‘Çok şapkalı olmak' şeklinde tâbir edilen bu durum, belli bir koordinasyonun yerine getirilmesi için gereklidir. Canlıların vücutlarındaki bazı kimyevî moleküllerin, bulundukları yere göre çok şapkalı oldukları bilinmektedir. Bütün hücre ve dokularda üretilen prostaglandin molekülleri buna güzel bir misâldir. 1930'larda prostat sıvısında keşfedildiklerinden, bu moleküllere prostat bezinden yola çıkılarak (prostate gland) bu isim (prostaglandin) verilmiştir.
 
-![](bir-molekule-pek-cok-vazife-prostoglandinler-1.webp){width=233 height=292}
+![](bir-molekule-pek-cok-vazife-prostaglandinler-1.webp){width=233 height=292}
 
 İnsan vücudunda birbirinden farklı görevler îfâ eden sistemlerin iç dengeleri ve birbirleri arasındaki münasebetler, kimyevî haberciler olan hormon ve benzeri moleküller vasıtasıyla sağlanır. Prostaglandinler, hormonların aksine, üretildikleri hücreden uzak yerlere taşınmazlar, mahallî tesir gösterirler. Hormonlara göre miktarları azdır, yarı ömürleri de daha kısadır (Tromboksan için 30 saniye).
 

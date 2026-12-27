@@ -1,7 +1,7 @@
 ---
 id: 761
 source: epub-2009-2013
-title: Bağırsaklarımızda Hareket Den­­ge­si
+title: Bağırsaklarımızda Hareket Dengesi
 slug: bagirsaklarimizda-hareket-dengesi
 issue: 412
 volume: 35

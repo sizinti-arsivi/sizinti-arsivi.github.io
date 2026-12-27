@@ -1,7 +1,7 @@
 ---
 id: 309
 source: epub-2009-2013
-title: İnsan Denen Meçhul -44 (Yumurtanın Geliştirilmesi, Aşılanması ve Doğum)
+title: İnsan Denen Meçhul - 44 (Yumurtanın Geliştirilmesi, Aşılanması ve Doğum)
 slug: insan-denen-mechul-44-yumurtanin-gelistirilmesi-asilanmasi-ve-dogum
 issue: 381
 volume: 32

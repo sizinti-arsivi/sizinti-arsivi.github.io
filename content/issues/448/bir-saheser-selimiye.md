@@ -1,8 +1,8 @@
 ---
 id: 401
 source: epub-2014-2016
-title: 'Bir Şahaser: Selimiye'
-slug: bir-sahaser-selimiye
+title: 'Bir Şaheser: Selimiye'
+slug: bir-saheser-selimiye
 issue: 448
 volume: 38
 year: 2016
@@ -15,7 +15,7 @@ author: ertugrul-osmanoglu
 author_title: null
 byline: null
 images:
-- bir-sahaser-selimiye-1.webp
+- bir-saheser-selimiye-1.webp
 glosses:
   Ayasofya: ayasofya
   Cennetmekân: cennetmekan
@@ -63,7 +63,7 @@ sources:
 
 Edirne Selimiye Camiî, 12. Osmanlı Padişahı 2. Selim'in emriyle mimarların pişdârı Mimar Sinan tarafından yapılmıştır. Caminin temelleri, kapısındaki kitabeye göre, 1568 (Hicrî: 976) yılında atılmıştır. 27 Kasım 1574 Cuma günü ibadete açılması plânlanan cami, Sultan 2. Selim'in ölümünden sonra 14 Mart 1575'te ibadete açılabilmiştir.
 
-![](bir-sahaser-selimiye-1.webp){width=616 height=298}
+![](bir-saheser-selimiye-1.webp){width=616 height=298}
 
 Mimar Sinan, "Tezkiretü'lBünyan" adlı eserde şunları söylemektedir: "Çıraklık eserim Şehzâde Camiî, kalfalık eserim Süleymaniye, ustalık eserim de Selimiye'dir." Selimiye Camiî gibi bir eseri inşa etmek, bugüne kadar ancak Mimar Sinan'a nasip olmuştur. Selimiye Camiî, kuruluş alanı bakımından dünyanın en geniş camisi olarak nitelenmektedir. Kesme taştan yapılmış olan Selimiye Camiî'nin iç bölümü 1.620 m2, caminin tamamı ise, 2.475 m2'dir. Cami, külliyesi ile birlikte 22.202 m2'lik bir alanı kaplar.
 

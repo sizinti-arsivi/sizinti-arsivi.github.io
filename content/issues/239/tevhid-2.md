@@ -1,7 +1,7 @@
 ---
 id: 368
 source: cd-16-20
-title: Tevhid-2
+title: Tevhid - 2
 slug: tevhid-2
 issue: 239
 volume: 20

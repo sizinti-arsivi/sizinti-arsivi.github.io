@@ -1,7 +1,7 @@
 ---
 id: 410
 source: epub-2014-2016
-title: 'Evrimin İzah Edemeyeceği Mucizeler-1: Arı ve Ürünleri'
+title: 'Evrimin İzah Edemeyeceği Mucizeler - 1: Arı ve Ürünleri'
 slug: evrimin-izah-edemeyecegi-mucizeler-1-ari-ve-urunleri
 issue: 448
 volume: 38

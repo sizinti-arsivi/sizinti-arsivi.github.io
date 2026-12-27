@@ -1,8 +1,8 @@
 ---
 id: 146
 source: epub-2009-2013
-title: Tûfan Hâdisesinin Fizikî Unsunlarına Bir Yaklaşım
-slug: tufan-hadisesinin-fiziki-unsunlarina-bir-yaklasim
+title: Tûfan Hâdisesinin Fizikî Unsurlarına Bir Yaklaşım
+slug: tufan-hadisesinin-fiziki-unsurlarina-bir-yaklasim
 issue: 370
 volume: 31
 year: 2009
@@ -15,7 +15,7 @@ author: omer-said-gonullu
 author_title: Dr.
 byline: null
 images:
-- tufan-hadisesinin-fiziki-unsunlarina-bir-yaklasim-1.webp
+- tufan-hadisesinin-fiziki-unsurlarina-bir-yaklasim-1.webp
 glosses:
   Basra Körfezi: basra-körfezi
   Cenab-ı Hakk'ın: cenab-ı-hak
@@ -63,7 +63,7 @@ sources:
 
 Semâvî dinlerin kaynaklarında ve Mezopotamya uygarlıklarının destanlarında Tûfan olarak zikredilen hâdise hakkında en sağlıklı bilgiyi Kur'ân-ı Kerîm'de buluruz. Hz. Nuh (as) ve kavminin, diğer bazı Peygamberler (as) ve kavimleriyle ortak hususiyeti, önce bir risâlet ve tebliğin sözkonusu olması, ardından halkın büyük kısmının buna red ve inkâr ile karşılık vermesi, neticede, tabiî bir âfet şeklinde azabın inmesi ve inkârcıların helâk olmasıdır.
 
-![](tufan-hadisesinin-fiziki-unsunlarina-bir-yaklasim-1.webp){width=500 height=202}
+![](tufan-hadisesinin-fiziki-unsurlarina-bir-yaklasim-1.webp){width=500 height=202}
 
 Tûfan öncesi
 

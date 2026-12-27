@@ -1,7 +1,7 @@
 ---
 id: 508
 source: epub-2009-2013
-title: Vücud -3
+title: Vücud - 3
 slug: vucud-3
 issue: 394
 volume: 33

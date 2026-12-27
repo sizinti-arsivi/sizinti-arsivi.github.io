@@ -1,7 +1,7 @@
 ---
 id: 246
 source: cd-16-20
-title: VÜCÛD-1
+title: VÜCÛD - 1
 slug: vucud-1
 issue: 230
 volume: 20

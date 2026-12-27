@@ -1,8 +1,8 @@
 ---
 id: 151
 source: epub-2004-2008
-title: Dersler' O'nu Antalıyor
-slug: dersler-onu-antaliyor
+title: '''Dersler'' O''nu Anlatıyor'
+slug: dersler-onu-anlatiyor
 issue: 310
 volume: 26
 year: 2004
@@ -52,7 +52,8 @@ first_published_in: null
 republished_in: []
 audio: null
 text_missing: null
-to_check: []
+to_check:
+- 'title fixed from "Dersler'' O''nu Antalıyor"; the quote marks around "Dersler" are a guess: check the printed title'
 sources:
   text: epub
   author: epub

@@ -1,7 +1,7 @@
 ---
 id: 214
 source: epub-2014-2016
-title: Yaratılışta Matematik ve Geometri -11
+title: Yaratılışta Matematik ve Geometri - 11
 slug: yaratilista-matematik-ve-geometri-11
 issue: 434
 volume: 37

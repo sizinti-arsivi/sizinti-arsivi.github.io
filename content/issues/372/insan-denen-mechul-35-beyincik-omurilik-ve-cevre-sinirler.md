@@ -1,7 +1,7 @@
 ---
 id: 179
 source: epub-2009-2013
-title: İnsan Denen Meçhul-35 (Beyincik, Omurilik ve Çevre Sinirler)
+title: İnsan Denen Meçhul - 35 (Beyincik, Omurilik ve Çevre Sinirler)
 slug: insan-denen-mechul-35-beyincik-omurilik-ve-cevre-sinirler
 issue: 372
 volume: 31

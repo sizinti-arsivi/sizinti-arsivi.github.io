@@ -11,7 +11,7 @@ page: 336
 page_end: 337
 section: kalbin-zumrut-tepeleri
 category: kalbin-zumrut-tepelerinde
-author: bilinmiyor
+author: sizinti
 author_title: null
 byline: null
 images:
@@ -40,7 +40,7 @@ to_check: []
 sources:
   category: cd
   section: cd
-  author: none
+  author: epub
   glosses: epub
 ---
 

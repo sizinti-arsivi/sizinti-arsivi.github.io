@@ -1,7 +1,7 @@
 ---
 id: 867
 source: epub-2009-2013
-title: İnsanı Tanımada Kıyafetnâme­ler
+title: İnsanı Tanımada Kıyafetnâmeler
 slug: insani-tanimada-kiyafetnameler
 issue: 419
 volume: 35

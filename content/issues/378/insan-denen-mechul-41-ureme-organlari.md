@@ -1,7 +1,7 @@
 ---
 id: 267
 source: epub-2009-2013
-title: İnsan Denen Meçhul-41 (Üreme Organları)
+title: İnsan Denen Meçhul - 41 (Üreme Organları)
 slug: insan-denen-mechul-41-ureme-organlari
 issue: 378
 volume: 32

@@ -1,7 +1,7 @@
 ---
 id: 356
 source: cd-16-20
-title: Tevhid-1
+title: Tevhid - 1
 slug: tevhid-1
 issue: 238
 volume: 20

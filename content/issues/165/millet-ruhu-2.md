@@ -1,7 +1,7 @@
 ---
 id: 4825
 source: cd-11-15
-title: Millet ruhu -2
+title: Millet ruhu - 2
 slug: millet-ruhu-2
 issue: 165
 volume: 14

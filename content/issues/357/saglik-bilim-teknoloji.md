@@ -1,7 +1,7 @@
 ---
 id: 746
 source: epub-2004-2008
-title: Sağlık- Bilim- Teknoloji
+title: Sağlık-Bilim-Teknoloji
 slug: saglik-bilim-teknoloji
 issue: 357
 volume: 30

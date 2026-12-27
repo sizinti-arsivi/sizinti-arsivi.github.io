@@ -1,7 +1,7 @@
 ---
 id: 297
 source: epub-2009-2013
-title: İnsan Denen Meçhul-43 (Bir Hücreden Yüz Trilyona)
+title: İnsan Denen Meçhul - 43 (Bir Hücreden Yüz Trilyona)
 slug: insan-denen-mechul-43-bir-hucreden-yuz-trilyona
 issue: 380
 volume: 32

@@ -1,7 +1,7 @@
 ---
 id: 5106
 source: cd-11-15
-title: 'İlmi Yarışma: İlmin Gerçek Sahipleri -3'
+title: 'İlmi Yarışma: İlmin Gerçek Sahipleri - 3'
 slug: ilmi-yarisma-ilmin-gercek-sahipleri-3
 issue: 171
 volume: 15

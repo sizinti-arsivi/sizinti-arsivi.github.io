@@ -1,7 +1,7 @@
 ---
 id: 310
 source: epub-2004-2008
-title: Sıfat-ı Sübhaniye - 3
+title: Sıfât-ı Sübhaniye - 3
 slug: sifat-i-subhaniye-3
 issue: 323
 volume: 27

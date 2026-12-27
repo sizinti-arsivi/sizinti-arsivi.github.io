@@ -1,8 +1,8 @@
 ---
 id: 247
 source: epub-2004-2008
-title: Böcekler Adaletin Hizmedinde
-slug: bocekler-adaletin-hizmedinde
+title: Böcekler Adaletin Hizmetinde
+slug: bocekler-adaletin-hizmetinde
 issue: 318
 volume: 27
 year: 2005
@@ -15,8 +15,8 @@ author: mehmet-sultan
 author_title: Dr.
 byline: null
 images:
-- bocekler-adaletin-hizmedinde-1.webp
-- bocekler-adaletin-hizmedinde-2.webp
+- bocekler-adaletin-hizmetinde-1.webp
+- bocekler-adaletin-hizmetinde-2.webp
 glosses:
   Meselâ: mesel
   devr-i dâimleri: devr-i-daim
@@ -46,7 +46,7 @@ sources:
 
 “Âlemde her şeyin yüzünde hikmet eserleri göründüğü gibi, en uzak, en geniş, en ince kesretin tabakaları üstünde de hikmet, ihtimam eserleri görülmektedir." diyen Bediüzzaman, eblehlerin (ahmakların) sinek, böcek ve sair küçük ve hasis şeylere bakarken, onlardaki yüksek san'at ve hikmeti görmeleri karşısında: "Sâni bunlara pek fazla ehemmiyet vermiştir. Bir sineğin ne kıymeti olabilir ki bu kadar masraflara, külfetlere mahal olsun?” dediklerini belirtir. Bu soruların en güzel cevabını bugün bilim vermektedir.
 
-![](bocekler-adaletin-hizmedinde-1.webp){width=100 height=130}
+![](bocekler-adaletin-hizmetinde-1.webp){width=100 height=130}
 
 \* Adlî hâdiselerde cesedin, ölüm yeri, zamanı ve sebebinin tespitinde, böceklerden nasıl istifade edilmektedir?
 
@@ -62,7 +62,7 @@ Modern olarak böcek bilimi, adlî hâdiselerde 1850'de yer bulmuştur. Dr. Berg
 
 Adlî entomolojinin adalet sistemine en önemli katkısı, ölüm zamanı, ölüm yeri ve öldürülme biçiminin tespiti gibi konularda olmaktadır. Cesedin kanı, eti, bağırsak muhtevası, kılı ve hatta kemik iliği gibi böceklere gıda olabilecek her türlü organik artık, çeşitli böcek gruplarını ölümden hemen sonra cezbeder. Cesedin farklı kısımlarının çürüme sürelerindeki farklılığa bağlı olarak böcek çeşitleri de cesede değişik dönemlerde gelmeye başlar. Beslenmelerine elverişli olan maddeleri yiyerek, yerlerini kendilerinden sonra gelecek diğer gruba terk ederler.
 
-![](bocekler-adaletin-hizmedinde-2.webp){width=160 height=185}
+![](bocekler-adaletin-hizmetinde-2.webp){width=160 height=185}
 
 Tabiatın ekolojik dengesinde, mikroorganizmalarla başlatılan leşlerin bozulma, çürüme ve
 

@@ -1,7 +1,7 @@
 ---
 id: 282
 source: epub-2014-2016
-title: Biyolojik Kavramlar ve Farklı Yorumlar-1
+title: Biyolojik Kavramlar ve Farklı Yorumlar - 1
 slug: biyolojik-kavramlar-ve-farkli-yorumlar-1
 issue: 439
 volume: 37

@@ -1,7 +1,7 @@
 ---
 id: 297
 source: cd-16-20
-title: Elit Dil Kullanımı ve Irkçılık-1
+title: Elit Dil Kullanımı ve Irkçılık - 1
 slug: elit-dil-kullanimi-ve-irkcilik-1
 issue: 234
 volume: 20

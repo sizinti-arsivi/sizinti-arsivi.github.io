@@ -1,7 +1,7 @@
 ---
 id: 1204
 source: cd-11-15
-title: Doğu ve Güneydoğu Hadiselerinin Gerçek Reçetesi-2
+title: Doğu ve Güneydoğu Hadiselerinin Gerçek Reçetesi - 2
 slug: dogu-ve-guneydogu-hadiselerinin-gercek-recetesi-2
 issue: 145
 volume: 13

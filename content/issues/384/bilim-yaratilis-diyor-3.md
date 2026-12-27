@@ -1,7 +1,7 @@
 ---
 id: 362
 source: epub-2009-2013
-title: Bilim 'Yaratılış' Diyor -3
+title: Bilim 'Yaratılış' Diyor - 3
 slug: bilim-yaratilis-diyor-3
 issue: 384
 volume: 32

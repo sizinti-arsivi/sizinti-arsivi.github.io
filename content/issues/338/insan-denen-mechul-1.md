@@ -1,7 +1,7 @@
 ---
 id: 492
 source: epub-2004-2008
-title: İnsan Denen Meçhul -1
+title: İnsan Denen Meçhul - 1
 slug: insan-denen-mechul-1
 issue: 338
 volume: 29

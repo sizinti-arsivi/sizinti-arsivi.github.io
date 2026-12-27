@@ -1,7 +1,7 @@
 ---
 id: 35
 source: epub-2014-2016
-title: 'Zihin ve Kültürün Tuğlası: Mem­ler'
+title: 'Zihin ve Kültürün Tuğlası: Memler'
 slug: zihin-ve-kulturun-tuglasi-memler
 issue: 422
 volume: 36

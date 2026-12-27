@@ -1,7 +1,7 @@
 ---
 id: 92
 source: epub-2014-2016
-title: Tıbb-ı Nebevî'de Genetik-2
+title: Tıbb-ı Nebevî'de Genetik - 2
 slug: tibb-i-nebevide-genetik-2
 issue: 426
 volume: 36

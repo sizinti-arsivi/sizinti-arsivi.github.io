@@ -1,7 +1,7 @@
 ---
 id: 476
 source: epub-2004-2008
-title: Bir Hülâsa - 6
+title: Bir Hülasa - 6
 slug: bir-hulasa-6
 issue: 337
 volume: 29

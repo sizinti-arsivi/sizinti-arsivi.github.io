@@ -1,8 +1,8 @@
 ---
 id: 662
 source: epub-2009-2013
-title: Yara İyleşmesinde Benzerlikler
-slug: yara-iylesmesinde-benzerlikler
+title: Yara İyileşmesinde Benzerlikler
+slug: yara-iyilesmesinde-benzerlikler
 issue: 405
 volume: 34
 year: 2012
@@ -15,8 +15,8 @@ author: mahmut-celiker
 author_title: null
 byline: null
 images:
-- yara-iylesmesinde-benzerlikler-1.webp
-- yara-iylesmesinde-benzerlikler-2.webp
+- yara-iyilesmesinde-benzerlikler-1.webp
+- yara-iyilesmesinde-benzerlikler-2.webp
 glosses:
   Cenab-ı Hakk'ın: cenab-ı-hak
   Dendrokronoloji: dendrokronoloji
@@ -47,7 +47,7 @@ sources:
 
 İnsan derisi ile ağaç kabuğu arasında nasıl bir benzerlik olduğunu hiç merak ettiniz mi?
 
-![](yara-iylesmesinde-benzerlikler-1.webp){width=600 height=341}
+![](yara-iyilesmesinde-benzerlikler-1.webp){width=600 height=341}
 
 Ağaçlar da, insanlar gibi küçük veya büyük yaralanmalara mâruz kalır. Bu yaralanmalar, dal kırılması, böcek saldırısı, hayvan zararı, yangın veya insan kaynaklı bir müdahale neticesinde olabilir. Sözkonusu yaralanmalar, böcek ve mikroorganizmaların (bakteri, mantar ve parazitler) bünyeye girerek çürümeye, ağacın besin (floem) ve su (ksilem) taşımakla görevli dokularının zarar görmesine yol açabilir (Şekil–1).
 
@@ -59,7 +59,7 @@ Yaralar, insanlarda yaratılan yeni bağ dokusu hücreleri (fibroblastlar) ile, 
 
 Ağaç kabuğunun belirli bir kısmında sadece kabuk zarar gördüğünde, kallusu meydana getiren parankima hücrelerine hızlı bir üreme, değişme ve olgunlaşma kabiliyeti verilerek iyileşme lütfedilir. Parankima hücreleri yan yana getirilerek kaynaştırılır ve görevlerini tamamladıklarında yaranın çevresinde nasır şeklinde kabarık bir kallus dokusu meydana gelir (Şekil-4). Neticede bunlar, yeni ve sağlıklı bir kambiyum ve kabuk tabakası meydana getirmek için faaliyete geçirilir. Kambiyum tabakası ağacın boyuna ve enine büyümesinde vazifeli olduğundan, bu tabakanın hasarsız olması hayatî ehemmiyet arz eder. Bu doku, ağaçların büyüme mevsimlerinde yaranın kenarlarından orta kısma doğru ilerleyerek tam bir iyileşmeye vesile olur. Ağacın yetiştiği ortamın verimliliği, insanınkine benzer şekilde, yaranın kapanmasını hızlandırır veya yavaşlatır.
 
-![](yara-iylesmesinde-benzerlikler-2.webp){width=250 height=436}
+![](yara-iyilesmesinde-benzerlikler-2.webp){width=250 height=436}
 
 Aslında bütün canlılar, dış çevrenin olumsuz tesirlerinden bünyelerinin korunması için yaşadıkları ortama uygun bir elbiseyle yaratılmıştır. Canlılar, Cenab-ı Hakk'ın, bir rahmet tecellisi olarak en uygun şekilde ihsan ettiği bu elbiseyle fizikî (mekanik, sıcak-soğuk, ışık vs) ve kimyevî birçok zararlı tesirden korunur. İnsan, hayvan ve bitkilerde meydana gelen yaralar, aynı kanunlara tâbi ve Vâhidiyetin bir tecellisi olarak, benzer mekanizmalarla iyileştirilir.
 

@@ -1,7 +1,7 @@
 ---
 id: 531
 source: cd-16-20
-title: Fenâ Fillah-2
+title: Fenâ Fillah - 2
 slug: fena-fillah-2
 issue: 226
 volume: 19

@@ -1,7 +1,7 @@
 ---
 id: 2905
 source: cd-21-25
-title: Allah Sevgisi-2
+title: Allah Sevgisi - 2
 slug: allah-sevgisi-2
 issue: 294
 volume: 25

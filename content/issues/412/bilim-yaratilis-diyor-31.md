@@ -1,7 +1,7 @@
 ---
 id: 772
 source: epub-2009-2013
-title: Bilim ‘Yaratılış’ Diyor - 31
+title: Bilim 'Yaratılış' Diyor - 31
 slug: bilim-yaratilis-diyor-31
 issue: 412
 volume: 35

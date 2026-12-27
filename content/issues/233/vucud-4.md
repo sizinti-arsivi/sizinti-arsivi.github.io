@@ -1,7 +1,7 @@
 ---
 id: 288
 source: cd-16-20
-title: VÜCÛD-4
+title: VÜCÛD - 4
 slug: vucud-4
 issue: 233
 volume: 20

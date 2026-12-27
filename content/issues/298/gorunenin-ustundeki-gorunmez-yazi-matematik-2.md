@@ -1,7 +1,7 @@
 ---
 id: 2963
 source: cd-21-25
-title: 'Görünenin Üstündeki Görünmez Yazı: Matematik-2'
+title: 'Görünenin Üstündeki Görünmez Yazı: Matematik - 2'
 slug: gorunenin-ustundeki-gorunmez-yazi-matematik-2
 issue: 298
 volume: 25

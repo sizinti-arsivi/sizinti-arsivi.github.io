@@ -1,7 +1,7 @@
 ---
 id: 4982
 source: cd-11-15
-title: Kalb -2
+title: Kalb - 2
 slug: kalb-2
 issue: 160
 volume: 14

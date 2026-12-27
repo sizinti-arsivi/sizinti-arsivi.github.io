@@ -1,8 +1,8 @@
 ---
 id: 251
 source: epub-2009-2013
-title: İnsan Denen Meçhul-40 (Pankreas Hormanları)
-slug: insan-denen-mechul-40-pankreas-hormanlari
+title: İnsan Denen Meçhul - 40 (Pankreas Hormonları)
+slug: insan-denen-mechul-40-pankreas-hormonlari
 issue: 377
 volume: 32
 year: 2010
@@ -15,8 +15,8 @@ author: arif-sarsilmaz
 author_title: Prof.Dr.
 byline: null
 images:
-- insan-denen-mechul-40-pankreas-hormanlari-1.webp
-- insan-denen-mechul-40-pankreas-hormanlari-2.webp
+- insan-denen-mechul-40-pankreas-hormonlari-1.webp
+- insan-denen-mechul-40-pankreas-hormonlari-2.webp
 glosses:
   Glisemik: glisemik
   Rahmeti Sonsuz'un: rahmet-i-sonsuz
@@ -54,7 +54,7 @@ sources:
 
 Organların büyüklüğü ile gördükleri fonksiyonun ehemmiyeti arasında doğrudan bir münasebet görülmez. Oldukça küçük olan bir hipofiz bezi hayatî birçok hormonun kaynağı olduğu gibi, küçük bir et parçası görünümündeki (100-150 gr) pankreas da hayatî hormonlar salgılar. Hormonlar, pankreasın içine gömülmüş adacık şeklindeki küçük hücre topluluklarından (Langerhans adacıkları) salgılanır. Koskoca bir vücudun şeker metabolizmasının kontrolünden mesul bu hücre adacıklarının toplam ağırlığı 2–5 gram kadardır; bu da pankreasın yaklaşık % 2'sine tekabül eder. Çapları 100–500 µm arasında olan bu adacıklardan pankreasa 1–2 milyon kadar yerleştirilmiştir. Yeni doğmuş bebeklerde ise bu adacıkların sayısı 200.000 civarındadır. Her bir adacıkta 3.000 kadar hücre bulunur. Bu hücrelerin mitoz bölünme ile kendilerini yenilemesi diğer birçok organa göre yavaştır. Ancak 30.000 hücreden birisi bölünme hâlinde görülebilir.
 
-![](insan-denen-mechul-40-pankreas-hormanlari-1.webp){width=250 height=170}
+![](insan-denen-mechul-40-pankreas-hormonlari-1.webp){width=250 height=170}
 
 Pankreasın iç salgı bezi olarak salgıladığı dört hormon bilinmektedir. Bunlardan meşhur olan insülin ve glukagon, organizmanın şeker metabolizmasında önemli bir tesire sahiptir. Daha az bilinen diğer iki hormon ise, somatostatin ve pankreatik polipeptiddir.
 
@@ -64,7 +64,7 @@ Langerhans adacıklarındaki hücrelerin % 60'ını teşkil eden β (beta) hücr
 
 En güçlü insülin uyarıcısı glikozdur. Başlangıçta insülin fazla salınır; ancak şeker alınmaya devam edildiğinde insülin salgısı azalmaya başlar. 24 saatten fazla devam eden kan şekeri yüksekliği beta hücrelerini glikoza karşı duyarsızlaştırır. Fakat diğer uyaranlara karşı hassasiyet devam eder. İnsülin salgılanmasını artıran diğer maddeler şunlardır: yağ asitleri; mannoz, lösin ve arginin gibi aminoasitler; bağırsaktan salgılanan sekretin ve gastrin hormonları ve diğer bazı hormonlar. Ayrıca vagus siniri yoluyla da insülin salınımı uyarılır. Somatostatinler, leptin hormonu, bazı sinir uyarıları ve ilâçlar insülin salınımını azaltır.
 
-![](insan-denen-mechul-40-pankreas-hormanlari-2.webp){width=260 height=155}
+![](insan-denen-mechul-40-pankreas-hormonlari-2.webp){width=260 height=155}
 
 İnsülin; karaciğer, kas ve yağ dokularındaki hücrelerin zarlarındaki özel insülin reseptörlerine bağlanarak faaliyetini yürütür. Glikojen yapımını ve depolanmasını artırır, yıkımını azaltır. Protein ve trigliserit (yağ) yapımını artırır. Kas dokusunda aminoasitlerin hücre içine alınmasını ve yapımını artırır. Glikojen sentezini, potasyum alımını ve keton kullanımını artırır. İnsülin salgısı yetersiz kaldığında glikozun hücrelere taşınamaması, glikojen şeklinde depolanamaması sebebi ile kanda şeker konsantrasyonu normalin üstüne çıkar. Bu duruma hiperglisemi denmektedir. Kan şekeri normal olarak 70–100 mg/dl arasında olmalıdır. 120 mg/dl'nin üzerine yükselirse hiperglisemi başlamış demektir. 180 mg/dl'nin üzerine çıktığında böbreklerden idrara glikoz geçmeye başlar ki, bu durumdaki kişi artık şeker hastası (diabetes mellitus) olmuştur. Kandaki şekerin 45 ml/dl'nin altına düşmesine hipoglisemi (kan şekerinin normalden düşük olması) denir. Bu durumda hâlsizlik, kaslarda titreme ve soğuk terleme baş gösterir. Kandaki şeker 35mg/dl'nin altına düştüğünde (hipoglisemik şok) titremeler artar ve bayılma meydana gelir. Bu durumdaki kişi, acil glikoz verilmezse ölebilir.
 

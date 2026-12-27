@@ -1,7 +1,7 @@
 ---
 id: 3687
 source: cd-21-25
-title: SEYR U SÜLÛK-1
+title: SEYR U SÜLÛK - 1
 slug: seyr-u-suluk-1
 issue: 242
 volume: 21

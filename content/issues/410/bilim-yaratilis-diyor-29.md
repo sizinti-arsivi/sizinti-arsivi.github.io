@@ -1,7 +1,7 @@
 ---
 id: 744
 source: epub-2009-2013
-title: Bilim 'Yaratılış' Diyor-29
+title: Bilim 'Yaratılış' Diyor - 29
 slug: bilim-yaratilis-diyor-29
 issue: 410
 volume: 35

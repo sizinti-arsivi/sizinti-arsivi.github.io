@@ -1,7 +1,7 @@
 ---
 id: 265
 source: cd-16-20
-title: Modern Fizik Işığında Kâinat-1(Tesadüf ve Kuantum Dünyası)
+title: Modern Fizik Işığında Kâinat - 1 (Tesadüf ve Kuantum Dünyası)
 slug: modern-fizik-isiginda-kainat-1-tesaduf-ve-kuantum-dunyasi
 issue: 231
 volume: 20

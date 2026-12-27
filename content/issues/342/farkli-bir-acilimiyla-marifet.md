@@ -1,7 +1,7 @@
 ---
 id: 536
 source: epub-2004-2008
-title: Farklı Bir Açılımıyla Marifet
+title: Farklı Bir Açılımıyla Mârifet
 slug: farkli-bir-acilimiyla-marifet
 issue: 342
 volume: 29

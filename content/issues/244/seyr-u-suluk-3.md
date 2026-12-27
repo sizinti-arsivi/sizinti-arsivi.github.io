@@ -1,7 +1,7 @@
 ---
 id: 3718
 source: cd-21-25
-title: SEYR U SÜLÛK-3
+title: SEYR U SÜLÛK - 3
 slug: seyr-u-suluk-3
 issue: 244
 volume: 21

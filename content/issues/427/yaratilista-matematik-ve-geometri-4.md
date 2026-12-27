@@ -1,7 +1,7 @@
 ---
 id: 115
 source: epub-2014-2016
-title: Yaratılışta Matematik ve Geometri-4
+title: Yaratılışta Matematik ve Geometri - 4
 slug: yaratilista-matematik-ve-geometri-4
 issue: 427
 volume: 36

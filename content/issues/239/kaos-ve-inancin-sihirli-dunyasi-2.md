@@ -1,7 +1,7 @@
 ---
 id: 362
 source: cd-16-20
-title: Kaos ve İnancın Sihirli Dünyası-2
+title: Kaos ve İnancın Sihirli Dünyası - 2
 slug: kaos-ve-inancin-sihirli-dunyasi-2
 issue: 239
 volume: 20

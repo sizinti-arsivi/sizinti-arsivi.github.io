@@ -1,7 +1,7 @@
 ---
 id: 715
 source: epub-2009-2013
-title: Ortak ata mı , ortağı olmayan yaratıcı mı ?
+title: Ortak Ata mı, Ortağı Olmayan Yaratıcı mı ?
 slug: ortak-ata-mi-ortagi-olmayan-yaratici-mi
 issue: 408
 volume: 34
@@ -37,7 +37,8 @@ first_published_in: null
 republished_in: []
 audio: null
 text_missing: null
-to_check: []
+to_check:
+- 'title case and comma fixed: check the printed title'
 sources:
   text: epub
   author: epub

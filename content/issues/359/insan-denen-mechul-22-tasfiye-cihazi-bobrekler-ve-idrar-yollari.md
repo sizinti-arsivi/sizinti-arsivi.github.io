@@ -1,7 +1,7 @@
 ---
 id: 771
 source: epub-2004-2008
-title: İnsan Denen Meçhul -22 (Tasfiye cihazı böbrekler ve idrar yolları)
+title: İnsan Denen Meçhul - 22 (Tasfiye cihazı böbrekler ve idrar yolları)
 slug: insan-denen-mechul-22-tasfiye-cihazi-bobrekler-ve-idrar-yollari
 issue: 359
 volume: 30

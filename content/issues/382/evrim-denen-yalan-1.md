@@ -1,7 +1,7 @@
 ---
 id: 331
 source: epub-2009-2013
-title: Evrim Denen Yalan -1
+title: Evrim Denen Yalan - 1
 slug: evrim-denen-yalan-1
 issue: 382
 volume: 32

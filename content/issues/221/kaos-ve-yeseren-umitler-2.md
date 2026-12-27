@@ -1,7 +1,7 @@
 ---
 id: 447
 source: cd-16-20
-title: Kaos ve Yeşeren Ümitler-2
+title: Kaos ve Yeşeren Ümitler - 2
 slug: kaos-ve-yeseren-umitler-2
 issue: 221
 volume: 19

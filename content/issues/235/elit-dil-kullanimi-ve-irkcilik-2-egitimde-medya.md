@@ -1,7 +1,7 @@
 ---
 id: 313
 source: cd-16-20
-title: Elit Dil Kullanımı ve Irkçılık-2 (Eğitimde Medya)
+title: Elit Dil Kullanımı ve Irkçılık - 2 (Eğitimde Medya)
 slug: elit-dil-kullanimi-ve-irkcilik-2-egitimde-medya
 issue: 235
 volume: 20

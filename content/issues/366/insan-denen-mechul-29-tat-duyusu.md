@@ -1,7 +1,7 @@
 ---
 id: 97
 source: epub-2009-2013
-title: İnsan Denen Meçhul-29 (Tat Duyusu)
+title: İnsan Denen Meçhul - 29 (Tat Duyusu)
 slug: insan-denen-mechul-29-tat-duyusu
 issue: 366
 volume: 31

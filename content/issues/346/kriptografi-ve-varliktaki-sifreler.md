@@ -1,8 +1,8 @@
 ---
 id: 588
 source: epub-2004-2008
-title: Kriptografia ve Varlıktaki Şifreler
-slug: kriptografia-ve-varliktaki-sifreler
+title: Kriptografi ve Varlıktaki Şifreler
+slug: kriptografi-ve-varliktaki-sifreler
 issue: 346
 volume: 29
 year: 2007

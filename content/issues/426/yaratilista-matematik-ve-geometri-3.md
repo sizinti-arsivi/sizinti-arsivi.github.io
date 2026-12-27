@@ -1,7 +1,7 @@
 ---
 id: 99
 source: epub-2014-2016
-title: Yaratılışta Matematik ve Geometri-3
+title: Yaratılışta Matematik ve Geometri - 3
 slug: yaratilista-matematik-ve-geometri-3
 issue: 426
 volume: 36

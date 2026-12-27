@@ -1,7 +1,7 @@
 ---
 id: 4951
 source: cd-11-15
-title: Mucidlerin Dünyası -2
+title: Mucidlerin Dünyası - 2
 slug: mucidlerin-dunyasi-2
 issue: 161
 volume: 14

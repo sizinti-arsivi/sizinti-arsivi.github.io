@@ -1,7 +1,7 @@
 ---
 id: 349
 source: cd-16-20
-title: Kaos ve İnancın Sihirli Dünyası-1
+title: Kaos ve İnancın Sihirli Dünyası - 1
 slug: kaos-ve-inancin-sihirli-dunyasi-1
 issue: 238
 volume: 20

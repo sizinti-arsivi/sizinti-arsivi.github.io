@@ -1,7 +1,7 @@
 ---
 id: 3768
 source: cd-21-25
-title: SEYR U SÜLÛKTE BİR BAŞKA ÇİZGİ-1
+title: SEYR U SÜLÛKTE BİR BAŞKA ÇİZGİ - 1
 slug: seyr-u-sulukte-bir-baska-cizgi-1
 issue: 247
 volume: 21

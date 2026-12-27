@@ -1,7 +1,7 @@
 ---
 id: 831
 source: epub-2009-2013
-title: Hayatın Başlangıcı Evrime Karşı (Bilim "Yaratılış" Diyor - 35)
+title: Hayatın Başlangıcı Evrime Karşı (Bilim 'Yaratılış' Diyor - 35)
 slug: hayatin-baslangici-evrime-karsi-bilim-yaratilis-diyor-35
 issue: 416
 volume: 35

@@ -1,7 +1,7 @@
 ---
 id: 674
 source: epub-2009-2013
-title: Dua Zamanı -1
+title: Dua Zamanı - 1
 slug: dua-zamani-1
 issue: 406
 volume: 34

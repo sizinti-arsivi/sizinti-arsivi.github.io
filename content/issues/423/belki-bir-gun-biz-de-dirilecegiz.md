@@ -1,7 +1,7 @@
 ---
 id: 46
 source: epub-2014-2016
-title: Belki Bir Gün Biz De Dirileceğiz
+title: Belki Bir Gün Biz de Dirileceğiz
 slug: belki-bir-gun-biz-de-dirilecegiz
 issue: 423
 volume: 36

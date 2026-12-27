@@ -1,7 +1,7 @@
 ---
 id: 700
 source: epub-2004-2008
-title: İnsan Denen Meçhul -17 (Yemek Borusu ve Mide)
+title: İnsan Denen Meçhul - 17 (Yemek Borusu ve Mide)
 slug: insan-denen-mechul-17-yemek-borusu-ve-mide
 issue: 354
 volume: 30

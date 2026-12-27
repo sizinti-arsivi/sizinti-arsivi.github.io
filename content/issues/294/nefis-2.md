@@ -1,7 +1,7 @@
 ---
 id: 2914
 source: cd-21-25
-title: Nefis-2
+title: Nefis - 2
 slug: nefis-2
 issue: 294
 volume: 25

@@ -1,7 +1,7 @@
 ---
 id: 2895
 source: cd-21-25
-title: Nefis-1
+title: Nefis - 1
 slug: nefis-1
 issue: 293
 volume: 25

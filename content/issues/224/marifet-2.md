@@ -1,7 +1,7 @@
 ---
 id: 502
 source: cd-16-20
-title: Marifet-2
+title: Marifet - 2
 slug: marifet-2
 issue: 224
 volume: 19

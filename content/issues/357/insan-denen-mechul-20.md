@@ -1,8 +1,8 @@
 ---
 id: 743
 source: epub-2004-2008
-title: İnsan Neden Meçhul- 20
-slug: insan-neden-mechul-20
+title: İnsan Denen Meçhul - 20
+slug: insan-denen-mechul-20
 issue: 357
 volume: 30
 year: 2008
@@ -15,7 +15,7 @@ author: arif-sarsilmaz
 author_title: Prof.Dr.
 byline: null
 images:
-- insan-neden-mechul-20-1.webp
+- insan-denen-mechul-20-1.webp
 glosses:
   Folik asit: folik-asit
   Karbonhidratların: karbonhidrat
@@ -50,7 +50,7 @@ sources:
 
 İnce bağırsak
 
-![](insan-neden-mechul-20-1.webp){width=250 height=300}
+![](insan-denen-mechul-20-1.webp){width=250 height=300}
 
 Sindirim sistemindeki yolculuğumuzun önemli bir koridorundan geçmek üzereyiz. Mideden, pankreastan ve karaciğerden gelen sindirim enzimleri ile safra tuzlarının kademe kademe parçalayarak küçülttüğü gıda maddeleri, emilecek hâle gelme yolunda ince bağırsak içinde bir yolculuğa başlar. İnce bağırsağın içindeki yolculuk boyunca, bir taraftan gıda moleküllerine uygun enzimler salgılanırken, bir taraftan da parçalanma işlemi sona eren moleküller emilerek kana geçmeye başlar. Şimdi, bu hassas işlemler için yaratılan ince bağırsağın, vazifelerini bihakkın yerine getirebilmesi için yapısına nakış nakış işlenmiş sanatlara bir göz atalım:
 

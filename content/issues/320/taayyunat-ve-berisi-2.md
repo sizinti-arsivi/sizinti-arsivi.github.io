@@ -1,7 +1,7 @@
 ---
 id: 274
 source: epub-2004-2008
-title: Taayyunat ve Berisi - 2
+title: Taayyûnât ve Berisi - 2
 slug: taayyunat-ve-berisi-2
 issue: 320
 volume: 27

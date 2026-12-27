@@ -1,7 +1,7 @@
 ---
 id: 171
 source: epub-2014-2016
-title: Yaratılışta Matematik ve Geometri-8
+title: Yaratılışta Matematik ve Geometri - 8
 slug: yaratilista-matematik-ve-geometri-8
 issue: 431
 volume: 36

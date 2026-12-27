@@ -1,7 +1,7 @@
 ---
 id: 42
 source: epub-2014-2016
-title: Bilim "Yaratılış" Diyor - 41
+title: Bilim 'Yaratılış' Diyor - 41
 slug: bilim-yaratilis-diyor-41
 issue: 422
 volume: 36

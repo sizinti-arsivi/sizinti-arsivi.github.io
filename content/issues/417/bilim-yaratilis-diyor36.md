@@ -1,7 +1,7 @@
 ---
 id: 846
 source: epub-2009-2013
-title: Bilim "Yaratılış" Diyor–36
+title: Bilim 'Yaratılış' Diyor–36
 slug: bilim-yaratilis-diyor36
 issue: 417
 volume: 35

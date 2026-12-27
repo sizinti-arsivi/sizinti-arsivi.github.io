@@ -1,7 +1,7 @@
 ---
 id: 478
 source: cd-16-20
-title: Beşinci Kat-1
+title: Beşinci Kat - 1
 slug: besinci-kat-1
 issue: 223
 volume: 19

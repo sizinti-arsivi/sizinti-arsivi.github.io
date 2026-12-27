@@ -1,7 +1,7 @@
 ---
 id: 2611
 source: cd-21-25
-title: Alternatif Tıp ve Ahlak-1
+title: Alternatif Tıp ve Ahlak - 1
 slug: alternatif-tip-ve-ahlak-1
 issue: 253
 volume: 22

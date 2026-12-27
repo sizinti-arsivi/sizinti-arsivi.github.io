@@ -1,7 +1,7 @@
 ---
 id: 5181
 source: cd-11-15
-title: Kendi Derinlikleriyle İnsan -2
+title: Kendi Derinlikleriyle İnsan - 2
 slug: kendi-derinlikleriyle-insan-2
 issue: 173
 volume: 15

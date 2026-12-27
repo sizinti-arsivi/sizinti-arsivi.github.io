@@ -1,8 +1,8 @@
 ---
 id: 205
 source: epub-2009-2013
-title: İnsan Denen Meçhul - 37 (Hipfiz Hormonları)
-slug: insan-denen-mechul-37-hipfiz-hormonlari
+title: İnsan Denen Meçhul - 37 (Hipofiz Hormonları)
+slug: insan-denen-mechul-37-hipofiz-hormonlari
 issue: 374
 volume: 32
 year: 2010
@@ -15,7 +15,7 @@ author: arif-sarsilmaz
 author_title: Prof.Dr.
 byline: null
 images:
-- insan-denen-mechul-37-hipfiz-hormonlari-1.webp
+- insan-denen-mechul-37-hipofiz-hormonlari-1.webp
 glosses:
   Hipofiz: hipofiz
   Rahmeti Sonsuz'un: rahmet-i-sonsuz
@@ -51,7 +51,7 @@ sources:
 
 Hipofiz Hormonları
 
-![](insan-denen-mechul-37-hipfiz-hormonlari-1.webp){width=300 height=305}
+![](insan-denen-mechul-37-hipofiz-hormonlari-1.webp){width=300 height=305}
 
 Bir önceki sayıda yapısını ve ehemmiyetini anlattığımız hipofizin hayatî hormonlarının tesirlerine ve moleküler yapılarına kısaca temas edip seyahatimize devam edelim. Hipofizin ön lobundan salgılanan altı hormondan birincisi, vücudumuzun büyümesinin kontrolünde tesirli olan somatotrop hormondur. Büyüme hormonu olarak da bilinen bu salgı, 191 aminoasitten yapılmıştır. 21.500 molekül ağırlığında olan bu hormonun yarılanma ömrü 20–30 dakikadır. Büyümek için hücre sayısının artması gerekir. Bunun için de vücudun gelirlerinin giderlerinden fazla olması lâzımdır. Çocukluk dönemindeki hızlı hücre artışı bütün dokularda büyümeye, kas ve kemik kitlesinde artışa vesile olur. Neticede boy ve ağırlık artışıyla dengeli bir büyüme gerçekleşir. Hormon salınmasındaki dengesizlikler, hormonun tesir ettiği dokulardaki cevap eksiklikleri büyümede geriliklere veya organlar arasında âhengin bozulmasına yol açabilir. Baş büyürken kol ve bacaklar kısa kalabilir yahut baş küçük kalırken gövdenin büyümesi sürebilir. Milyarlarca insanın organlarının genetik miraslarına bağlı kalınarak, mükemmel bir şekilde gelişmesinde rol alan büyüme hormonunun aslında sadece bir perde, asıl failin, hikmeti ve ilmi sonsuz Rabbimiz olduğu unutulmamalıdır.
 

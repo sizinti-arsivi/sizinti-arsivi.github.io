@@ -1,7 +1,7 @@
 ---
 id: 419
 source: epub-2014-2016
-title: Osmanlı'da Mevl'îd-î Şerîf Geleneği
+title: Osmanlı'da Mevlîd-i Şerîf Geleneği
 slug: osmanlida-mevlid-i-serif-gelenegi
 issue: 449
 volume: 38

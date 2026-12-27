@@ -1,8 +1,8 @@
 ---
 id: 797
 source: epub-2009-2013
-title: Kâb-ı Kayseyni Ev Ednâ
-slug: kab-i-kayseyni-ev-edna
+title: Kâb-ı Kavseyni Ev Ednâ
+slug: kab-i-kavseyni-ev-edna
 issue: 414
 volume: 35
 year: 2013

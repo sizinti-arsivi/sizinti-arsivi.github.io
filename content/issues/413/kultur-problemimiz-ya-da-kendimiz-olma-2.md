@@ -1,7 +1,7 @@
 ---
 id: 775
 source: epub-2009-2013
-title: Kültür Problemimiz Ya da Kendimiz Olma - 2
+title: Kültür Problemimiz ya da Kendimiz Olma - 2
 slug: kultur-problemimiz-ya-da-kendimiz-olma-2
 issue: 413
 volume: 35

@@ -1,7 +1,7 @@
 ---
 id: 1561
 source: cd-06-10
-title: Edebiyat Denince-2
+title: Edebiyat Denince - 2
 slug: edebiyat-denince-2
 issue: 95
 volume: 8

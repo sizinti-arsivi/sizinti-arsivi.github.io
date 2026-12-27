@@ -1,7 +1,7 @@
 ---
 id: 3734
 source: cd-21-25
-title: ÇİLE -1
+title: ÇİLE - 1
 slug: cile-1
 issue: 245
 volume: 21

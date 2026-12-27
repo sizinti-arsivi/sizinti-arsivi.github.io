@@ -1,8 +1,8 @@
 ---
 id: 822
 source: epub-2009-2013
-title: Venezüella'da ki Osmanlılar
-slug: venezuellada-ki-osmanlilar
+title: Venezüella'daki Osmanlılar
+slug: venezuelladaki-osmanlilar
 issue: 416
 volume: 35
 year: 2013

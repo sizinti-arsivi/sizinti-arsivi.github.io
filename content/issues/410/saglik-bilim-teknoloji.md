@@ -1,7 +1,7 @@
 ---
 id: 745
 source: epub-2009-2013
-title: Sağlık, Bilim, Teknoloji
+title: Sağlık-Bilim-Teknoloji
 slug: saglik-bilim-teknoloji
 issue: 410
 volume: 35

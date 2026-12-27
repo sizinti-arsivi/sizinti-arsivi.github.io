@@ -1,7 +1,7 @@
 ---
 id: 278
 source: cd-16-20
-title: Modern Fizik Işığında Kâinat-2 (Belirsizlikler ve Determinizm)
+title: Modern Fizik Işığında Kâinat - 2 (Belirsizlikler ve Determinizm)
 slug: modern-fizik-isiginda-kainat-2-belirsizlikler-ve-determinizm
 issue: 232
 volume: 20

@@ -1,7 +1,7 @@
 ---
 id: 692
 source: epub-2009-2013
-title: Efsane Tarih(Kitaplık)
+title: Efsane Tarih (Kitaplık)
 slug: efsane-tarih-kitaplik
 issue: 407
 volume: 34

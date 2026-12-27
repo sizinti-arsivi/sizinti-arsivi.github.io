@@ -1,7 +1,7 @@
 ---
 id: 28
 source: epub-2014-2016
-title: Bilim "Yaratılış" Diyor - 40
+title: Bilim 'Yaratılış' Diyor - 40
 slug: bilim-yaratilis-diyor-40
 issue: 421
 volume: 36

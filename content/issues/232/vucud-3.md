@@ -1,7 +1,7 @@
 ---
 id: 276
 source: cd-16-20
-title: VÜCÛD-3
+title: VÜCÛD - 3
 slug: vucud-3
 issue: 232
 volume: 20
