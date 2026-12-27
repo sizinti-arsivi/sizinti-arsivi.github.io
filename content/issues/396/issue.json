@@ -5,7 +5,13 @@
   "month": 1,
   "label": "Ocak 2012",
   "covers": {
-    "front": null,
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 108,
+      "height": 151,
+      "note": "thumbnail"
+    },
     "back": null
   },
   "articles": [

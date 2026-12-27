@@ -5,7 +5,13 @@
   "month": 6,
   "label": "Haziran 2013",
   "covers": {
-    "front": null,
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 247,
+      "height": 230,
+      "note": "mockup"
+    },
     "back": null
   },
   "articles": [

@@ -5,7 +5,13 @@
   "month": 11,
   "label": "Kasım 2005",
   "covers": {
-    "front": null,
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 170,
+      "height": 243,
+      "note": "thumbnail"
+    },
     "back": null
   },
   "articles": [

@@ -5,7 +5,12 @@
   "month": 3,
   "label": "Mart 2009",
   "covers": {
-    "front": null,
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 465,
+      "height": 649
+    },
     "back": null
   },
   "articles": [

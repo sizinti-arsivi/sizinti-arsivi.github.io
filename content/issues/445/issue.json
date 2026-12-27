@@ -5,7 +5,12 @@
   "month": 2,
   "label": "Şubat 2016",
   "covers": {
-    "front": null,
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 1278,
+      "height": 1796
+    },
     "back": null
   },
   "articles": [

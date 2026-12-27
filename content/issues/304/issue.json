@@ -5,7 +5,13 @@
   "month": 5,
   "label": "Mayıs 2004",
   "covers": {
-    "front": null,
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 170,
+      "height": 242,
+      "note": "thumbnail"
+    },
     "back": null
   },
   "articles": [

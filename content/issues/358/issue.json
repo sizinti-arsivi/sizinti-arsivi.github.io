@@ -5,7 +5,12 @@
   "month": 11,
   "label": "Kasım 2008",
   "covers": {
-    "front": null,
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 465,
+      "height": 667
+    },
     "back": null
   },
   "articles": [

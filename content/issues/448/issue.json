@@ -5,7 +5,12 @@
   "month": 5,
   "label": "Mayıs 2016",
   "covers": {
-    "front": null,
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 1270,
+      "height": 1778
+    },
     "back": null
   },
   "articles": [

@@ -5,7 +5,13 @@
   "month": 12,
   "label": "Aralık 2004",
   "covers": {
-    "front": null,
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 100,
+      "height": 145,
+      "note": "thumbnail"
+    },
     "back": null
   },
   "articles": [

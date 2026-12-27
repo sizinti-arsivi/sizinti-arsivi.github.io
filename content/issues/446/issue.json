@@ -5,7 +5,12 @@
   "month": 3,
   "label": "Mart 2016",
   "covers": {
-    "front": null,
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 1268,
+      "height": 1776
+    },
     "back": null
   },
   "articles": [

@@ -5,7 +5,13 @@
   "month": 8,
   "label": "Ağustos 2012",
   "covers": {
-    "front": null,
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 109,
+      "height": 153,
+      "note": "thumbnail"
+    },
     "back": null
   },
   "articles": [

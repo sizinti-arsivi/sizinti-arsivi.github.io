@@ -5,7 +5,12 @@
   "month": 6,
   "label": "Haziran 2005",
   "covers": {
-    "front": null,
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 300,
+      "height": 428
+    },
     "back": null
   },
   "articles": [

@@ -5,7 +5,12 @@
   "month": 2,
   "label": "Şubat 2004",
   "covers": {
-    "front": null,
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 440,
+      "height": 666
+    },
     "back": null
   },
   "articles": [
