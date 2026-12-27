@@ -9,8 +9,8 @@ The issues that exist only in the EPUBs: issues 301–449 (February 2004 – Jun
 ## Acceptance Criteria
 - [x] The pipeline imports an issue from the EPUB alone: article text, images, authors, sections, glosses
 - [x] Issues without page numbers list their articles in EPUB order; issues without covers show a placeholder
-- [ ] A pilot EPUB issue reviewed by the project owner, then issues 301–449 imported
-- [ ] Deployed after the project owner's approval
+- [x] A pilot EPUB issue reviewed by the project owner, then issues 301–449 imported
+- [x] Deployed after the project owner's approval
 
 ## Related Requirements
 - BRD: delivery approach, step 3

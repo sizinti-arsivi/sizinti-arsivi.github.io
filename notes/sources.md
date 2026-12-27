@@ -140,8 +140,8 @@ Compared with cd-21-25 (issue 252 article by article, and 990 of 994 articles ma
 - **No covers** (the EPUBs' `cover.jpg` is the e-book's own cover) and **no Ölçü**. If Ölçü was still printed, only the paper copies have it.
 - **Images**: 1,559, all present in the files, but **2007 has one image for the whole year**: that year's images were lost on the source site.
 - **Text** is flat: paragraphs, gloss spans, a few bold or italic words. Subheadings are plain paragraphs, and the print hyphenation survives ("ka-ranlık"). Kept as is.
-- Titles have spacing quirks ("Kucakta ?", "Sayı : Pi", "(Şubat 2004)" after a recurring column name): to decide with the project owner.
-- Possible extra sources: the fgulen.com gallery has covers for these years; Yumpu has some full issues (e.g. Mayıs 2011).
+- Titles have spacing quirks ("Kucakta ?", "Sayı : Pi", "(Şubat 2004)" after a recurring column name). Decided 2026-12-26: a space before "?" stays as printed; the existing colon rule still applies.
+- Covers: only the paper copies (and the few full issues on Yumpu, e.g. Mayıs 2011). The fgulen.com gallery is not covers (see below).
 
 ## Covers and Ölçü
 
@@ -177,6 +177,7 @@ Cover texts are quotations, not the Ölçü column. Checked on 8 covers or wallp
 ## fgulen.com gallery
 
 - `https://fgulen.com/images/tr-TR/gallery/sizinti-<year>/<issue>_<n>_1280x1024.jpg`: landscape wallpapers (875×700) made from cover artwork, not cover scans. Partial: 289, 301, 313 and 326 exist; 325, 337, 362 and 445 don't.
+- Checked again 2026-12-26 when looking for 2004–2016 covers: images exist for 2003–2009 (one probe per year), none for 2010–2016 under this name. They are **not the issue's covers**: the three "290" images (a caveman and a businessman, a spider web, a key, each with a verse) don't match issue 290's front or back cover from the CD. Probably inside-cover art or website wallpapers; the number may not even be the issue. **Not used as covers** (decided with the project owner). They might hold Ölçü-like verses for 2004–2009; not pursued.
 
 ## SoundCloud: sizintidergisi
 

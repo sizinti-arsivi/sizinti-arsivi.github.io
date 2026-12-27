@@ -102,11 +102,11 @@ def collect(content: Path) -> dict[str, list[Gap]]:
 
 KINDS = {
     "check": "Corrections and guesses to check in print",
-    "image": "Images missing from the CD",
+    "image": "Images missing",
     "text": "Text missing (or only as images, so not searchable)",
     "author": "Author unknown",
     "title": "Title missing",
-    "category": "Category missing on the CD",
+    "category": "Category missing",
     "page": "Page number missing",
     "cover": "Cover missing",
 }
