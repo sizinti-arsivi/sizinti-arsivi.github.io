@@ -1,0 +1,33 @@
+{
+  "number": 443,
+  "volume": 37,
+  "year": 2015,
+  "month": 12,
+  "label": "Aralık 2015",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "dusunce-kaymalari",
+    "kalori-hakkinda-yanlis-bilinenler",
+    "esas-meselemiz-insan-mi-gercekten",
+    "kirmizi-kitap",
+    "soguk-ve-bebek",
+    "tamirci",
+    "biyometri-ve-duygu-tanima",
+    "vicdan-3",
+    "bitki-tozlasmasinda-aci-tatli-nektar-ikrami-stratejisi",
+    "kainatta-insanin-yeri",
+    "erken-donem-basinimiz-ve-bediuzzaman",
+    "biyolojik-kavramlar-ve-farkli-yorumlar-5",
+    "hasankale-savasi-sorularla-osmanli",
+    "saglik-bilim-teknoloji",
+    "sorularla-osmanli"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

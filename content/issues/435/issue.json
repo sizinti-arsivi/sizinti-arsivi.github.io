@@ -1,0 +1,32 @@
+{
+  "number": 435,
+  "volume": 37,
+  "year": 2015,
+  "month": 4,
+  "label": "Nisan 2015",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "o-bir-iman-ve-aksiyon-abidesiydi",
+    "balinadan-teknolojiye",
+    "brezilyaya-serpilen-ilk-tohumlar",
+    "ben-sinek-oldurmuyorum",
+    "peygamber-efendimizin-s-a-s-mubarek-sakallari",
+    "insan-neden-basili-kagittan-okumayi-tercih-eder",
+    "madagaskarli-daniel",
+    "kum-piresindeki-nanoteknoloji",
+    "ruh-ve-otesi",
+    "kum-yigini",
+    "ebu-bekir-er-razi",
+    "yaratilista-matematik-ve-geometri-12",
+    "tarihte-bu-ay",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

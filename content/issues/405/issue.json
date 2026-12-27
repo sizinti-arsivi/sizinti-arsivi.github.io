@@ -1,0 +1,34 @@
+{
+  "number": 405,
+  "volume": 34,
+  "year": 2012,
+  "month": 10,
+  "label": "Ekim 2012",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "nesillerin-maariften-bekledikleri",
+    "timsahlarda-siradisi-kan-dolasimi",
+    "adsiz-sansiz-bir-hizmet-eri",
+    "silamiz-mesnevidir-mevlana-kitaplik",
+    "yara-iylesmesinde-benzerlikler",
+    "bes-asirlik-eskimeyen-vesika",
+    "sari-ikaz-bilirubin",
+    "ahmed-semseddin-marmaravi-yigitbasi-veli",
+    "iki-kitabi-birlikte-okuyabilmek",
+    "cile-2",
+    "genom-mimarisinde-tekrarlayan-dna",
+    "ziya-gokalpte-modernlesme-ve-din",
+    "homolojiyle-carpitilan-embriyoloji-bilim-yaratilis-diyor-24",
+    "genc-ogretmenin-buyuk-pismanligi",
+    "belgradin-yeniden-fethi-8-ekim-1690",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

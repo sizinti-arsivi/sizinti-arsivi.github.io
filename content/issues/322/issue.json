@@ -1,0 +1,29 @@
+{
+  "number": 322,
+  "volume": 27,
+  "year": 2005,
+  "month": 11,
+  "label": "Kasım 2005",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "kendi-kultur-dunyamiz",
+    "modern-bilimde-kaybolan-hikmet",
+    "verimli-toplantinin-hususiyetleri",
+    "suni-zeka-ne-degildir",
+    "p53-molekulunden-mesajlar",
+    "prensip-yoktu-uydurmacilik-vardi",
+    "sifat-i-subhaniye-2",
+    "degisen-hayatlar",
+    "yemeklere-nicin-tuz-katiliyor",
+    "gurbette-ezan",
+    "kaplumbaganin-evinden"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

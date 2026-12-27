@@ -1,0 +1,30 @@
+{
+  "number": 338,
+  "volume": 29,
+  "year": 2007,
+  "month": 3,
+  "label": "Mart 2007",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "dua",
+    "hayati-destanlasan-mechuller",
+    "baktigimizda-kulturumuze-ve-niyetimize-gore-goruruz",
+    "rakamlarla-su-israfi",
+    "bir-mumun-titrek-hissiyle",
+    "yabancilarin-gozuyle-osmanlida-vakif-hizmetleri",
+    "aorta-yuklenen-hayretengiz-vazife",
+    "bir-hulasa-7",
+    "camur-yiyip-sut-veren-agac-hindistan-cevizi",
+    "imhaldeki-sir",
+    "insan-denen-mechul-1",
+    "kisisel-gelisim-mi-benlik-sirlarini-cozme-yolculugu-mu"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

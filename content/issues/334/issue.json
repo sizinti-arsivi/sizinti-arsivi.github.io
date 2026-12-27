@@ -1,0 +1,29 @@
+{
+  "number": 334,
+  "volume": 28,
+  "year": 2006,
+  "month": 11,
+  "label": "Kasım 2006",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "gonul-dili-hal-sivesi",
+    "ozlenen-mesken",
+    "sinir-hucreleri-arasindaki-postacilar",
+    "kufrun-sifati-yalan",
+    "guzel-bir-rizik-pekmez",
+    "ahirzaman-bilalleri",
+    "bir-hulasa-3",
+    "tikanmayan-tasfiye-cihazi-bobreklerimiz",
+    "takinti",
+    "kainati-anlamanin-bir-yolu-simulasyon",
+    "yenilik-uretmek-nicin-zordur"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

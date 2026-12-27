@@ -1,0 +1,33 @@
+{
+  "number": 413,
+  "volume": 35,
+  "year": 2013,
+  "month": 6,
+  "label": "Haziran 2013",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "kultur-problemimiz-ya-da-kendimiz-olma-2",
+    "akrep-zehrindeki-sifa",
+    "kudusun-kaybedilisi",
+    "allahi-bilmede-matematigin-yeri",
+    "cekirdekte-tefekkur-deneyi",
+    "sevgi-dili",
+    "uykuda-nicin-doneriz",
+    "seyr-u-sulukte-bir-baska-cizgi-2",
+    "yakamoz",
+    "bahara-gonul-verenler",
+    "kainatin-kiyisindakiler-yildizimsilar",
+    "her-adim-bir-sukur-ister",
+    "bilim-yaratilis-diyor-32",
+    "suleymaniye-camiinin-ibadete-acilmasi-7-haziran-1557",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "number": 385,
+  "volume": 33,
+  "year": 2011,
+  "month": 2,
+  "label": "Şubat 2011",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "gecmis-ve-gelecek",
+    "zehirde-gizlenen-deva",
+    "yukselen-feryatlar-ve-uzanan-bir-el-osmanli",
+    "sifa-kaynagi-agac-kabuklari",
+    "nur-aleminin-haritasi-kitaplik",
+    "istanbulu-ve-osmanliyi-mayalayan-sehir-bursa",
+    "sehzade-cem-sultanin-vefati",
+    "fitrat-kader-ve-irade-ucgeninde-insan",
+    "nefsim",
+    "hakikat-i-ahmediye",
+    "akcigerlerde-fraktal-geometri",
+    "efsane-sultanin-vefati",
+    "merzuk-gida-bekir-agabey",
+    "tabi-seleksiyon-mu-iradi-secim-mi-bilim-yaratilis-diyor-4",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

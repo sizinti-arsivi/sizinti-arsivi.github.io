@@ -1,0 +1,34 @@
+{
+  "number": 387,
+  "volume": 33,
+  "year": 2011,
+  "month": 4,
+  "label": "Nisan 2011",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "degisen-dunyanin-dinamikleri",
+    "genlerin-uzerindeki-ilahi-ortu",
+    "etnik-probleme-osmanli-cozumu",
+    "dunya-zirhini-yitiriyor-mu",
+    "irak-isgalinde-gorunen-amerika-kitaplik",
+    "bahara-uyanirken",
+    "tibb-i-nebevide-enfeksiyonlardan-korunma",
+    "endise",
+    "tekmile-taayyun-u-sani-ayan-i-saniye",
+    "beynimizdeki-biyolojik-saat",
+    "erbilde-bir-peygamber-asigi",
+    "norvecin-musluman-milli-sairi",
+    "genler-de-evrime-karsi-bilim-yaratilis-diyor-6",
+    "isik-insan",
+    "cihan-mimari-sinan",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

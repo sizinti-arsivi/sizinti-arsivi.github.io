@@ -1,0 +1,33 @@
+{
+  "number": 433,
+  "volume": 37,
+  "year": 2015,
+  "month": 2,
+  "label": "Şubat 2015",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "ruh-mimarlari-rabbaniler",
+    "buyuk-vazifeler-ustlenen-tuycukler",
+    "muzakereli-egitimin-onemi",
+    "islami-kesfeden-victor-hugo",
+    "varliktaki-perdeler",
+    "zulum-ile-payidar-kalmaz-memleket",
+    "karanlikta-nasil-gorulur",
+    "hapishaneden-islahhaneye",
+    "vahdet-kesret",
+    "teknolojiye-ilham-kaynagi-kaktus",
+    "modern-bilimin-acmazlari",
+    "guney-afrikada-anadolu-ruhu",
+    "yaratilista-matematik-ve-geometri-10",
+    "tarihte-bu-ay",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

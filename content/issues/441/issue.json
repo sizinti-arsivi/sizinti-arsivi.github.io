@@ -1,0 +1,32 @@
+{
+  "number": 441,
+  "volume": 37,
+  "year": 2015,
+  "month": 10,
+  "label": "Ekim 2015",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "huysuz-ruhlar",
+    "bir-korelmis-organ-safsatasi-daha-kulak-kepcesi-kaslari",
+    "osmanli-kervansaraylari",
+    "hayata-uygun-mekan-arayisi",
+    "afganistana-giden-saglik-gonulluleri",
+    "yaratilista-matematik-ve-hikmet",
+    "ayakta-olen-bir-yigit",
+    "vicdan-1",
+    "sis-zerreciklerinden-su-toplama",
+    "bir-muze-dusunun-ismi-cay-olsun",
+    "hizir-gibi",
+    "biyolojik-kavramlar-ve-farkli-yorumlar-3",
+    "sorularla-osmanli",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

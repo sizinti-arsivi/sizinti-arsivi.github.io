@@ -1,0 +1,32 @@
+{
+  "number": 307,
+  "volume": 26,
+  "year": 2004,
+  "month": 8,
+  "label": "Ağustos 2004",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "safaklar-ust-usteydi",
+    "bebegi-kim-koruyor",
+    "evlilik-sertifikaniz-hazir-mi",
+    "ya-anahtar-kilide-uymasaydi",
+    "ogretim-sistemi-nasil-olmali",
+    "transgenik-gidalar",
+    "kum-saati",
+    "sir-ufku-ve-otesi",
+    "goc-destani",
+    "yaprak-sonbahar-ve-olumsuzluge-acilan-kapi",
+    "piri-reisin-haritalari",
+    "domatese-konan-sifa-likopen",
+    "keskin-gozlu-gokyuzu-krali-kartal",
+    "ilim"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

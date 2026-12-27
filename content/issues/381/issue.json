@@ -1,0 +1,33 @@
+{
+  "number": 381,
+  "volume": 32,
+  "year": 2010,
+  "month": 10,
+  "label": "Ekim 2010",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "allah-kainat-insan-ve-nubuvvet",
+    "agiz-kokusu",
+    "siyasetnameden-altin-huzmeler",
+    "kuduste-birlikte-yasamak",
+    "galaksilerde-kurulan-ve-yikilan-alemler",
+    "sadaka-taslari-tarihimiz-ve-dusundurdukleri",
+    "tebettul",
+    "insan-denen-mechul-44-yumurtanin-gelistirilmesi-asilanmasi-ve-dogum",
+    "niyaz",
+    "yoncanin-bereketi",
+    "yaratilis-kitaplik",
+    "osmanli-yargi-sisteminde-suhudul-hal",
+    "interdisipliner-arastirmalar-neden-onemli",
+    "ittihat-ve-terakki-partisinin-sonu",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

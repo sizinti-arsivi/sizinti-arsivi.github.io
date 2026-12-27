@@ -1,0 +1,32 @@
+{
+  "number": 419,
+  "volume": 35,
+  "year": 2013,
+  "month": 12,
+  "label": "Aralık 2013",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "kargasadan-nizama-2",
+    "canlilarda-yardimlasma",
+    "zaman-muammasi",
+    "insani-tanimada-kiyafetnameler",
+    "beton-ve-celigin-manali-butunlugu",
+    "piri-reis-ve-500-yilinda-dunya-haritasi",
+    "istedin-mi-gonulden",
+    "vasil",
+    "kotulugun-ve-sapikligin-kaynagi-genler-mi",
+    "japonya-ile-vefa-kopruleri",
+    "18-yil-sonra-almata",
+    "sultan-2-selimin-vefati-15-aralik-1574",
+    "bilim-yaratilis-diyor38",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

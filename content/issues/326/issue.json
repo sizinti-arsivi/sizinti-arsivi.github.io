@@ -1,0 +1,28 @@
+{
+  "number": 326,
+  "volume": 28,
+  "year": 2006,
+  "month": 3,
+  "label": "Mart 2006",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "seni-bir-kere-daha-derince-duyduk",
+    "bedenimizde-isletilen-otomat-sistemler",
+    "reklamlar",
+    "bir-adim-bin-islem",
+    "muavenet",
+    "engelli-yaris",
+    "esma-i-husna-2",
+    "vefa-ne-zaman-olur",
+    "farkli-boyutlariyla-insan",
+    "sizinti-mektebi"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

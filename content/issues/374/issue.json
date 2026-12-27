@@ -1,0 +1,33 @@
+{
+  "number": 374,
+  "volume": 32,
+  "year": 2010,
+  "month": 3,
+  "label": "Mart 2010",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "islamin-engin-ufku",
+    "derideki-savunma-hatti",
+    "ekonomik-modele-sigmayan-varlik-insan",
+    "mucizevi-mekanizma-dna-tamiri",
+    "canakkaleden-kahramanlik-portreleri",
+    "dirilisin-yol-haritasi-kitaplik",
+    "farkli-bir-acilimiyla-marifet-2",
+    "molekullerde-ask-i-kimyevi",
+    "gurbetler-bosuna-degil",
+    "uyusturucu-tehdidi",
+    "zaman-uzerine",
+    "kisi-kendini-nicin-uyusturur",
+    "insan-denen-mechul-37-hipfiz-hormonlari",
+    "tarihte-bu-ay-istiklal-mahkemeleri",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

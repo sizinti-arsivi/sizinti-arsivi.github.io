@@ -1,0 +1,31 @@
+{
+  "number": 347,
+  "volume": 29,
+  "year": 2007,
+  "month": 12,
+  "label": "Aralık 2007",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "hac",
+    "dna-hasarinda-hikmetli-tamir",
+    "insanin-mikroekolojisi",
+    "mevlanada-insan-sevgisi",
+    "bilimlerin-nihai-ufku",
+    "kan-sekerinde-denge",
+    "edeb",
+    "uzerine-yemin-edilen-at",
+    "mert-cocuklardi",
+    "insan-denen-mechul-10-kendi-kendine-meydana-gelemeyecek-hayat-corbasi-kan-plazmasi",
+    "semaya-acik-namazgahlar",
+    "saglik-bilim-teknoloji",
+    "dogru-kelime-dogru-ifade"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

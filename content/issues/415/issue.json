@@ -1,0 +1,32 @@
+{
+  "number": 415,
+  "volume": 35,
+  "year": 2013,
+  "month": 8,
+  "label": "Ağustos 2013",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "kendimizi-dinleme-zamani",
+    "beyindeki-harika-koordinasyon",
+    "yanlis-anlasilan-ozguven",
+    "besin-zincirinde-ringa-baligi",
+    "mechul-misafirler",
+    "paranoid-dusunmeden-korunma",
+    "hikmet-dolu-yosunlar",
+    "anadolu-ve-birlik-butunluk-ruhu",
+    "insan-i-kamil",
+    "kuddus-isminin-tecellisi-immun-hucreler",
+    "bir-selcuklu-alpereni-1-alaeddin-keykubad",
+    "bilim-yaratilis-diyor-34",
+    "revanin-fethi-8-agustos-1633",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

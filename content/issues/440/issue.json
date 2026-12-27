@@ -1,0 +1,32 @@
+{
+  "number": 440,
+  "volume": 37,
+  "year": 2015,
+  "month": 9,
+  "label": "Eylül 2015",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "pismanliklar-kusagi",
+    "vucudumuzdaki-rayli-sistem",
+    "ornek-bir-arastirmaci-ibn-yunus",
+    "sinegin-sigirdaki-uzun-yolculugu",
+    "yurdun-parasi-yurdun-parasi",
+    "hayriye-tuccarlari",
+    "hafif-fakat-dayanikli",
+    "tatilden-donme-vakti",
+    "ruh-ve-otesi-6",
+    "isinma-yoluyla-donma-mumkun-mu",
+    "kurandan-bir-bilim-anlayisi-cikarilmaz-mi",
+    "biyolojik-kavramlar-ve-farkli-yorumlar-2",
+    "sorularla-osmanli",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

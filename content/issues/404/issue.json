@@ -1,0 +1,32 @@
+{
+  "number": 404,
+  "volume": 34,
+  "year": 2012,
+  "month": 9,
+  "label": "Eylül 2012",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "tarihi-tekerrurler-devr-i-daimi-araligina-bagli-bir-uzun-temenni",
+    "canlilarda-renk-cumbusu-ve-hikmetleri",
+    "hizirin-izinden-yuruyenler",
+    "enerji-arzindaki-belirsizlikler",
+    "basarinin-sigortasi-istisare",
+    "halimize-care-kitaplik",
+    "sihhat-afiyet-ve-dua",
+    "cile-1",
+    "evlerin-yeni-efendisi",
+    "kayalarin-parcalanmasindaki-hikmet",
+    "saglik-haberleri-ne-kadar-saglikli",
+    "molekuler-filogeni-hikayesi-bilim-yaratilis-diyor-23",
+    "kosem-valide-sultan",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

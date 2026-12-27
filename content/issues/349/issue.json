@@ -1,0 +1,33 @@
+{
+  "number": 349,
+  "volume": 30,
+  "year": 2008,
+  "month": 2,
+  "label": "Şubat 2008",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "bizim-de-kendimiz-oldugumuz-gunler-vardi",
+    "duyulara-uyum",
+    "oku-ya-mayanlara-dikkat",
+    "zirhli-bocekler",
+    "mecelleden-olculer",
+    "yagmurla-gelen",
+    "hikmet",
+    "sizinti-dergisi",
+    "enerji-uretim-verimliligine-ilham-kaynagi-baliklar",
+    "kumbet",
+    "yeni-den-fark-edilen-meyve-nar",
+    "insan-denen-mechul-12-dolasim-sistemi-ve-damarlar",
+    "nurlar-finlandiyada",
+    "bir-korelmis-organ-yalani-daha-apandis",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

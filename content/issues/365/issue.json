@@ -1,0 +1,32 @@
+{
+  "number": 365,
+  "volume": 31,
+  "year": 2009,
+  "month": 6,
+  "label": "Haziran 2009",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "olanlar-ve-olmasi-lazim-gelenler",
+    "konusan-bakteriler-ve-aczimiz",
+    "sam-serif-ve-bagrindaki-osmanlilar",
+    "guzel-kokulu-ucucu-yaglar",
+    "sultan-meliksah-ve-egitim",
+    "yabani-hayvanlarda-bolgecilik",
+    "surur",
+    "hatt-i-humayin",
+    "belimizdeki-amortisor-diskler",
+    "bir-turbe-ki-ruhum-gelen-aglar-giden-aglar",
+    "insan-denen-mechul-28-deri-ve-hikmetli-susleri",
+    "ses-mekanizmamizdaki-harikaliklar",
+    "bir-gurbet-tarifi",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

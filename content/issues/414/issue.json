@@ -1,0 +1,32 @@
+{
+  "number": 414,
+  "volume": 35,
+  "year": 2013,
+  "month": 7,
+  "label": "Temmuz 2013",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "lider",
+    "yuruyen-hucreler",
+    "tibbin-gelecek-on-yili",
+    "farkli-bir-bakis-acisiyla-ramazan-ve-oruc",
+    "kalbteki-beyin",
+    "benlikteki-zor-zirveler",
+    "kufteki-zehirden-sifaya",
+    "kab-i-kayseyni-ev-edna",
+    "pakistanda-bir-turkiye-asigi-muhammet-sabir",
+    "son-arastirmalar-isiginda-sigara-ve-ureme",
+    "umide-yuruyen-ilkler",
+    "bilim-yaratilis-diyor33",
+    "tarihte-bu-ay",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

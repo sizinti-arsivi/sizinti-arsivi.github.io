@@ -1,0 +1,33 @@
+{
+  "number": 408,
+  "volume": 34,
+  "year": 2013,
+  "month": 1,
+  "label": "Ocak 2013",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "sen-fail-i-muhtarsin-dua-zamani-3",
+    "sonsuza-acik-dunyamiz-ve-matematik",
+    "galile-davasi",
+    "muhtesem-bir-devletin-mimari-osman-gazi",
+    "hucre-ve-doku-tutkali",
+    "yenilenme-cehdinin-hatirlattiklari",
+    "idrak-ufku-ve-biz",
+    "serafettin-agabeyin-ardindan",
+    "seyr-u-suluk-2",
+    "parazitler",
+    "yunusta-sohbet-i-canan",
+    "karincalar-alan-hesabi-yapabilir-mi",
+    "ortak-ata-mi-ortagi-olmayan-yaratici-mi",
+    "kirimin-elden-cikmasi",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "number": 339,
+  "volume": 29,
+  "year": 2007,
+  "month": 4,
+  "label": "Nisan 2007",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "nerdesin",
+    "seni-hic-ozlemedim",
+    "ikbal-mevlana-ve-pakistan",
+    "evlerimiz-kayarken",
+    "osmanlinin-dunyaya-hediyesi-turk-kahvesi",
+    "suyun",
+    "bir-hulasa-8",
+    "isgucu-veriminde-mekan-nasil-olmali",
+    "yer-dalgalari",
+    "bir-ogretmenlik-hatirasi",
+    "insan-denen-mechul-2",
+    "isminin-hakkini-ver",
+    "filibeli-ahmet-hilmide-usul-farki",
+    "ingiltere-seyhulislami-abdullah-quilliam"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

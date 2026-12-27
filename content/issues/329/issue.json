@@ -1,0 +1,30 @@
+{
+  "number": 329,
+  "volume": 28,
+  "year": 2006,
+  "month": 6,
+  "label": "Haziran 2006",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "belki-bir-gun-biz-de-dirilecegiz",
+    "bilginin-kuantum-modeli",
+    "bir-bakiver-ya-rasulallah-sas",
+    "besinci-ayak-parmagi",
+    "kalbe-giden-yol",
+    "karadelikler-ve-muhtemel-kiyamet-tasvirleri",
+    "bir-uzun-seyahati-noktalarken-3",
+    "sokaktan-mektup-var",
+    "patlamayan-balon",
+    "mikro-alemde-yolculuk-nanoteknoloji",
+    "ates-nereye-duserse-dussun-beni-yakar",
+    "yorgunluk-kotu-mudur"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "number": 409,
+  "volume": 35,
+  "year": 2013,
+  "month": 2,
+  "label": "Şubat 2013",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "gel-gonullerimizle-konusalim-demistik",
+    "mucizevi-bir-molekul",
+    "ne-icindeyim-zamanin",
+    "genler-iradeyi-yok-eder-mi",
+    "kardesce-dostca-yasamanin-sirri",
+    "sozun-seruveni",
+    "makam-ve-mevki-bagimliligi",
+    "tek-sebep-genler-mi",
+    "seyr-u-suluk-3",
+    "disteki-savunma-sanatlari",
+    "egitimde-uslubun-onemi",
+    "kuran-perspektifinden-zaman",
+    "minarelerde-kandil-yakilmaya-baslanmasi-9-subat-1588",
+    "molekuler-makineleri-kim-yapiyor-bilim-yaratilis-diyor-28",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

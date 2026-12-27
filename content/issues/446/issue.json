@@ -1,0 +1,33 @@
+{
+  "number": 446,
+  "volume": 38,
+  "year": 2016,
+  "month": 3,
+  "label": "Mart 2016",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "ag-baglantilarini-acik-tut",
+    "ince-hastalik",
+    "osmanli-toplumuna-sekil-veren-muesseseler",
+    "portakalin-hikayesi",
+    "tahtani",
+    "sirli-sinyal-esneme",
+    "tesaduf-sadece-bir-kelime",
+    "trabzonda-bir-sehzade-ve-annesi",
+    "varliga-naksedilen-ritim",
+    "tas-kesilmis-ay-mostar-koprusu",
+    "suuralti-neden-onemli",
+    "senegalli-nesrin-bebek",
+    "kainat-kitabini-okuma",
+    "tarihte-bu-ay",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

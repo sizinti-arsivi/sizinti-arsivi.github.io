@@ -1,0 +1,30 @@
+{
+  "number": 333,
+  "volume": 28,
+  "year": 2006,
+  "month": 10,
+  "label": "Ekim 2006",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "tarihi-tekerrurler-devr-i-daimi-araligina-bagli-bir-uzun-temenni",
+    "sorgulanan-korelmis-bir-organ-daha-el-tabani-ve-bilek-germe-kaslari",
+    "bir-zamanlar-biz-de-okurduk",
+    "huzun-kokulu-fotograflar",
+    "hicret-ve-iradi-ummiyet",
+    "egitim-mekanlarinda-gurultu",
+    "sevgiyle-eriyen-pesin-hukum",
+    "cadir-dershane",
+    "bir-hulasa-2",
+    "ojenizm",
+    "ilahi-icraata-biyolojik-perde",
+    "prof-ibrahim-canan-ile-islamda-zaman-tanzimi-uzerine"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "number": 330,
+  "volume": 28,
+  "year": 2006,
+  "month": 7,
+  "label": "Temmuz 2006",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "muvakkat-firtinalar-ve-daimi-meltemler",
+    "elektronik-burun",
+    "okuldaki-siddet",
+    "osmanlida-kamu-yonetimi-ve-memuriyet",
+    "bir-agac-kessek-ne-olur",
+    "isik-sacan-boceklerden-mesajlar",
+    "haberi-sifatlar",
+    "zitliklar-icinden-cikarilan-denge",
+    "insan-icin-yaratilmis-nimetlerden-birisi-kayisi",
+    "evrim-inancindaki-bosluklar-ara-fosil-cikmazlari-2"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

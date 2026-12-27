@@ -1,0 +1,32 @@
+{
+  "number": 362,
+  "volume": 31,
+  "year": 2009,
+  "month": 3,
+  "label": "Mart 2009",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "islamin-golgesinde-hayat",
+    "hafiza-ve-unutkanlik",
+    "nusrat",
+    "bir-portre-albert-einstein",
+    "muhalif-bir-yalniz-adam-yahya-kemal-beyatli-2",
+    "kok-hucre-tedavisi",
+    "gaybet",
+    "dort-yili-dort-kelimeye-sigdirmak",
+    "gozetleniyoruz",
+    "anadolu-beyliklerinden-yadigar-ulu-camiler",
+    "insan-denen-mechul-25-vucut-sivilarinin-ve-suyun-dengesi",
+    "riyad-kitap-fuarindan-dusunduren-tablo",
+    "bir-destandir-canakkale",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

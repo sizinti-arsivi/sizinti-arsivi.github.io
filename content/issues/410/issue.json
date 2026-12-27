@@ -1,0 +1,32 @@
+{
+  "number": 410,
+  "volume": 35,
+  "year": 2013,
+  "month": 3,
+  "label": "Mart 2013",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "merhamet-cagrisi",
+    "hucrelerdeki-civata-somun-sistemi-kaderin-ve-kateninler",
+    "bu-beden-kimin",
+    "yalnizligin-biyolojik-psikolojik-ve-sosyolojik-temelleri",
+    "oksidan-antioksidan-dengesi",
+    "likenlerin-esrari",
+    "siz-hala-sigara-iciyor-musunuz",
+    "kalbin-zumrut-tepelerinde-dervis",
+    "kusma-nimeti",
+    "bir-zaman-gulu-bursa",
+    "toprak",
+    "bilim-yaratilis-diyor-29",
+    "saglik-bilim-teknoloji",
+    "bosnanin-bagimsizligini-kazanmasi-mart-1992"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

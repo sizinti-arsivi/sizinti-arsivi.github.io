@@ -1,0 +1,31 @@
+{
+  "number": 318,
+  "volume": 27,
+  "year": 2005,
+  "month": 7,
+  "label": "Temmuz 2005",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "mulahazalarimizin-neresindeyiz",
+    "simalardaki-cesitlilik",
+    "cocuk-gelisiminde-oyunun-onemi",
+    "islam-velileri-kahin-degildir",
+    "bir-gurbet-nesli",
+    "osmanli-akincilari",
+    "bocekler-adaletin-hizmedinde",
+    "kalb-ve-ruh-ufku",
+    "bal-petegindeki-matematik-sirlar",
+    "yollari-gozlenen-bir-nesil-bir-kitap-nasil-okunmali",
+    "enerji-nimetlerinden-jeotermal",
+    "baku-sehitliginden-yukselen-mesaj",
+    "konusma-mucizesi"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "number": 379,
+  "volume": 32,
+  "year": 2010,
+  "month": 8,
+  "label": "Ağustos 2010",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "kararan-dunyaya-ragmen-apak-bir-ay",
+    "atomun-metafizik-dunyasi",
+    "sultan-abdulhamidin-asiret-mektebi",
+    "istasyon",
+    "gec-kalinmis-bir-gun-kitaplik",
+    "disi-tutan-celik-baglar",
+    "kayyumiyyet",
+    "sultan-2-muraddan-izler",
+    "gam-da-gecer",
+    "demir-dengesi-ve-hepsidin",
+    "ramazan-bereketi-huzur-dersleri",
+    "karbonmonoksit-zehirlenmesi",
+    "2010-riyad-kitap-fuari",
+    "insan-denen-mechul-42-disi-ureme-organi",
+    "koprulu-fazil-mustafa-pasanin-sehadeti",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

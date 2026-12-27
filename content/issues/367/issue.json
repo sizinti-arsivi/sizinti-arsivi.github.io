@@ -1,0 +1,33 @@
+{
+  "number": 367,
+  "volume": 31,
+  "year": 2009,
+  "month": 8,
+  "label": "Ağustos 2009",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "isik-karanlik-devr-i-daimi",
+    "bir-alem-ki-her-zerresi-birbirinden-haberdar",
+    "her-zaman-dosdogru-davranmak-neden-zordur",
+    "migren-tedavisinde-yeni-bir-alternatif",
+    "osmanli-ufku",
+    "demiri-yumusatmak",
+    "mukasefe",
+    "ruyalar-ve-buluslar",
+    "yeniden-dirilisi-bekleyen-tohumlar",
+    "aniden-kalkma-mucizesi",
+    "hizir-cesmesinden-iksir",
+    "insan-denen-mechul-30-koklama-duyusu",
+    "bati-kaynaklarinda-osmanli-ordusu",
+    "polenler-delil-olabilir-mi",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "number": 383,
+  "volume": 32,
+  "year": 2010,
+  "month": 12,
+  "label": "Aralık 2010",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "ornekleri-kendinden-bir-hareket",
+    "kainatin-hayat-merkezli-insasi",
+    "nizami-gencevide-ideal-toplum-ve-devlet",
+    "bir-kirazin-hikayesi",
+    "ibretlik-hatiralar-kitaplik",
+    "osmanlidan-gunumuze-adanmis-ruhlarin-fetih-mefkuresi",
+    "haziretul-kuds",
+    "yemekte-israf-ve-metabolik-sendrom",
+    "bahr-i-isyan",
+    "cok-calisan-cene-eklemi",
+    "hint-diyarindaki-turk-devleti-baburluler",
+    "rodosun-fethi",
+    "evrim-denen-yalan-2",
+    "tarihe-sahit-bir-sehitlik",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

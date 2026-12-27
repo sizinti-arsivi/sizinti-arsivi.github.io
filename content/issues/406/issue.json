@@ -1,0 +1,33 @@
+{
+  "number": 406,
+  "volume": 34,
+  "year": 2012,
+  "month": 11,
+  "label": "Kasım 2012",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "dua-zamani-1",
+    "karanlik-enerji",
+    "kisisel-gelisim-cikmazi",
+    "hocaefendi-ve-medeniyet-ve-edebiyat-kitaplik",
+    "onden-giden-bir-atli",
+    "vucudun-narkoza-cevabi",
+    "muhtesem-suleyman",
+    "irtifa-rekortmeni-kazlar",
+    "sohbet-ve-musahabe",
+    "demir-elementi-ve-sagligimiz",
+    "minibus-soforu",
+    "organlarin-isleyisinde-genetik-ve-cevre-bilim-yaratilis-diyor-25",
+    "osmanlida-modern-yuksek-ogretim",
+    "molla-kabiz-hadisesi-3-kasim-1527",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

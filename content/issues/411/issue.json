@@ -1,0 +1,31 @@
+{
+  "number": 411,
+  "volume": 35,
+  "year": 2013,
+  "month": 4,
+  "label": "Nisan 2013",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "eskimeme-veya-yenilenme-cehdi",
+    "zihin-sagligimiz-ve-egzersiz",
+    "canlilar-yeryuzune-nasil-yayildi",
+    "turkiye-ve-nukleer-enerji",
+    "dijital-sosyal-aglar-ne-kadar-masum",
+    "keskin-akil-adil-kilic",
+    "salik",
+    "tukuruk-ve-dis-curugu",
+    "bilim-yaratilis-diyor30",
+    "cenine-uzanan-sefkat-eli",
+    "elestirel-gozle-internet",
+    "sultan-1-abdulhamid-hanin-vefati-7-nisan-1789",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

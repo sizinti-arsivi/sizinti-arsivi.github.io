@@ -1,0 +1,32 @@
+{
+  "number": 402,
+  "volume": 34,
+  "year": 2012,
+  "month": 7,
+  "label": "Temmuz 2012",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "ve-gonuller-rikkatle-carparken",
+    "tesadufe-bir-darbe-yaprak-gali",
+    "bir-meydan-uc-medeniyet",
+    "dislerimizdeki-sifa-kaynagi-kok-hucre",
+    "uc-kardeslerin-ilme-katkilari",
+    "bir-kalbin-var-mi-kitaplik",
+    "bayramla-gelen-firsatlar",
+    "isitmedeki-mucize",
+    "yakaza",
+    "oksijen-molekulunun-seyahati",
+    "italyanin-fethi-tesebbusu-temmuz-1480",
+    "hasetlik-duygusu-ve-insan",
+    "benzerlikleri-yorumlama-bilim-yaratilis-diyor-21",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

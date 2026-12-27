@@ -1,0 +1,31 @@
+{
+  "number": 371,
+  "volume": 31,
+  "year": 2009,
+  "month": 12,
+  "label": "Aralık 2009",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "munacat-yerine",
+    "ayna-noronlar",
+    "ittihat-ve-terakki-uzerine-dusunceler-1",
+    "avustralyada-cok-kulturluluk",
+    "gozden-kacan-kritik-dengeler",
+    "yeryuzundeki-diller-ve-kelime-alisverisleri",
+    "guve-gozunden-teknolojiye",
+    "ecdadimizin-mekke-de-yaptigi-hizmetler",
+    "sekir-ve-sahv",
+    "insan-denen-mechul-34-beyin",
+    "huzunlu-vecd",
+    "bir-tip-dehasi-el-ahvazi",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

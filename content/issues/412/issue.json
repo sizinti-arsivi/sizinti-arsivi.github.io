@@ -1,0 +1,33 @@
+{
+  "number": 412,
+  "volume": 35,
+  "year": 2013,
+  "month": 5,
+  "label": "Mayıs 2013",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "kultur-problemimiz-ya-da-kendimiz-olma-1",
+    "bagirsaklarimizda-hareket-dengesi",
+    "tarihten-gunumuze-cocuk-haklari",
+    "yuzey-gerilimi-ve-hayat",
+    "saheser-bir-tefsir-muellifi-elmalili-hamdi-yazir",
+    "mukemmel-ucaklar-sinek-kuslari",
+    "yapragin-macerasi",
+    "seyr-u-sulukte-bir-baska-cizgi",
+    "kainati-anlamada-matematigin-gucu",
+    "annelerin-yurek-yangini",
+    "israftan-kacinma-ve-yaratilis-prensibi",
+    "hayal-inkilabi",
+    "bilim-yaratilis-diyor-31",
+    "fatih-sultan-mehmedin-vefati-3-mayis-1472",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

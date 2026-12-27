@@ -1,0 +1,31 @@
+{
+  "number": 447,
+  "volume": 38,
+  "year": 2016,
+  "month": 4,
+  "label": "Nisan 2016",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "ilimlerden-ilahi-ilme-ulasma",
+    "elementlerin-komsulugu",
+    "istanbulun-kalbi-eyup",
+    "kaybedilen-beyin-fonksiyonlarinin-geri-kazanilmasi",
+    "osmanliyi-devlet-i-aliye-yapan-sirlar",
+    "bir-sifa-hazinesi-kapari",
+    "osmanlida-korsan-nesriyatla-mucadele",
+    "muhammed-b-ibrahim-fezari",
+    "fermat-dersleri",
+    "yan-odadayim",
+    "ortam-hareket-ve-yaratilista-tasarruf",
+    "baybarsin-anadolu-seferi-ve-neticeleri",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

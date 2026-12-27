@@ -1,0 +1,32 @@
+{
+  "number": 428,
+  "volume": 36,
+  "year": 2014,
+  "month": 9,
+  "label": "Eylül 2014",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "ilahi-gunleri-dusunurken",
+    "agiz-bosluguna-orgulenen-sanat",
+    "farkli-bir-acidan-anti-sosyal-kisilik",
+    "koruma-kalkanlari",
+    "tarihte-bu-ay",
+    "fetihnameler-ve-dusundurdukleri",
+    "hayretengiz-sayi-e",
+    "inege-bahsedilen-rahmet-cesmeleri",
+    "ayan-i-sabite-ve-alem-i-misal",
+    "vucudumuzdaki-yastikciklar-bursalar",
+    "ilimle-caglar-asan-padisah",
+    "nizami-gencevide-digerkamlik",
+    "yaratilista-matematik-ve-geometri-5",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

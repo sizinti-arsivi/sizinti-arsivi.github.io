@@ -1,0 +1,33 @@
+{
+  "number": 431,
+  "volume": 36,
+  "year": 2014,
+  "month": 12,
+  "label": "Aralık 2014",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "hicret",
+    "kanguru-annelik",
+    "islamda-savas-hukuku",
+    "tarihte-bu-ay",
+    "kainat-ve-insan",
+    "osmanlinin-lojistik-gucu-menzil-teskilati",
+    "kainattaki-en-az-is-prensibi",
+    "osmanli-sultanlarinin-adalet-anlayisi",
+    "evvel-ahir-zahir-batin",
+    "hucredeki-celik-konstruksiyon",
+    "gonulluler-hareketi",
+    "memluk-savas-sanati-ve-ibn-mengli",
+    "yaratilista-matematik-ve-geometri-8",
+    "cocuk-yuregi",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

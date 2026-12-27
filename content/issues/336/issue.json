@@ -1,0 +1,31 @@
+{
+  "number": 336,
+  "volume": 28,
+  "year": 2007,
+  "month": 1,
+  "label": "Ocak 2007",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "bayram-dusunceleri",
+    "gezegenleri-gunesin-etrafinda-donduren-ne",
+    "ahireti-hatirlatan-dostlarim",
+    "zor-bir-kelime-kolay-bir-gun",
+    "yanik-gidalari-yemeyelim",
+    "astronomide-bir-oncu-el-battani",
+    "bir-hulasa-5",
+    "muhakeme-gucu",
+    "sifa-kaynagi-visne-ve-kiraz",
+    "isigin-gorundugu-ufuk",
+    "dusunduren-kus-davranislari",
+    "firar-vaktidir",
+    "fezayi-dinleyen-suni-kulaklar"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

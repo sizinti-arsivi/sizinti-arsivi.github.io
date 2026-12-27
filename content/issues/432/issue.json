@@ -1,0 +1,31 @@
+{
+  "number": 432,
+  "volume": 36,
+  "year": 2015,
+  "month": 1,
+  "label": "Ocak 2015",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "umit-ufku",
+    "bilmedigimiz-nadir-elementler",
+    "devlet-ahlaki",
+    "bilgisayar-beyin-ve-ruh",
+    "tarihte-bugun",
+    "2-abdulhamidin-demiryolu-petrol-siyaseti",
+    "yakit-pilleri",
+    "evvel-ahir-zahir-batin-2",
+    "yuzdeki-sanat",
+    "osmanlida-matbaa",
+    "yaratilista-matematik-ve-geometri-9",
+    "medeniyetimizin-sessiz-sahitleri",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

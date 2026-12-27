@@ -1,0 +1,30 @@
+{
+  "number": 309,
+  "volume": 26,
+  "year": 2004,
+  "month": 10,
+  "label": "Ekim 2004",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "kararan-dunyaya-ragmen-apak-bir-ay",
+    "bir-sifa-vesilesi-muzik",
+    "mimar-sinan-akustikte-zirve-camiler-2",
+    "kainatta-intizamin-senfonisi",
+    "halukun-son-vedai",
+    "gazi-hasan-reis",
+    "uzaklarda-birakilan-uzuv",
+    "okyanuslarin-dev-planorleri-albatroslar",
+    "sahipsiz-kalan-diploma",
+    "bir-baska-yonuyle-kalb",
+    "korku-dagi",
+    "yakarislar"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

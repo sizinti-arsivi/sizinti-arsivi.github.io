@@ -1,0 +1,33 @@
+{
+  "number": 301,
+  "volume": 26,
+  "year": 2004,
+  "month": 2,
+  "label": "Şubat 2004",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "hak-karsisindaki-konumu-ve-durusuyla-insan",
+    "yasayan-gezegen",
+    "mankurt-efsanesi-ve-televizyon",
+    "okullarin-bahcesinde-yatan-yigitler",
+    "simdi-tam-vakti",
+    "mukafat-zevk-sisteminde-ruh-beden-munasebeti",
+    "birler-on-olurken",
+    "sasirtici-bir-kus",
+    "talib-murid-salik-vasil",
+    "okul-oncesi-cocuklarda-allah-inanci-ve-din-duygusu",
+    "orhan-gazinin-kapisinin-yanina-dikilen-cinar",
+    "kitalar-arasi-toz-kopruleri",
+    "kayip-bir-nesilden-trajik-bir-hayat-hikayesi-cenap-sahabettin",
+    "internetten-saglik-haberleri-subat-2004",
+    "hasret-olumu-sevdirir"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "number": 394,
+  "volume": 33,
+  "year": 2011,
+  "month": 11,
+  "label": "Kasım 2011",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "bayram-dusunceleri-2",
+    "ilaclarin-vucudumuzdaki-serencami",
+    "iki-cay-bir-simit",
+    "bayiltmayla-kesim-ne-kadar-saglikli",
+    "dunya-bosuna-mi-donuyor",
+    "zindanin-kapatamadigi-insanlar-kitaplik",
+    "cay-suyu",
+    "efendim",
+    "vucud-3",
+    "anne-sutune-dair-yeni-kesifler",
+    "medine-mudafii-fahreddin-pasa",
+    "duyarsizlasma",
+    "sicramali-dengenin-acmazlari-bilim-yaratilis-diyor-13",
+    "kanuni-sultan-suleymanin-bagdati-fethi",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

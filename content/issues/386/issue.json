@@ -1,0 +1,32 @@
+{
+  "number": 386,
+  "volume": 33,
+  "year": 2011,
+  "month": 3,
+  "label": "Mart 2011",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "seni-bir-kere-daha-derince-duyduk",
+    "alyuvarlardaki-mucizevi-sanat",
+    "bizim-sehirlerimiz-bizim-evlerimiz",
+    "ask-gocmenlik-ve-kadinlik-halleri-kitaplik",
+    "tibb-i-nebevide-temizlik",
+    "mendel-evrimi-zora-sokuyor-bilim-yaratilis-diyor-5",
+    "dusme-nefis-agina",
+    "tetimme-hakikat-i-muhammediye",
+    "sut-dislerine-iyi-bakalim",
+    "ecdadimizin-medinede-yaptigi-hizmetler",
+    "acliga-sirli-cozum",
+    "canakkale-sehitleri-ve-biz",
+    "istiklal-marsinin-kabulu",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

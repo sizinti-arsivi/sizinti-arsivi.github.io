@@ -1,0 +1,31 @@
+{
+  "number": 359,
+  "volume": 30,
+  "year": 2008,
+  "month": 12,
+  "label": "Aralık 2008",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "umit-ufku",
+    "neden-ve-nasil-ilim",
+    "er-oglu-erler",
+    "tefarik-ve-bocekle-mucadele",
+    "duz-kaslarda-tansiyona-uyum",
+    "ask-ve-sevk-nasil-korunur",
+    "gurbet",
+    "dokunmanin-esrari",
+    "bir-molekule-pek-cok-vazife-prostoglandinler",
+    "temel-deki-kriz-insan",
+    "insan-denen-mechul-22-tasfiye-cihazi-bobrekler-ve-idrar-yollari",
+    "serafettin-ali-bin-isa",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

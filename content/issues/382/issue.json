@@ -1,0 +1,36 @@
+{
+  "number": 382,
+  "volume": 32,
+  "year": 2010,
+  "month": 11,
+  "label": "Kasım 2010",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "fanteziler-ve-ihtiyaclar",
+    "ellerimiz-yeterince-temiz-mi",
+    "varolusta-ince-ayar-fenomeni",
+    "veda",
+    "yapraklarin-lisani",
+    "amerikada-neler-oluyor-kitaplik",
+    "huzur",
+    "israfin-sosyal-ve-psikolojik-yonleri",
+    "sulardaki-gizli-tehlike",
+    "mutareke-basini-ve-bediuzzaman-ornegi",
+    "hasret",
+    "nutfenin-zigot-yaratilisi",
+    "hayati-yutan-buyuk-girdap-israf-ve-tuketim-psikolojisi",
+    "bosnada-yeseren-umitler",
+    "evrim-denen-yalan-1",
+    "dresdene-kurulan-osmanli-otagi",
+    "muhendishane-i-bahr-i-humayunun-acilisi-18-kasim-1773",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

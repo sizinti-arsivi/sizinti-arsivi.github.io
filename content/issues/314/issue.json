@@ -1,0 +1,31 @@
+{
+  "number": 314,
+  "volume": 27,
+  "year": 2005,
+  "month": 3,
+  "label": "Mart 2005",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "eskimeme-veya-yenilenme-cehdi",
+    "oldurucu-mikroba-yuklenen-sifa",
+    "canakkalenin-unutulmaz-kahramanlarindan-seyyid-onbasi",
+    "titreyen-gunes",
+    "okyanusta-kopan-ciglik",
+    "cocuk-egitiminde-puf-nokta",
+    "neyi-kaybettigini-hatirla",
+    "canli-mimarisinde-basinc-farki",
+    "fizik-otesi-alemler-2",
+    "donusu-olmayan-gemi",
+    "ibn-i-heysem",
+    "kimyevi-kamuflaj-ustalari",
+    "denizlerin-guclu-kilici"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

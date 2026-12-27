@@ -1,0 +1,32 @@
+{
+  "number": 430,
+  "volume": 36,
+  "year": 2014,
+  "month": 11,
+  "label": "Kasım 2014",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "inanmis-insanin-nitelikleri",
+    "trombositler",
+    "iki-yildizli-gezegenler",
+    "bir-hakk-asigi-meyerovitch",
+    "bitki-sanilan-hayvanciklar-mercanlar",
+    "tarihte-bu-ay",
+    "celiski",
+    "ehadiyet-vahidiyet",
+    "bedendeki-elektrik",
+    "cinar-dalina-tutunmak",
+    "ormandaki-sirli-ag",
+    "hadiseler-karsisinda-tutumumuz",
+    "yaratilista-matematik-ve-geometri-7",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "number": 397,
+  "volume": 34,
+  "year": 2012,
+  "month": 2,
+  "label": "Şubat 2012",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "mulahazalarimizin-yesil-kubbesi",
+    "tahmin-biliminin-dusundurdukleri",
+    "medeniyetimizde-uzlet",
+    "bediuzzamanin-urfa-gunleri-kitaplik",
+    "su-kasidesi-uzerine-dusunceler",
+    "kainatin-yaratilisinda-esrarli-fizik",
+    "kaderin-bictigi-rol-ve-imtihan",
+    "farkliliklarin-guzelligi",
+    "tefrid",
+    "kelebek-kanadinin-sirlari",
+    "osmanlida-ehl-i-beyt-sevgisi",
+    "itidalli-bir-yenilikci-3-selim",
+    "seyhulislam-yahya-efendinin-vefati",
+    "fosillerin-kotuye-kullanilmasi-bilim-yaratilis-diyor-16",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "number": 316,
+  "volume": 27,
+  "year": 2005,
+  "month": 5,
+  "label": "Mayıs 2005",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "enaniyet-veya-egoizm",
+    "hafizalardaki-haritalarin-kaynagi",
+    "ailede-iletisim-ve-cocuklar",
+    "bahar-saganaklari-ve-dirilis",
+    "bilgelik-ne-zaman-gelir",
+    "hayatin-matematik-lisani",
+    "levh-i-mahfuz-ve-berisi",
+    "karla-gelen-guzellik",
+    "sen-de-muhacirsin",
+    "bukalemunun-dilinden",
+    "gec-kalinmis-bir-pismanlik",
+    "omer-muhtar-ruhu"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

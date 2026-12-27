@@ -1,0 +1,32 @@
+{
+  "number": 418,
+  "volume": 35,
+  "year": 2013,
+  "month": 11,
+  "label": "Kasım 2013",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "kargasadan-nizama-1",
+    "kainattaki-ritim-neyi-ifade-eder",
+    "emaneti-ehline-vermek",
+    "sitma-paraziti",
+    "katip-celebinin-vefati-6-kasim-1657",
+    "ikinci-dunya-savasinda-turkiye-basini",
+    "kaybolan-bahcemiz",
+    "gulun-baskenti-ve-ilim-sehri-isparta",
+    "sefer",
+    "ari-zehrindeki-sifa",
+    "gelenek",
+    "meryemin-hikayesi",
+    "bilim-yaratilis-diyor37",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

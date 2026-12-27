@@ -1,0 +1,32 @@
+{
+  "number": 396,
+  "volume": 33,
+  "year": 2012,
+  "month": 1,
+  "label": "Ocak 2012",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "gunumuzun-karasevdalilari",
+    "bunama-ve-alzheimer-hastaligi",
+    "yabanci-muzik-kulturu-ve-dusundurdukleri",
+    "medeniyetlerin-catismasi-mi-diyalogu-mu",
+    "barla-bir-dilin-insasina-dogru-kitaplik",
+    "vucuttan-gelen-alarm-hapsirma",
+    "avrupadaki-osmanli-bascarsi",
+    "tecrid",
+    "gunes-tutulmasinda-hassas-ayar",
+    "2-abdulhamidin-ittihad-i-islam-siyaseti",
+    "hosgoru-medeniyetinin-kaynagi",
+    "istanbul-bogazi-ile-halicin-donmasi",
+    "fosilden-senaryo-uretme-bilim-yaratilis-diyor-15",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

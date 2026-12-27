@@ -1,0 +1,32 @@
+{
+  "number": 361,
+  "volume": 31,
+  "year": 2009,
+  "month": 2,
+  "label": "Şubat 2009",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "bence-tam-aglama-mevsimi",
+    "irtibat-her-yerde-her-zaman",
+    "olume-ve-esarete-tasiyan-gemiler",
+    "gec-duyulan-beste",
+    "hayvanlarda-sismik-haberlesme",
+    "muhalif-bir-yalniz-adam-yahya-kemal-beyatli",
+    "istigrak",
+    "fotonun-hikayesi",
+    "cekirdeklenme",
+    "din-ve-edebiyat",
+    "insan-denen-mechul-24-idrarin-terkibi-ve-vucut-sivilarinin-ayarlanmasi",
+    "buraya-kadar",
+    "benim-babam",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "number": 425,
+  "volume": 36,
+  "year": 2014,
+  "month": 6,
+  "label": "Haziran 2014",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "sukutun-cigliklari",
+    "beyin-olumunu-dogru-anlamak",
+    "doktrin-ruzgarlari-ve-yeni-insanin-hikmet-yolculugu",
+    "tarihte-bu-ay",
+    "tarihini-arayan-sehir-izmir",
+    "tibb-i-nebevide-genetik-1",
+    "bir-valide-sultan-eseri-yeni-cami-kulliyesi",
+    "feyiz-ve-tecelli",
+    "harika-gubre-fabrikasi-solucanlar",
+    "su",
+    "yaratilista-matematik-ve-geometri-2",
+    "osmanlinin-yikilisina-farkli-bir-bakis",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

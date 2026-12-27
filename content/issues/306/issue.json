@@ -1,0 +1,31 @@
+{
+  "number": 306,
+  "volume": 26,
+  "year": 2004,
+  "month": 7,
+  "label": "Temmuz 2004",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "kaos-ve-yeseren-umitler",
+    "yaprak-konusuyor",
+    "vicdani-kadar-insan",
+    "ormia-sinegi",
+    "adaletin-dostca-temini-sulh-usulu",
+    "idrar-deyip-gecmeyin",
+    "kendini-arayan-kadin",
+    "kuresel-isinma-ve-ormanlar",
+    "telvin-ve-temkin",
+    "bilimin-muhtac-oldugu-isik",
+    "baykusun-kulagindan",
+    "yaman-dede",
+    "kulturler-arasi-iletisim"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

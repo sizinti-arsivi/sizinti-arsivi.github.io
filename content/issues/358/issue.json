@@ -1,0 +1,32 @@
+{
+  "number": 358,
+  "volume": 30,
+  "year": 2008,
+  "month": 11,
+  "label": "Kasım 2008",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "inanan-sarsilsa-da-devrilmez",
+    "bilimin-zorlandigi-sorular",
+    "cam-fistigi",
+    "ahlatsahlar",
+    "beynimizdeki-asimetri",
+    "cografyanin-onculerinden-el-idrisi",
+    "dokulur-deyip-gecmeyin",
+    "sir",
+    "agiz-ve-yuz-estetigi",
+    "umrenin-dusundurdukleri",
+    "ogretmenime-soracagim",
+    "insan-denen-mechul-21-kalin-bagirsak-ve-rektum",
+    "hakan-ogretmen",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "number": 429,
+  "volume": 36,
+  "year": 2014,
+  "month": 10,
+  "label": "Ekim 2014",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "buhranlar-ufku-ve-beklentilerimiz",
+    "anestezi-nimeti",
+    "bin-kalemli-koy-sav",
+    "kainattaki-muhtesem-guzellik",
+    "tarihte-bu-ay",
+    "su-hasadi",
+    "kendi-dilinden-su",
+    "viruslerle-enfeksiyon-tedavisi",
+    "ulvi-alemler",
+    "bunamaya-karsi-manevi-dinamiklerimiz",
+    "dede-mektebi",
+    "iskilipli-atif-hoca",
+    "yaratilista-matematik-ve-geometri-6",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

@@ -1,0 +1,35 @@
+{
+  "number": 416,
+  "volume": 35,
+  "year": 2013,
+  "month": 9,
+  "label": "Eylül 2013",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "gonul-dili-hal-sivesi",
+    "col-karincalari",
+    "taklidin-norobiyolojisi",
+    "bitkiler-nasil-haberlesir",
+    "venezuellada-ki-osmanlilar",
+    "yusuf-hucresi",
+    "mumince-bir-muhasebe",
+    "kalbdeki-elektrik-akimi",
+    "gecmisten-yoneticiye-nasihatler",
+    "insan-i-kamil-2",
+    "turnanin-seruveni",
+    "mayalanan-anadolu-ve-dervisler",
+    "adriyatikteki-haramiler-uskoklar",
+    "hayatin-baslangici-evrime-karsi-bilim-yaratilis-diyor-35",
+    "sigaradan-kurtulmak",
+    "degirmenin-suyu",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

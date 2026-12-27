@@ -1,0 +1,32 @@
+{
+  "number": 308,
+  "volume": 26,
+  "year": 2004,
+  "month": 9,
+  "label": "Eylül 2004",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "kalbin-soluklari",
+    "solaklik-ne-kadar-problem",
+    "uc-nesil-bir-arada",
+    "saglikta-2-abdulhamid-ufku",
+    "renklere-acik-ruh-dunyamiz",
+    "akustikte-zirve-camiler",
+    "elenanin-hikayesi",
+    "hayat-yolculugunda-bir-durak-yaslilik",
+    "hak-hakikat-ve-otesi",
+    "sirlarini-cozemedigimiz-bestekarlar-kuslar",
+    "gonlumuzun-gulu",
+    "acidaki-sifa",
+    "dikkatli-bir-hayat",
+    "icimizden-birileri-beyaz-turkler"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

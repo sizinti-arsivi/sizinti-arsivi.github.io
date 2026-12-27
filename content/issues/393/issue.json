@@ -1,0 +1,34 @@
+{
+  "number": 393,
+  "volume": 33,
+  "year": 2011,
+  "month": 10,
+  "label": "Ekim 2011",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "yeni-insan",
+    "yara-tedavisinde-bal",
+    "kalbler-sahiden-acildiginda-kitaplik",
+    "reklamlar-ne-kadar-masum",
+    "karindan-dogum-olur-mu",
+    "osmanlida-ornek-bir-hukuk-mucadelesi",
+    "tarihi-kirilmalarla-ilim-ve-bilim",
+    "evrim-bilim-ve-mizah",
+    "derin-tasa",
+    "vucud-2",
+    "masaj-fakat-nasil",
+    "ekmegimizi-bolusmez-misin",
+    "parcaciklarin-sirli-dunyasi",
+    "fosil-kayitlarindaki-eksiklikler-bilim-yaratilis-diyor-12",
+    "bosna-hersekin-kaybi",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

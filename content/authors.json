@@ -14,8 +14,14 @@
   "a-derin": {
     "name": "A. Derin"
   },
+  "a-erkan-yigitsozlu": {
+    "name": "A. Erkan Yiğitsözlü"
+  },
   "a-feridun-yazicigil": {
     "name": "A. Feridun Yazıcıgil"
+  },
+  "a-gafur-taskin": {
+    "name": "A. Gafur Taşkın"
   },
   "a-gokce": {
     "name": "A. Gökçe"
@@ -25,6 +31,9 @@
   },
   "a-gulen": {
     "name": "A. Gülen"
+  },
+  "a-gunduz-akinci": {
+    "name": "A. Gündüz Akıncı"
   },
   "a-halid-cenkoglu": {
     "name": "A.Halid Cenkoğlu"
@@ -68,6 +77,9 @@
   "a-nasid-binicioglu": {
     "name": "A. Naşid Binicioğlu"
   },
+  "a-osman-donmez": {
+    "name": "A. Osman Dönmez"
+  },
   "a-ozer": {
     "name": "A. Özer"
   },
@@ -80,6 +92,9 @@
   "a-s-sahin": {
     "name": "A. S. Şahin"
   },
+  "a-samet-solak": {
+    "name": "A. Samet Solak"
+  },
   "a-sehid": {
     "name": "A. Şehid"
   },
@@ -89,6 +104,9 @@
   "a-tokul": {
     "name": "A.Tokul"
   },
+  "a-tsibulevskiy": {
+    "name": "A. Tsıbulevskıy"
+  },
   "a-turan-ozcerit": {
     "name": "A. Turan Özcerit"
   },
@@ -97,6 +115,18 @@
   },
   "abbas-basat": {
     "name": "Abbas Başat"
+  },
+  "abbas-mollaoglu": {
+    "name": "Abbas Mollaoğlu"
+  },
+  "abdulgafur-neft-calali": {
+    "name": "Abdülgafur Neft Çalalı"
+  },
+  "abdulhak-tekiner": {
+    "name": "Abdülhak Tekiner"
+  },
+  "abdulkadir-dagli": {
+    "name": "Abdulkadir Dağlı"
   },
   "abdulkadir-eryilmaz": {
     "name": "Abdülkadir Eryılmaz"
@@ -110,6 +140,12 @@
   "abdulkadir-yavuz-musa": {
     "name": "Abdulkadir Yavuz Musa"
   },
+  "abdullah-abdullahoglu": {
+    "name": "Abdullah Abdullahoğlu"
+  },
+  "abdullah-akbulut": {
+    "name": "Abdullah Akbulut"
+  },
   "abdullah-alan": {
     "name": "Abdullah Alan"
   },
@@ -119,11 +155,20 @@
   "abdullah-altiparmak": {
     "name": "Abdullah Altıparmak"
   },
+  "abdullah-asaf-atli": {
+    "name": "Abdullah Asaf Atlı"
+  },
+  "abdullah-aymaz": {
+    "name": "Abdullah Aymaz"
+  },
   "abdullah-cangaoglu": {
     "name": "Abdullah Çangaoğlu"
   },
   "abdullah-celik": {
     "name": "Abdullah Çelik"
+  },
+  "abdullah-celikkanat": {
+    "name": "Abdullah Çelikkanat"
   },
   "abdullah-demir": {
     "name": "Abdullah Demir"
@@ -133,6 +178,9 @@
   },
   "abdullah-dogan": {
     "name": "Abdullah Doğan"
+  },
+  "abdullah-eren": {
+    "name": "Abdullah Eren"
   },
   "abdullah-garib": {
     "name": "Abdullah Garib"
@@ -158,6 +206,9 @@
   "abdullah-necip": {
     "name": "Abdullah Necip"
   },
+  "abdullah-sancak": {
+    "name": "Abdullah Sancak"
+  },
   "abdullah-tarik": {
     "name": "Abdullah Tarık"
   },
@@ -176,6 +227,12 @@
   "abdurrahman-oguz": {
     "name": "Abdurrahman Oğuz"
   },
+  "abdurrahman-sahin": {
+    "name": "Abdurrahman Şahin"
+  },
+  "abdurrahman-selcuklu": {
+    "name": "Abdurrahman Selçuklu"
+  },
   "abidin-buyukkose": {
     "name": "Abidin Büyükköse"
   },
@@ -188,14 +245,26 @@
   "adem-arikanli": {
     "name": "Adem Arıkanlı"
   },
+  "adem-beyazit": {
+    "name": "Adem Beyazıt"
+  },
   "adnan-ak": {
     "name": "Adnan Ak"
   },
   "adnan-gul": {
     "name": "Adnan Gül"
   },
+  "adnan-soylemez": {
+    "name": "Adnan Söylemez"
+  },
   "adnan-ziyalar": {
     "name": "Adnan Ziyalar"
+  },
+  "aferin-ekberli": {
+    "name": "Aferin Ekberli"
+  },
+  "afra-dayi": {
+    "name": "Afra Dayı"
   },
   "ahmed-demirbilek": {
     "name": "Ahmed Demirbilek"
@@ -206,14 +275,26 @@
   "ahmet-akyuz": {
     "name": "Ahmet Akyüz"
   },
+  "ahmet-alp-altay": {
+    "name": "Ahmet Alp Altay"
+  },
   "ahmet-altincay": {
     "name": "Ahmet Altınçay"
+  },
+  "ahmet-arslan": {
+    "name": "Ahmet Arslan"
   },
   "ahmet-asar": {
     "name": "Ahmet Asar"
   },
+  "ahmet-bahadir": {
+    "name": "Ahmet Bahadır"
+  },
   "ahmet-binicioglu": {
     "name": "Ahmet Binicioğlu"
+  },
+  "ahmet-bugra": {
+    "name": "Ahmet Buğra"
   },
   "ahmet-cakir": {
     "name": "Ahmet Çakır"
@@ -224,14 +305,41 @@
   "ahmet-dindas": {
     "name": "Ahmet Dindaş"
   },
+  "ahmet-eren": {
+    "name": "Ahmet Eren"
+  },
   "ahmet-ertugrul": {
     "name": "Ahmet Ertuğrul"
+  },
+  "ahmet-eser": {
+    "name": "Ahmet Eser"
   },
   "ahmet-feyzi-kul": {
     "name": "Ahmet Feyzi Kul"
   },
+  "ahmet-gazioglu": {
+    "name": "Ahmet Gazioğlu"
+  },
   "ahmet-guncan": {
     "name": "Ahmet Güncan"
+  },
+  "ahmet-gunduz-akinci": {
+    "name": "Ahmet Gündüz Akıncı"
+  },
+  "ahmet-gunes": {
+    "name": "Ahmet Güneş"
+  },
+  "ahmet-hazar": {
+    "name": "Ahmet Hazar"
+  },
+  "ahmet-inan": {
+    "name": "Ahmet İnan"
+  },
+  "ahmet-isik": {
+    "name": "Ahmet Işık"
+  },
+  "ahmet-karenli": {
+    "name": "Ahmet Karenli"
   },
   "ahmet-kuru": {
     "name": "Ahmet Kuru"
@@ -248,11 +356,20 @@
   "ahmet-marasligil": {
     "name": "Ahmet Maraşlıgil"
   },
+  "ahmet-mercan": {
+    "name": "Ahmet Mercan"
+  },
   "ahmet-meric": {
     "name": "Ahmet Meriç"
   },
+  "ahmet-nazif-canoglu": {
+    "name": "Ahmet Nazif Canoğlu"
+  },
   "ahmet-necati-bigali": {
     "name": "Ahmet Necati Bigalı"
+  },
+  "ahmet-nedim": {
+    "name": "Ahmet Nedim"
   },
   "ahmet-ozer": {
     "name": "Ahmet Özer"
@@ -263,14 +380,35 @@
   "ahmet-sadik": {
     "name": "Ahmet Sadık"
   },
+  "ahmet-said-incekara": {
+    "name": "Ahmet Said İncekara"
+  },
+  "ahmet-selim-incekara": {
+    "name": "Ahmet Selim İncekara"
+  },
   "ahmet-seyfi": {
     "name": "Ahmet Seyfi"
   },
   "ahmet-suvarioglu": {
     "name": "Ahmet Süvarioğlu"
   },
+  "ahmet-tarik": {
+    "name": "Ahmet Tarık"
+  },
+  "ahmet-taskiran": {
+    "name": "Ahmet Taşkıran"
+  },
   "ahmet-tekin": {
     "name": "Ahmet Tekin"
+  },
+  "ahmet-urguplu": {
+    "name": "Ahmet Ürgüplü"
+  },
+  "ahmet-yildizhan": {
+    "name": "Ahmet Yıldızhan"
+  },
+  "ahmet-ziya-akingonul": {
+    "name": "Ahmet Ziya Akıngönül"
   },
   "akif-alacaoglu": {
     "name": "Akif Alacaoğlu"
@@ -287,6 +425,12 @@
   "alaaddin-dikmen": {
     "name": "Alaaddin Dikmen"
   },
+  "alaaddin-girgin": {
+    "name": "Alaaddin Girgin"
+  },
+  "alaeddin-hekim": {
+    "name": "Alâeddin Hekim"
+  },
   "alaeddin-mehmedoglu": {
     "name": "Alaeddin Mehmedoğlu"
   },
@@ -298,6 +442,12 @@
   },
   "ali-cavdar": {
     "name": "Ali Çavdar"
+  },
+  "ali-erkan-kavakli": {
+    "name": "Ali Erkan Kavaklı"
+  },
+  "ali-erkan-uguz": {
+    "name": "Ali Erkan Uğuz"
   },
   "ali-halid-aslanturk": {
     "name": "Ali Halid Aslantürk"
@@ -311,14 +461,23 @@
   "ali-haydar-polat": {
     "name": "Ali Haydar Polat"
   },
+  "ali-ihsan-koc": {
+    "name": "Ali İhsan Koç"
+  },
   "ali-irmak": {
     "name": "Ali Irmak"
   },
   "ali-kilic": {
     "name": "Ali Kılıç"
   },
+  "ali-kurtoglu": {
+    "name": "Ali Kurtoğlu"
+  },
   "ali-seyfeddin": {
     "name": "Ali Seyfeddin"
+  },
+  "ali-seyyar": {
+    "name": "Ali Seyyar"
   },
   "ali-tokul": {
     "name": "Ali Tokul"
@@ -326,11 +485,17 @@
   "ali-torun": {
     "name": "Ali Torun"
   },
+  "ali-uguz": {
+    "name": "Ali Uğuz"
+  },
   "ali-unal": {
     "name": "Ali Ünal"
   },
   "ali-unsal": {
     "name": "Ali Ünsal"
+  },
+  "ali-yayladag": {
+    "name": "Ali Yayladağ"
   },
   "alp-eren": {
     "name": "Alp Eren"
@@ -338,11 +503,23 @@
   "alparslan-dincer": {
     "name": "Alparslan Dinçer"
   },
+  "alpaslan-sancili": {
+    "name": "Alpaslan Sancılı"
+  },
   "alper-akyurek": {
     "name": "Alper Akyürek"
   },
   "alper-ciftci": {
     "name": "Alper Çiftçi"
+  },
+  "alperen-keskinkilic": {
+    "name": "Alperen Keskinkılıç"
+  },
+  "alptug-imamoglu": {
+    "name": "Alptuğ İmamoğlu"
+  },
+  "arif-akpinar": {
+    "name": "Arif Akpınar"
   },
   "arif-arslan": {
     "name": "Arif Arslan"
@@ -350,11 +527,20 @@
   "arif-aygun": {
     "name": "Arif Aygün"
   },
+  "arif-erdem": {
+    "name": "Arif Erdem"
+  },
   "arif-hikmet-sanli": {
     "name": "Arif Hikmet Şanlı"
   },
   "arif-isildar": {
     "name": "Arif Işıldar"
+  },
+  "arif-kocinali": {
+    "name": "Arif Koçinali"
+  },
+  "arif-osmanli": {
+    "name": "Arif Osmanlı"
   },
   "arif-ozer": {
     "name": "Arif Özer"
@@ -368,6 +554,9 @@
   "arslan-mayda": {
     "name": "Arslan Mayda"
   },
+  "arzu-cetin-ermis": {
+    "name": "Arzu Çetin Ermiş"
+  },
   "asaf-ataseven": {
     "name": "Asaf Ataseven"
   },
@@ -379,6 +568,9 @@
   },
   "asim-civici": {
     "name": "Asım Çivici"
+  },
+  "asim-guvenalp": {
+    "name": "Asım Güvenalp"
   },
   "asim-sarayli": {
     "name": "Asım Saraylı"
@@ -437,11 +629,20 @@
   "ayhan-yener-aykin": {
     "name": "Ayhan Yener Aykın"
   },
+  "ayhan-yilmaz": {
+    "name": "Ayhan Yılmaz"
+  },
+  "aylin-boz": {
+    "name": "Aylin Boz"
+  },
   "ayperi-durmus": {
     "name": "Ayperi Durmuş"
   },
   "ayse-ozturk": {
     "name": "Ayşe Öztürk"
+  },
+  "aysegul-aygun": {
+    "name": "Ayşegül Aygün"
   },
   "ayvaz-basaran": {
     "name": "Ayvaz Başaran"
@@ -455,6 +656,9 @@
   "b-indi": {
     "name": "B. İndi"
   },
+  "b-mumtaz-aydin": {
+    "name": "B. Mümtaz Aydın"
+  },
   "b-n": {
     "name": "B.N."
   },
@@ -466,6 +670,18 @@
   },
   "b-toprak": {
     "name": "B. Toprak"
+  },
+  "b-turgay-yalaniz": {
+    "name": "B. Turgay Yalanız"
+  },
+  "bahadir-can-gumussulu": {
+    "name": "Bahadır Can Gümüşsulu"
+  },
+  "bahadir-celik": {
+    "name": "Bahadır Çelik"
+  },
+  "bahri-senkal": {
+    "name": "Bahri Şenkal"
   },
   "bahtiyar-usakli": {
     "name": "Bahtiyar Uşaklı"
@@ -479,6 +695,9 @@
   "barbaros-aydin": {
     "name": "Barbaros Aydın"
   },
+  "baris-sevimli": {
+    "name": "Barış Sevimli"
+  },
   "baris-ugurlu": {
     "name": "Barış Uğurlu"
   },
@@ -488,14 +707,41 @@
   "bayram-yenikaya": {
     "name": "Bayram Yenikaya"
   },
+  "bayram-yerlikaya": {
+    "name": "Bayram Yerlikaya"
+  },
+  "bedirhan-altunay": {
+    "name": "Bedirhan Altunay"
+  },
   "bekir-cirak": {
     "name": "Bekir Çırak"
   },
   "bekir-hasanoglu": {
     "name": "Bekir Hasanoğlu"
   },
+  "bekir-karlik": {
+    "name": "Bekir Karlık"
+  },
   "bekir-solmaz": {
     "name": "Bekir Solmaz"
+  },
+  "bekir-yalaniz": {
+    "name": "Bekir Yalanız"
+  },
+  "besir-altun": {
+    "name": "Beşir Altun"
+  },
+  "betul-rana": {
+    "name": "Betül Rana"
+  },
+  "beyza-nur-karaduz": {
+    "name": "Beyza Nur Karadüz"
+  },
+  "beyzade-sahn": {
+    "name": "Beyzade Şahn"
+  },
+  "bilal-batmaz": {
+    "name": "Bilal Batmaz"
   },
   "bilal-ok": {
     "name": "Bilal OK"
@@ -508,6 +754,15 @@
   },
   "bilinmiyor": {
     "name": "Yazarı bilinmiyor"
+  },
+  "birol-aydogan": {
+    "name": "Birol Aydoğan"
+  },
+  "birol-kul": {
+    "name": "Birol Kul"
+  },
+  "birol-tek": {
+    "name": "Birol Tek"
   },
   "bugra-buyuk": {
     "name": "Buğra Büyük"
@@ -530,8 +785,20 @@
   "bunyamin-saygin": {
     "name": "Bünyamin Saygın"
   },
+  "burak-azaklili": {
+    "name": "Burak Azaklılı"
+  },
+  "burak-bahar": {
+    "name": "Burak Bahar"
+  },
+  "burak-bilal-bey": {
+    "name": "Burak Bilal Bey"
+  },
   "burak-guran": {
     "name": "Burak Güran"
+  },
+  "burak-ozgur": {
+    "name": "Burak Özgür"
   },
   "burhan-felek": {
     "name": "Burhan Felek"
@@ -539,11 +806,20 @@
   "burhan-goren": {
     "name": "Burhan Gören"
   },
+  "burhan-ispirli": {
+    "name": "Burhan İspirli"
+  },
+  "c-furkan-guler": {
+    "name": "C. Furkan Güler"
+  },
   "c-hamza-aydin": {
     "name": "C. Hamza Aydın"
   },
   "c-kemal-sumbul": {
     "name": "C. Kemal Sümbül"
+  },
+  "cagri-eren": {
+    "name": "Çağrı Eren"
   },
   "cahit-cetinkaya": {
     "name": "Cahit Çetinkaya"
@@ -551,17 +827,41 @@
   "can-akcan": {
     "name": "Can Akcan"
   },
+  "can-uyumlu": {
+    "name": "Can Uyumlu"
+  },
+  "canan-saba": {
+    "name": "Canan Saba"
+  },
+  "cavid-kasimli": {
+    "name": "Cavid Kasımlı"
+  },
+  "cavid-kasimli-abdullah-demir": {
+    "name": "Cavid Kasımlı - Abdullah Demir"
+  },
+  "cebrail-kocak": {
+    "name": "Cebrail Koçak"
+  },
   "celal-nasoglu": {
     "name": "Celal Nasoğlu"
   },
   "celaleddin-durusu": {
     "name": "Celaleddin Durusu"
   },
+  "cem-mert": {
+    "name": "Cem Mert"
+  },
   "cemal-bilgin": {
     "name": "Cemal Bilgin"
   },
   "cemal-dogan": {
     "name": "Cemal Doğan"
+  },
+  "cemal-inan": {
+    "name": "Cemal İnan"
+  },
+  "cemalettin-yazici": {
+    "name": "Cemalettin Yazıcı"
   },
   "cemil-demir": {
     "name": "Cemil Demir"
@@ -581,6 +881,9 @@
   "cetin-canayakin": {
     "name": "Çetin Canayakın"
   },
+  "cetin-mamus": {
+    "name": "Çetin Mamuş"
+  },
   "cetin-sungur": {
     "name": "Çetin Sungur"
   },
@@ -589,6 +892,9 @@
   },
   "cevdet-nergiz": {
     "name": "Cevdet Nergiz"
+  },
+  "cezmi-uzunoglu": {
+    "name": "Cezmi Uzunoğlu"
   },
   "cigdem-cakir": {
     "name": "Çiğdem Çakır"
@@ -614,8 +920,23 @@
   "cuneyt-eren": {
     "name": "Cüneyt Eren"
   },
+  "d-rumeysa-sezginer": {
+    "name": "D. Rumeysa Sezginer"
+  },
   "damlalar": {
     "name": "Damlalar"
+  },
+  "denis-b-patay": {
+    "name": "Denis B. Patay"
+  },
+  "dincer-erdinc": {
+    "name": "Dinçer Erdinç"
+  },
+  "dogan-demir": {
+    "name": "Doğan Demir"
+  },
+  "dogan-yucel": {
+    "name": "Doğan Yücel"
   },
   "duane-t-gish": {
     "name": "Duane T. Gish"
@@ -623,17 +944,26 @@
   "dundar-denizli": {
     "name": "Dündar Denizli"
   },
+  "dursun-demirtas": {
+    "name": "Dursun Demirtaş"
+  },
   "e-fethullah-halit": {
     "name": "E. Fethullah Halit"
   },
   "e-manisali": {
     "name": "E. Manisalı"
   },
+  "ebubekir-pasazade": {
+    "name": "Ebubekir Paşazâde"
+  },
   "edib-masuki": {
     "name": "Edib Maşuki"
   },
   "egemen-peker": {
     "name": "Egemen Peker"
+  },
+  "ekrem-yesilcayir": {
+    "name": "Ekrem Yeşilçayır"
   },
   "elbe-akmanoglu": {
     "name": "Elbe Akmanoğlu"
@@ -644,11 +974,23 @@
   "emin-manisali": {
     "name": "Emin Manisalı"
   },
+  "emin-osman-uygur": {
+    "name": "Emin Osman Uygur"
+  },
+  "emin-senoglu": {
+    "name": "Emin Şenoğlu"
+  },
   "emin-ugurlu": {
     "name": "Emin Uğurlu"
   },
   "emine-nebati": {
     "name": "Emine Nebati"
+  },
+  "emine-oran": {
+    "name": "Emine Oran"
+  },
+  "emrah-levent": {
+    "name": "Emrah Levent"
   },
   "enes-ayhan": {
     "name": "Enes Ayhan"
@@ -677,11 +1019,26 @@
   "ercan-adak": {
     "name": "Ercan Adak"
   },
+  "ercan-sakarya": {
+    "name": "Ercan Sakarya"
+  },
   "ercan-tunc": {
     "name": "Ercan Tunç"
   },
+  "ercan-yerli": {
+    "name": "Ercan Yerli"
+  },
+  "erdal-budak": {
+    "name": "Erdal Budak"
+  },
+  "erdal-goze": {
+    "name": "Erdal Göze"
+  },
   "erdem-yusufcuk": {
     "name": "Erdem Yusufçuk"
+  },
+  "erkan-acar": {
+    "name": "Erkan Acar"
   },
   "erkan-kose": {
     "name": "Erkan Köse"
@@ -695,20 +1052,47 @@
   "ersin-can": {
     "name": "Ersin Can"
   },
+  "ertugrul-deniz": {
+    "name": "Ertuğrul Deniz"
+  },
   "ertugrul-erdin": {
     "name": "Ertuğrul Erdin"
   },
   "ertugrul-kocaturk": {
     "name": "Ertuğrul Kocatürk"
   },
+  "ertugrul-orhan": {
+    "name": "Ertuğrul Orhan"
+  },
+  "ertugrul-osmanoglu": {
+    "name": "Ertuğrul Osmanoğlu"
+  },
+  "ertugrul-selcuklu": {
+    "name": "Ertuğrul Selçuklu"
+  },
   "erturk-yilmaz": {
     "name": "Ertürk Yılmaz"
+  },
+  "esat-arslan": {
+    "name": "Esat Arslan"
+  },
+  "esat-zafer": {
+    "name": "Esat Zafer"
   },
   "esma-guleryuz": {
     "name": "Esma Güleryüz"
   },
+  "ethem-gulluce": {
+    "name": "Ethem Güllüce"
+  },
   "etka-atak": {
     "name": "Etka Atak"
+  },
+  "eyup-nazir": {
+    "name": "Eyüp Nazır"
+  },
+  "eyup-pehlivan": {
+    "name": "Eyüp Pehlivan"
   },
   "f-cendel": {
     "name": "F. Cendel"
@@ -716,11 +1100,17 @@
   "f-kacar": {
     "name": "F.Kaçar"
   },
+  "f-osmanoglu": {
+    "name": "F. Osmanoğlu"
+  },
   "f-suleymanoglu": {
     "name": "F.Süleymanoğlu"
   },
   "fahreddin-g": {
     "name": "Fahreddin G"
+  },
+  "faik-kocadag": {
+    "name": "Faik Kocadağ"
   },
   "faik-ozkan": {
     "name": "Faik Özkan"
@@ -737,6 +1127,9 @@
   "farika-teymur": {
     "name": "Farika Teymur"
   },
+  "faruk-cetin": {
+    "name": "Faruk Çetin"
+  },
   "faruk-dinler": {
     "name": "Faruk Dinler"
   },
@@ -752,8 +1145,17 @@
   "faruk-oz": {
     "name": "Faruk Öz"
   },
+  "fatih-abasiyanik": {
+    "name": "Fatih Abasıyanık"
+  },
   "fatih-akarcali": {
     "name": "Fatih Akarcalı"
+  },
+  "fatih-alperen": {
+    "name": "Fatih Alperen"
+  },
+  "fatih-altun": {
+    "name": "Fatih Altun"
   },
   "fatih-bagcioglu": {
     "name": "Fatih Bağcıoğlu"
@@ -764,11 +1166,20 @@
   "fatih-caldiranli": {
     "name": "Fatih Çaldıranlı"
   },
+  "fatih-demirci": {
+    "name": "Fatih Demirci"
+  },
   "fatih-demirpence": {
     "name": "Fatih Demirpençe"
   },
   "fatih-donmez": {
     "name": "Fatih Dönmez"
+  },
+  "fatih-erzurumluoglu": {
+    "name": "Fatih Erzurumluoğlu"
+  },
+  "fatih-ferda": {
+    "name": "Fatih Ferda"
   },
   "fatih-karahisarli": {
     "name": "Fatih Karahisarlı"
@@ -779,14 +1190,26 @@
   "fatih-volkan": {
     "name": "Fatih Volkan"
   },
+  "fatma-ergene": {
+    "name": "Fatma Ergene"
+  },
+  "fatma-oren": {
+    "name": "Fatma Ören"
+  },
   "fazli-alperen": {
     "name": "Fazlı Alperen"
+  },
+  "ferat-genc": {
+    "name": "Ferat Genç"
   },
   "ferda-karadeniz": {
     "name": "Ferda Karadeniz"
   },
   "ferhat-armutcu": {
     "name": "Ferhat Armutçu"
+  },
+  "ferid-el-ensari": {
+    "name": "Ferid El-ensâri"
   },
   "fethi-goze": {
     "name": "Fethi Göze"
@@ -803,8 +1226,14 @@
   "filiz-gul": {
     "name": "Filiz Gül"
   },
+  "firat-celik": {
+    "name": "Fırat Çelik"
+  },
   "firat-kocol": {
     "name": "Fırat Koçol"
+  },
+  "fuad-canoglu": {
+    "name": "Fuad Canoğlu"
   },
   "fuat-bayramoglu": {
     "name": "Fuat Bayramoğlu"
@@ -815,11 +1244,35 @@
   "fuat-istanbullu": {
     "name": "Fuat İstanbullu"
   },
+  "furkan-aydiner": {
+    "name": "Furkan Aydıner"
+  },
+  "furkan-cetin": {
+    "name": "Furkan Çetin"
+  },
+  "furkan-demir": {
+    "name": "Furkan Demir"
+  },
+  "furkan-osmanoglu": {
+    "name": "Furkan Osmanoğlu"
+  },
   "furkan-s-yilmaz": {
     "name": "Furkan S. Yılmaz"
   },
+  "galip-cag": {
+    "name": "Galip Çağ"
+  },
   "galip-uzunca": {
     "name": "Galip Uzunca"
+  },
+  "gokalp-akyol": {
+    "name": "Gökalp Akyol"
+  },
+  "gokay-goktolga": {
+    "name": "Gökay Göktolga"
+  },
+  "gokcen-disci": {
+    "name": "Gökçen Dişçi"
   },
   "gokhan-aydin": {
     "name": "Gökhan Aydın"
@@ -841,6 +1294,9 @@
   },
   "gungor-uluhan": {
     "name": "Güngör Uluhan"
+  },
+  "h-arif-ustaoglu": {
+    "name": "H. Arif Ustaoğlu"
   },
   "h-bayraktar": {
     "name": "H. Bayraktar"
@@ -878,11 +1334,17 @@
   "h-ugru-arican": {
     "name": "H. Uğru Arıcan"
   },
+  "habip-balci": {
+    "name": "Habip Balcı"
+  },
   "haci-duran": {
     "name": "Hacı Duran"
   },
   "haci-luy": {
     "name": "Hacı Lüy"
+  },
+  "hadi-istek": {
+    "name": "Hâdi İstek"
   },
   "hakan-ak": {
     "name": "Hakan Ak"
@@ -923,6 +1385,12 @@
   "halil-kayhan": {
     "name": "Halil Kayhan"
   },
+  "halil-murad": {
+    "name": "Halil Murad"
+  },
+  "halil-simsek": {
+    "name": "Halil Şimşek"
+  },
   "halim-nalbant": {
     "name": "Halim Nalbant"
   },
@@ -956,11 +1424,20 @@
   "hamdi-iscan": {
     "name": "Hamdi İşcan"
   },
+  "hamdi-safa-sukur": {
+    "name": "Hamdi Safa Şükür"
+  },
+  "hamdi-sener": {
+    "name": "Hamdi Şener"
+  },
   "hamit-ispirlioglu": {
     "name": "Hamit İspirlioğlu"
   },
   "hamza-aydinli": {
     "name": "Hamza Aydınlı"
+  },
+  "hamza-ipek": {
+    "name": "Hamza İpek"
   },
   "harun-avci": {
     "name": "Harun Avcı"
@@ -968,17 +1445,41 @@
   "harun-bursali": {
     "name": "Harun Bursalı"
   },
+  "harun-cekic": {
+    "name": "Harun Çekiç"
+  },
   "harun-yuksel": {
     "name": "Harun Yüksel"
   },
+  "hasan-ahmet-gokce": {
+    "name": "Hasan Ahmet Gökçe"
+  },
   "hasan-akin": {
     "name": "Hasan Akın"
+  },
+  "hasan-ali-gunes": {
+    "name": "Hasan Ali Güneş"
+  },
+  "hasan-altinbasak": {
+    "name": "Hasan Altınbaşak"
+  },
+  "hasan-ayasun": {
+    "name": "Hasan Ayasun"
   },
   "hasan-aydinli": {
     "name": "Hasan Aydınlı"
   },
   "hasan-deniz": {
     "name": "Hasan Deniz"
+  },
+  "hasan-dogan": {
+    "name": "Hasan Doğan"
+  },
+  "hasan-erciyes": {
+    "name": "Hasan Erciyes"
+  },
+  "hasan-gul": {
+    "name": "Hasan Gül"
   },
   "hasan-ozguven": {
     "name": "Hasan Özgüven"
@@ -991,6 +1492,15 @@
   },
   "hasim-safak": {
     "name": "Haşim Şafak"
+  },
+  "hatice-kestioglu": {
+    "name": "Hatice Kestioğlu"
+  },
+  "hatice-yalcin": {
+    "name": "Hatice Yalçın"
+  },
+  "hayati-tarhan": {
+    "name": "Hayati Tarhan"
   },
   "hayreddin-tug": {
     "name": "Hayreddin Tuğ"
@@ -1009,6 +1519,9 @@
   },
   "hilal-acar": {
     "name": "Hilâl Acar"
+  },
+  "hilmi-celaloglu": {
+    "name": "Hilmi Celaloğlu"
   },
   "hilmi-kirlioglu": {
     "name": "Hilmi Kırlıoğlu"
@@ -1034,11 +1547,17 @@
   "huseyin-aygun": {
     "name": "Hüseyin Aygün"
   },
+  "huseyin-baycol": {
+    "name": "Hüseyin Bayçöl"
+  },
   "huseyin-demirbilek": {
     "name": "Hüseyin Demirbilek"
   },
   "huseyin-ergin": {
     "name": "Hüseyin Ergin"
+  },
+  "huseyin-karahan": {
+    "name": "Hüseyin Karahan"
   },
   "huseyin-odabasi": {
     "name": "Hüseyin Odabaşı"
@@ -1046,8 +1565,17 @@
   "huseyin-ozcan": {
     "name": "Hüseyin Özcan"
   },
+  "huseyin-ozdemir": {
+    "name": "Hüseyin Özdemir"
+  },
+  "huseyin-sait-kanibir": {
+    "name": "Hüseyin Sait Kanıbir"
+  },
   "huseyin-tobi": {
     "name": "Hüseyin Tobi"
+  },
+  "huseyin-ustunsoy": {
+    "name": "Hüseyin Üstünsoy"
   },
   "husrev-demirulus": {
     "name": "Hüsrev Demirulus"
@@ -1079,6 +1607,9 @@
   "ibrahim-ak": {
     "name": "İbrahim Ak"
   },
+  "ibrahim-bagci": {
+    "name": "İbrahim Bağcı"
+  },
   "ibrahim-cesur": {
     "name": "İbrahim Cesur"
   },
@@ -1100,6 +1631,9 @@
   "ibrahim-ozbek": {
     "name": "İbrahim Özbek"
   },
+  "ibrahim-ozturk": {
+    "name": "İbrahim Öztürk"
+  },
   "ibrahim-r-emiroglu": {
     "name": "İbrahim R. Emiroğlu"
   },
@@ -1108,6 +1642,12 @@
   },
   "ibrahim-tufekci": {
     "name": "İbrahim Tüfekçi"
+  },
+  "ibrahim-ugurlu": {
+    "name": "İbrahim Uğurlu"
+  },
+  "idris-dag": {
+    "name": "İdris Dağ"
   },
   "ihsan-comak": {
     "name": "İhsan Çomak"
@@ -1118,17 +1658,32 @@
   "ihsan-inal": {
     "name": "İhsan İnal"
   },
+  "ihsan-karacokak": {
+    "name": "İhsan Karaçokak"
+  },
   "ihsan-kose": {
     "name": "İhsan Köse"
+  },
+  "ihsan-omeroglu": {
+    "name": "İhsan Ömeroğlu"
   },
   "ihsan-sen": {
     "name": "İhsan Şen"
   },
+  "ilhami-selim": {
+    "name": "İlhami Selim"
+  },
   "ilhami-yalinpala": {
     "name": "İlhami Yalınpala"
   },
+  "ilhan-hasgur": {
+    "name": "İlhan Hasgür"
+  },
   "ilhan-hosgor": {
     "name": "İlhan Hoşgör"
+  },
+  "ilhan-isler": {
+    "name": "İlhan İşler"
   },
   "ilyas-bagci": {
     "name": "İlyas Bağcı"
@@ -1148,17 +1703,32 @@
   "irfan-piroglu": {
     "name": "İrfan Piroğlu"
   },
+  "irfan-sahin": {
+    "name": "İrfan Şahin"
+  },
   "irfan-sarsilmaz": {
     "name": "İrfan Sarsılmaz"
+  },
+  "irfan-uckun": {
+    "name": "İrfan Uçkun"
   },
   "irfan-ugurlu": {
     "name": "İrfan Uğurlu"
   },
+  "irfan-yilmaz": {
+    "name": "İrfan Yılmaz"
+  },
   "ismail-boyaci": {
     "name": "İsmail Boyacı"
   },
+  "ismail-colak": {
+    "name": "İsmail Çolak"
+  },
   "ismail-deniz": {
     "name": "İsmail Deniz"
+  },
+  "ismail-eren": {
+    "name": "İsmail Eren"
   },
   "ismail-eroglu": {
     "name": "İsmail Eroğlu"
@@ -1166,8 +1736,14 @@
   "ismail-gul": {
     "name": "İsmail Gül"
   },
+  "ismail-ilyas": {
+    "name": "İsmail İlyas"
+  },
   "ismail-kaleli": {
     "name": "İsmail  Kaleli"
+  },
+  "ismail-katgi": {
+    "name": "İsmail Katgı"
   },
   "ismail-ozer": {
     "name": "İsmail Özer"
@@ -1175,8 +1751,17 @@
   "ismail-sari": {
     "name": "İsmail Sarı"
   },
+  "ismail-soygenis": {
+    "name": "İsmail Soygeniş"
+  },
   "ismail-ugurlutas": {
     "name": "İsmail Uğurlutaş"
+  },
+  "ismail-uzun": {
+    "name": "İsmail Uzun"
+  },
+  "ismail-yavas": {
+    "name": "İsmail Yavaş"
   },
   "k-gulen": {
     "name": "K. Gülen"
@@ -1184,8 +1769,14 @@
   "k-polat": {
     "name": "K. Polat"
   },
+  "kaan-kerem": {
+    "name": "Kaan Kerem"
+  },
   "kadir-can": {
     "name": "Kadir Can"
+  },
+  "kadir-can-m-ramazanoglu": {
+    "name": "Kadir Can - M. Ramazanoğlu"
   },
   "kadir-namli": {
     "name": "Kadir Namlı"
@@ -1199,11 +1790,29 @@
   "kamil-koroglu": {
     "name": "Kamil Köroğlu"
   },
+  "kamil-memis": {
+    "name": "Kamil Memiş"
+  },
+  "kamsat-ospanova": {
+    "name": "Kamşat Ospanova"
+  },
+  "kaptan-murat-celebi": {
+    "name": "Kaptan Murat Çelebi"
+  },
   "katade-dogru": {
     "name": "Katade Doğru"
   },
+  "kaya-emiroglu": {
+    "name": "Kaya Emiroğlu"
+  },
   "kemal-bayraktar": {
     "name": "Kemal Bayraktar"
+  },
+  "kemal-ezgin": {
+    "name": "Kemal Ezgin"
+  },
+  "kemal-serce": {
+    "name": "Kemal Serçe"
   },
   "kemal-sumbul": {
     "name": "Kemal Sümbül"
@@ -1216,6 +1825,27 @@
   },
   "kenan-dildar": {
     "name": "Kenan Dildar"
+  },
+  "kenan-gocoglu": {
+    "name": "Kenan Göçoğlu"
+  },
+  "kenan-guzel": {
+    "name": "Kenan Güzel"
+  },
+  "keriman-ayvaz": {
+    "name": "Keriman Ayvaz"
+  },
+  "kevser-yenel": {
+    "name": "Kevser Yenel"
+  },
+  "kibar-ayaydin": {
+    "name": "Kibar Ayaydın"
+  },
+  "kursat-solak": {
+    "name": "Kürşat Solak"
+  },
+  "kursat-yaman": {
+    "name": "Kürşat Yaman"
   },
   "kurtulus-yildiz": {
     "name": "Kurtuluş Yıldız"
@@ -1253,6 +1883,9 @@
   "m-ali-halid": {
     "name": "M. Ali Halid"
   },
+  "m-ali-kaslioglu": {
+    "name": "M. Ali Kaşlıoğlu"
+  },
   "m-ali-kulat": {
     "name": "M. Ali Kulat"
   },
@@ -1268,8 +1901,17 @@
   "m-asaf-ugur": {
     "name": "M. Asaf Uğur"
   },
+  "m-asim-atli": {
+    "name": "M. Asım Atlı"
+  },
   "m-ayvali": {
     "name": "M. Ayvalı"
+  },
+  "m-bahadir-dorduncu": {
+    "name": "M. Bahadır Dördüncü"
+  },
+  "m-bayram-celik": {
+    "name": "M. Bayram Çelik"
   },
   "m-can": {
     "name": "M. Can"
@@ -1286,8 +1928,14 @@
   "m-dogan-er": {
     "name": "M. Doğan Er"
   },
+  "m-emin": {
+    "name": "M. Emin"
+  },
   "m-emin-arslan": {
     "name": "M.Emin  Arslan"
+  },
+  "m-emin-celebi": {
+    "name": "M. Emin Çelebi"
   },
   "m-ensar-derin": {
     "name": "M. Ensar Derin"
@@ -1346,6 +1994,9 @@
   "m-nur-pakdemirli": {
     "name": "M.Nur Pakdemirli"
   },
+  "m-omer-kutlu": {
+    "name": "M. Ömer Kutlu"
+  },
   "m-pak": {
     "name": "M.Pak"
   },
@@ -1367,6 +2018,9 @@
   "m-s-bal": {
     "name": "M. S. Bal"
   },
+  "m-sacid-arvasi": {
+    "name": "M. Sacid Arvasi"
+  },
   "m-sacit-arvasi": {
     "name": "M. Sacit Arvasi"
   },
@@ -1376,11 +2030,26 @@
   "m-sahin-ort": {
     "name": "M. Şahin Ort"
   },
+  "m-said-guven": {
+    "name": "M. Said Güven"
+  },
+  "m-said-turkoglu": {
+    "name": "M. Said Türkoğlu"
+  },
   "m-sami-polatoz": {
     "name": "M. Sami Polatöz"
   },
+  "m-sefik-ozturk": {
+    "name": "M. Şefik Öztürk"
+  },
   "m-selcuk-cetin": {
     "name": "M.Selçuk Çetin"
+  },
+  "m-sitki-aras": {
+    "name": "M. Sıtkı Aras"
+  },
+  "m-ubeyde-can": {
+    "name": "M. Ubeyde Can"
   },
   "m-uftade": {
     "name": "M. Üftade"
@@ -1406,14 +2075,26 @@
   "m-yusuf-caglayan": {
     "name": "M. Yusuf Çağlayan"
   },
+  "m-zakir-sular": {
+    "name": "M. Zakir Sular"
+  },
   "mahir-bedraka": {
     "name": "Mahir Bedraka"
+  },
+  "mahmut-aydin": {
+    "name": "Mahmut Aydın"
   },
   "mahmut-cebi": {
     "name": "Mahmut Çebi"
   },
+  "mahmut-celiker": {
+    "name": "Mahmut Çeliker"
+  },
   "mahmut-cetin": {
     "name": "Mahmut Çetin"
+  },
+  "mahmut-egeli": {
+    "name": "Mahmut Egeli"
   },
   "mahmut-erol": {
     "name": "Mahmut Erol"
@@ -1423,6 +2104,9 @@
   },
   "mahmut-uludag": {
     "name": "Mahmut Uludağ"
+  },
+  "mahmut-veziroglu": {
+    "name": "Mahmut Veziroğlu"
   },
   "mehmed-akif": {
     "name": "Mehmed Akif"
@@ -1436,8 +2120,17 @@
   "mehmed-sami-polatoz": {
     "name": "Mehmed Sami Polatöz"
   },
+  "mehmet-adak": {
+    "name": "Mehmet Adak"
+  },
+  "mehmet-adiyaman": {
+    "name": "Mehmet Adıyaman"
+  },
   "mehmet-akar": {
     "name": "Mehmet Akar"
+  },
+  "mehmet-akbas": {
+    "name": "Mehmet Akbaş"
   },
   "mehmet-akif-baysal": {
     "name": "Mehmet Akif Baysal"
@@ -1448,6 +2141,9 @@
   "mehmet-ali-ozturk": {
     "name": "Mehmet Ali Öztürk"
   },
+  "mehmet-altan": {
+    "name": "Mehmet Altan"
+  },
   "mehmet-arslan": {
     "name": "Mehmet Arslan"
   },
@@ -1457,17 +2153,41 @@
   "mehmet-aydinli": {
     "name": "Mehmet Aydınlı"
   },
+  "mehmet-batur": {
+    "name": "Mehmet Batur"
+  },
   "mehmet-bayrak": {
     "name": "Mehmet Bayrak"
+  },
+  "mehmet-bilben": {
+    "name": "Mehmet Bilben"
+  },
+  "mehmet-bozkir": {
+    "name": "Mehmet Bozkır"
   },
   "mehmet-buharali": {
     "name": "Mehmet Buharalı"
   },
+  "mehmet-camalan": {
+    "name": "Mehmet Camalan"
+  },
   "mehmet-caner": {
     "name": "Mehmet Caner"
   },
+  "mehmet-celik": {
+    "name": "Mehmet Çelik"
+  },
+  "mehmet-cem": {
+    "name": "Mehmet Cem"
+  },
+  "mehmet-cem-golo": {
+    "name": "Mehmet Cem Golo"
+  },
   "mehmet-cengiz": {
     "name": "Mehmet Cengiz"
+  },
+  "mehmet-cicek": {
+    "name": "Mehmet Çiçek"
   },
   "mehmet-cihanoglu": {
     "name": "Mehmet Cihanoğlu"
@@ -1481,20 +2201,32 @@
   "mehmet-demircan": {
     "name": "Mehmet Demircan"
   },
+  "mehmet-dogan": {
+    "name": "Mehmet Doğan"
+  },
   "mehmet-emin-aslan": {
     "name": "Mehmet Emin Aslan"
   },
   "mehmet-emin-hamdi": {
     "name": "Mehmet Emin Hamdi"
   },
+  "mehmet-emin-kanmaz": {
+    "name": "Mehmet Emin Kanmaz"
+  },
   "mehmet-emiroglu": {
     "name": "Mehmet Emiroğlu"
+  },
+  "mehmet-erdem": {
+    "name": "Mehmet Erdem"
   },
   "mehmet-erdogan": {
     "name": "Mehmet Erdoğan"
   },
   "mehmet-ersoy": {
     "name": "Mehmet Ersoy"
+  },
+  "mehmet-gulgonul": {
+    "name": "Mehmet Gülgönül"
   },
   "mehmet-gunduz": {
     "name": "Mehmet Gündüz"
@@ -1511,6 +2243,9 @@
   "mehmet-kanar": {
     "name": "Mehmet Kanar"
   },
+  "mehmet-kara": {
+    "name": "Mehmet Kara"
+  },
   "mehmet-koylu": {
     "name": "Mehmet Köylü"
   },
@@ -1519,6 +2254,15 @@
   },
   "mehmet-mertek": {
     "name": "Mehmet Mertek"
+  },
+  "mehmet-mutlu": {
+    "name": "Mehmet Mutlu"
+  },
+  "mehmet-necip-gumushanevi": {
+    "name": "Mehmet Necip Gümüşhânevi"
+  },
+  "mehmet-nur-karageci": {
+    "name": "Mehmet Nur Karageçi"
   },
   "mehmet-oguz": {
     "name": "Mehmet Oğuz"
@@ -1538,8 +2282,17 @@
   "mehmet-ramazanoglu": {
     "name": "Mehmet Ramazanoğlu"
   },
+  "mehmet-renkoglu": {
+    "name": "Mehmet Renkoğlu"
+  },
   "mehmet-sabih-aksoy": {
     "name": "Mehmet Sabih Aksoy"
+  },
+  "mehmet-sahin": {
+    "name": "Mehmet Şahin"
+  },
+  "mehmet-said-mutlu": {
+    "name": "Mehmet Said Mutlu"
   },
   "mehmet-sami-polatoz": {
     "name": "Mehmet Sami Polatöz"
@@ -1556,11 +2309,23 @@
   "mehmet-sucu": {
     "name": "Mehmet Sucu"
   },
+  "mehmet-sultan": {
+    "name": "Mehmet Sultan"
+  },
   "mehmet-tahiroglu": {
     "name": "Mehmet Tahiroğlu"
   },
   "mehmet-yale": {
     "name": "Mehmet Yâle"
+  },
+  "melek-altun": {
+    "name": "Melek Altun"
+  },
+  "melih-asim": {
+    "name": "Melih Asım"
+  },
+  "melih-cubuklu-zulfe-eyles": {
+    "name": "Melih Çubuklu - Zülfe Eyleş"
   },
   "melih-yalcineli": {
     "name": "Melih Yalçıneli"
@@ -1574,11 +2339,17 @@
   "mesut-akca": {
     "name": "Mesut Akça"
   },
+  "mesut-akinci": {
+    "name": "Mesut Akıncı"
+  },
   "mesut-dogan": {
     "name": "Mesut Doğan"
   },
   "mesut-kalfa": {
     "name": "Mesut Kalfa"
+  },
+  "mesut-mizrak": {
+    "name": "Mesut Mızrak"
   },
   "mesut-ozel": {
     "name": "Mesut Özel"
@@ -1598,20 +2369,44 @@
   "metin-n-cakan": {
     "name": "Metin N. Çakan"
   },
+  "metin-okumus": {
+    "name": "Metin Okumuş"
+  },
   "metin-oztoprak": {
     "name": "Metin Öztoprak"
   },
   "metin-reis": {
     "name": "Metin Reis"
   },
+  "metin-topkaraoglu": {
+    "name": "Metin Topkaraoğlu"
+  },
+  "mikail-dogan": {
+    "name": "Mikail Doğan"
+  },
   "mikail-soylemez": {
     "name": "Mikail Söylemez"
+  },
+  "mirac-bekdemir": {
+    "name": "Mirac Bekdemir"
+  },
+  "mirkena-ozer": {
+    "name": "Mirkena Özer"
   },
   "muammer-gokcin": {
     "name": "Muammer Gökçin"
   },
   "muammer-ozhan": {
     "name": "Muammer Özhan"
+  },
+  "muammer-ozturk": {
+    "name": "Muammer Öztürk"
+  },
+  "muammer-turk": {
+    "name": "Muammer Türk"
+  },
+  "mucteba-muezzinoglu": {
+    "name": "Mücteba Müezzinoğlu"
   },
   "mufit-ugur": {
     "name": "Mufit Uğur"
@@ -1631,14 +2426,29 @@
   "muhammed-demirbilek": {
     "name": "Muhammed Demirbilek"
   },
+  "muhammed-emin": {
+    "name": "Muhammed Emin"
+  },
   "muhammed-mertek": {
     "name": "Muhammed Mertek"
+  },
+  "muhammed-nebi-doganay": {
+    "name": "Muhammed Nebi Doğanay"
+  },
+  "muhammed-nur-sarac": {
+    "name": "Muhammed Nur Saraç"
   },
   "muhammed-ramazanoglu": {
     "name": "Muhammed Ramazanoğlu"
   },
+  "muhammed-tunc": {
+    "name": "Muhammed Tunç"
+  },
   "muhammed-uzun": {
     "name": "Muhammed Uzun"
+  },
+  "muhammet-balsoy": {
+    "name": "Muhammet Balsoy"
   },
   "muhammet-mertek": {
     "name": "Muhammet Mertek"
@@ -1652,6 +2462,9 @@
   "muharren-yildiz": {
     "name": "Muharren Yıldız"
   },
+  "muhittin-akgul": {
+    "name": "Muhittin Akgül"
+  },
   "muhsin-bozkurt": {
     "name": "Muhsin Bozkurt"
   },
@@ -1661,11 +2474,35 @@
   "mujdat-ozkan": {
     "name": "Müjdat Özkan"
   },
+  "mumtaz-aydin": {
+    "name": "Mümtaz Aydın"
+  },
+  "munevver-elif-isman": {
+    "name": "Münevver Elif İsman"
+  },
+  "murad-muhsin": {
+    "name": "Murad Muhsin"
+  },
+  "murad-nebiyev": {
+    "name": "Murad Nebiyev"
+  },
+  "murat-duman": {
+    "name": "Murat Duman"
+  },
   "murat-kaplan": {
     "name": "Murat Kaplan"
   },
   "murat-kasap": {
     "name": "Murat Kasap"
+  },
+  "murat-kaya": {
+    "name": "Murat Kaya"
+  },
+  "murat-kuscu": {
+    "name": "Murat Kuşçu"
+  },
+  "murat-yasar": {
+    "name": "Murat Yaşar"
   },
   "murat-yildirim": {
     "name": "Murat Yıldırım"
@@ -1676,17 +2513,38 @@
   "murteza-ozdemir": {
     "name": "Murteza Özdemir"
   },
+  "musa-bagrac": {
+    "name": "Musa Bağraç"
+  },
+  "musa-ermis": {
+    "name": "Musa Ermiş"
+  },
   "musa-erol": {
     "name": "Musa Erol"
   },
   "musa-hop": {
     "name": "Musa Hop"
   },
+  "musa-hub": {
+    "name": "Musa Hub"
+  },
   "musa-saracoglu": {
     "name": "Musa Saraçoğlu"
   },
+  "musa-yasaroglu": {
+    "name": "Musa Yaşaroğlu"
+  },
+  "musap-korkmaz": {
+    "name": "Musap Korkmaz"
+  },
   "mustafa-akcay": {
     "name": "Mustafa Akçay"
+  },
+  "mustafa-akdag": {
+    "name": "Mustafa Akdağ"
+  },
+  "mustafa-akyol": {
+    "name": "Mustafa Akyol"
   },
   "mustafa-akyurek": {
     "name": "Mustafa Akyürek"
@@ -1697,14 +2555,35 @@
   "mustafa-araci": {
     "name": "Mustafa Aracı"
   },
+  "mustafa-arslan": {
+    "name": "Mustafa Arslan"
+  },
   "mustafa-atiker": {
     "name": "Mustafa Atiker"
+  },
+  "mustafa-bagdatli": {
+    "name": "Mustafa Bağdatlı"
+  },
+  "mustafa-cakmak": {
+    "name": "Mustafa Çakmak"
+  },
+  "mustafa-celik": {
+    "name": "Mustafa Çelik"
   },
   "mustafa-erdemir": {
     "name": "Mustafa Erdemir"
   },
+  "mustafa-erdemli": {
+    "name": "Mustafa Erdemli"
+  },
+  "mustafa-ferit": {
+    "name": "Mustafa Ferit"
+  },
   "mustafa-gumus": {
     "name": "Mustafa Gümüş"
+  },
+  "mustafa-hotamis": {
+    "name": "Mustafa Hotamış"
   },
   "mustafa-karlidag": {
     "name": "Mustafa Karlıdağ"
@@ -1718,20 +2597,38 @@
   "mustafa-necmigil": {
     "name": "Mustafa Necmigil"
   },
+  "mustafa-nutku": {
+    "name": "Mustafa Nutku"
+  },
   "mustafa-oguzhan": {
     "name": "Mustafa Oğuzhan"
   },
   "mustafa-salgin": {
     "name": "Mustafa Salgın"
   },
+  "mustafa-sems": {
+    "name": "Mustafa Şems"
+  },
   "mustafa-seyda": {
     "name": "Mustafa Seyda"
+  },
+  "mustafa-tabanli": {
+    "name": "Mustafa Tabanlı"
   },
   "mustafa-temiz": {
     "name": "Mustafa Temiz"
   },
+  "mustafa-tolunoglu": {
+    "name": "Mustafa Tolunoğlu"
+  },
+  "mustafa-torun": {
+    "name": "Mustafa Torun"
+  },
   "mustafa-uftadeoglu": {
     "name": "Mustafa Üftadeoğlu"
+  },
+  "mustafa-y-nutku": {
+    "name": "Mustafa Y. Nutku"
   },
   "mustafa-yigit": {
     "name": "Mustafa Yiğit"
@@ -1753,6 +2650,12 @@
   },
   "muvaffak-ayvaz": {
     "name": "Muvaffak Ayvaz"
+  },
+  "muvaffak-muharrir": {
+    "name": "Muvaffak Muharrir"
+  },
+  "muzaffer-tasyurek": {
+    "name": "Muzaffer Taşyürek"
   },
   "muzaffer-yolcu": {
     "name": "Muzaffer Yolcu"
@@ -1787,11 +2690,17 @@
   "naci-gumus": {
     "name": "Naci Gümüş"
   },
+  "nagihan-yildiz": {
+    "name": "Nagihan Yıldız"
+  },
   "naim-resid": {
     "name": "Naim Reşid"
   },
   "naim-resitoglu": {
     "name": "Naim Reşitoğlu"
+  },
+  "nazif-baki-akad": {
+    "name": "Nazif Baki Akad"
   },
   "nazif-cetin": {
     "name": "Nazif Çetin"
@@ -1799,8 +2708,17 @@
   "nazim-altas": {
     "name": "Nazım Altaş"
   },
+  "nazim-intepe": {
+    "name": "Nazım İntepe"
+  },
   "nazim-turkoglu": {
     "name": "Nazım Türkoğlu"
+  },
+  "nebi-ilker-sevim-safvet-senih": {
+    "name": "Nebi İlker Sevim - Safvet Senîh"
+  },
+  "nebil-ark": {
+    "name": "Nebil Ark"
   },
   "necip-yildiz": {
     "name": "Necip Yıldız"
@@ -1814,11 +2732,20 @@
   "necmi-gokay": {
     "name": "Necmi Gökay"
   },
+  "nedim-kaya": {
+    "name": "Nedim Kaya"
+  },
+  "nedim-mahiroglu": {
+    "name": "Nedim Mahiroğlu"
+  },
   "nedim-selcuk": {
     "name": "Nedim Selçuk"
   },
   "nedim-yilmaz": {
     "name": "Nedim Yılmaz"
+  },
+  "neriman-duzyol": {
+    "name": "Neriman Düzyol"
   },
   "nesrin-bilkan": {
     "name": "Nesrin Bilkan"
@@ -1838,8 +2765,29 @@
   "nilgun-ozcan": {
     "name": "Nilgün Özcan"
   },
+  "nimet-bayraktar": {
+    "name": "Nimet Bayraktar"
+  },
+  "niyazi-sanli": {
+    "name": "Niyazi Sanlı"
+  },
   "nizamaddin-karaahmetogullari": {
     "name": "Nizamaddin Karaahmetoğulları"
+  },
+  "nizamettin-yildiz": {
+    "name": "Nizamettin Yıldız"
+  },
+  "nuh-ozdin": {
+    "name": "Nuh Özdin"
+  },
+  "numan-erciyes": {
+    "name": "Numan Erciyes"
+  },
+  "numan-sariyazi": {
+    "name": "Numan Sarıyazı"
+  },
+  "numan-turkoglu": {
+    "name": "Numan Türkoğlu"
   },
   "numan-yigiter": {
     "name": "Numan Yiğiter"
@@ -1874,6 +2822,9 @@
   "o-fahri-osmanoglu": {
     "name": "Ö.Fahri Osmanoğlu"
   },
+  "o-faruk-gulderen": {
+    "name": "Ö. Faruk Gülderen"
+  },
   "o-faruk-noyan": {
     "name": "Ö. Faruk Noyan"
   },
@@ -1895,14 +2846,29 @@
   "o-z-karagoz": {
     "name": "O.Z. Karagöz"
   },
+  "olgun-atli": {
+    "name": "Olgun Atlı"
+  },
   "omer-a-ergi": {
     "name": "Ömer A. Ergi"
+  },
+  "omer-altuntas": {
+    "name": "Ömer Altuntaş"
   },
   "omer-arifagaoglu": {
     "name": "Ömer Arifağaoğlu"
   },
+  "omer-arifoglu": {
+    "name": "Ömer Arifoğlu"
+  },
   "omer-arikaya": {
     "name": "Ömer Arıkaya"
+  },
+  "omer-caglar-latif": {
+    "name": "Ömer Çağlar Latif"
+  },
+  "omer-cakir": {
+    "name": "Ömer Çakır"
   },
   "omer-caliskan": {
     "name": "Ömer Çalışkan"
@@ -1913,11 +2879,23 @@
   "omer-cenker-ilicali": {
     "name": "Ömer Cenker Ilıcalı"
   },
+  "omer-d-ikramoglu": {
+    "name": "Ömer D. İkramoğlu"
+  },
+  "omer-dadasoglu": {
+    "name": "Ömer Dadaşoğlu"
+  },
   "omer-faruk-akinci": {
     "name": "Ömer Faruk Akıncı"
   },
+  "omer-faruk-aydin": {
+    "name": "Ömer Faruk Aydın"
+  },
   "omer-faruk-eser": {
     "name": "Ömer Faruk Eser"
+  },
+  "omer-faruk-noyan": {
+    "name": "Ömer Faruk Noyan"
   },
   "omer-faruk-ozbey": {
     "name": "Ömer Faruk Özbey"
@@ -1925,8 +2903,14 @@
   "omer-faruk-sahin": {
     "name": "Ömer Faruk Şahin"
   },
+  "omer-fatih-celik": {
+    "name": "Ömer Fatih Çelik"
+  },
   "omer-karaman": {
     "name": "Ömer Karaman"
+  },
+  "omer-kerimoglu": {
+    "name": "Ömer Kerimoğlu"
   },
   "omer-kirklar": {
     "name": "Ömer Kırklar"
@@ -1952,8 +2936,14 @@
   "omer-turkoglu": {
     "name": "Ömer Türkoğlu"
   },
+  "omer-yilmaz": {
+    "name": "Ömer Yılmaz"
+  },
   "omer-yurekli": {
     "name": "Ömer Yürekli"
+  },
+  "omur-ozturk": {
+    "name": "Ömür Öztürk"
   },
   "orhan-atalay": {
     "name": "Orhan Atalay"
@@ -1961,8 +2951,17 @@
   "orhan-azeri": {
     "name": "Orhan Azeri"
   },
+  "orhan-eker": {
+    "name": "Orhan Eker"
+  },
   "orhan-kirac": {
     "name": "Orhan Kıraç"
+  },
+  "orhan-koray": {
+    "name": "Orhan Koray"
+  },
+  "orhan-tek": {
+    "name": "Orhan Tek"
   },
   "oruc-nefer": {
     "name": "Oruç Nefer"
@@ -1976,6 +2975,12 @@
   "osman-cekic": {
     "name": "Osman Çekiç"
   },
+  "osman-erciyes": {
+    "name": "Osman Erciyes"
+  },
+  "osman-karadeniz": {
+    "name": "Osman Karadeniz"
+  },
   "osman-karagoz": {
     "name": "Osman Karagöz"
   },
@@ -1984,6 +2989,15 @@
   },
   "osman-kucukmehmedoglu": {
     "name": "Osman Küçükmehmedoğlu"
+  },
+  "osman-nuri-hosdogdu": {
+    "name": "Osman Nuri Hoşdoğdu"
+  },
+  "osman-nuri-suzen": {
+    "name": "Osman Nuri Suzen"
+  },
+  "osman-oral": {
+    "name": "Osman Oral"
   },
   "osman-ozkaragoz": {
     "name": "Osman Özkaragöz"
@@ -1997,11 +3011,20 @@
   "osman-simsek": {
     "name": "Osman Şimşek"
   },
+  "osman-suzen": {
+    "name": "Osman Süzen"
+  },
+  "osman-tarik-gultek": {
+    "name": "Osman Tarık Gültek"
+  },
   "ovgu-atalay": {
     "name": "Övgü Atalay"
   },
   "paul-ernest-adolphe": {
     "name": "Paul Ernest Adolphe"
+  },
+  "pinar-celik": {
+    "name": "Pınar Çelik"
   },
   "polat-has": {
     "name": "Polat Has"
@@ -2021,11 +3044,20 @@
   "raif-rustemov": {
     "name": "Raif Rüstemov"
   },
+  "ramazan-balci": {
+    "name": "Ramazan Balcı"
+  },
   "ramazan-berk": {
     "name": "Ramazan Berk"
   },
+  "ramazan-beyoglu": {
+    "name": "Ramazan Beyoğlu"
+  },
   "ramazan-bilgin": {
     "name": "Ramazan Bilgin"
+  },
+  "ramazan-cakir": {
+    "name": "Ramazan Çakır"
   },
   "ramazan-kerpeten": {
     "name": "Ramazan Kerpeten"
@@ -2042,6 +3074,9 @@
   "ramiz-gulen": {
     "name": "Ramiz Gülen"
   },
+  "rana-gul": {
+    "name": "Rana Gül"
+  },
   "rasih-caglar": {
     "name": "Rasih Çağlar"
   },
@@ -2051,8 +3086,29 @@
   "recep-deniz": {
     "name": "Recep Deniz"
   },
+  "recep-sahin": {
+    "name": "Recep Şahin"
+  },
+  "recep-sukru-gungor": {
+    "name": "Recep Şükrü Güngör"
+  },
+  "recep-vanli": {
+    "name": "Recep Vanlı"
+  },
+  "recep-vernez": {
+    "name": "Recep Vernez"
+  },
+  "reha-yilmaz": {
+    "name": "Reha Yılmaz"
+  },
+  "remzi-meziroglu": {
+    "name": "Remzi Meziroğlu"
+  },
   "resit-haylamaz": {
     "name": "Reşit Haylamaz"
+  },
+  "ridvan-bircicek": {
+    "name": "Rıdvan Birçiçek"
   },
   "ridvan-ozel": {
     "name": "Rıdvan Özel"
@@ -2068,6 +3124,12 @@
   },
   "riza-yuce-sever": {
     "name": "Rıza Yüce Sever"
+  },
+  "roshdi-rashed": {
+    "name": "Roshdi Rashed"
+  },
+  "ruhi-eris": {
+    "name": "Ruhi Eriş"
   },
   "s-altunhilal": {
     "name": "S. Altunhilal"
@@ -2092,6 +3154,9 @@
   },
   "s-enes-cakir": {
     "name": "S. Enes Çakır"
+  },
+  "s-m-erdogan": {
+    "name": "S. M. Erdoğan"
   },
   "s-mehmet-uysal": {
     "name": "Ş.Mehmet Uysal"
@@ -2132,6 +3197,12 @@
   "saban-pirincci": {
     "name": "Şaban Pirinçci"
   },
+  "sacide-bayraktar": {
+    "name": "Sacide Bayraktar"
+  },
+  "sacit-arvasi": {
+    "name": "Sacit Arvasi"
+  },
   "sadi-bilgic": {
     "name": "Sadi Bilgiç"
   },
@@ -2141,8 +3212,17 @@
   "sadi-kirmizi": {
     "name": "Şadi Kırmızı"
   },
+  "sadik-f-harmanci": {
+    "name": "Sadık F. Harmancı"
+  },
   "sadik-marasli": {
     "name": "Sadık Maraşlı"
+  },
+  "safa-secilmis": {
+    "name": "Safa Seçilmiş"
+  },
+  "safak-ozturk": {
+    "name": "Şafak Öztürk"
   },
   "safvet-ay": {
     "name": "Safvet Ay"
@@ -2150,20 +3230,41 @@
   "safvet-senih": {
     "name": "Safvet Senih"
   },
+  "sahabettin-harput": {
+    "name": "Şahabettin Harput"
+  },
   "sahin-akkaya": {
     "name": "Şahin Akkaya"
   },
   "sahin-cakir": {
     "name": "Şahin Çakır"
   },
+  "sahin-enes": {
+    "name": "Şahin Enes"
+  },
   "said-elmas": {
     "name": "Said Elmas"
+  },
+  "said-guven": {
+    "name": "Said Güven"
+  },
+  "said-guzel": {
+    "name": "Said Güzel"
   },
   "said-sahin": {
     "name": "Said Şahin"
   },
   "saim-ari": {
     "name": "Saim Arı"
+  },
+  "sait-simsek": {
+    "name": "Sait Şimşek"
+  },
+  "sait-toprak": {
+    "name": "Sait Toprak"
+  },
+  "sakir-aslan": {
+    "name": "Şakir Aslan"
   },
   "salih-adem": {
     "name": "Salih Adem"
@@ -2183,8 +3284,17 @@
   "salih-demiraylar": {
     "name": "Salih Demiraylar"
   },
+  "salih-demirci": {
+    "name": "Salih Demirci"
+  },
+  "salih-lutfullah": {
+    "name": "Salih Lütfullah"
+  },
   "salih-riza-sayin": {
     "name": "Salih Rıza Sayın"
+  },
+  "salih-seref-duran": {
+    "name": "Salih Şeref Duran"
   },
   "salih-topaloglu": {
     "name": "Salih Topaloğlu"
@@ -2192,11 +3302,20 @@
   "salih-tuncay": {
     "name": "Salih Tuncay"
   },
+  "salih-uyar": {
+    "name": "Salih Uyar"
+  },
   "salih-yucel": {
     "name": "Salih Yücel"
   },
   "salih-zafer": {
     "name": "Salih Zafer"
+  },
+  "salim-ayduz": {
+    "name": "Salim Aydüz"
+  },
+  "salim-yaman": {
+    "name": "Salim Yaman"
   },
   "sami-polatoz": {
     "name": "Sami Polatöz"
@@ -2210,14 +3329,26 @@
   "sedat-demirtas": {
     "name": "Sedat Demirtaş"
   },
+  "sedat-yurekli": {
+    "name": "Sedat Yürekli"
+  },
   "selahaddin-bayraktar": {
     "name": "Selahaddin Bayraktar"
   },
   "selahaddin-toprak": {
     "name": "Selahaddin Toprak"
   },
+  "selahattin-karadeniz": {
+    "name": "Selahattin Karadeniz"
+  },
+  "selami-gun": {
+    "name": "Selami Gün"
+  },
   "selcuk-alper": {
     "name": "Selçuk Alper"
+  },
+  "selcuk-aslan": {
+    "name": "Selçuk Aslan"
   },
   "selim-aydin": {
     "name": "Selim Aydın"
@@ -2234,14 +3365,23 @@
   "selim-hancioglu": {
     "name": "Selim Hancıoğlu"
   },
+  "selim-i-emin": {
+    "name": "Selim İ. Emin"
+  },
   "selim-keceli": {
     "name": "Selim Keçeli"
   },
   "selim-kurtoglu": {
     "name": "Selim Kurtoğlu"
   },
+  "selim-mutlu": {
+    "name": "Selim Mutlu"
+  },
   "selim-nureddin": {
     "name": "Selim Nureddin"
+  },
+  "selim-selimoglu": {
+    "name": "Selim Selimoğlu"
   },
   "selim-uzunoglu": {
     "name": "Selim Uzunoğlu"
@@ -2264,8 +3404,14 @@
   "semih-akyol": {
     "name": "Semih Akyol"
   },
+  "semih-incekara": {
+    "name": "Semih İncekara"
+  },
   "semih-turk": {
     "name": "Semih Türk"
+  },
+  "semra-guler": {
+    "name": "Semra Güler"
   },
   "semseddin-nuri": {
     "name": "Şemseddin Nuri"
@@ -2282,11 +3428,17 @@
   "serafeddin-alan": {
     "name": "Şerafeddin Alan"
   },
+  "serafettin-kutlu": {
+    "name": "Şerafettin Kutlu"
+  },
   "serap-akincioglu": {
     "name": "Serap Akıncıoğlu"
   },
   "serap-dide": {
     "name": "Serap Dide"
+  },
+  "serdar-bozokluoglu": {
+    "name": "Serdar Bozokluoğlu"
   },
   "serdar-demirgil": {
     "name": "Serdar Demirgil"
@@ -2309,14 +3461,32 @@
   "seref-yilmaz": {
     "name": "Şeref Yılmaz"
   },
+  "serhat-kafkas": {
+    "name": "Serhat Kafkas"
+  },
   "serhat-tuna": {
     "name": "Serhat Tuna"
+  },
+  "sermed-ogretim": {
+    "name": "Sermed Öğretim"
   },
   "servet-ekinci": {
     "name": "Servet Ekinci"
   },
   "servet-metin": {
     "name": "Servet Metin"
+  },
+  "servet-senih": {
+    "name": "Servet Senîh"
+  },
+  "sevki-coskun": {
+    "name": "Şevki Coşkun"
+  },
+  "seyfullah-arpaci": {
+    "name": "Seyfullah Arpacı"
+  },
+  "siddik-sami-celik": {
+    "name": "Sıddık Sami Çelik"
   },
   "sinan-babacan": {
     "name": "Sinan Babacan"
@@ -2330,11 +3500,17 @@
   "sinan-serdar": {
     "name": "Sinan Serdar"
   },
+  "sinan-tarik-karacokak": {
+    "name": "Sinan Tarık Karaçokak"
+  },
   "sinan-zulfikar": {
     "name": "Sinan Zülfikar"
   },
   "sizinti": {
     "name": "Sızıntı"
+  },
+  "soner-efe": {
+    "name": "Soner Efe"
   },
   "suad-ural": {
     "name": "Suad Ural"
@@ -2342,17 +3518,38 @@
   "suat-karabulut": {
     "name": "Suat Karabulut"
   },
+  "suat-soysal": {
+    "name": "Suat Soysal"
+  },
   "suat-yildirim": {
     "name": "Suat Yıldırım"
   },
   "sukru-kologlu": {
     "name": "Şükrü Koloğlu"
   },
+  "suleyman-adem": {
+    "name": "Süleyman Adem"
+  },
   "suleyman-aydin": {
     "name": "Süleyman Aydın"
   },
+  "suleyman-elmas": {
+    "name": "Süleyman Elmas"
+  },
+  "suleyman-kultigin": {
+    "name": "Süleyman Kültigin"
+  },
   "suleyman-yalcin": {
     "name": "Süleyman Yalçın"
+  },
+  "sultan-uslu": {
+    "name": "Sultan Uslu"
+  },
+  "sumeyra-cam": {
+    "name": "Sümeyra Çam"
+  },
+  "sumeyye-b-seref": {
+    "name": "Sümeyye B. Şeref"
   },
   "sungur-sivasli": {
     "name": "Sungur Sivaslı"
@@ -2398,6 +3595,9 @@
   },
   "taki-hatiboglu": {
     "name": "Taki Hatiboğlu"
+  },
+  "talat-ordu": {
+    "name": "Talat Ordu"
   },
   "talat-ozcan-durmusoglu": {
     "name": "Talat Özcan Durmuşoğlu"
@@ -2450,6 +3650,9 @@
   "tevfik-alemdar": {
     "name": "Tevfik Alemdar"
   },
+  "tevfik-tezcan": {
+    "name": "Tevfik Tezcan"
+  },
   "torul-mol": {
     "name": "Torul Mol"
   },
@@ -2462,6 +3665,9 @@
   "tuba-pinar": {
     "name": "Tuba Pınar"
   },
+  "tugrul-cagri-yavuz": {
+    "name": "Tuğrul Çağrı Yavuz"
+  },
   "tugrul-yanik": {
     "name": "Tuğrul Yanık"
   },
@@ -2470,6 +3676,9 @@
   },
   "turan-gungor": {
     "name": "Turan Güngör"
+  },
+  "turan-leventoglu": {
+    "name": "Turan Leventoğlu"
   },
   "turkay-yilmaz": {
     "name": "Türkay Yılmaz"
@@ -2489,6 +3698,9 @@
   "ufuk-alkan": {
     "name": "Ufuk Alkan"
   },
+  "ufuk-ilyasoglu": {
+    "name": "Ufuk İlyasoğlu"
+  },
   "ugur-es": {
     "name": "Uğur Es"
   },
@@ -2501,14 +3713,23 @@
   "umit-omeroglu": {
     "name": "Ümit Ömeroğlu"
   },
+  "uzeyir-ugurlu": {
+    "name": "Üzeyir Uğurlu"
+  },
   "v-ergin-bas": {
     "name": "V. Ergin Baş"
+  },
+  "vehbi-yildiz": {
+    "name": "Vehbi Yıldız"
   },
   "veli-karabuga": {
     "name": "Veli Karabuğa"
   },
   "veli-ulupinar": {
     "name": "Veli Ulupınar"
+  },
+  "veysel-ergin": {
+    "name": "Veysel Ergin"
   },
   "veysel-ozdeniz": {
     "name": "Veysel Özdeniz"
@@ -2521,6 +3742,12 @@
   },
   "veysi-deniz": {
     "name": "Veysi Deniz"
+  },
+  "vitalii-ivanaovic-seremet": {
+    "name": "Vitalii İvanaoviç Şeremet"
+  },
+  "vitalii-ivanovic-seremet": {
+    "name": "Vitalii İvanoviç Şeremet"
   },
   "y-doganer": {
     "name": "Y. Doğaner"
@@ -2543,8 +3770,14 @@
   "y-selim-yilmaz": {
     "name": "Y. Selim Yılmaz"
   },
+  "yagmur-kucuk": {
+    "name": "Yağmur Küçük"
+  },
   "yahya-aslan": {
     "name": "Yahya Aslan"
+  },
+  "yahya-kurekci": {
+    "name": "Yahya Kürekçi"
   },
   "yahya-yagmur": {
     "name": "Yahya Yağmur"
@@ -2558,6 +3791,9 @@
   "yakup-ayaydin": {
     "name": "Yakup Ayaydın"
   },
+  "yakup-ergun": {
+    "name": "Yakup Ergün"
+  },
   "yakup-taskin": {
     "name": "Yakup Taşkın"
   },
@@ -2570,8 +3806,17 @@
   "yasar-karayunusoglu": {
     "name": "Yaşar Karayunusoğlu"
   },
+  "yasar-saglam": {
+    "name": "Yaşar Sağlam"
+  },
+  "yasemin-acikgoz": {
+    "name": "Yasemin Açıkgöz"
+  },
   "yasemin-naz": {
     "name": "Yasemin Naz"
+  },
+  "yasin-serdar-karadeniz": {
+    "name": "Yasin Serdar Karadeniz"
   },
   "yasin-unal": {
     "name": "Yasin Ünal"
@@ -2588,14 +3833,26 @@
   "yavuz-bayhan": {
     "name": "Yavuz Bayhan"
   },
+  "yavuz-colak": {
+    "name": "Yavuz Çolak"
+  },
   "yavuz-meric": {
     "name": "Yavuz Meriç"
+  },
+  "yavuz-osmanoglu": {
+    "name": "Yavuz Osmanoğlu"
+  },
+  "yavuz-sahin": {
+    "name": "Yavuz Şahin"
   },
   "yavuz-selimoglu": {
     "name": "Yavuz Selimoğlu"
   },
   "yavuz-turkoglu": {
     "name": "Yavuz Türkoğlu"
+  },
+  "yavuz-uzun": {
+    "name": "Yavuz Uzun"
   },
   "yildirim-aktuna": {
     "name": "Yıldırım Aktuna"
@@ -2621,8 +3878,20 @@
   "yuksel-uysal": {
     "name": "Yüksel Uysal"
   },
+  "yunus-cengel": {
+    "name": "Yunus Çengel"
+  },
   "yunus-cetin": {
     "name": "Yunus Çetin"
+  },
+  "yunus-emre": {
+    "name": "Yunus Emre"
+  },
+  "yunus-metta": {
+    "name": "Yunus Metta"
+  },
+  "yusra-mesude": {
+    "name": "Yüsra Mesude"
   },
   "yusuf-alan": {
     "name": "Yusuf Alan"
@@ -2642,6 +3911,9 @@
   "yusuf-doganer": {
     "name": "Yusuf Doğaner"
   },
+  "yusuf-goker": {
+    "name": "Yusuf Göker"
+  },
   "yusuf-hayri-akseki": {
     "name": "Yusuf Hayri Akseki"
   },
@@ -2651,14 +3923,23 @@
   "yusuf-kenan-cetin": {
     "name": "Yusuf Kenan Çetin"
   },
+  "yusuf-sabri-kaya": {
+    "name": "Yusuf Sabri Kaya"
+  },
   "yusuf-unal": {
     "name": "Yusuf Ünal"
   },
   "yusuf-yegin": {
     "name": "Yusuf Yeğin"
   },
+  "yusuf-yilmaz": {
+    "name": "Yusuf Yılmaz"
+  },
   "zafer-ayvaz": {
     "name": "Zafer Ayvaz"
+  },
+  "zafer-ihtiyar": {
+    "name": "Zafer İhtiyar"
   },
   "zafer-kanberoglu": {
     "name": "Zafer Kanberoğlu"
@@ -2669,20 +3950,47 @@
   "zehra-topaloglu": {
     "name": "Zehra Topaloğlu"
   },
+  "zekeriya-sukur": {
+    "name": "Zekeriya Şükür"
+  },
+  "zeki-aydin": {
+    "name": "Zeki Aydın"
+  },
   "zekvan-ayvaz": {
     "name": "Zekvan Ayvaz"
+  },
+  "zeliha-ugur": {
+    "name": "Zeliha Uğur"
   },
   "zeynel-soylu": {
     "name": "Zeynel Soylu"
   },
+  "zeynel-toprak": {
+    "name": "Zeynel Toprak"
+  },
   "zeynep-bedel": {
     "name": "Zeynep Bedel"
+  },
+  "zeynep-isik": {
+    "name": "Zeynep Işık"
+  },
+  "zeynep-sabirli": {
+    "name": "Zeynep Sabırlı"
   },
   "ziya-aydin": {
     "name": "Ziya Aydın"
   },
+  "ziya-demirel": {
+    "name": "Ziya Demirel"
+  },
   "ziya-deniz": {
     "name": "Ziya Deniz"
+  },
+  "ziya-pasa-akyurek": {
+    "name": "Ziya Paşa Akyürek"
+  },
+  "ziyaeddin-hilal": {
+    "name": "Ziyaeddin Hilal"
   },
   "zubeyde-andic": {
     "name": "Zübeyde Andıç"
@@ -2704,6 +4012,12 @@
   },
   "zuhdu-mercan": {
     "name": "Zühdü Mercan"
+  },
+  "zulal-melek": {
+    "name": "Zülal Melek"
+  },
+  "zulfe-eyles": {
+    "name": "Zülfe Eyles"
   },
   "zulfikar-mutlu": {
     "name": "Zülfikar Mutlu"

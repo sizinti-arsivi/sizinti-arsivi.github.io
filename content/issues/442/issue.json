@@ -1,0 +1,33 @@
+{
+  "number": 442,
+  "volume": 37,
+  "year": 2015,
+  "month": 11,
+  "label": "Kasım 2015",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "catlayan-ruya",
+    "bagirsak-florasi-ve-sagligimiz",
+    "ilgi-bekleyen-bilgi",
+    "namaz-ve-kalb-sagligi",
+    "kapilar-ve-kilitler",
+    "zebra-cizgilerindeki-muthis-hikmet",
+    "sessizligini-sesi",
+    "vicdan-2",
+    "uzaydan-haber-var",
+    "islamda-insan-haklarinin-siniflandirilmasi",
+    "biyolojik-kavramlar-ve-farkli-yorumlar-4",
+    "patlama",
+    "sultan-meliksah-sorularla-osmanli",
+    "saglik-bilim-teknoloji",
+    "sorularla-osmanli"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

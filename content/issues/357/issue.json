@@ -1,0 +1,32 @@
+{
+  "number": 357,
+  "volume": 30,
+  "year": 2008,
+  "month": 10,
+  "label": "Ekim 2008",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "buhranli-gunler-ve-umit-atlasimiz",
+    "bir-koftenin-yolculugu",
+    "bilim-hakikati-ne-kadar-bilebilir",
+    "toll-benzeri-reseptorler",
+    "medeniyetin-aynasi-sehir",
+    "aziz-bir-gida-ekmek",
+    "vilayet",
+    "hakiki-ticaret",
+    "hucrelerdeki-adanmislik",
+    "ben-dunyayim",
+    "insan-neden-mechul-20",
+    "tanzimat-aydini-sinasi",
+    "ustun-kabiliyetli-talebelerin-egitimi",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

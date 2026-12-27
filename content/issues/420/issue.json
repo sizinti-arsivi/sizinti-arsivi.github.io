@@ -1,0 +1,33 @@
+{
+  "number": 420,
+  "volume": 35,
+  "year": 2014,
+  "month": 1,
+  "label": "Ocak 2014",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "din-ufku",
+    "derimize-ozel-damar-agi",
+    "osmanli-seferlerinin-muvaffakiyet-sirlari",
+    "donen-kainat",
+    "anadolu-ve-onun-guzel-insanlari",
+    "komsu",
+    "kral-kelebeklerin-mucizevi-gocu",
+    "seyhulislam-huseyin-efendinin-idami",
+    "samt",
+    "kucuk-lifcige-buyuk-vazife",
+    "efendimizi-s-a-s-anlamak",
+    "duvarlari-yikmak",
+    "bilim-yaratilis-diyor-39",
+    "muhtesem-suleyman",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

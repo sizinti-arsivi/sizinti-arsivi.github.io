@@ -1,0 +1,32 @@
+{
+  "number": 407,
+  "volume": 34,
+  "year": 2012,
+  "month": 12,
+  "label": "Aralık 2012",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "arz-i-hal-dua-zamani-2",
+    "yildiz-patlamalari-supernovalar",
+    "mesude-abla",
+    "efsane-tarih-kitaplik",
+    "veda-hutbesi-ve-insan-haklari",
+    "sifa-ve-zehir-kaynagi-olarak-badem",
+    "kesen-ile-kesilenin-hikayesi",
+    "seyr-u-suluk",
+    "osmanlida-yabanci-okullar",
+    "kil-kaslari-ve-tefekkur-ufku",
+    "bes-vaktin-meyveleri",
+    "bilim-yaratilis-diyor26",
+    "merzifonlu-kara-mustafa-pasanin-idami-25-aralik-1683",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

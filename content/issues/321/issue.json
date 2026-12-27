@@ -1,0 +1,31 @@
+{
+  "number": 321,
+  "volume": 27,
+  "year": 2005,
+  "month": 10,
+  "label": "Ekim 2005",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "kendi-degerlerine-bigane-nesiller",
+    "patlamaya-hazir-bomba-sinek-yumurtasi",
+    "nasil-bir-uyku",
+    "insan-tabiatina-farkli-bir-yaklasim",
+    "nemelazimcilik",
+    "sosyolojik-bir-inanc-gercegi",
+    "sifat-i-subhaniye",
+    "sonsuz-nur-uzerine",
+    "proteinler-nasil-kaliplaniyor",
+    "osmanlida-bedestenler",
+    "kaleme-andolsun",
+    "bir-yara-iyilesirken",
+    "bizim-gedwird"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

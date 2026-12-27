@@ -1,0 +1,30 @@
+{
+  "number": 372,
+  "volume": 31,
+  "year": 2010,
+  "month": 1,
+  "label": "Ocak 2010",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "kuvvetin-cilginligi",
+    "istahsiz-cocuga-yaklasim",
+    "yagmur-damlasinin-seyahati",
+    "insan-ve-siddet",
+    "bitkiler-kurakliga-nasil-dayanir",
+    "bir-gunluk-omur",
+    "fasl-vasl",
+    "ittihat-ve-terakki-uzerine-dusunceler-2",
+    "iman-ile-gelen-donusum-necip-fazil",
+    "suc-ve-siddete-karsi-cozum-arayislari",
+    "insan-denen-mechul-35-beyincik-omurilik-ve-cevre-sinirler",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "number": 401,
+  "volume": 34,
+  "year": 2012,
+  "month": 6,
+  "label": "Haziran 2012",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "kamplarda-zaman",
+    "yeryuzunu-terk-edebilir-miyiz",
+    "darbeci-zihniyet-ve-sultan-abdulazizin-katli",
+    "vanin-yokus-cikan-baliklari-inci-kefali",
+    "fransanin-cezayiri-isgali",
+    "emeklilik-sikintisi-ve-caresi",
+    "postaci-ahmet-amca-ve-kitaplik",
+    "bir-civcivin-verdigi-ders",
+    "tevhid-2",
+    "hucrede-kalite-kontrolu",
+    "bir-cift-yeni-ayakkabi",
+    "yol-ayriminda-iki-kavram-mikro-ve-makro-evrim-bilim-yaratilis-diyor-20",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

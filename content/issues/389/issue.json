@@ -1,0 +1,32 @@
+{
+  "number": 389,
+  "volume": 33,
+  "year": 2011,
+  "month": 6,
+  "label": "Haziran 2011",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "umit-nesiller",
+    "dogum-kolaylastirildi",
+    "yavuz-sultan-selim",
+    "hastaliklarin-tedavisinde-dua",
+    "istenmeyen-bir-firsat-issizlik",
+    "cozulemeyen-sir-simetrik-buyume",
+    "rusen-cehre",
+    "sir-hafa-ve-ahfa",
+    "domuzla-gelen-tehlike-trisinoz",
+    "yalniz-bir-adam-necip-fazil",
+    "cemre-beklentisi-kitaplik",
+    "makroevrimin-imkansizligi-bilim-yaratilis-diyor-8",
+    "cerkes-hasan-vakasi",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

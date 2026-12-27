@@ -1,0 +1,30 @@
+{
+  "number": 340,
+  "volume": 29,
+  "year": 2007,
+  "month": 5,
+  "label": "Mayıs 2007",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "yollar",
+    "bebekler-neden-sol-kucakta",
+    "fetih-oncesi-istanbul-kusatmalari",
+    "kariyer-planlamada-3m-teorisi",
+    "kopruler",
+    "cay",
+    "bir-hulasa-9",
+    "semsiyeli-dua",
+    "ari-gozundeki-tevhid-muhru",
+    "normal-dagilim",
+    "insan-denen-mechul-3",
+    "yesil-turbe"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

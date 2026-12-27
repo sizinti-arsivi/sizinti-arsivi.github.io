@@ -1,0 +1,30 @@
+{
+  "number": 332,
+  "volume": 28,
+  "year": 2006,
+  "month": 9,
+  "label": "Eylül 2006",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "kararan-dunyaya-ragmen-apak-bir-ay",
+    "agac-her-tabakada-ayri-bir-sanat",
+    "osmanli-hosgorusunun-adi-millet-sistemi",
+    "kalbdeki-mucize-yapilar-kapakciklar",
+    "mukaddes-degerlere-hurmet",
+    "bahar-yolcusu",
+    "bir-hulasa-1",
+    "bobreklerdeki-telafi-sistemi",
+    "kendini-olduren-insanlik",
+    "yasadigin-yasadigimdir",
+    "cekilmeyen-fotografin-hikayesi",
+    "harekette-hiz-ve-manevra-hassasiyeti"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

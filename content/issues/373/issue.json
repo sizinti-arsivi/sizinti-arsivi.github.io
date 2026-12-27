@@ -1,0 +1,30 @@
+{
+  "number": 373,
+  "volume": 32,
+  "year": 2010,
+  "month": 2,
+  "label": "Şubat 2010",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "belki-bir-gun-biz-de-dirilecegiz",
+    "ruzgar-esmeseydi",
+    "esir-mehmedler",
+    "bir-hucreden-insana",
+    "kazanin-isiginda-muhasebe",
+    "temsilde-canlilik",
+    "farkli-bir-acilimiyla-marifet-1",
+    "megalomani-ve-caresi",
+    "toplum-ve-gelenek",
+    "ittihat-ve-terakki-uzerine-dusunceler-3",
+    "insan-denen-mechul-36-hormonlar",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

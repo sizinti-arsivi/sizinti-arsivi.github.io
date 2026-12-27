@@ -1,0 +1,31 @@
+{
+  "number": 324,
+  "volume": 27,
+  "year": 2006,
+  "month": 1,
+  "label": "Ocak 2006",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "sefkat",
+    "tefekkure-acilan-pencere-spiraller",
+    "iki-kanatli-zihin-penceresi-beyin",
+    "nurlarda-yirmiye-seksen-kurali",
+    "kaplumbaganin-gozyaslari",
+    "sifayi-veren-kim",
+    "sifat-i-subhaniye-fiili-sifatlar",
+    "evlilikte-inancin-gucu",
+    "amber",
+    "dertlere-deva-siyah-tanecik",
+    "tarihimizden-altin-bir-yaprak-nene-hatun",
+    "gul-vurgunu",
+    "tabiata-nazarda-parca-butun-munasebeti"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

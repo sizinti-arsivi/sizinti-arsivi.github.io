@@ -39,6 +39,14 @@
     "name": "Bulmaca",
     "parent": "konular"
   },
+  "cografya": {
+    "name": "Coğrafya",
+    "parent": "konular"
+  },
+  "deneme": {
+    "name": "Deneme",
+    "parent": "konular"
+  },
   "dil": {
     "name": "Dil",
     "parent": "konular"
@@ -75,8 +83,24 @@
     "name": "Geometri",
     "parent": "konular"
   },
+  "gezi": {
+    "name": "Gezi",
+    "parent": "konular"
+  },
+  "gida": {
+    "name": "Gıda",
+    "parent": "konular"
+  },
   "gida-muh": {
     "name": "Gıda Müh.",
+    "parent": "konular"
+  },
+  "hatirat": {
+    "name": "Hatırat",
+    "parent": "konular"
+  },
+  "hikaye": {
+    "name": "Hikaye",
     "parent": "konular"
   },
   "icindekiler": {
@@ -85,6 +109,10 @@
   },
   "ictimai": {
     "name": "İçtimai",
+    "parent": "konular"
+  },
+  "iletisim": {
+    "name": "İletişim",
     "parent": "konular"
   },
   "inceleme": {
@@ -119,12 +147,20 @@
     "name": "Matematik",
     "parent": "konular"
   },
+  "mektup": {
+    "name": "Mektup",
+    "parent": "konular"
+  },
   "muhendislik": {
     "name": "Mühendislik",
     "parent": "konular"
   },
   "norofizyoloji": {
     "name": "Nörofizyoloji",
+    "parent": "konular"
+  },
+  "noropsikoloji": {
+    "name": "Nöropsikoloji",
     "parent": "konular"
   },
   "olcu": {
@@ -151,6 +187,10 @@
     "name": "Sanat",
     "parent": "konular"
   },
+  "sanat-tarihi": {
+    "name": "Sanat Tarihi",
+    "parent": "konular"
+  },
   "siir": {
     "name": "Şiir",
     "parent": "konular"
@@ -173,6 +213,14 @@
   },
   "tarih": {
     "name": "Tarih",
+    "parent": "konular"
+  },
+  "tefsir": {
+    "name": "Tefsir",
+    "parent": "konular"
+  },
+  "teknoloji": {
+    "name": "Teknoloji",
     "parent": "konular"
   },
   "tip": {

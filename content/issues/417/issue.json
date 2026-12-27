@@ -1,0 +1,33 @@
+{
+  "number": 417,
+  "volume": 35,
+  "year": 2013,
+  "month": 10,
+  "label": "Ekim 2013",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "dua",
+    "tahterevalli-ve-denge",
+    "milli-mucadelede-birlik-ruhu",
+    "demir-nanoparcaciklari-ve-kuran-i-kerim",
+    "ittihatci-oligarsi-ve-bediuzzaman",
+    "on-beyin-prefrontal-korteks",
+    "toplum-yasliliga-hazir-mi",
+    "dizi-dizi-ucan-kuslar",
+    "irsad-ve-mursid",
+    "nebevi-bir-uygulama-hacamat",
+    "helal-gida-sertifikasyonu",
+    "bilim-yaratilis-diyor36",
+    "genlerin-mahkumu-degiliz",
+    "tarihte-bu-ay",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

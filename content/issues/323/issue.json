@@ -1,0 +1,28 @@
+{
+  "number": 323,
+  "volume": 27,
+  "year": 2005,
+  "month": 12,
+  "label": "Aralık 2005",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "buhranlar-cagi",
+    "ideolojinin-kiskacinda-universite-ve-bilim",
+    "tuketim-cilginligi-ve-mutluluk-arasindaki-paradoks",
+    "ez-zehravi",
+    "seker-ve-yagin-hikayesi",
+    "pazartesiyi-beklerken",
+    "sifat-i-subhaniye-3",
+    "yaslanma-neden-dogmadan-baslatilir",
+    "muellifinin-dilinden-risale-i-nur",
+    "kimlerin-parmak-izi-yok"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

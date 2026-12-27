@@ -1,0 +1,32 @@
+{
+  "number": 400,
+  "volume": 34,
+  "year": 2012,
+  "month": 5,
+  "label": "Mayıs 2012",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "kutlu-zaman-dilimi-uc-aylar",
+    "kuran-ayetlerinde-ses-ve-titresim",
+    "kendimiz-oldugumuz-gunlere-donme",
+    "guzel-konusmak-ve-yazmak",
+    "evrensel-degismez-liderlik-rolu-kitaplik",
+    "osmanli-vakif-medeniyeti",
+    "dil-denen-mucize",
+    "tevhid",
+    "kopekle-gelen-tehlike-hidatik-kist-hastaligi",
+    "balkan-fetihleri-ve-vakiflar",
+    "asirlara-isik-tutan-bir-alim-abdurrahman-el-hazini",
+    "evrimcilerin-turlesme-iddialari-ne-kadar-dogru-bilim-yaratilis-diyor19",
+    "kasr-i-sirin-anlasmasi",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

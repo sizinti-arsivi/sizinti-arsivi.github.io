@@ -1,0 +1,33 @@
+{
+  "number": 366,
+  "volume": 31,
+  "year": 2009,
+  "month": 7,
+  "label": "Temmuz 2009",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "allah-ve-hadiseler-karsisinda-peygamberane-durus",
+    "savunma-sisteminin-harika-proteinleri",
+    "huzur-cinarlari",
+    "biyo-nano-bir-fabrika-arkeobakteri",
+    "endulus-bahcelerinde-suyun-musikisi",
+    "domuz-gribinin-seruveni",
+    "telvin-ve-temkin",
+    "merhamet",
+    "tirnaga-dokunan-sanat",
+    "tuzsuz-hayat-olur-mu",
+    "bir-yer-dusunun-adi-kudus-olsun",
+    "insan-denen-mechul-29-tat-duyusu",
+    "osmanli-sultanlarinda-peygamber-sevgisi",
+    "biyo-kum-filtreleriyle-temiz-su",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

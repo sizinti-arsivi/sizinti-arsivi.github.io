@@ -1,0 +1,32 @@
+{
+  "number": 398,
+  "volume": 34,
+  "year": 2012,
+  "month": 3,
+  "label": "Mart 2012",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "insani-sevmek",
+    "gunesin-hususi-konumu",
+    "tevhid-penceresinden-sebep-netice-munasebeti",
+    "baskasi-candir-kitaplik",
+    "tedricilikteki-hikmetler",
+    "idari-hastaliklara-bir-nester",
+    "ahtapotlarin-harika-sistemleri",
+    "tehcir-kanunu-ve-bu-kanunun-tatbiki",
+    "cem",
+    "kanser-neden-kompleks-bir-hastaliktir",
+    "tabiatta-mucizevi-yardimlasma",
+    "karada-cani-sikilan-balina-masali-bilim-yaratilis-diyor-17",
+    "buyuk-denizcimiz-piri-reisin-olumu",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "number": 325,
+  "volume": 28,
+  "year": 2006,
+  "month": 2,
+  "label": "Şubat 2006",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "hatiralar-ikliminde-kucuk-bir-seyahat",
+    "iklim-dengesinde-fitoplanktonlar",
+    "medya-ve-goze-dayali-kultur",
+    "damarlarimizdaki-hamal",
+    "on-ikiye-bir-kala",
+    "atomlar-ve-maddenin-temeli",
+    "esma-i-husna",
+    "osmanli-barisi-pax-ottomana",
+    "ses-nakil-memuru-olarak-hava-unsuru",
+    "0-3-yas-grubu-cocuklarda-ahlaki-gelismenin-temel-taslari",
+    "kir-cicekleri",
+    "solunum-yollarindaki-koruma-sistemleri",
+    "sigara-tercihli-elveda"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

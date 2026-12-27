@@ -1,0 +1,28 @@
+{
+  "number": 341,
+  "volume": 29,
+  "year": 2007,
+  "month": 6,
+  "label": "Haziran 2007",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "kolektif-suur",
+    "buyuk-miknatis",
+    "kiyamete-davet-mi",
+    "yukseklige-uyum",
+    "yapan-o-eden-o",
+    "iki-nobelli-vitamin-b1",
+    "marifet",
+    "madde-ve-anti-maddenin-dusundurdukleri",
+    "insan-denen-mechul-4",
+    "cok-yuzlu-dunya"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

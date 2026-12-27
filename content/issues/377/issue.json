@@ -1,0 +1,34 @@
+{
+  "number": 377,
+  "volume": 32,
+  "year": 2010,
+  "month": 6,
+  "label": "Haziran 2010",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "insanlik-sevgiye-hasret-gidiyor",
+    "yumurtanin-olgunlasmasi",
+    "kaderi-nasil-anlamali",
+    "tamamlayici-tip",
+    "karanliktan-aydinliga-yolculuk",
+    "lifli-gidalar-neden-onemli",
+    "beka-billah",
+    "vefanin-ikrami",
+    "neden-geldim-amerikaya",
+    "kayip-ruhlar-kiraathanesine-bekleniyorsunuz-kitaplik",
+    "makro-alemin-anahtari-atom",
+    "ertugrul-ocaginda-uyanmak",
+    "tamamlayici-tip-ve-sinirlari",
+    "insan-denen-mechul-40-pankreas-hormanlari",
+    "1-kosova-savasi",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

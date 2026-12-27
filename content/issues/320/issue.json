@@ -1,0 +1,31 @@
+{
+  "number": 320,
+  "volume": 27,
+  "year": 2005,
+  "month": 9,
+  "label": "Eylül 2005",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "haset",
+    "motor-sinir-liflerindeki-sir",
+    "diyalog-sofrasi-ve-kimlik",
+    "huzur-bakisi",
+    "mikro-alemdeki-canli-motorlar",
+    "muradiye-turbelerinden-yukselen-ses",
+    "bahar-nesidesi",
+    "taayyunat-ve-berisi-2",
+    "bacaklarimizdaki-harika-pompa",
+    "samimi-dualar",
+    "cadira-dusen-rahmet-damlalari",
+    "gozumuzde-basinc-dengesi",
+    "terligimi-biraktigim-yerde"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

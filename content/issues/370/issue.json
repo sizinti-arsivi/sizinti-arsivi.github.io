@@ -1,0 +1,30 @@
+{
+  "number": 370,
+  "volume": 31,
+  "year": 2009,
+  "month": 11,
+  "label": "Kasım 2009",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "zamanla-gelen-surprizler",
+    "hafiza-ve-hatirlama",
+    "tufan-hadisesinin-fiziki-unsunlarina-bir-yaklasim",
+    "osmanlida-kadinlarin-hukuki-sahsiyeti",
+    "zamanin-tik-taklari-saatler",
+    "jeolojik-ve-arkeolojik-bilgiler-isiginda-tufan",
+    "hayat",
+    "agaclar-ruzgara-nasil-direniyor",
+    "hayirsever-hunat-hatun",
+    "insan-denen-mechul-33-kulak",
+    "topkapi-sarayinin-dili",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

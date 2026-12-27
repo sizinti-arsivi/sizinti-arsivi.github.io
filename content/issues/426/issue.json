@@ -1,0 +1,33 @@
+{
+  "number": 426,
+  "volume": 36,
+  "year": 2014,
+  "month": 7,
+  "label": "Temmuz 2014",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "kendi-ruhumuzu-ararken",
+    "icimizdeki-mikro-makaslar",
+    "ilmi-basarida-hayalin-rolu",
+    "bir-sifa-hazinesi-zencefil",
+    "erzurumun-aci-seneleri",
+    "tibb-i-nebevide-genetik-2",
+    "koku-nakli",
+    "feyiz-ve-tecelli",
+    "tip-ahlakimiz-ve-hekimligin-bizcesi",
+    "taklit-disler-implantlar",
+    "tarihte-bu-ay",
+    "husn-i-misal-arayisimiz",
+    "yaratilista-matematik-ve-geometri-3",
+    "sevda-destani",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

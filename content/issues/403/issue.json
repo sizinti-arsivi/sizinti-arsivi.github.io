@@ -1,0 +1,33 @@
+{
+  "number": 403,
+  "volume": 34,
+  "year": 2012,
+  "month": 8,
+  "label": "Ağustos 2012",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "gozyaslari",
+    "mitokondrilerdeki-olum-kanallari",
+    "bilgisayar-basinda-unutulan-cocuklar",
+    "farkina-gec-vardigimiz-nimet-yakini-gorme",
+    "neden-sinirleniyoruz",
+    "modernitenin-boslugunda",
+    "serh-ler-in-hatirlattigi-kitaplik",
+    "mucizevi-yolculuk-dogum",
+    "mucahede",
+    "mevlana-vahiduddin-han",
+    "enerji-problemine-cozum",
+    "muhasebe-suuru",
+    "sistematik-bir-problem-ornegi-pandalar-bilim-yaratilis-diyor-22",
+    "estergon-kalesinin-fethi-10-agustos-1543",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

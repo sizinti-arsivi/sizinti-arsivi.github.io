@@ -1,0 +1,33 @@
+{
+  "number": 424,
+  "volume": 36,
+  "year": 2014,
+  "month": 5,
+  "label": "Mayıs 2014",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "kaos-imtihan-ve-umit",
+    "kimlik-ve-saclar",
+    "antik-cagda-ote-duygusu-ve-sonsuzluk-arayisi",
+    "som-baliginin-mucizevi-gocu",
+    "mumin-bir-doktor-olmak",
+    "d-aminoasitlerin-bilinmeyen-fonksiyonlari",
+    "lebbeyk",
+    "varliklarda-yardimlasma",
+    "veli-ve-evliyaullah-2",
+    "isitme-nimeti",
+    "gercek-zenginlige-kavusan-adam",
+    "dobrucada-bir-alperen-sari-saltuk",
+    "tarihte-bu-ay",
+    "yaratilista-matematik-ve-geometri-1",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

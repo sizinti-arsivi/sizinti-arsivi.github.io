@@ -1,0 +1,32 @@
+{
+  "number": 364,
+  "volume": 31,
+  "year": 2009,
+  "month": 5,
+  "label": "Mayıs 2009",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "umit",
+    "mevlanada-gonul-zenginligi",
+    "yanginlarin-yayilmasina-karsi-orman-adaciklari",
+    "baskalede-bir-kurban-bayrami",
+    "bir-hak-dostu-haci-bayram-veli",
+    "beylikten-cihan-devletine-gecisin-sirri",
+    "sefa",
+    "fizigin-otesindeki-boyutlar",
+    "osmanli-belgelerinde-dini-motifler",
+    "hucre-tesadufu-reddediyor",
+    "ravza-i-mutahharanin-temizligi",
+    "insan-denen-mechul-27-derimiz-terleme-ve-isi-duzenleme",
+    "devlet-anlayisimiz",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

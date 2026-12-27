@@ -1,0 +1,33 @@
+{
+  "number": 346,
+  "volume": 29,
+  "year": 2007,
+  "month": 11,
+  "label": "Kasım 2007",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "nesillerin-maariften-bekledikleri",
+    "gurbetteki-ogretmene",
+    "timus-egitim-alani-mi-korelmis-organ-mi",
+    "yenicag-destanlari",
+    "insan-denen-mechul-9",
+    "acliga-direnen-asalet",
+    "isar",
+    "kriptografia-ve-varliktaki-sifreler",
+    "cebelitarik-postasi",
+    "odaklanma",
+    "bizim-dunyamiz",
+    "koku-dedektoru-hayvanlar",
+    "uc-ruya",
+    "soz-sirasi-koalada",
+    "ilac-gibi-bir-bitki-havuc"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "number": 376,
+  "volume": 32,
+  "year": 2010,
+  "month": 5,
+  "label": "Mayıs 2010",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "eskimeyen-milli-ruh",
+    "kas-kasilmasindaki-mucize",
+    "ihtiyarlari-anlamak",
+    "bilgisayarla-gorme",
+    "risale-i-nura-giris-kitaplik",
+    "fatih-devrinde-topculuk",
+    "fena-fillah-2",
+    "sivrisinegin-viziltisindan-tefekkure",
+    "viktor-bey",
+    "tefekkur-ufkunda-matematik",
+    "radyasyon-ve-saglik",
+    "osmanlilarda-istimalet-ahlaki",
+    "insan-denen-mechul-39-paratiroid-ve-bobrekustu-bezleri",
+    "tarihte-bu-ay-celebi-sultan-mehmed",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "number": 375,
+  "volume": 32,
+  "year": 2010,
+  "month": 4,
+  "label": "Nisan 2010",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "bizim-dunyamiz-veya-cehennemde-berd-u-selam",
+    "beyindeki-gumruk-kan-beyin-bariyeri",
+    "entelektuel-munevver-ve-aydinin-macerasi",
+    "tabiat-kanun-koyucu-olabilir-mi",
+    "global-isinmanin-sebebi-insan-mi",
+    "dua-egitimi",
+    "fena-fillah-1",
+    "spermin-yolculugu",
+    "cevre-iscisi-bakteriler",
+    "modern-sehirde-insan",
+    "bu-baska-bir-haldi",
+    "insan-denen-mechul-38-biyolojik-saat-uyku-buyume-ve-metabolizma-dengesinde-epifiz-ve-tiroid-hormonlari",
+    "tarihte-bu-ay-seyhul-islam-ibn-i-kemalin-vefati",
+    "saglik-bilim-teknoloji",
+    "turkiyenin-yurt-disina-cikisi-kitaplik"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

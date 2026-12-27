@@ -1,0 +1,30 @@
+{
+  "number": 356,
+  "volume": 30,
+  "year": 2008,
+  "month": 9,
+  "label": "Eylül 2008",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "tam-ramazanlasma-zamani",
+    "akiskanligin-mucizeviligi",
+    "teklik-sirri-vahidiyet",
+    "hissi-beslenmede-mananin-onemi",
+    "algoritmalarin-dusundurdukleri",
+    "sultan-4-murad",
+    "gayret",
+    "tarihi-perspektifte-esir-meselesi",
+    "insan-denen-mechul-19-pankreas",
+    "yagmurun-duasi",
+    "yeni-bir-model-coklu-kainatlar",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

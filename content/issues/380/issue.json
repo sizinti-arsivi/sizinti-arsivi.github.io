@@ -1,0 +1,34 @@
+{
+  "number": 380,
+  "volume": 32,
+  "year": 2010,
+  "month": 9,
+  "label": "Eylül 2010",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "yasatma-ideali",
+    "sonbaharda-yapraklardaki-renklenmenin-hikmetleri",
+    "sefer-i-humayuna-cikan-kitaplar",
+    "kuslarin-fizigindeki-mukemmellik",
+    "2-mahmud-ve-devletin-yeniden-yapilanmasi",
+    "isyan-ahlakiyla-allaha-teslimiyet-kitaplik",
+    "kanaat",
+    "beyaz-altin-lityum",
+    "ruhumuzu-caldilar",
+    "horlama-cozumsuz-degil",
+    "ilk-ders",
+    "insan-denen-mechul-43-bir-hucreden-yuz-trilyona",
+    "goremezler",
+    "modern-cagin-iki-problemi-damar-sertligi-ve-yuksek-tansiyon",
+    "patrona-halil-isyani",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

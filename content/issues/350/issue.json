@@ -1,0 +1,31 @@
+{
+  "number": 350,
+  "volume": 30,
+  "year": 2008,
+  "month": 3,
+  "label": "Mart 2008",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "insanlik-sevgiye-hasret-gidiyor",
+    "bagirsaklara-yerlestiren-muhtesem-mekanizma",
+    "sultanhisarin-azmi",
+    "iki-denizin-bulusmasi",
+    "tur-cesitliligindeki-perde-genetik-kodlar",
+    "zirvelerin-sultani-yildirim-han",
+    "firaset",
+    "hucrede-hasara-karsi-harika-cevaplar",
+    "camideki-hisler",
+    "insan-denen-mechul-13-damarlardaki-hassas-basinc-ve-hiz",
+    "sabun-kopugunden-teknolojiye",
+    "kar-cicegi",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "number": 378,
+  "volume": 32,
+  "year": 2010,
+  "month": 7,
+  "label": "Temmuz 2010",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "islam-ruhu",
+    "bir-universite-dersi-kaosun-icindeki-ahenk",
+    "insani-insan-yapan-cevher-ruh",
+    "bobreklerdeki-harika-isleyis",
+    "kalbimizin-ibresi-neyi-gosteriyor-kitaplik",
+    "ilim-ve-hosgoru-ile-bezenen-bir-selcuklu-beyligi-artuklular",
+    "arif-tekmile",
+    "aileye-en-buyuk-tehdit-bosanma",
+    "gurbet-yasiyoruz",
+    "kus-gozundeki-pusula",
+    "bosanmanin-cocuklar-uzerindeki-tesiri",
+    "ustun-ozellikleriyle-yun",
+    "bir-kucuk-istanbul-hatirasi",
+    "insan-denen-mechul-41-ureme-organlari",
+    "prut-savasi-ve-anlasmasi",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

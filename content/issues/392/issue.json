@@ -1,0 +1,33 @@
+{
+  "number": 392,
+  "volume": 33,
+  "year": 2011,
+  "month": 9,
+  "label": "Eylül 2011",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "bayram-dusunceleri",
+    "dna-tesadufu-reddediyor",
+    "cocuklarimiz-ve-biz",
+    "turkiyenin-oteki-albumu-kitaplik",
+    "gunesin-parmak-izi-gunes-lekeleri",
+    "osmanlida-bir-toren-amin-alayi",
+    "buyuk-istanbul-depremi",
+    "eyvallah",
+    "babama",
+    "vucud-1",
+    "hayati-bir-sistem-kan-pihtilasmasi",
+    "batili-egitimin-cikmazlari-ve-dusundurdukleri",
+    "cagirayim-mevlam-seni",
+    "fosil-kayitlarindaki-patlamalar-ve-bosluklar-bilim-yaratilis-diyor-11",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

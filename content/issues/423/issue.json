@@ -1,0 +1,31 @@
+{
+  "number": 423,
+  "volume": 36,
+  "year": 2014,
+  "month": 4,
+  "label": "Nisan 2014",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "belki-bir-gun-biz-de-dirilecegiz",
+    "kanser-ve-corekotu",
+    "bir-yanardag-hikayesi",
+    "nasil-bir-gelecek",
+    "odaya-gunes-girdi",
+    "ates-karincalarinda-kolektif-hareket",
+    "osmanlinin-multecilere-yaklasimi",
+    "veli-ve-evliyaullah",
+    "bilim-ve-ahlak-arasindaki-ince-cizgi-deney-hayvanlari",
+    "istanbulu-dinliyorum-matthewden",
+    "bir-hakikat-yolcusu-selman-i-farisi",
+    "bilim-yaratilis-diyor-42",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

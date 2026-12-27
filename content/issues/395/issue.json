@@ -1,0 +1,32 @@
+{
+  "number": 395,
+  "volume": 33,
+  "year": 2011,
+  "month": 12,
+  "label": "Aralık 2011",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "haset",
+    "tesettur-kemik-erimesi-yapar-mi",
+    "newtonun-cagini-asan-imani",
+    "islamda-ve-batida-insan-haklari",
+    "kaderimiz-bir-yazilmisti",
+    "varliga-calisirken-var-olmak-kitaplik",
+    "insan-dnasinda-yolculuk",
+    "tarih-yaziminda-farkli-bir-bakis",
+    "vucud-4",
+    "ic-salgi-bezleri-alarm-veriyor",
+    "nefisle-ask-arasinda-insan",
+    "aniden-ortaya-cikis-bilim-yaratilis-diyor-14",
+    "kudusun-ingilizler-tarafindan-isgali",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

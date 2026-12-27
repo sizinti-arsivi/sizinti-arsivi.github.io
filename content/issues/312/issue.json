@@ -1,0 +1,31 @@
+{
+  "number": 312,
+  "volume": 26,
+  "year": 2005,
+  "month": 1,
+  "label": "Ocak 2005",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "bir-buyulu-dunya-vardi",
+    "islam-ve-mistik-ogretiler",
+    "o-sas-her-yerde-onumuzde",
+    "uc-boyutlu-dar-dunyamiz",
+    "inanctan-dogan-estetik-hat",
+    "ruh-ve-beden-arasinda-bir-kopru-epifiz",
+    "rehavetin-tehlikeleri",
+    "fizik-otesi-alemler-1",
+    "isinlarin-esrarli-dunyasi",
+    "hosgoru-ikliminde",
+    "esrarli-sayi-pi",
+    "bir-hayat-yetmedi",
+    "asi-yemek"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

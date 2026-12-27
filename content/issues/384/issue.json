@@ -1,0 +1,33 @@
+{
+  "number": 384,
+  "volume": 32,
+  "year": 2011,
+  "month": 1,
+  "label": "Ocak 2011",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "dusunce-ve-aksiyon",
+    "arzin-etrafindan-eksiltilmesi",
+    "turkiyede-cok-partili-hayata-gecis-denemeleri",
+    "tabii-afetlerin-guzel-yuzu",
+    "cizgimizi-hecelerken-kitaplik",
+    "icimde-bir-hasret-kaldi-be-ana",
+    "tiroid-hormonundaki-hassas-denge",
+    "sofradaki-sir",
+    "dun-bugun",
+    "feth-i-karib-feth-i-mubin-ve-feth-i-mutlak",
+    "sentetik-hucre-mi",
+    "fatih-sultan-mehmed-ve-ilim",
+    "bilim-yaratilis-diyor-3",
+    "kaptan-i-derya-piyale-pasanin-vefati",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

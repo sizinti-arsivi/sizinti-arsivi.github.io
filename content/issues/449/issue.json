@@ -1,0 +1,32 @@
+{
+  "number": 449,
+  "volume": 38,
+  "year": 2016,
+  "month": 6,
+  "label": "Haziran 2016",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "mekan-ve-insan-munasebeti",
+    "hareketlerimiz-nasil-gerceklesiyor",
+    "sokak-cocugu-mu",
+    "31-martin-karanlik-yuzu",
+    "kardes-ulke-pakistan",
+    "muhtesem-ambalaj-sistemi",
+    "osmanlida-mevlid-i-serif-gelenegi",
+    "jupiter-olmasaydi",
+    "kopek-baligi-derisinden-ilhamlar",
+    "muhtesem-bir-canli-makine-karinca",
+    "tarihte-bu-ay",
+    "damlalar",
+    "saglik-bilim-teknoloji",
+    "suni-dokunma-duyusu-canli-deriye-dogru"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

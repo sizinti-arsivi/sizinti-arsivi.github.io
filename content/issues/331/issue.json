@@ -1,0 +1,30 @@
+{
+  "number": 331,
+  "volume": 28,
+  "year": 2006,
+  "month": 8,
+  "label": "Ağustos 2006",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "zulum",
+    "bebekte-dolasim-mucizesi",
+    "tarihin-uzun-soluklu-kosucusu-atlar",
+    "sicakkanli-bitkiler",
+    "internetin-kaygan-zemini",
+    "canlilardaki-fotonik-yapilar",
+    "yeni-bir-seyahati-beklerken",
+    "dilde-huzun-var-simdi",
+    "deniz-kaplumbagalarinin-sirli-yolculugu",
+    "bilim-ve-ilahiyat-nobeli-bir-arada-charles-h-townes",
+    "meyvelerden-ayva",
+    "evrimin-cikmaz-sokagi-mutasyon"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

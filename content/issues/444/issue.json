@@ -1,0 +1,32 @@
+{
+  "number": 444,
+  "volume": 37,
+  "year": 2016,
+  "month": 1,
+  "label": "Ocak 2016",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "gel-bir-daha-kucaklasalim",
+    "siskinlik-gaz-ve-edep",
+    "birlikte-yasamanin-sembolu-mardin",
+    "donmayan-yanmayan-bir-canli",
+    "vucudu-kim-idare-ediyor",
+    "churchill-ve-canakkale",
+    "toprakta-geri-donusum",
+    "ilk-donem-osmanli-rus-munasebetleri",
+    "nekahet-doneminde-diyet",
+    "ornek-bir-munevver-sabahattin-zaim",
+    "engelli-yahut-farkli-olmak",
+    "bilim-din-perspektifinden-biyoloji",
+    "kardes-kavgasini-bitiren-antlasma-sorularla-osmanli",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

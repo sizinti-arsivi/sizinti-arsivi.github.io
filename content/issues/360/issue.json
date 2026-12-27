@@ -1,0 +1,32 @@
+{
+  "number": 360,
+  "volume": 30,
+  "year": 2009,
+  "month": 1,
+  "label": "Ocak 2009",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "zulum",
+    "hucrelerdeki-dinamik-programlar",
+    "maneviyat-eksenli-sosyal-hizmetler",
+    "bize-birakilmayan-kalbimiz",
+    "asirlarin-dilinden-isik-suvarileri",
+    "boyut-olarak-zaman-ve-otesi",
+    "beslenmede-denge-ve-irade",
+    "igtirab",
+    "yerkurenin-sekli-degisiyor-mu",
+    "fanide-bekayi-gormek",
+    "insan-denen-mechul-23",
+    "isterseniz-kursuna-dizin",
+    "kendi-kucuk-vazifesi-buyuk",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

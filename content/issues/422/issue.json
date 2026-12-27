@@ -1,0 +1,34 @@
+{
+  "number": 422,
+  "volume": 36,
+  "year": 2014,
+  "month": 3,
+  "label": "Mart 2014",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "izdirapla-butunlesen-ruhlar",
+    "kalbin-elektrigi-nereden-geliyor",
+    "sultan-2-abdulhamidin-ardindan",
+    "gida-guvenliginde-kil-problemi",
+    "bir-sehidin-evladina-nasihati",
+    "zihin-ve-kulturun-tuglasi-memler",
+    "padisahlar-sehri-bursa",
+    "termitlerde-emeklilik-var-mi",
+    "hocaefendiye-mektup",
+    "ilm-i-ledun",
+    "yeni-dogan-ve-tahnik",
+    "ideal-devlet-ve-osmanli",
+    "bilim-yaratilis-diyor-41",
+    "degirmenin-suyu-nereden-geliyor",
+    "tarihte-bu-ay",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "number": 353,
+  "volume": 30,
+  "year": 2008,
+  "month": 6,
+  "label": "Haziran 2008",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "seytan-ve-cagdas-takipcileri",
+    "radyasyon-tedavisi",
+    "cikmazdaki-bati",
+    "uzum-cekirdegine-gizlenen-sifa",
+    "ekolojik-ayak-izi",
+    "hayat-nedir",
+    "berk",
+    "yara-tedavisinde-kurtcuklar",
+    "gozyasi-zamani",
+    "suya-da-nazar-deger",
+    "kibirlenecek-kadar-buyuk-muyuz",
+    "sonbaharda-dirilis",
+    "aclik-ve-zirai-potansiyel",
+    "insan-denen-mechul-16-sindirim-sistemi",
+    "11-asrin-ilim-gunesi-el-biruni",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

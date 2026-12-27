@@ -1,0 +1,33 @@
+{
+  "number": 391,
+  "volume": 33,
+  "year": 2011,
+  "month": 8,
+  "label": "Ağustos 2011",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "gufranla-tullenen-ay",
+    "karadelikler-kiyamete-sebep-olabilir-mi",
+    "inkar-etmenin-zorlugu-enformasyon-teorisi",
+    "sonluda-sonsuza-dair-olma-kitaplik",
+    "kanuni-sultan-suleyman-ve-kulturumuz",
+    "agaclardaki-tarihi-kayitlar",
+    "yanlis-anlatilan-harem",
+    "basimizda",
+    "telbis",
+    "beynimizin-beyni",
+    "tarihdeki-hudeybiyeler",
+    "jelatin-gercegi-ve-helal-gida",
+    "fosil-yorumlari-objektif-mi-bilim-yaratilis-diyor-10",
+    "seyhulislam-ebussuud-efendinin-vefati",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

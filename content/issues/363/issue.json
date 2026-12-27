@@ -1,0 +1,33 @@
+{
+  "number": 363,
+  "volume": 31,
+  "year": 2009,
+  "month": 4,
+  "label": "Nisan 2009",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "muvakkat-firtinalar-daimi-meltemler",
+    "farkli-fotosentezler",
+    "erbildeki-isiktan",
+    "mantar-gibi-bir-nimet",
+    "ebru",
+    "ebru-ve-esma-i-ilahi",
+    "gidaya-gore-sindirim",
+    "camide-bir-tokat",
+    "vakt",
+    "hareket-ve-tesaduf",
+    "hukumdar-agliyordu",
+    "insan-denen-mechul-26-dokunma-duyusu-ve-koruma-organi-derimiz",
+    "dedemin-sozu",
+    "genom-sonrasi-projelerden-haberler",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

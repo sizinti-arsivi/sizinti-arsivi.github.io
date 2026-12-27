@@ -1,0 +1,34 @@
+{
+  "number": 390,
+  "volume": 33,
+  "year": 2011,
+  "month": 7,
+  "label": "Temmuz 2011",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "bir-gonul-insani-portresi",
+    "yildizlarin-dogumevi-olan-nebulozlar",
+    "fedakar-anne-ve-kizlari",
+    "bizim-firavun-kitaplik",
+    "su-ile-gerceklestirilen-hassas-ayar",
+    "ya-bir-daha-gelmezseniz",
+    "yeni-bir-masal-evo-devo-bilim-yaratilis-diyor-9",
+    "sarsilan-hulyalar",
+    "tahkik",
+    "organlar-da-konusur",
+    "biyomalzemeler",
+    "gonul-fatihleri",
+    "iklim-degisikligine-zirai-uyum",
+    "alternatif-tip-ve-istismari",
+    "kavalali-mehmet-ali-pasanin-misir-valiligi",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

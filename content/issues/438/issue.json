@@ -1,0 +1,32 @@
+{
+  "number": 438,
+  "volume": 37,
+  "year": 2015,
+  "month": 7,
+  "label": "Temmuz 2015",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "hususi-bir-acidan-iman",
+    "sentetik-ilaclarin-yan-tesirinin-kaynagi",
+    "harameynin-ab-i-hayat-damarlari",
+    "kendinden-olani-tanima",
+    "sehzade-suleyman-pasa-ve-rumelinin-fethi",
+    "demirin-macerasi",
+    "riza-ufkunda-bir-buyuk-insan",
+    "ruh-ve-otesi-4",
+    "coldeki-zenginlik",
+    "bir-sefer-bir-fetih-ve-ictimai-ruhi-bayindirlik",
+    "utanirdik-eskiden",
+    "yaratilista-matematik-ve-geometri-15",
+    "tarihte-bu-ay",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

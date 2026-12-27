@@ -1,0 +1,30 @@
+{
+  "number": 337,
+  "volume": 29,
+  "year": 2007,
+  "month": 2,
+  "label": "Şubat 2007",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "yasatma-ideali",
+    "killerin-yapisi-ve-faydalari",
+    "bir-sabir-imtihani",
+    "korelmis-organ-safsatasini-curuten-bir-misal-daha-diz-kapak-kemigi",
+    "sifirin-sonsuzluk-arayisi",
+    "bir-anlik-niyet-nasil-olur-cennet",
+    "bir-hulasa-6",
+    "osmancikta-nasihatler",
+    "ormanlari-korumada-bocekler",
+    "okul-neyi-neden-nasil",
+    "dusuk-kolesterollu-yumurta",
+    "bir-dostluk-koprusu-ertugrul-savas-gemisi"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

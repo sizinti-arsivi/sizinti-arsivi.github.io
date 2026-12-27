@@ -1,0 +1,32 @@
+{
+  "number": 305,
+  "volume": 26,
+  "year": 2004,
+  "month": 6,
+  "label": "Haziran 2004",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "ilim-ve-arastirma-aski",
+    "dislerle-gelen-saglik",
+    "muhabbet-ve-ayrilik",
+    "radyo-haberlesmesinde-iyonosferin-onemi",
+    "senfoni",
+    "matematik-penceresinden-inkarin-zorlugu",
+    "arzusuz-yasamak-arzusu",
+    "zencefil",
+    "husu-ve-hurmet",
+    "cocuk-ve-bilgisayar-oyunlari",
+    "tek-ayak",
+    "sen-yoldas-degildin",
+    "radara-yakalanmayan-guve",
+    "genc-girisimci"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

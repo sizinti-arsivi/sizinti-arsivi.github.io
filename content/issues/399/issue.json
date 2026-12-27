@@ -1,0 +1,34 @@
+{
+  "number": 399,
+  "volume": 34,
+  "year": 2012,
+  "month": 4,
+  "label": "Nisan 2012",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "fitneye-yenik-yillar",
+    "iklim-degisikligi-ve-gunes",
+    "ruh-dunyamizda-kanayan-yara-pasif-saldirganlik",
+    "infakta-yarisan-guzel-insanlar",
+    "meyve-ne-zaman-yenmeli",
+    "basarinin-zirvesindekiler-ve-yalnizlik",
+    "menkibenin-hayata-yurumesi-kitaplik",
+    "somalili-kucuk-fatima",
+    "yalnizlik-cikmazi-ve-insanimiz",
+    "fark",
+    "girtlak-sinirinin-hikmetli-yerlesimi",
+    "insani-yalnizliga-iten-sebepler",
+    "necip-fazilin-ideal-nesli-ve-dava-aski",
+    "osmanli-yunan-savasi",
+    "tur-kavrami-karsisinda-evrimin-acmazlari-bilim-yaratilis-diyor-18",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

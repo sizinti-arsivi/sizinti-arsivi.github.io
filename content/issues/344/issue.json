@@ -1,0 +1,31 @@
+{
+  "number": 344,
+  "volume": 29,
+  "year": 2007,
+  "month": 9,
+  "label": "Eylül 2007",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "ve-gonuller-rikkatle-carparken",
+    "atoma-ilk-isaretler",
+    "afrikada-acan-guller",
+    "gozdeki-mucizevi-yapi-kornea",
+    "dillerde-bir-yara-tesaduf",
+    "arilarin-sirli-dunyasi",
+    "riyazet",
+    "meyveye-duran-filiz",
+    "diyarimizdaki-bin-bir-bahar",
+    "insan-denen-mechul-7-iskelet-sistemi",
+    "sag-el-kurali",
+    "medeniyetin-mayasi-okumak",
+    "dikkatimizi-cekmeyen-bosluklar-sinusler"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "number": 427,
+  "volume": 36,
+  "year": 2014,
+  "month": 8,
+  "label": "Ağustos 2014",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "mefkure-insani",
+    "karincalar-neden-super-organizmalardir",
+    "internet-caginda-okul",
+    "cimlenmede-sirli-isleyis",
+    "sosyal-fobi",
+    "her-evlat-bir-emanet",
+    "hayat-yuklu-siirimiz",
+    "tarihte-bu-ay",
+    "vahiy-ve-ilham",
+    "otun-ete-donusmesi",
+    "bilginin-butunlugu",
+    "nasiruddin-et-tusi",
+    "felaketler-karsisinda-tavrimiz",
+    "yaratilista-matematik-ve-geometri-4",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

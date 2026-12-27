@@ -1,0 +1,33 @@
+{
+  "number": 434,
+  "volume": 37,
+  "year": 2015,
+  "month": 3,
+  "label": "Mart 2015",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "ve-gaybin-son-habercisi",
+    "pusulanin-gercek-tarihi",
+    "medreseliler-ve-mevlevilerin-canakkale-cihadi",
+    "hayatin-ince-ayari",
+    "hikmet-sacan-volkanlar",
+    "osmanlida-hukukun-ustunlugu",
+    "tabii-orman-yanginlarinin-bazi-hikmetleri",
+    "beyaz-gemide-kaybolanlar-ve-bulunanlar",
+    "vahdet-kesret-2",
+    "ucuncu-goz-kapagi-mi-yoksa-gozun-korunmasi-mucizesi-mi",
+    "beyindeki-gps-sistemi",
+    "umit-asilayanlar",
+    "yaratilista-matematik-ve-geometri-11",
+    "talat-pasanin-oldurulmesi-15-mart-1921",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2014-2016"
+  }
+}

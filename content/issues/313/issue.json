@@ -1,0 +1,29 @@
+{
+  "number": 313,
+  "volume": 27,
+  "year": 2005,
+  "month": 2,
+  "label": "Şubat 2005",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "aglama-mevsimi",
+    "sifremiz-vucudumuz",
+    "hayata-yon-veren-zihin-fonksiyonlari",
+    "beseri-bir-sistem-olarak-muessese",
+    "hicbir-sey-basit-ve-iptidai-degildir",
+    "ya-rab",
+    "gunesin-kiyameti",
+    "ilahi-inayet",
+    "hudhudun-kesifleri",
+    "osmanlida-standartlasma-suuru",
+    "dostlari-hatirlamak"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

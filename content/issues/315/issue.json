@@ -1,0 +1,32 @@
+{
+  "number": 315,
+  "volume": 27,
+  "year": 2005,
+  "month": 4,
+  "label": "Nisan 2005",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "sefahet",
+    "hasta-haklari",
+    "gokyuzune-birakilan-umut",
+    "denizanasinin-kollarinda",
+    "bunu-bil",
+    "murebbiye-ogretmenler",
+    "dis-fircalamada-olcu",
+    "hayat-iyiyle-var",
+    "fizik-otesi-alemler-3",
+    "su-devr-i-daimi",
+    "patrick-glynn-ben-bir-ateisttim",
+    "organik-gidalar-besin-bakimindan-daha-mi-zengin",
+    "iki-siginma-ve-medeniyet-farki",
+    "iki-dogu-ve-iki-bati"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

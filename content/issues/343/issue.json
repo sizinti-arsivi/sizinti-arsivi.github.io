@@ -1,0 +1,29 @@
+{
+  "number": 343,
+  "volume": 29,
+  "year": 2007,
+  "month": 8,
+  "label": "Ağustos 2007",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "milletimizin-ana-davasi",
+    "bir-savunma-molekulu-gama-glutatyon",
+    "hayal-his-ve-fikir-dunyasinin-zenginligi-kelime-hazinesi",
+    "icki-butun-kotuluklerin-anasidir",
+    "nobel-odullu-abdusselam",
+    "bir-kader-denk-an",
+    "farkli-bir-acilimiyla-marifet-2",
+    "turk-dilinin-ilk-lugati-divan-i-lugatit-turk",
+    "once-onlar-bulmustu",
+    "insan-denen-mechul-6",
+    "kuleonulu-mustafa-hulusi"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}

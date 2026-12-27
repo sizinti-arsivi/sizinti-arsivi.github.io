@@ -1,0 +1,30 @@
+{
+  "number": 369,
+  "volume": 31,
+  "year": 2009,
+  "month": 10,
+  "label": "Ekim 2009",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "huzur-ufku",
+    "sahte-maneviyat-akimlari",
+    "yeni-osmanli-ve-jonturklerden-gunumuze",
+    "vucudumuzdaki-kalsiyum-dengesi",
+    "kimyanin-kurucusu-cabir-bin-hayyan",
+    "ebedi-yar",
+    "tecelli",
+    "mayalanmis-gidalar",
+    "yabanci-dil-ogrenme-yasi",
+    "insan-denen-mechul-32-gozdeki-hassas-isleyise-ait-olculer",
+    "col-kumuyla-gelen-nimet-demir",
+    "saglik-bilim-teknoloji"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2009-2013"
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "number": 303,
+  "volume": 26,
+  "year": 2004,
+  "month": 4,
+  "label": "Nisan 2004",
+  "covers": {
+    "front": null,
+    "back": null
+  },
+  "articles": [
+    "islam-dunyasi",
+    "vucudumuzdaki-hassas-denge",
+    "ozledigimiz-arastirmaci-ruhu",
+    "hayat-ve-denge",
+    "milli-mucadelede-anadolu-kadini",
+    "dijital-siddet",
+    "dondurucu-soguklara-meydan-okuyan-hayvanlar",
+    "okumak-konusmak-ve-yazmak",
+    "vasil",
+    "uce-on-kala",
+    "seyhul-islam-ibn-i-kemal",
+    "ilmi-makalelerde-sirk-problemi",
+    "saglikli-hayat-icin-mantarlar"
+  ],
+  "olcu": null,
+  "sources": {
+    "cd": null,
+    "epub": "epub-2004-2008"
+  }
+}
