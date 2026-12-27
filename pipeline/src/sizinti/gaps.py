@@ -60,7 +60,11 @@ def collect(content: Path) -> dict[str, list[Gap]]:
         if missing:
             names = {"front": "ön kapak", "back": "arka kapak"}
             gaps["cover"].append(Gap(n, None, "", "", " ve ".join(names[x] for x in missing)))
-        weak = {"thumbnail": "only a small thumbnail", "mockup": "only a tilted photo of the magazine"}
+        weak = {
+            "thumbnail": "only a small thumbnail",
+            "mockup": "only a tilted photo of the magazine",
+            "straightened": "only a small photo of the magazine, straightened",
+        }
         for side in ("front", "back"):
             if note := ((meta.get("covers") or {}).get(side) or {}).get("note"):
                 name = "ön kapak" if side == "front" else "arka kapak"

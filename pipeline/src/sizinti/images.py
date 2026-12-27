@@ -6,15 +6,16 @@ from pathlib import Path
 from PIL import Image
 
 from .cd import Cd
+from .covers import straighten
 
 MAX_WIDTH = 1600
 THUMB_WIDTH = 400
 QUALITY = 80
 
 
-def to_webp(src: Path, dst: Path, max_width: int = MAX_WIDTH) -> tuple[int, int]:
-    """Write src as WebP, scaled down to max_width if wider. Returns the output size."""
-    with Image.open(src) as im:
+def to_webp(src: Path | Image.Image, dst: Path, max_width: int = MAX_WIDTH) -> tuple[int, int]:
+    """Write src (a file or an image) as WebP, scaled down to max_width if wider. Returns the output size."""
+    with src if isinstance(src, Image.Image) else Image.open(src) as im:
         im = im.convert("RGBA" if im.mode in ("RGBA", "LA", "PA") else "RGB")
         if im.width > max_width:
             im = im.resize((max_width, round(im.height * max_width / im.width)), Image.Resampling.LANCZOS)
@@ -70,8 +71,14 @@ class IssueImages:
         if path is None:
             return None
         name, thumb = f"cover-{side}.webp", f"cover-{side}-tn.webp"
-        w, h = to_webp(path, self.out_dir / name)
-        to_webp(path, self.out_dir / thumb, THUMB_WIDTH)
+        source: Path | Image.Image = path
+        if note == "mockup":  # a tilted photo of the magazine: straighten it (covers.py)
+            with Image.open(path) as im:
+                source, note = straighten(im), "straightened"
+        w, h = to_webp(source.copy() if isinstance(source, Image.Image) else source, self.out_dir / name)
+        to_webp(
+            source.copy() if isinstance(source, Image.Image) else source, self.out_dir / thumb, THUMB_WIDTH
+        )
         original = path.relative_to(self.cd.root).as_posix() if self.cd else f"{path.parent.name}/{path.name}"
         self.renames.append(Rename(f"cover-{side}", original, name, w, h))
         cover = {"src": name, "thumb": thumb, "width": w, "height": h}

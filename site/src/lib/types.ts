@@ -5,7 +5,7 @@ export interface Cover {
 	thumb: string;
 	width: number;
 	height: number;
-	note?: 'thumbnail' | 'mockup'; // a weak image (2004–2016) until a better scan is found
+	note?: 'thumbnail' | 'mockup' | 'straightened'; // a weak image (2004–2016) until a better scan is found
 }
 
 export interface Issue {

@@ -77,7 +77,7 @@ function info(issue: Issue): IssueInfo {
 	return { number, volume, year, month, label };
 }
 
-const COVER_NOTES = { thumbnail: 'küçük görsel', mockup: 'dergi fotoğrafı' };
+const COVER_NOTES = { thumbnail: 'küçük görsel', mockup: 'dergi fotoğrafı', straightened: 'düzeltilmiş dergi fotoğrafı' };
 
 function cover(issue: number, c: Cover | null): CoverImage | null {
 	if (!c) return null;
