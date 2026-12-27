@@ -110,3 +110,26 @@ def test_volume_1_20_decisions():
     ]
     assert f.article_fix("cd-11-15", 985)["section"] is None
     assert f.checks("cd-16-20", 1) == []
+
+
+def test_titles_drop_soft_hyphens():
+    from sizinti.fixes import normalize_title
+
+    assert normalize_title("İnsanı Tanımada Kıyafetnâme\xadler ") == "İnsanı Tanımada Kıyafetnâmeler"
+
+
+def test_series_number_rule():
+    from sizinti.fixes import series_number
+
+    assert series_number("VÜCÛD-1") == "VÜCÛD - 1"
+    assert (
+        series_number("İnsan Denen Meçhul-40 (Pankreas Hormonları)")
+        == "İnsan Denen Meçhul - 40 (Pankreas Hormonları)"
+    )
+    assert (
+        series_number("Modern Fizik Işığında Kâinat-1(Tesadüf)")
+        == "Modern Fizik Işığında Kâinat - 1 (Tesadüf)"
+    )
+    assert series_number("Vücut ve Zaman-1: Zamanlamaya Dikkat") == "Vücut ve Zaman - 1: Zamanlamaya Dikkat"
+    assert series_number("Sağlık-Bilim-Teknoloji") == "Sağlık-Bilim-Teknoloji"
+    assert series_number("Sitokrom P450 Enzimlerinin Sırları") == "Sitokrom P450 Enzimlerinin Sırları"

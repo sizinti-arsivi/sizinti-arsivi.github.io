@@ -41,11 +41,17 @@ title_variants:
   "nerdesin": "Nerdesin?"
   "Sevgili Sızıntıya": "Sevgili Sızıntı'ya"
   "Tacın İncisindeki Osmanlının Yetimleri": "Tac'ın İncisi'ndeki Osmanlı'nın Yetimleri"
+  # 2004–2016, decision C in notes/title-typos-2004-2016.md
+  "Sağlık - Bilim - Teknoloji": "Sağlık-Bilim-Teknoloji"
+  "Sağlık Bilim Teknoloji": "Sağlık-Bilim-Teknoloji"
+  "Sağlık- Bilim- Teknoloji": "Sağlık-Bilim-Teknoloji"
+  "Sağlık, Bilim, Teknoloji": "Sağlık-Bilim-Teknoloji"
 
 # Style rules applied to every title after the corrections above (decision C; remove a line to switch it off).
 title_rules:
   lowercase_ve: {reason: "Title consistency (C): lowercase \"ve\" / \"veya\"; ALL-CAPS titles kept as printed"}
   colon_spacing: {reason: "Title consistency (C): no space before a colon, one after"}
+  series_number: {reason: "Title consistency (C, 2004–2016 list): series numbers written \" - 2\""}
 
 # Category tree corrections for every CD (the category IDs are the same on all five).
 categories:
@@ -290,3 +296,47 @@ cds:
       1742: {text: "missing", check: "text missing: copy it from print", reason: "The sources hold the text of \"Bir Katilin Portresi: Grip\" (p. 129) under this title too (F)"}
       2262: {title: "His ve Düşünce Ufku", text: "missing", check: "text missing: copy it from print; also confirm which of the two owns the text", reason: "The sources hold the text of \"Kitaplar Arasında\" (p. 377) under this title too (F); Title typo"}
       2277: {text: "missing", check: "text missing: copy it from print", reason: "The sources hold the text of \"Erkek Adam Ağlar\" (p. 375) under this title too (F)"}
+
+# EPUB-only issues (2004–2016): decisions in notes/title-typos-2004-2016.md
+epubs:
+  epub-2004-2008:
+    articles:
+      743: {title: "İnsan Denen Meçhul - 20", reason: "Title typo: every other part of the series is \"İnsan Denen Meçhul\""}  # issue 357
+      29: {title: "İnternetten Sağlık Haberleri", check: "the EPUB adds \"(Şubat 2004)\" to the title; check the printed title", reason: "Title (B): the column's name in every other issue"}  # issue 301
+      151: {title: "'Dersler' O'nu Anlatıyor", check: "title fixed from \"Dersler' O'nu Antalıyor\"; the quote marks around \"Dersler\" are a guess: check the printed title", reason: "Title typo (B)"}  # issue 310
+      247: {title: "Böcekler Adaletin Hizmetinde", reason: "Title typo (A)"}  # issue 318
+      274: {title: "Taayyûnât ve Berisi - 2", reason: "Title consistency (C): \"Taayyûnât ve Berisi\" series"}  # issue 320
+      310: {title: "Sıfât-ı Sübhaniye - 3", reason: "Title consistency (C): \"Sıfât-ı Sübhaniye\" series"}  # issue 323
+      476: {title: "Bir Hülasa - 6", reason: "Title consistency (C): \"Bir Hülasa\" series"}  # issue 337
+      536: {title: "Farklı Bir Açılımıyla Mârifet", reason: "Title consistency (C): \"Farklı Bir Açılımıyla Mârifet\" series"}  # issue 342
+      588: {title: "Kriptografi ve Varlıktaki Şifreler", reason: "Title typo (A); the text: \"kriptografi\""}  # issue 346
+      718: {title: "\"İnancın Gölgesinde\" Kitabına Takriz", reason: "Title typo (A); title case"}  # issue 355
+      769: {title: "Bir Moleküle Pek Çok Vazife: PROSTAGLANDİNLER", reason: "Title typo (A); the text: \"prostaglandin\""}  # issue 359
+  epub-2009-2013:
+    articles:
+      79: {title: "Hatt-ı Hümâyun", reason: "Title typo (A); the text: \"hatt-ı hümâyun\""}  # issue 365
+      146: {title: "Tûfan Hâdisesinin Fizikî Unsurlarına Bir Yaklaşım", reason: "Title typo (A)"}  # issue 370
+      205: {title: "İnsan Denen Meçhul - 37 (Hipofiz Hormonları)", reason: "Title typo (A); the text: \"hipofiz\""}  # issue 374
+      251: {title: "İnsan Denen Meçhul - 40 (Pankreas Hormonları)", reason: "Title typo (A); the text: \"hormon\""}  # issue 377
+      662: {title: "Yara İyileşmesinde Benzerlikler", reason: "Title typo (A)"}  # issue 405
+      692: {title: "Efsane Tarih (Kitaplık)", reason: "Title typo (A); as the other \"(Kitaplık)\" titles"}  # issue 407
+      715: {title: "Ortak Ata mı, Ortağı Olmayan Yaratıcı mı ?", check: "title case and comma fixed: check the printed title", reason: "Title case and comma (B); \" ?\" kept as decided"}  # issue 408
+      755: {title: "Bilim 'Yaratılış' Diyor–30", reason: "Title consistency (C): one spelling of the series \"Bilim 'Yaratılış' Diyor\""}  # issue 411
+      772: {title: "Bilim 'Yaratılış' Diyor - 31", reason: "Title consistency (C): one spelling of the series \"Bilim 'Yaratılış' Diyor\""}  # issue 412
+      775: {title: "Kültür Problemimiz ya da Kendimiz Olma - 2", reason: "Title consistency (C): lowercase \"ya da\""}  # issue 413
+      797: {title: "Kâb-ı Kavseyni Ev Ednâ", reason: "Title typo (A); the text: \"kab-ı kavseyn\""}  # issue 414
+      815: {title: "Bilim 'Yaratılış' Diyor - 34", reason: "Title consistency (C): one spelling of the series \"Bilim 'Yaratılış' Diyor\""}  # issue 415
+      822: {title: "Venezüella'daki Osmanlılar", reason: "Title typo (A)"}  # issue 416
+      831: {title: "Hayatın Başlangıcı Evrime Karşı (Bilim 'Yaratılış' Diyor - 35)", reason: "Title consistency (C): one spelling of the series \"Bilim 'Yaratılış' Diyor\""}  # issue 416
+      846: {title: "Bilim 'Yaratılış' Diyor–36", reason: "Title consistency (C): one spelling of the series \"Bilim 'Yaratılış' Diyor\""}  # issue 417
+      862: {title: "Bilim 'Yaratılış' Diyor–37", reason: "Title consistency (C): one spelling of the series \"Bilim 'Yaratılış' Diyor\""}  # issue 418
+      876: {title: "Bilim 'Yaratılış' Diyor–38", reason: "Title consistency (C): one spelling of the series \"Bilim 'Yaratılış' Diyor\""}  # issue 419
+  epub-2014-2016:
+    articles:
+      13: {title: "Bilim 'Yaratılış' Diyor - 39", reason: "Title consistency (C): one spelling of the series \"Bilim 'Yaratılış' Diyor\""}  # issue 420
+      28: {title: "Bilim 'Yaratılış' Diyor - 40", reason: "Title consistency (C): one spelling of the series \"Bilim 'Yaratılış' Diyor\""}  # issue 421
+      42: {title: "Bilim 'Yaratılış' Diyor - 41", reason: "Title consistency (C): one spelling of the series \"Bilim 'Yaratılış' Diyor\""}  # issue 422
+      46: {title: "Belki Bir Gün Biz de Dirileceğiz", reason: "Title consistency (C): lowercase \"de\""}  # issue 423
+      57: {title: "Bilim 'Yaratılış' Diyor - 42", reason: "Title consistency (C): one spelling of the series \"Bilim 'Yaratılış' Diyor\""}  # issue 423
+      401: {title: "Bir Şaheser: Selimiye", reason: "Title typo (A); as for \"Jeolojik Şahaser\" (1987)"}  # issue 448
+      419: {title: "Osmanlı'da Mevlîd-i Şerîf Geleneği", reason: "Title typo (A); the text: \"mevlîd\", \"mevlîd-i nebî\""}  # issue 449

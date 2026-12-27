@@ -24,7 +24,8 @@ class Change:
 
 
 def normalize_title(title: str) -> str:
-    return re.sub(r"\s+", " ", title).strip()
+    """Collapse runs of spaces and drop invisible soft hyphens, as article text does."""
+    return re.sub(r"\s+", " ", title.replace("\xad", "")).strip()
 
 
 def lowercase_ve(title: str) -> str:
@@ -40,7 +41,13 @@ def colon_spacing(title: str) -> str:
     return re.sub(r":(?=[^\s\d])", ": ", title)
 
 
-TITLE_RULES = {"lowercase_ve": lowercase_ve, "colon_spacing": colon_spacing}
+def series_number(title: str) -> str:
+    """ "Vücud -2", "VÜCÛD-1", "Meçhul-40 (Pankreas…)" → "Vücud - 2", "VÜCÛD - 1", "Meçhul - 40 (…)"."""
+    title = re.sub(r"(-\s?\d+)\(", r"\1 (", title)  # "Kâinat-1(Tesadüf…)" lacks the space
+    return re.sub(r"(?<=\S)\s?-\s?(\d+)(?=(?:\s*\([^()]*\))?$|\s*:)", r" - \1", title)
+
+
+TITLE_RULES = {"lowercase_ve": lowercase_ve, "colon_spacing": colon_spacing, "series_number": series_number}
 
 
 class Fixes:

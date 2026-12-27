@@ -63,6 +63,7 @@ Merge rules:
   - title typos, as decided in `notes/title-typos.md`
   - volumes 1–20 (`notes/title-typos-1979-1999.md`): title typos and one spelling per recurring column; the rules `lowercase_ve` and `colon_spacing` (`title_rules`) for every title; untitled articles named after their category; author names with a trailing title split ("Suat Yıldırım Doç. Dr."); duplicates dropped; `text: missing` where the sources hold another article's text, `text: epub` where only the EPUB has the right one; `section: null` for a book review titled like the Ölçü column
   - `check:` notes on anything uncertain; they go to the article's `to_check` and the to-recover list
+  - 2004–2016 (`notes/title-typos-2004-2016.md`): title typos and series spellings under `epubs:`; the rule `series_number` (" - 2") for every title
 - Converts article HTML → Markdown (see "Article body format").
 - After every import, writes `content/reports/to-recover.md`: everything the sources lack (missing images, image-only texts, unknown authors, missing titles, categories, page numbers, covers), by issue and page, for checking against the printed issues. Articles whose text is known to be missing carry `text_missing` in their front matter.
 - Images: Pillow → WebP quality 80, max 1600 px wide. Covers are written as `cover-front.webp` and `cover-back.webp`, plus 400 px thumbnails (`-tn`); article images get no thumbnails (most are under 700 px).
