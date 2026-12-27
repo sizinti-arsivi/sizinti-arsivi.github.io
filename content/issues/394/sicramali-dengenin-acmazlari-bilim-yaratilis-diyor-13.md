@@ -1,7 +1,7 @@
 ---
 id: 512
 source: epub-2009-2013
-title: Sıçramalı Dengenin Açmazları (Bilim 'Yaratılış' Diyor -13)
+title: Sıçramalı Dengenin Açmazları (Bilim 'Yaratılış' Diyor - 13)
 slug: sicramali-dengenin-acmazlari-bilim-yaratilis-diyor-13
 issue: 394
 volume: 33

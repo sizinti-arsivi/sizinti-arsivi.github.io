@@ -1,7 +1,7 @@
 ---
 id: 482
 source: epub-2009-2013
-title: Fosil Kayıtlarındaki Patlamalar ve Boşluklar (Bilim 'Yaratılış' Diyor -11)
+title: Fosil Kayıtlarındaki Patlamalar ve Boşluklar (Bilim 'Yaratılış' Diyor - 11)
 slug: fosil-kayitlarindaki-patlamalar-ve-bosluklar-bilim-yaratilis-diyor-11
 issue: 392
 volume: 33

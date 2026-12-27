@@ -1,7 +1,7 @@
 ---
 id: 31
 source: epub-2004-2008
-title: İnsanın Konumu (Hak Karşısındaki Konumu ve Duruşuyla İnsan-2)
+title: İnsanın Konumu (Hak Karşısındaki Konumu ve Duruşuyla İnsan - 2)
 slug: insanin-konumu-hak-karsisindaki-konumu-ve-durusuyla-insan-2
 issue: 302
 volume: 26

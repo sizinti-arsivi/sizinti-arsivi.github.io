@@ -1,7 +1,7 @@
 ---
 id: 569
 source: epub-2009-2013
-title: Karada Canı Sıkılan Balina Masalı (Bilim 'Yaratılış' Diyor-17)
+title: Karada Canı Sıkılan Balina Masalı (Bilim 'Yaratılış' Diyor - 17)
 slug: karada-cani-sikilan-balina-masali-bilim-yaratilis-diyor-17
 issue: 398
 volume: 34

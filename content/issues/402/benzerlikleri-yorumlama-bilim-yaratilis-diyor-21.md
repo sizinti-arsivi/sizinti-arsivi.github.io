@@ -1,7 +1,7 @@
 ---
 id: 627
 source: epub-2009-2013
-title: Benzerlikleri Yorumlama (Bilim 'Yaratılış' Diyor-21)
+title: Benzerlikleri Yorumlama (Bilim 'Yaratılış' Diyor - 21)
 slug: benzerlikleri-yorumlama-bilim-yaratilis-diyor-21
 issue: 402
 volume: 34

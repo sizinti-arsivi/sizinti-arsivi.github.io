@@ -1,7 +1,7 @@
 ---
 id: 586
 source: epub-2009-2013
-title: Tür Kavramı Karşısında Evrimin Açmazları (Bilim 'Yaratılış' Diyor -18)
+title: Tür Kavramı Karşısında Evrimin Açmazları (Bilim 'Yaratılış' Diyor - 18)
 slug: tur-kavrami-karsisinda-evrimin-acmazlari-bilim-yaratilis-diyor-18
 issue: 399
 volume: 34

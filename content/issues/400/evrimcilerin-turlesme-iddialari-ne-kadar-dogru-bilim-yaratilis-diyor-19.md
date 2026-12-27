@@ -1,8 +1,8 @@
 ---
 id: 599
 source: epub-2009-2013
-title: Evrimcilerin Türleşme İddiaları Ne Kadar Doğru? (Bilim 'Yaratılış' Diyor–19)
-slug: evrimcilerin-turlesme-iddialari-ne-kadar-dogru-bilim-yaratilis-diyor19
+title: Evrimcilerin Türleşme İddiaları Ne Kadar Doğru? (Bilim 'Yaratılış' Diyor - 19)
+slug: evrimcilerin-turlesme-iddialari-ne-kadar-dogru-bilim-yaratilis-diyor-19
 issue: 400
 volume: 34
 year: 2012
@@ -15,9 +15,9 @@ author: arif-sarsilmaz
 author_title: Prof.Dr.
 byline: null
 images:
-- evrimcilerin-turlesme-iddialari-ne-kadar-dogru-bilim-yaratilis-diyor19-1.webp
-- evrimcilerin-turlesme-iddialari-ne-kadar-dogru-bilim-yaratilis-diyor19-2.webp
-- evrimcilerin-turlesme-iddialari-ne-kadar-dogru-bilim-yaratilis-diyor19-3.webp
+- evrimcilerin-turlesme-iddialari-ne-kadar-dogru-bilim-yaratilis-diyor-19-1.webp
+- evrimcilerin-turlesme-iddialari-ne-kadar-dogru-bilim-yaratilis-diyor-19-2.webp
+- evrimcilerin-turlesme-iddialari-ne-kadar-dogru-bilim-yaratilis-diyor-19-3.webp
 glosses:
   Meselâ: mesel
   New York: new-york
@@ -48,7 +48,7 @@ sources:
 
 Evrimciler; hırsla ve büyük ümitlerle en büyük delil diye düşündükleri bir türün farklı bir türe dönüşmesine ait ilmî veri, belge ve fotoğrafları inkâr edilemez şekilde kamuoyuna sunmayı beklemektedir. Maalesef spekülatif ve sübjektif yorumlar dışında, bir türün diğer bir türe dönüştüğüne dâir müşahhas bir bilgi yoktur. Üreme açısından izole olduğu için genetik bakımdan değişerek yeni bir türün ortaya çıktığına dâir ellerinde bir delil olmamasına rağmen bazı Darwinciler, hâlâ çok sayıda yeni türün ortaya çıkmakta olduğunu iddia etmektedir.1 İddia edilen bu örneklerin çoğu, aslında türlerin nasıl ortaya çıkmış olabileceğine dâir evrim teorisini savunmak için kullanılan, var olan türlere dâir bir analizdir. Ancak, türleşmeye dâir bir teoriyi desteklemek için mevcut yaşayan türler üzerinde analiz yapmak, başından sonuna kadar bir türleşme hâdisesini meydana gelirken gözlemlemekle aynı şey değildir.
 
-![](evrimcilerin-turlesme-iddialari-ne-kadar-dogru-bilim-yaratilis-diyor19-1.webp){width=600 height=201}
+![](evrimcilerin-turlesme-iddialari-ne-kadar-dogru-bilim-yaratilis-diyor-19-1.webp){width=600 height=201}
 
 Türleşme olduğu iddia edilen bazı gözlemler, kromozom sayısındaki artıştan veya "poliploidi"den dolayı sadece çiçekli bitkilerde görülen bir durumdur ve iki türün yeni bir tür oluşturmak için melezlenmesi neticesi meydana gelir.2,3 Evrimci biyolog Douglas Futuyma'ya göre: "Bazı bitkiler arasındaki poliploididen dolayı meydana gelen bu tip türleşme, tamamen farklı ve yeni karakterler sağlamaz, dolayısıyla yeni bir cinsin veya daha yüksek seviyede bir sınıflandırma grubunun evrimine sebep olmadığından, sekonder (ikinci derece) türleşme olarak isimlendirilmelidir."4 Hayvanlarda bir türün alttürlere ayrılması bu çerçevede değerlendirilebilir. Alttürler veya ırklar ise yeni bir tür değildir. Hâlbuki Darwinci evrim, var olan tek bir türün, yeni türlere ayrılmasına (birinci derece türleşme) daha sonra da oluşan bu yeni türlerin, yeniden farklılaşıp tekrar yeni türlere ayrılmasına dayanır. Dolayısıyla Darwinci evrim tarafından iddia edilen, dallanan ağaç yapısını, ikinci derecede bir farklılaşma (ırk meydana gelmesi) meydana getiremez. Böyle dallanan ağaç yapısı ancak (hiç meydana geldiği görülmeyen) birinci derecede bir türleşme durumunda meydana gelebilir.
 
@@ -70,7 +70,7 @@ Evrimcilerin türleşme hakkında iddia ettikleri son delil ise şudur: 1980'ler
 
 Yukarıda örneklerini verdiğimiz beş türleşme iddiasından dördünün türleşmeyle hiç alâkasının olmadığı ilk başta söylenmiş, sadece biri (Weinberg'inki) gerçek türleşme olduğunu iddia etmiştir ve daha sonra bu iddia da geri çekilmiştir.
 
-![](evrimcilerin-turlesme-iddialari-ne-kadar-dogru-bilim-yaratilis-diyor19-2.webp){width=350 height=243}
+![](evrimcilerin-turlesme-iddialari-ne-kadar-dogru-bilim-yaratilis-diyor-19-2.webp){width=350 height=243}
 
 Peki, "başlangıç safhasındaki türleşme" nedir? Darwin şöyle yazmıştır: "Benim görüşüme göre, canlılardaki çeşitlilikler, oluşum süreci içerisindeki türlerdir; biz bunları, başlangıç safhasındaki türler olarak adlandırıyoruz."16 Peki bu durumda iki ırkın, ayrı iki tür olma süreci içerisinde olup olmadığını nasıl bileceğiz? Saint Bernards köpeği ve Chihuahuas köpekleri iki farklı çeşittir ve normalde birbirleri ile çiftleşemezler; ancak aynı türe (köpek türüne) mensupturlar. Evrimcilere göre bu iki çeşit, ayrı iki tür olma yolundadır. Daha önce bahsedilen Rhagoletis pomonella'nın iki çeşidi, normal tabiat şartlarında birbirleri ile çiftleşmez. Ancak birbirlerine tamamen benzemektedir ve lâboratuvar şartlarında zorlandıkları takdirde birbirleri ile çiftleştirilebilirler. Bunlar da farklı köpek ırkları gibi, aynı türün elemanlarıdır. Bunları "başlangıç türleri" olarak adlandırmak daha sonraları ayrı birer tür olacakları iddia etmek, sadece evrimcilerin aşırı hoşgörülü tahminlerinden başka bir şey değildir. Bunların ayrı birer tür olacaklarını kim iddia edebilir? Bu tahminlerin doğru çıkıp çıkmayacağını görmek için, kısa ve sınırlı hayat sürelerimiz kâfi gelmez.
 
@@ -96,7 +96,7 @@ RAMSEY, J. and Douglas W. SCHEMSKE, D. W.(2002): Neopolyploidy in Flowering Plan
 
 7\. WHITEHOUSE, D. (2004): Scientists See New Species Born. BBC News, June 9, available online at http://news.bbc.co.uk/2/hi/science/nature/3790531.stm (last accessed January 16, 2007).
 
-![](evrimcilerin-turlesme-iddialari-ne-kadar-dogru-bilim-yaratilis-diyor19-3.webp){width=600 height=250}
+![](evrimcilerin-turlesme-iddialari-ne-kadar-dogru-bilim-yaratilis-diyor-19-3.webp){width=600 height=250}
 
 8\. LAURA K. REED, L. K. and THERESE A. MARKOW, T. A. (2004): Early Events in Speciation: Polymorphism for Hybrid Male Sterility in Drosophila. Proceedings of the National Academy of Sciences USA 101 (June 15, 2004): 9009?9012
 

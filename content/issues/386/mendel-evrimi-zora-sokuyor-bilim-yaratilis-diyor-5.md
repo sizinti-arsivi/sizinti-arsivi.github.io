@@ -1,7 +1,7 @@
 ---
 id: 385
 source: epub-2009-2013
-title: Mendel, Evrimi Zora Sokuyor (Bilim 'Yaratılış' Diyor -5)
+title: Mendel, Evrimi Zora Sokuyor (Bilim 'Yaratılış' Diyor - 5)
 slug: mendel-evrimi-zora-sokuyor-bilim-yaratilis-diyor-5
 issue: 386
 volume: 33

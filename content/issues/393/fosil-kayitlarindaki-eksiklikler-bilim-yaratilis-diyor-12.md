@@ -1,7 +1,7 @@
 ---
 id: 497
 source: epub-2009-2013
-title: Fosil Kayıtlarındaki Eksiklikler (Bilim 'Yaratılış' Diyor -12)
+title: Fosil Kayıtlarındaki Eksiklikler (Bilim 'Yaratılış' Diyor - 12)
 slug: fosil-kayitlarindaki-eksiklikler-bilim-yaratilis-diyor-12
 issue: 393
 volume: 33

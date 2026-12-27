@@ -1,8 +1,8 @@
 ---
 id: 755
 source: epub-2009-2013
-title: Bilim 'Yaratılış' Diyor–30
-slug: bilim-yaratilis-diyor30
+title: Bilim 'Yaratılış' Diyor - 30
+slug: bilim-yaratilis-diyor-30
 issue: 411
 volume: 35
 year: 2013
@@ -15,7 +15,7 @@ author: arif-sarsilmaz
 author_title: Prof.Dr.
 byline: null
 images:
-- bilim-yaratilis-diyor30-1.webp
+- bilim-yaratilis-diyor-30-1.webp
 glosses:
   Darwinizm: darwinizm
   Meselâ: mesel
@@ -51,7 +51,7 @@ sources:
 
 Bilim, işleyiş şekline ve mahiyetinin gereğine uygun olarak, değişik metotlarla elde ettiği mevcut delilleri kullanmak ve sadece bu temelde sahip olduğu tabiî olgularla alâkalı en iyi açıklamayı formüle etmek zorundadır. Meseleye böyle bakınca, evrimle alâkalı iddialarının "bilimsel" olduğunu savunanların, gelecekte bulunacak delillere dair taahhüt, beklenti veya ihtimallere başvurmaması ve kurgulanmış senaryoları açıklama olarak sunamayacakları mânâsına gelir. Bilhassa, geçmişte yaşanmış ve şahit olunmamış evrim gibi iddiaları öne sürerken, bilinmeyen maddî sebeplere veya bu sebeplerin kendi kendine çalışacağı keşfedilmemiş yollara başvurulamaz. Eğer, bilinen akılsız ve kör maddî sebepler, bir fenomeni açıklamakta başarısız olursa, o zaman, bunu açıklayabilecek diğer bazı kör ve akılsız maddî sebeplerin olup olmadığı ucu açık bir soru olarak kalır. Eğer, çok sayıda biyolojik sistemin mükemmelliği, orijinalliği, hassasiyeti ve hikmetli işleyişi karşısında hayran kalarak, bunların bir ilim ve kudretle yaratıldığını gösteren elde çok sayıda inandırıcı delil varsa, bir Yaratıcı'nın yaratması biyolojideki en mantıklı açıklama olur.
 
-![](bilim-yaratilis-diyor30-1.webp){width=616 height=298}
+![](bilim-yaratilis-diyor-30-1.webp){width=616 height=298}
 
 Bunun aksine, Darwinistler tipik olarak biyolojide ilim ve kudrete dayanan bir yaratma olduğunu destekleyecek hiçbir delilin olmadığını iddia ederler. Aynı minvalde meşhur ateist Richard Dawkins, Kör Saatçi kitabında şöyle yazmıştır: "Darwin teorisini destekleyen hiçbir gerçek delil olmasaydı bile, Darwin teorisinin diğer bütün rakiplerine tercih edilmesi yine de haklı görülmelidir."1 Bu ifadelerle, Darwin teorisi prensip olarak daha baştan her türlü itiraza karşı korunaklı bir duruma getirilmektedir; çünkü binlerce maddî sebep vardır ve hangi sebeplerin, hangi derecelerde bir araya gelerek, ne kadar tesir gösterdikleri meçhuldür. Ancak Darwinistler peşin bir kabulle hiçbir deneyle desteklenmeyen maddî delilleri doğruymuş gibi kabul etme gibi bir garabeti savunmaktadırlar.
 

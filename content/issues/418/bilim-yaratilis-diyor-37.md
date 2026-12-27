@@ -1,8 +1,8 @@
 ---
 id: 862
 source: epub-2009-2013
-title: Bilim 'Yaratılış' Diyor–37
-slug: bilim-yaratilis-diyor37
+title: Bilim 'Yaratılış' Diyor - 37
+slug: bilim-yaratilis-diyor-37
 issue: 418
 volume: 35
 year: 2013
@@ -15,10 +15,10 @@ author: arif-sarsilmaz
 author_title: Prof.Dr.
 byline: null
 images:
-- bilim-yaratilis-diyor37-1.webp
-- bilim-yaratilis-diyor37-2.webp
-- bilim-yaratilis-diyor37-3.webp
-- bilim-yaratilis-diyor37-4.webp
+- bilim-yaratilis-diyor-37-1.webp
+- bilim-yaratilis-diyor-37-2.webp
+- bilim-yaratilis-diyor-37-3.webp
+- bilim-yaratilis-diyor-37-4.webp
 glosses:
   Aminoasit: aminoasit
   Meselâ: mesel
@@ -65,7 +65,7 @@ sources:
 
 Aminoasit ile Enzimlerin Doğru Şekil ve Sırasını Kim Tercih Ediyor?
 
-![](bilim-yaratilis-diyor37-1.webp){width=500 height=365}
+![](bilim-yaratilis-diyor-37-1.webp){width=500 height=365}
 
 Evrimciliğin materyalizme ve ateizme doğru yönelmesinde iki fikir mimarı olan Oparin ile Haldane'nin, cansız maddeden uzun zaman içinde kendi kendine canlı oluşacağına ait faraziyelerini desteklemek için Miller ve Urey tarafından yapılmış meşhur deneyin geçersizliğine dâir yedi madde ileri sürmüştük. Bunlardan birincisini -ilkel atmosfer hakkındaki ilmî tespitler- geçen sayımızda ele almıştık. Evrim kitaplarının hemen hepsinde yer alan Miller-Urey deneyi ve benzeri iddialara karşı cevap olacak diğer maddelere devam edelim:
 
@@ -81,7 +81,7 @@ Miller ve Urey tarafından da yapılan atmosferik senaryolar, enerjinin bozucu t
 
 3- Yoğunluk iddiası: Oparin ve Haldane'e göre biyolojik bileşiklerin, hayat için gerekli olan daha büyük kompleks molekülleri oluşturmak üzere birbirleri ile birleşebilmeleri için, yeterince yüksek yoğunlukta birikmiş olmaları gerekir. Bu düşünceden hareketle basit organik bileşiklerin ilkel okyanuslarda biriktikçe, yoğunluk artışı sebebiyle kimyevî reaksiyonların olabileceğini; proteinleri, nükleik asitleri (RNA ve DNA, bunların çift sarmal yapıları Oparin bu düşünceleri ilk öne sürdüğü zamanlarda henüz bilinmiyordu), polisakkaritleri (uzun şeker molekülü zincirleri) ve lipidleri (yağlar) oluşturmak için birbirleri ile birleşeceklerini öne sürmüştür. Bu büyük biyolojik moleküller, günümüzdekilerden çok daha basittir; ancak zamanla daha çok kompleks olurlar. Neticede, kimyevî reaksiyonları hızlandırma kapasitesi olan katalitik proteinler ortaya çıkar. Bunlar ilk enzimlerin atalarıdırlar. Evrimciler kesin bir hüküm gibi bu iddiaya inanırlar.
 
-![](bilim-yaratilis-diyor37-2.webp){width=500 height=313}
+![](bilim-yaratilis-diyor-37-2.webp){width=500 height=313}
 
 Karşı iddia: Lâboratuvar şartları altında gözlemlenen, biyolojik açıdan önemli bileşiklerin oluşması için birçok reaksiyonun meydana gelmesi gerekir. Meselâ, aminoasitler birbirleri ile kolayca reaksiyona girmez; ama şeker gibi diğer moleküller ile kolaylıkla reaksiyona girer. Eğer, Dünya'nın ilk zamanlarında meydana gelen aminoasitler, göller içinde yüzmüyor ve proteinlerin oluşması için doğru aminoasitlerin karşılarına çıkmasını beklemiyorsa, bu bir problem ortaya çıkarır. Yukarıdaki iddiaya karşı ortaya konulan "çapraz reaksiyonların müdahalesi" olarak isimlendirilebilecek hâdisede, aminoasitler her türlü çapraz reaksiyon yolu ile diğer bileşikler ile reaksiyona girip, biyolojik açıdan işe yaramayacak, uygun olmayan bağlanmalar yapar. (Şekil-2) Dolayısıyla hayat öncüsü senaryolara ait deneylerde meydana gelen ürünler çoğunlukla biyolojik olmayan maddelerden ibarettir.1
 
@@ -97,7 +97,7 @@ Bu yüzden Oprain'in, organik bileşiklerin, hücre hayatı için gerekli olan b
 
 Evrimcilere göre, ilk hücre benzeri yapı(!) tarihin erken zamanlarında belirli tip aminoasitlere ve belirli tip şekerlere yönelik bir tercih geliştirmiştir. İki aminoasit kimyevî olarak tamamen birbirinin aynı kimyevî terkibe sahip olabilir. Ancak üç boyutlu fizikî yapısı itibarıyla sol elin aynadaki görüntüsünün sağ elden farklı olması gibi farklılık gösterebilirler (kiralite). Diğer bir değişle birbirlerinin ayna görüntüleri olabilirler. Canlı nesneleri meydana getiren proteinler, sadece sol-el yönelimli aminoasitlerden meydana gelir (glisin hâricinde -ki o da ne sağ ne de sol ellidir- son zamanlarda bazı canlı moleküllerde sağ elli aminoasitlere rastlanmıştır. Dr. C. Hamza Aydın, "İstisnalarla Zenginleşen Yaratılış: D-Aminoasitlerin Bilinmeyen Fonksiyonları" Sızıntı, Yayımlanacak Makale) Ancak, canlılar dışında, aminoasitlerin sol-el ve sağ-el formları tabiatta eşit şekilde bulunabilir. Şekerlerin de ayna görüntüsüne (kiralite) sahip formları vardır. Canlı organizmaların genetik materyalleri (DNA ve RNA), bir şeker-fosfat omurgasına eklenmiş nükleotid bazlarından meydana gelmektedir. Bu şekerlerin hepsi sağ ellidir. Ancak burada yine, canlılar dışında, tabiatta şekerlerin sağ-el ve sol-el formları eşit ihtimalle bulunur.
 
-![](bilim-yaratilis-diyor37-3.webp){width=500 height=312}
+![](bilim-yaratilis-diyor-37-3.webp){width=500 height=312}
 
 Karşı görüş: Aminoasitler, şekerler, proteinler ve DNA sadece basit kimyevî molekül paketleri değildir. Bu maddeler, çok özel üç boyutlu yapıya sahiptir. Lâboratuvarda sentezlendiklerinde, doğru kimyevî muhtevaya sahip olabilmelerine rağmen, yine de üç boyutlu yapıları yanlış olabilir. Canlılarda sadece sol el aminoasitleri (L-aminoasitler) protein yapımında kullanılır böyle proteinlere homokiral denir. Sağ elli olanlar (D-aminoasitler), sağ eldivenin sol ele uygun olmaması gibi, hücrenin metabolizmasına uygun değildir. Eğer bir D-aminoasit yanlışlıkla bir proteinin yapısına girerse, o proteinin fonksiyon gösterme kabiliyeti azalır, çoğunlukla da tamamen zarar görür. Canlı hücrelerin proteinlerini meydana getiren aminoasitlerin hepsi L-aminoasitler olmasına rağmen, Miller ve Urey tarafından yapılan simülasyon deneyleri gibi deneylerdeki cihazlarda bulunan aminoasit ürünleri her zaman, rasemik karışımlardır. Yani yüzde 50 sağ elli, yüzde 50 sol ellidir (alanin aminoasidinin L- ve D- formları Şekil-3'te gösterilmiştir). Hiç kimse, canlılardaki aminoasitlerin neden muhtemel iki formdan sadece bir formda olduğunu bilmemektedir. Eğer canlılar sadece materyalistik kuvvetlerle meydana geldi ise, o zaman, bu güçlerin L formundaki aminoasitleri özel bir sahada biriktirebilir bir güç ve iradede olması gerekir.
 
@@ -115,7 +115,7 @@ Canlılığın menşeini araştıranlar, kırılınca bozulan şeyleri tekrar bi
 
 Durun daha bitmedi! Altmış enzimin hepsini bir araya getirmek ve doğru bir sırada, doğru bir yerde, hepsinin doğru şekilde çalışmasını sağlamak, problemin büyüklüğünü tam olarak kavramak için yeterli değildir. Bu proteinler için hücre içindeki şartlar, bu enzimlerin koordineli fonksiyonlarının yerine getirilebilmesine elverişli olmadır. Bu da, hücrenin bütün temel fonksiyonlarının daha ilk başından beri mevcut olduğunu peşin olarak varsaymak demektir. Bu temel fonksiyonlar: DNA'daki bilginin depolanması, geri getirilmesi ve işlenmesi; proteinlerin RNA örneklerinden ribozomlar ile üretilmesi (ribozomların kendileri de son derece komplekstir, en azından elli protein ve RNA alt birimlerinden meydana gelmektedir); besinlerden enerji ortaya çıkaran metabolik fonksiyonlar; ve bu çok kompleks sistemlerin üremesini sağlayan her türlü kabiliyeti içine alan bir işleyiş manzumesidir.
 
-![](bilim-yaratilis-diyor37-4.webp){width=500 height=301}
+![](bilim-yaratilis-diyor-37-4.webp){width=500 height=301}
 
 Kaynaklar
 

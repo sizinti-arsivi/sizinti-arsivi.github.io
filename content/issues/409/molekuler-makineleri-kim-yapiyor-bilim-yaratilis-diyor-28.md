@@ -1,7 +1,7 @@
 ---
 id: 731
 source: epub-2009-2013
-title: Moleküler Makineleri Kim Yapıyor ? (Bilim 'Yaratılış' Diyor-28)
+title: Moleküler Makineleri Kim Yapıyor ? (Bilim 'Yaratılış' Diyor - 28)
 slug: molekuler-makineleri-kim-yapiyor-bilim-yaratilis-diyor-28
 issue: 409
 volume: 35

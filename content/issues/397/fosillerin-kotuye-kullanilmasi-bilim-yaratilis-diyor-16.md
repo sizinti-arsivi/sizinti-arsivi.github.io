@@ -1,7 +1,7 @@
 ---
 id: 556
 source: epub-2009-2013
-title: Fosillerin Kötüye Kullanılması (Bilim 'Yaratılış' Diyor-16)
+title: Fosillerin Kötüye Kullanılması (Bilim 'Yaratılış' Diyor - 16)
 slug: fosillerin-kotuye-kullanilmasi-bilim-yaratilis-diyor-16
 issue: 397
 volume: 34

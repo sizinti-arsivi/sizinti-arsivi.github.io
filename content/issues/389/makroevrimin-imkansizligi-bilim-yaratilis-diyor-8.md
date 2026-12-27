@@ -1,7 +1,7 @@
 ---
 id: 435
 source: epub-2009-2013
-title: Makroevrimin İmkânsızlığı (Bilim 'Yaratılış' Diyor -8)
+title: Makroevrimin İmkânsızlığı (Bilim 'Yaratılış' Diyor - 8)
 slug: makroevrimin-imkansizligi-bilim-yaratilis-diyor-8
 issue: 389
 volume: 33

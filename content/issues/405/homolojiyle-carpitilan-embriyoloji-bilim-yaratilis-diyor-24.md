@@ -1,7 +1,7 @@
 ---
 id: 670
 source: epub-2009-2013
-title: Homolojiyle Çarpıtılan Embriyoloji (Bilim 'Yaratılış' Diyor-24)
+title: Homolojiyle Çarpıtılan Embriyoloji (Bilim 'Yaratılış' Diyor - 24)
 slug: homolojiyle-carpitilan-embriyoloji-bilim-yaratilis-diyor-24
 issue: 405
 volume: 34

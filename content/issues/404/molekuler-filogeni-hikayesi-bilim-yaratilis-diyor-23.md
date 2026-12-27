@@ -1,7 +1,7 @@
 ---
 id: 655
 source: epub-2009-2013
-title: Moleküler Filogeni Hikâyesi (Bilim 'Yaratılış' Diyor-23)
+title: Moleküler Filogeni Hikâyesi (Bilim 'Yaratılış' Diyor - 23)
 slug: molekuler-filogeni-hikayesi-bilim-yaratilis-diyor-23
 issue: 404
 volume: 34

@@ -1,7 +1,7 @@
 ---
 id: 685
 source: epub-2009-2013
-title: Organların İşleyişinde Genetik ve Çevre (Bilim 'Yaratılış' Diyor-25)
+title: Organların İşleyişinde Genetik ve Çevre (Bilim 'Yaratılış' Diyor - 25)
 slug: organlarin-isleyisinde-genetik-ve-cevre-bilim-yaratilis-diyor-25
 issue: 406
 volume: 34

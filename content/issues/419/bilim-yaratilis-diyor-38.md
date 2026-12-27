@@ -1,8 +1,8 @@
 ---
 id: 876
 source: epub-2009-2013
-title: Bilim 'Yaratılış' Diyor–38
-slug: bilim-yaratilis-diyor38
+title: Bilim 'Yaratılış' Diyor - 38
+slug: bilim-yaratilis-diyor-38
 issue: 419
 volume: 35
 year: 2013
@@ -15,10 +15,10 @@ author: arif-sarsilmaz
 author_title: Prof.Dr.
 byline: null
 images:
-- bilim-yaratilis-diyor38-1.webp
-- bilim-yaratilis-diyor38-2.webp
-- bilim-yaratilis-diyor38-3.webp
-- bilim-yaratilis-diyor38-4.webp
+- bilim-yaratilis-diyor-38-1.webp
+- bilim-yaratilis-diyor-38-2.webp
+- bilim-yaratilis-diyor-38-3.webp
+- bilim-yaratilis-diyor-38-4.webp
 glosses:
   Kudreti Sonsuz: kudret-i-sonsuz
   Meselâ: mesel
@@ -66,7 +66,7 @@ sources:
 
 AMİNOASİT, PROTEİN GÜNEŞ İLE BİTKİLER VE DNA ARASINDAKİ MÜNASEBET TESADÜFÜ REDDEDİYOR
 
-![](bilim-yaratilis-diyor38-1.webp){width=635 height=190}
+![](bilim-yaratilis-diyor-38-1.webp){width=635 height=190}
 
 Oparin ve Haldane'in faraziyelerini doğrulamak için başta Miller ve Urey deneyi olmak üzere, girişilen bütün teşebbüsler, çıkmaz sokaklarda kaybolmuştur. Cansız maddenin herhangi bir ilim ve irade kudreti olmadan, yani bir Yaratıcı'ya bağlanmadan canlanamayacağını yedi farklı açıdan akla yakınlaştırma faaliyetimizin son iki maddesi; bütün moleküllerin eş zamanlı bir tesadüfle birden ortaya çıkması ve bitkilerin en bariz vasfı olan fotosentez hâdisesidir:
 
@@ -82,7 +82,7 @@ Ancak, harfleri bir sıra içerisinde düzenlerken, aynı zamanda onları kendi 
 
 (Harfler döndürülerek yazıldığında)
 
-![](bilim-yaratilis-diyor38-2.webp){width=635 height=184}
+![](bilim-yaratilis-diyor-38-2.webp){width=635 height=184}
 
 sekil
 
@@ -100,7 +100,7 @@ MIT biyokimyacısı Robert Sauer, kaset mutagejenez (cassette mutagenesis) olara
 
 Sauer'in çalışmasının üzerine Douglas Axe, Cambridge Üniversitesi'ndeyken, barnaz gibi bir enzimin dizilimindeki hassas konumu ölçmek üzere, özel bir mutagenez tekniği geliştirmiştir. Axe'nin araştırmasına göre önceki mutagenez deneylerinde, proteinlerin aminoasit sıralanmasındaki değişikliklerin, fonksiyonel hassaslığa olan tesiri yanlış şekilde, olduğunun altında tahmin edilmiştir.3 Bu yüzden yönlendirilmemiş bir çalışma ile 100 aminoasitlik fonksiyonel bir dizilimi elde etme ihtimali, Sauer tarafından hesaplanan 1065'te 1 ihtimalinden önemli derecede daha küçüktür.4
 
-![](bilim-yaratilis-diyor38-3.webp){width=635 height=185}
+![](bilim-yaratilis-diyor-38-3.webp){width=635 height=185}
 
 Bu akıl dışı ihtimallerin tahminleri aşırı derecede koruyucu ve tavizkârdır. Modern organizmalar sadece 20 temel aminoasiti kullanır. Ancak, "prebiyotik çorba" için elimizde olan (simülasyon deneylerinden ve aminoasit açısından zengin meteoritlerin çalışmasından elde edilen) deliller göstermektedir ki, bu çorbada 20'den çok daha fazla aminoasit var olacaktır. Meselâ, Murchison meteorunun 70'in üzerinde aminoasit ihtiva ettiği bulunmuştur.5 Bu yüzden, aminoasitlerin polimerizasyonunu açıklamaya çalışan herhangi bir canlılığın menşei senaryosu, her birinin sağ ve sol el formları olan en az 50 aminoasidi içinde barındıracaktır. Bu durumda, bir aminoasit dizisinde, her bir pozisyonda 100 (50x2) tane aminoasit bulunma ihtimali vardır. Böylece 100 aminoasitlik bir dizinin oluşturulması için, 100 üzeri 100 (100100) yani, 10 üzeri 200 (10200) ihtimal vardır. Bu ihtimaller sadece doğru düzenlenmeleri ve sadece peptid bağlı olanları ihtiva ettiğinden aslında evrimciler adına bir tavizdir. Daha gerçekçi bir tahminde, sadece bu aminoasitlerin değil aynı zamanda, reaksiyona girmek için yarışan sayısız diğer bileşiklerin de (şekerler, aldehitler vs gibi) hesaba katılması gerekirdi ve bu ihtimal rakamları daha korkunç olacaktı.
 
@@ -118,7 +118,7 @@ Karşı görüş: Güneş'ten istifade etmek. Yeryüzündeki hayat için en öne
 
 Bu açılardan, Oparin'in hipotezi, ilk ve ortaçağda inanılmış yanlış bir düşünce olan kendiliğinden meydana gelişin (abiyogenezin) yeniden sahneye konulmasının biraz farklı versiyonu olarak, tamamen gelişmiş bir hücrenin cansız maddelerden nasıl meydana gelebileceğine dâir bir fikirdir.
 
-![](bilim-yaratilis-diyor38-4.webp){width=635 height=185}
+![](bilim-yaratilis-diyor-38-4.webp){width=635 height=185}
 
 Kaynaklar
 

@@ -1,7 +1,7 @@
 ---
 id: 641
 source: epub-2009-2013
-title: 'Sistematik Bir Problem Örneği: Pandalar (Bilim ''Yaratılış'' Diyor-22)'
+title: 'Sistematik Bir Problem Örneği: Pandalar (Bilim ''Yaratılış'' Diyor - 22)'
 slug: sistematik-bir-problem-ornegi-pandalar-bilim-yaratilis-diyor-22
 issue: 403
 volume: 34

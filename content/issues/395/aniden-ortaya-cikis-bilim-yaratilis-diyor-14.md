@@ -1,7 +1,7 @@
 ---
 id: 526
 source: epub-2009-2013
-title: Aniden ortaya çıkış (Bilim 'Yaratılış' Diyor -14)
+title: Aniden ortaya çıkış (Bilim 'Yaratılış' Diyor - 14)
 slug: aniden-ortaya-cikis-bilim-yaratilis-diyor-14
 issue: 395
 volume: 33

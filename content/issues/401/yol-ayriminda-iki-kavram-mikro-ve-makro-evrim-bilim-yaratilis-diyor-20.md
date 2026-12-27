@@ -1,7 +1,7 @@
 ---
 id: 613
 source: epub-2009-2013
-title: 'Yol Ayrımında İki Kavram: Mikro ve Makro Evrim (Bilim ''Yaratılış'' Diyor-20)'
+title: 'Yol Ayrımında İki Kavram: Mikro ve Makro Evrim (Bilim ''Yaratılış'' Diyor - 20)'
 slug: yol-ayriminda-iki-kavram-mikro-ve-makro-evrim-bilim-yaratilis-diyor-20
 issue: 401
 volume: 34

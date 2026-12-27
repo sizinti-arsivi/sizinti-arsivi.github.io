@@ -1,7 +1,7 @@
 ---
 id: 466
 source: epub-2009-2013
-title: Fosil Yorumları Objektif mi? (Bilim 'Yaratılış' Diyor -10)
+title: Fosil Yorumları Objektif mi? (Bilim 'Yaratılış' Diyor - 10)
 slug: fosil-yorumlari-objektif-mi-bilim-yaratilis-diyor-10
 issue: 391
 volume: 33

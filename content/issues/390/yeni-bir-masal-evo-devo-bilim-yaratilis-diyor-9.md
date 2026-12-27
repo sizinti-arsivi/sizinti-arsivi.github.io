@@ -1,7 +1,7 @@
 ---
 id: 444
 source: epub-2009-2013
-title: 'Yeni Bir Masal: "Evo-Devo" (Bilim ''Yaratılış'' Diyor -9)'
+title: 'Yeni Bir Masal: "Evo-Devo" (Bilim ''Yaratılış'' Diyor - 9)'
 slug: yeni-bir-masal-evo-devo-bilim-yaratilis-diyor-9
 issue: 390
 volume: 33

@@ -1,8 +1,8 @@
 ---
 id: 846
 source: epub-2009-2013
-title: Bilim 'Yaratılış' Diyor–36
-slug: bilim-yaratilis-diyor36
+title: Bilim 'Yaratılış' Diyor - 36
+slug: bilim-yaratilis-diyor-36
 issue: 417
 volume: 35
 year: 2013
@@ -15,10 +15,10 @@ author: arif-sarsilmaz
 author_title: Prof.Dr.
 byline: null
 images:
-- bilim-yaratilis-diyor36-1.webp
-- bilim-yaratilis-diyor36-2.webp
-- bilim-yaratilis-diyor36-3.webp
-- bilim-yaratilis-diyor36-4.webp
+- bilim-yaratilis-diyor-36-1.webp
+- bilim-yaratilis-diyor-36-2.webp
+- bilim-yaratilis-diyor-36-3.webp
+- bilim-yaratilis-diyor-36-4.webp
 glosses:
   New York: new-york
   aminoasitler: aminoasit
@@ -61,7 +61,7 @@ sources:
 
 Cansız Maddeyi Canlandırma Hayali Peşinde: Oparin ve Haldane
 
-![](bilim-yaratilis-diyor36-1.webp){width=331 height=340}
+![](bilim-yaratilis-diyor-36-1.webp){width=331 height=340}
 
 Rus biyokimyacı Alexander Oparin 1924 yılında, canlılığın menşeine dâir tamamen materyalist ve ateist bir yaklaşım öne sürerek, hayatın başlangıcına ait daha sonra gelecek materyalistler için yeni bir akım başlatmıştır.1 Oparin'e göre, ilk hücre, cansız maddeden türemiştir. Ancak cansız bir avuç kum veya gaz yığını kendi kendine birden canlanamayacağı için böyle bir iddianın mantıksızlığını aşma maksadıyla, canlılığın tek bir seferde değil de, kademe kademe yavaş bir şekilde ortaya çıktığını söylemiştir. Oparin, basit kimyevî elementlerin, aminoasitler gibi organik bileşikler oluşturacak şekilde bir araya geldiğini, daha sonra bu maddelerin de, proteinler gibi büyük kompleks molekülleri oluşturmak üzere birleştiğini iddia etmiştir. En nihayetinde bunlar da, bir hücre duvarı içerisinde birbirine bağlanan bir şebeke teşkil etmek üzere bir araya gelmiştir.
 
@@ -79,7 +79,7 @@ Peki, bu hipotez, lâboratuvarda nasıl test edilebilir? Bilim adamları, Oparin
 
 1953 yılında, Stanley Miller ve Harold Urey, ilk defa bu tarz bir deney düzenlemişlerdir. Miller, Chicago Üniversitesi'nde, 1934 yılında kimya dalında Nobel Mükâfatı kazanmış Urey ile çalışan bir lisansüstü öğrencisidir. Miller lisansüstü çalışmasına başladığı zaman, hiç kimse, Oparin'in teklif ettiği atmosferin canlılar için gerekli olan organik bileşikleri üretip üretmeyeceğine dâir bir deney düzenlememişti. Miller ve Urey, Şekil-3'te gösterilen deney düzeneğini tasarlamışlardır. Konik traşlı cam balon içerisinde su kaynatmışlar, böylece cam balonun atmosferinin su buharı ile doymuş olmasını sağlamışlardır. Daha sonra sisteme herhangi bir oksijen gazı girişini engellemişlerdir. Daha sonra, methan ve hidrojen gazlarını cam balonun atmosferine pipetlemişler ve daha sonra da cam balonun altındaki suda çözünmüş amonyum dihidroksidi ısıtarak cam balonun atmosferinde amonyak gazının olmasını sağlamışlardır. Bu deney boyunca, cam balon içindeki su kaynatılmış, böylece, gazlar cihaz içerisinde saat yönünde devridâim yaptırılmıştır. Cihazın tepesinde, elektrik kaynağına bağlanmış iki elektrot taşıyan 5 litrelik cam küreler bulunmaktadır. Gazlar bu elektrotların arasından geçtikçe, 50.000 voltluk kıvılcımlara maruz kalmıştır.
 
-![](bilim-yaratilis-diyor36-2.webp){width=530 height=706}
+![](bilim-yaratilis-diyor-36-2.webp){width=530 height=706}
 
 Gazlar, kıvılcım odasından geçtikten sonra, soğutucu bir ek parçanın içinden geçer. Böylece su buharı ve herhangi uçucu olmayan (gaz olmayan) organik bileşikler soğuma neticesinde bu cam kürenin içinde yoğunlaşır. Bu solüsyon daha sonra, cihazın altındaki tutucularda biriktirilir. Miller, bu cam kabın içinde meydana gelen yapışkan ve katran benzeri maddeleri incelemiş ve bu maddeler içinde bugün proteinlerin yapısında bulunan çok sayıda aminoasidin varlığını belirlemiştir. Bunlardan bazıları, glysine, alanin, aspartik asit ve glutamik asittir. Miller aynı zamanda çok sayıda biyolojik olmayan aminoasitlerle birlikte üre, formik asit, asetik asit ve laktik asit gibi bazı basit organik bileşikler de bulmuştur.
 
@@ -99,7 +99,7 @@ Buna ek olarak, Oparin, ilk hücrelerin anaerobik (oksijensiz yaşayabilen) ve h
 
 Karşı görüşler: Dünya'nın ilk zamanlarında nasıl atmosferler olabileceğine dâir hazırlanan bütün deneylerde, çözünmüş veya gaz hâlindeki serbest oksijen deneylere dâhil edilmemiştir. Bunun sebebi, oksijenin, aktif olarak kimyevî reaksiyonların organik bileşikler üretmesine engel olmasıdır. Organik bileşikler oluşmuş olsa bile, serbest oksijen onları, oksidasyon denilen bir süreç içinde derhal parçalar. İşte bu yüzden, birçok yiyecekte kullanılan koruyucu maddeler antioksidandır. Bunlar yiyecekleri oksidasyon tesirinden korur.
 
-![](bilim-yaratilis-diyor36-3.webp){width=431 height=438}
+![](bilim-yaratilis-diyor-36-3.webp){width=431 height=438}
 
 Ancak, bilim adamları şu anda, en erken zamanlarından bu yana, Dünya'nın atmosferinde önemli miktarda oksijen bulunduğuna dâir güçlü jeolojik delilere sahiptirler.3,4 Meselâ, oksijenle reaksiyona girmiş birçok mineral (demirin paslanması gibi) ve bunların meydana getirdiği oksitler, canlılığın başlangıcından daha eski kayaların içinde bulunmuştur.
 
@@ -119,7 +119,7 @@ Dipnotlar
 
 2\. Haldane, J. B. S. (1928): The Origin of Life. Rationalist Annual 148: 3-10.
 
-![](bilim-yaratilis-diyor36-4.webp){width=431 height=438}
+![](bilim-yaratilis-diyor-36-4.webp){width=431 height=438}
 
 3\. Carver, J. H. (1981): Prebiotic Atmospheric Oxygen Levels, Nature 292: 136—38;
 

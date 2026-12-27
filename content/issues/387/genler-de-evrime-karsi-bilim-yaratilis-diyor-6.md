@@ -1,7 +1,7 @@
 ---
 id: 406
 source: epub-2009-2013
-title: Genler de Evrime Karşı (Bilim 'Yaratılış' Diyor -6)
+title: Genler de Evrime Karşı (Bilim 'Yaratılış' Diyor - 6)
 slug: genler-de-evrime-karsi-bilim-yaratilis-diyor-6
 issue: 387
 volume: 33

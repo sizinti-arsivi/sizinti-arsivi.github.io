@@ -1,8 +1,8 @@
 ---
 id: 700
 source: epub-2009-2013
-title: Bilim 'Yaratılış' Diyor–26
-slug: bilim-yaratilis-diyor26
+title: Bilim 'Yaratılış' Diyor - 26
+slug: bilim-yaratilis-diyor-26
 issue: 407
 volume: 34
 year: 2012

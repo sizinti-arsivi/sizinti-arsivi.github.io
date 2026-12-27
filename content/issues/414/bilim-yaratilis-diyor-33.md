@@ -1,8 +1,8 @@
 ---
 id: 801
 source: epub-2009-2013
-title: Bilim 'Yaratılış' Diyor–33
-slug: bilim-yaratilis-diyor33
+title: Bilim 'Yaratılış' Diyor - 33
+slug: bilim-yaratilis-diyor-33
 issue: 414
 volume: 35
 year: 2013
@@ -15,7 +15,7 @@ author: arif-sarsilmaz
 author_title: Prof.Dr.
 byline: null
 images:
-- bilim-yaratilis-diyor33-1.webp
+- bilim-yaratilis-diyor-33-1.webp
 glosses:
   New York: new-york
   analoji: analoji
@@ -52,7 +52,7 @@ sources:
 
 AÇIK OLARAK GÖZÜKEN İLİM, İRADE VE TERCİH
 
-![](bilim-yaratilis-diyor33-1.webp){width=616 height=298}
+![](bilim-yaratilis-diyor-33-1.webp){width=616 height=298}
 
 Aklıselim sahibi her normal insan, ortadaki herhangi bir eserin, kesinlikle bir ustası olduğunu söyler. Beş duyusunu ve aklını kullanan en sıradan, tahsil görmemiş insan bile, eline aldığı herhangi bir kuşun, böceğin yahut sineğin, en küçük parçasının dahi nakışlarla süslenmiş olarak belli bir şekle, büyüklüğe ve forma sahip kılındığını görebilir. Yaratılışa karşı çıkan evrimciler de bunun farkında olduklarından, en katı evrimci Richard Dawkins bile şöyle der: "Biyoloji, bir gâye için tasarlanmış gibi gözüken kompleks şeyler hakkındaki bir çalışmadır."1Dawkins, eserlerdeki nakışı reddedemediği için "gibi gözüken" tabiriyle kendini teselli etmektedir. Aynı şekilde gâyeye uygun (teleolojik) yapılmış hücrenin içindeki organelleri ve hassas şekilde çalıştırılan muazzam biyokimyevî süreçleri hayranlıkla takip eden ve eserler üzerinde bir icranın işlediğini reddedemeyen evrimci Francis Crick, buna rağmen inat ederek "Akıldan çıkarılmamalıdır ki, gördüğümüz biyolojik nesneler tasarlanmamış, evrimleşmiştir."2 diyerek düşüncesinde direnmektedir. Dawkins, Crick ve Darwinizm taraftarlarına göre, biyolojik nesnelerde bir plân ve düzen görünmesine güvenilmemelidir. Onlara göre, biyolojik sistemlerde bir nizam, plân ve organizasyon görmeye bizi götüren herhangi bir düşünce aldatıcıdır ve yanlış yola girmektir(!)
 
