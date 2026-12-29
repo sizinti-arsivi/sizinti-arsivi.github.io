@@ -118,6 +118,7 @@ Measured on volumes 21–25 (994 articles) and checked against all 4,866 article
 | `<table>` | 2 articles | kept as inline HTML |
 | `<a href>` | 9 articles | Markdown links |
 | Garbled tags `<±Ğ>`, `<±Ñ ±Ò="…">`, `<±Ó>`, `<±Î>` (cd-21-25, 14 articles; the EPUBs have them too) | footnote numbers, glossed words in Azerbaijani poems, one table | restored as `<sup>`, `<abbr title="gloss">`, `<table>`, `<br>` |
+| Symbol font (`<font face="Symbol">p</font>`) | 8 CD issues | translated to the character it shows (π, α, √…) |
 | Text in angle brackets (`<yaratılmışlar>`) | ~10 articles | escaped and kept as text; listed in the report |
 | `<style>`, `<script>`, Word's `o:`/`st1:`/`v:`/`w:` tags | Word HTML | `<style>`/`<script>` dropped; Word tags unwrapped |
 | `<font>`, `<span>`, `style`, Word `mso-*` | ~250 articles | dropped; the site's CSS does the styling |

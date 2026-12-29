@@ -146,3 +146,54 @@ def test_series_number_rule():
     # number ranges are not series numbers
     assert series_number("Birinci Dünya Savaşı (1914-1918)") == "Birinci Dünya Savaşı (1914-1918)"
     assert series_number("Balkan Savaşı 1912–1913") == "Balkan Savaşı 1912–1913"
+
+
+def test_restore_letters():
+    from sizinti.fixes import restore_letters
+
+    rule = {
+        "letters": {"å": "A", "É": "..."},
+        "quote_letter": "i",
+        "keep": ['"hayat"', 'Yeni İnsan"'],
+        "words": ['felsef"', 'insan"', 'hayat"', 'itm"nan', 'din"', 'ahlak"'],
+    }
+
+    def restored(html):
+        return restore_letters(html, rule)
+
+    assert restored('Bohr, felsef" tartışmalara') == ("Bohr, felsefi tartışmalara", 1)
+    assert restored('yaşlılıkta itm"nan içinde, İnsan" değerler') == (
+        "yaşlılıkta itminan içinde, İnsani değerler",
+        2,
+    )
+    # real quotation marks stay, also around a word that is damaged elsewhere
+    assert restored('"ölüm", "hayat", "varlık"') == ('"ölüm", "hayat", "varlık"', 0)
+    assert restored('uygun "Yeni İnsan" modeli') == ('uygun "Yeni İnsan" modeli', 0)
+    assert restored('"din" ve ahlak" bilgi"yi') == ('"dini ve ahlaki bilgi"yi', 2)
+    # attributes are not text
+    assert restored('<p class="insan">hayat" önemi</p>') == ('<p class="insan">hayati önemi</p>', 1)
+    assert restored("ådeta acı çekiyorÉ") == ("Adeta acı çekiyor...", 2)
+
+
+def test_decoders():
+    from sizinti.fixes import restore_letters
+
+    def decoded(name, html):
+        return restore_letters(html, {"decode": [name]})[0]
+
+    assert decoded("utf8", "MoliÃ¨re, AndrÃ© 180Âº â\x80\x93ki") == "Molière, André 180º –ki"
+    assert decoded("utf8", "kâinât, mânâ, café") == "kâinât, mânâ, café"
+    assert decoded("punctuation", "\x93hak yolcusu\x94 O\x92nu") == "“hak yolcusu” O’nu"
+    assert decoded("turkish", "Tapýnaðýn, Ýstanbul, Þifa") == "Tapınağın, İstanbul, Şifa"
+    assert decoded("soft_hyphens", "yön¬len¬di¬ril") == "yönlendiril"
+    assert decoded("semicolons", "Texas A&amp;M; ve a &lt; b") == "Texas A&amp;M ve a &lt; b"
+    assert decoded("number_dashes", "(1587?1629) mi?4") == "(1587–1629) mi?4"
+    assert decoded("apostrophes", "Allah?ın kulu mu? x.php?name=a") == "Allah'ın kulu mu? x.php?name=a"
+    assert decoded("turkish", '<img src="Ý.jpg">Ý') == '<img src="Ý.jpg">İ'
+
+
+def test_damaged_letters_rules_are_scoped():
+    f = Fixes(FIXES)
+    assert f.restore_letters(257, 'felsef" ålu İmran, tabi" ki')[0] == "felsefî Âl-i İmran, tabiî ki"
+    assert f.restore_letters(258, 'felsef" Allah?ın')[0] == 'felsef" Allah?ın'
+    assert all(rule["issues"] and rule["reason"] for rule in f.damaged_letters)

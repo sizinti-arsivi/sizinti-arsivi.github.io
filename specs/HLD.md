@@ -24,7 +24,7 @@ A static website (every page generated ahead of time), plus a command-line pipel
 
 Transformations in the pipeline:
 - Article HTML → clean Markdown. Text unchanged, line breaks kept (poems), images left in place.
-- Metadata corrections applied from `fixes.yaml` (issue numbers, unknown authors, missing categories, duplicates, titles). The original text is never edited.
+- Metadata corrections applied from `fixes.yaml` (issue numbers, unknown authors, missing categories, duplicates, titles). The original text is never edited, except to put back letters destroyed by a broken encoding (`damaged_letters`, approved case by case).
 - Images → WebP at reading size plus thumbnails. Covers kept per issue.
 - Slugs generated for issues, articles, authors and categories. Once published, they never change.
 

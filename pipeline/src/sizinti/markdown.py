@@ -302,9 +302,26 @@ def _fix_line_starts(block: str) -> str:
     return "\n".join(out)
 
 
+# Characters typed in the Symbol font: the CD stores "p" and shows "π". Only the ones that occur; "¹" (≠) is
+# left alone because its one use makes no sense that way (print check, issue 48).
+_SYMBOL = str.maketrans("abgjpm@Ö¥", "αβγφπμ≅√∞")
+_SYMBOL_FONT = re.compile(r"(?:^|;)\s*font-family:\s*[\"']?symbol", re.I)
+
+
+def _translate_symbol_font(soup: BeautifulSoup) -> None:
+    for text in soup.find_all(string=True):
+        for tag in text.parents:
+            face, style = tag.get("face"), tag.get("style") or ""
+            if face or re.search(r"(?:^|;)\s*font-family:", style, re.I):
+                if (face or "").lower().startswith("symbol") or _SYMBOL_FONT.search(style):
+                    text.replace_with(text.translate(_SYMBOL))
+                break
+
+
 def html_to_markdown(html: str, resolve_image: ImageResolver) -> Result:
     escaped, kept = _escape_pseudo_tags(_restore_garbled_tags(html))
     soup = BeautifulSoup(escaped, "html.parser")
+    _translate_symbol_font(soup)
     conv = _Converter(resolve_image)
     links = {
         a["href"].strip()[1:] for a in soup.find_all("a", href=True) if a["href"].strip().startswith("#")

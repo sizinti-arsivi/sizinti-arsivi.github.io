@@ -28,7 +28,7 @@ How to bring more of the magazine into the archive: another issue from a CD we a
 
 ## Correcting data
 
-**Article text is never edited.** Only metadata is corrected, and only in `pipeline/fixes.yaml`, each entry with a reason:
+**Article text is never edited**, except to put back letters destroyed by a broken encoding (`damaged_letters`). Only metadata is corrected, and only in `pipeline/fixes.yaml`, each entry with a reason:
 
 ```yaml
 cds:

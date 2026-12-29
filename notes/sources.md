@@ -93,6 +93,7 @@ The other four CDs are cleaner: all 300 issues have articles and both covers, no
 | Article filed under the wrong section | cd-11-15 1028 "Sizden Gelenler" (issue 136) has category ÖLÇÜ; the other 22 are Edebiyat |
 | A book review titled "Ölçü veya Yoldaki Işıklar" | cd-11-15 985, issue 134 p. 82: not the Ölçü block; the EPUB credits it to M. Fethullah Gülen |
 | Garbled tag names | cd-21-25, 14 articles: `<±Ğ>` = sup, `<±Ñ ±Ò="…">` = word with gloss, `<±Ó>` = table, `<±Î>` = line break. The EPUB shows them as text |
+| Letters lost to a broken encoding | issue 257 (cd-21-25 and the EPUB) and ~80 others: see "Damaged characters" below |
 | Missing images | ~20 references: most point to Word temp files on the typist's PC (`file:///C:\DOCUME~1\…\clip_image001.gif`), never on the CD; a few path typos are handled by the importer |
 | Title typos | ~125 across volumes 1–20, see the decision note |
 
@@ -142,6 +143,26 @@ Compared with cd-21-25 (issue 252 article by article, and 990 of 994 articles ma
 - **Text** is flat: paragraphs, gloss spans, a few bold or italic words. Subheadings are plain paragraphs, and the print hyphenation survives ("ka-ranlık"). Kept as is.
 - Titles have spacing quirks ("Kucakta ?", "Sayı : Pi", "(Şubat 2004)" after a recurring column name). Decided 2026-12-26: a space before "?" stays as printed; the existing colon rule still applies.
 - Covers: a list from the project owner (`sizinti-covers-2004-2016.csv`, 2026-12-26) points to front covers for 140 of the 149 issues on `cdn.sizintiarsiv.com/archive/wayback/<issue>/kapak-on-<width>.webp`, apparently recovered via the Wayback Machine. Real covers (masthead, month box, contents, the cover verse); the month and issue printed on 8 legible samples match. Quality: 74 usable or large (440–1,278 px), 33 tiny thumbnails (100–170 px), 33 tilted 3D product mock-ups (247 px); 9 missing; no back covers. Other leads in the list: Yumpu scans, a Kitantik seller photo, a blog GIF. The project owner recovered them via the Wayback Machine (the site is down for them); the CDN addresses still answered on 2026-12-26. **Used as front covers** (decided 2026-12-26); the weak ones are on the to-recover list. The 33 tilted product photos all share one mock-up template (247×230 px); the pipeline straightens them geometrically (`pipeline/src/sizinti/covers.py`, a perspective transform from fixed corners), so every pixel stays the photo's own. **AI redraws are not used** (decided by the project owner, 2026-12-26): Gemini "fixes" of the covers, even when given each issue's real article titles, invented the verses and parts of the contents lists and month boxes ("NART 2014", "Aylık İlim Kültür Sergisi", "menhelü'l-azbi'i-mnurid", "dalgalanışur"). The covers stay the original photos, straightened where tilted, until scans from the paper copies replace them. The fgulen.com gallery is not covers (see below).
+
+## Damaged characters
+
+Found from a reader's-eye report ("felsef"" in issue 257) and a scan of every unusual character in the archive. The project owner approved repairing them all (2026-12-29). Rules: `damaged_letters` in `pipeline/fixes.yaml`, each limited to its issues; the Symbol font is handled in `markdown.py`. These are not typo corrections: the magazine printed the characters correctly.
+
+| Damage | Issues | Repair |
+|---|---|---|
+| Mac text read as Windows text: "î" → `"`, "Â" → "å", "…" → "É" | 257 (both sources) | 172 "î" in 90 listed words; each of the 460 quotation marks was read in context, real ones kept |
+| Symbol font dropped by the import: "p" for π, "a b g" for α β γ, "Ö" for √, "¥" for ∞, "@" for ≅, "m" for μ | 22, 44, 104, 166, 185, 222, 224, 246 (CDs) | translated by the converter |
+| UTF-8 read as Western text ("AndrÃ©", "Âº"), Windows quotes and dashes as control characters | 24 issues, 301–342; most in 301 | decoded |
+| Turkish letters read as Western ("Ýstanbul", "Þifa") | 333, 338, 340 | decoded |
+| Apostrophes, quotes and dashes turned into "?" | 310, 345, 346, 394, 400, 402; number ranges in 346, 400–402 | "Hürriyet" (345) and "Tevhid" (400) follow their first printings in 191 and 238; the rest read one by one |
+| Visible soft hyphens ("yön¬len¬di¬ril") | 137, 371, 430 | removed |
+| "A&M;", "&sid;=4": a semicolon added by the source site | 23 issues, 310–438 | removed |
+| A garbled copy of a phrase in front of the intact one | 391, 397, 400 | garbled copy removed |
+| Single letters ("Güne§", "v€taarruz", "d?n?") | 24 issues | restored where only one reading is possible |
+
+- In issue 257, "ålu İmran" decodes to "Âlu İmran"; changed to "Âl-i İmran", the magazine's usual form, at the project owner's request.
+- **Not recoverable** (on the to-recover list): three characters in issue 303 (shown as "�"), verse endings in the Akif article of 310, a sign in 48. To be read from the printed copies.
+- Confirmed by the project owner: "ml£imdu" = "malûmdu" (88), "sh£4-67" = "sh. 64-67" (118).
 
 ## Covers and Ölçü
 

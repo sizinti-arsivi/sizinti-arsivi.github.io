@@ -171,3 +171,14 @@ def test_missing_local_image_reported_without_the_users_folder():
     src = '<img src="file:///C:\\DOCUME~1\\SOMEONE\\LOCALS~1\\Temp\\msohtml1\\01\\clip_image002.jpg">'
     r = html_to_markdown(src, lambda s: None)
     assert r.warnings == ["missing image: (Word temp file on the typist's PC) clip_image002.jpg"]
+
+
+def test_symbol_font_characters():
+    assert "(γ) ile" in md('<p>gama (<font face="Symbol">g</font>) ile</p>')
+    assert "α - β - γ teorisi" in md(
+        '<p><font face="Symbol">a - b - <font face="Symbol">g</font></font> teorisi</p>'
+    )
+    assert "3 μm" in md('<p>3 <SPAN style="COLOR: red; FONT-FAMILY: Symbol">m</SPAN>m</p>')
+    # the innermost font wins, and Word's hints about fallback fonts are not fonts
+    assert "a b" in md('<p><font face="Symbol"><font face="Arial">a b</font></font></p>')
+    assert "a b" in md('<p><span style="mso-symbol-font-family: Symbol">a b</span></p>')

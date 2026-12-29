@@ -12,18 +12,24 @@ ROOT = Path(__file__).resolve().parents[3]  # repository root
 
 
 def issue_range(text: str) -> list[int]:
-    """ "252" → [252]; "1-300" → [1, …, 300]."""
-    a, _, b = text.partition("-")
-    first, last = int(a), int(b or a)
-    if last < first:
-        raise argparse.ArgumentTypeError(f"bad range: {text}")
-    return list(range(first, last + 1))
+    """ "252" → [252]; "1-300" → [1, …, 300]; "6,13,301-303" → [6, 13, 301, 302, 303]."""
+    numbers: list[int] = []
+    for part in text.split(","):
+        a, _, b = part.partition("-")
+        first, last = int(a), int(b or a)
+        if last < first:
+            raise argparse.ArgumentTypeError(f"bad range: {part}")
+        numbers += range(first, last + 1)
+    return numbers
 
 
 def main(argv: list[str] | None = None) -> int:
     p = argparse.ArgumentParser(prog="sizinti-import", description="Turn source CDs and EPUBs into content/.")
     p.add_argument(
-        "--issue", type=issue_range, required=True, help="issue number or range, e.g. 252 or 1-300"
+        "--issue",
+        type=issue_range,
+        required=True,
+        help="issue numbers or ranges, e.g. 252, 1-300 or 6,13,301-303",
     )
     p.add_argument(
         "--sources",

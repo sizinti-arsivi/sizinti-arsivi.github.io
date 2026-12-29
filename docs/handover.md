@@ -32,7 +32,7 @@ There are no passwords, API keys or tokens in the repository. Deployment uses Gi
 
 ## What the new owner decides
 
-- **Corrections.** Titles, issue numbers and authors in `pipeline/fixes.yaml`. Article text is never changed.
+- **Corrections.** Titles, issue numbers and authors in `pipeline/fixes.yaml`. Article text is never changed, except for letters destroyed by a broken encoding in the source files (`damaged_letters` in the same file).
 - **Unknown authors.** 60 articles in volumes 21–25 have author IDs that aren't in the CD databases (`notes/sources.md`).
 - **Attribution.** Articles printed as "Sızıntı" or "* * *" are shown with the author the EPUBs name, plus a note on what was printed (specs/BRD.md, Decisions).
 - **Name, domain, and where it is hosted.** Expect the site to be blocked in Turkey (specs/BRD.md, Risks).

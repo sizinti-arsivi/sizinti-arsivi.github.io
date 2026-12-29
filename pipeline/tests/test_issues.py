@@ -27,3 +27,10 @@ def test_label():
 def test_rejects_zero():
     with pytest.raises(ValueError):
         issue(0)
+
+
+def test_issue_range():
+    from sizinti.cli import issue_range
+
+    assert issue_range("252") == [252]
+    assert issue_range("6,13,301-303") == [6, 13, 301, 302, 303]

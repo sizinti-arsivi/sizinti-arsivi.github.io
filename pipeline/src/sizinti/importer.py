@@ -237,6 +237,9 @@ def _write_issue(number: int, g: Gathered, content: Path, fixes: Fixes) -> Impor
             g.changes.append(Change(g.source, rec, "text", "CD", f"EPUB {a.epub_file}", fix["reason"]))
         elif fix.get("text"):
             a.warnings.append(f"fixes.yaml asks for text {fix['text']!r}, but it is not available")
+        html, repairs = fixes.restore_letters(number, html)
+        for n, reason in repairs:
+            g.changes.append(Change(g.source, rec, "text", "damaged letters", f"{n} restored", reason))
         result = html_to_markdown(html, resolver)
         warnings[a.id] = a.warnings + result.warnings
         author_slug = slugify(a.author) if a.author else UNKNOWN

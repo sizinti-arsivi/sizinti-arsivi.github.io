@@ -1,4 +1,4 @@
-"""Apply the metadata corrections in pipeline/fixes.yaml. Article text is never changed."""
+"""Apply the corrections in pipeline/fixes.yaml: metadata, and letters lost to a broken encoding."""
 
 import re
 from dataclasses import dataclass, replace
@@ -53,6 +53,58 @@ def series_number(title: str) -> str:
 TITLE_RULES = {"lowercase_ve": lowercase_ve, "colon_spacing": colon_spacing, "series_number": series_number}
 
 
+def _utf8(m: re.Match) -> str:
+    try:
+        return m[0].encode("latin-1").decode("utf-8")
+    except UnicodeDecodeError:
+        return m[0]
+
+
+_TURKISH = dict(zip("ÝýÐðÞþ", "İıĞğŞş", strict=True))
+
+# Named repairs for `decode` in fixes.yaml: pattern and replacement.
+DECODERS = {
+    "utf8": (r"(?:[\xc2-\xdf][\x80-\xbf]|[\xe0-\xef][\x80-\xbf]{2})+", _utf8),
+    "punctuation": (r"[\x85\x91-\x97]", lambda m: m[0].encode("latin-1").decode("cp1252")),
+    "turkish": (r"[ÝýÐðÞþ]", lambda m: _TURKISH[m[0]]),
+    "soft_hyphens": (r"¬", ""),
+    "semicolons": (r"(&amp;[A-Za-z]+);", r"\1"),
+    "number_dashes": (r"(?<=\d)\?(?=\d)", "–"),
+    "apostrophes": (r"(?<=[^\W\d_])(?<!\.php)\?(?=[a-zçğıöşüâîû])", "'"),
+}
+
+
+def restore_letters(html: str, rule: dict) -> tuple[str, int]:
+    """Apply one `damaged_letters` rule to the text between the tags: the HTML and the repair count."""
+    keep = "|".join(re.escape(k) for k in rule.get("keep") or []) or r"(?!)"
+    words = {w.lower() for w in rule.get("words") or []}
+    count = 0
+
+    def quoted_word(m: re.Match) -> str:
+        nonlocal count
+        # İ first: Python lowercases it to two characters
+        if not m["word"] or m["word"].replace("İ", "i").lower() not in words:
+            return m[0]
+        count += 1
+        return m[0].replace('"', rule["quote_letter"])
+
+    def repair(text: str) -> str:
+        nonlocal count
+        if words:
+            text = text.replace("&quot;", '"')
+            text = re.sub(rf"(?P<keep>{keep})|(?P<word>[^\W\d_]+\"[^\W\d_]*)", quoted_word, text)
+        for bad, good in (rule.get("letters") or {}).items():
+            count += text.count(bad)
+            text = text.replace(bad, good)
+        for name in rule.get("decode") or []:
+            text, n = re.subn(*DECODERS[name], text)
+            count += n
+        return text
+
+    parts = re.split(r"(<[^>]*>)", html)  # odd parts are tags
+    return "".join(part if i % 2 else repair(part) for i, part in enumerate(parts)), count
+
+
 class Fixes:
     def __init__(self, path: Path):
         data = yaml.safe_load(Path(path).read_text(encoding="utf-8")) or {}
@@ -61,6 +113,7 @@ class Fixes:
         self.epubs: dict[str, dict] = data.get("epubs") or {}  # corrections to EPUB-only issues (2004–2016)
         self.categories: dict = data.get("categories") or {}
         self.title_rules: dict[str, dict] = data.get("title_rules") or {}
+        self.damaged_letters: list[dict] = data.get("damaged_letters") or []
         unknown = set(self.title_rules) - set(TITLE_RULES)
         if unknown:
             raise ValueError(f"fixes.yaml: unknown title rules {sorted(unknown)}")
@@ -74,6 +127,16 @@ class Fixes:
                 title = new
                 reasons.append(rule["reason"])
         return title, reasons
+
+    def restore_letters(self, issue: int, html: str) -> tuple[str, list[tuple[int, str]]]:
+        """Apply all `damaged_letters` rules of an issue: the HTML and (count, reason) per rule used."""
+        done = []
+        for rule in self.damaged_letters:
+            if issue in rule["issues"]:
+                html, n = restore_letters(html, rule)
+                if n:
+                    done.append((n, rule["reason"]))
+        return html, done
 
     def article_fix(self, source: str, article_id: int) -> dict:
         """The fixes.yaml entry of one article ({} when there is none)."""

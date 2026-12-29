@@ -121,7 +121,7 @@
 
 * **Domain**: the free GitHub Pages address (`sizinti-arsivi.github.io`) for sharing now. Çağlayan dergisi buys their own domain when they take over; links shared before then keep working.
 * **Page numbers**: shown in each issue's table of contents and on each article as a range ("s. 2–6"), derived from where the next article starts.
-* **Title typos**: The project owner decides each one (`notes/title-typos.md`). Article text isn't touched.
+* **Title typos**: The project owner decides each one (`notes/title-typos.md`). Article text isn't touched, except to put back letters destroyed by a broken encoding in the source files (approved 2026-12-29; `notes/sources.md`, "Damaged characters").
 
 * **Authors**: where the EPUBs name an author for an article the magazine printed as "Sızıntı" or "* * *", show that author with the note "Dergide 'Sızıntı' imzasıyla yayımlandı" (or "imzasız"), so the printed byline is kept.
 * **Ölçü**: shown on the issue page as its own block next to the covers, not in the page-numbered contents. Where it was printed is unknown.

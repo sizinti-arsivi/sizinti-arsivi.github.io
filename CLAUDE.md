@@ -34,7 +34,7 @@ docs/       how-tos: build.md, deploy.md, add-source.md, handover.md
 
 ## Key decisions (details in specs/)
 
-- **Article text is never edited.** Corrections are metadata only (titles, issue numbers, authors, categories), applied from `pipeline/fixes.yaml` and listed in the pipeline report.
+- **Article text is never edited.** Corrections are metadata only (titles, issue numbers, authors, categories), applied from `pipeline/fixes.yaml` and listed in the pipeline report. One exception: characters that a broken encoding destroyed in the source files are put back (`damaged_letters` in `fixes.yaml`, see "Damaged characters" in `notes/sources.md`), after the project owner approves.
 - **Stack**: Python 3.12 + uv for the pipeline; SvelteKit 3 + Svelte 5 (`adapter-static`, everything prerendered, config lives in `site/vite.config.ts`) + Tailwind 4 (reset + utilities; hand-written CSS with tokens in `site/src/app.css`, no daisyUI) for the site; Pagefind for search; markdown-it with attrs and container plugins. `content/` is the only contract between pipeline and site.
 - **Hosting**: GitHub Pages, organization `sizinti-arsivi`, repository `sizinti-arsivi.github.io` (public; site at https://sizinti-arsivi.github.io/), served at the root path so URLs survive a later custom domain. Archives go to the private repository `sizinti-arsivi/sources` as release assets. Pushes go over HTTPS with the GitHub CLI signed in as the organization's admin account (credential helper set for this repository only).
 - **Not indexed yet**: every page has `noindex, nofollow` (`site/src/app.html`) until the rights holder agrees; `robots.txt` allows crawling so the tag is seen.
@@ -76,7 +76,7 @@ docs/       how-tos: build.md, deploy.md, add-source.md, handover.md
 ## Commands
 
 Fill in as they're implemented:
-- Pipeline: `cd pipeline && uv run sizinti-import --issue 252 [--review]` (review page → `pipeline/review/252.html`)
+- Pipeline: `cd pipeline && uv run sizinti-import --issue 252 [--review]` (also ranges and lists: `6,13,301-303`; review page → `pipeline/review/252.html`)
 - Pipeline tests / lint: `cd pipeline && uv run pytest && uv run ruff check && uv run ruff format`
 - Site: `cd site && npm run dev` / `npm run build` / `npm run check` / `npm run check:links` (after a build); preview the build with `python3 -m http.server 4173 --directory site/build` (not `vite preview`: it indexes files at start, so after a rebuild it serves stale pages and 404s new CSS until restarted)
 - Screenshots for visual checks (serve the build first): `uv run --with playwright python tools/shots.py <out_dir> issue=/sayi/252/@phone popup=/sayi/252/:click=button.trigger samt=/sayi/252/samt/:full:dark`
