@@ -128,6 +128,7 @@ IDs 5193–5260 on cd-01-05 and cd-06-10 look like a later batch re-entered from
 Compared with cd-21-25 (issue 252 article by article, and 990 of 994 articles matched by month and title):
 - **Text is identical.** The source site was built from the same CD databases, including their typos ("Süşmanlar", "uıo") and the missing 522 Ölçü.
 - **Authors**: the CD's "SIZINTI" byline becomes **M. Fethullah Gülen on 160 articles** (29 stay "Sızıntı"). The 60 unknown-author articles have no author in the EPUB either.
+- **The same person under several names** (S. Senih / Safvet Senih, Selim / Salim Aydüz): decided in `notes/author-names.md`. The CDs and EPUBs share these variants; only the printed banners and bylines settle them.
 - **Sections** are clean labels (BAŞYAZI, KALBİN ZÜMRÜT TEPELERİ, Edebiyat…).
 - **Glosses**: Ottoman words are marked `<span class="gloss" data-gloss="meşakkat">`, but the definitions are **not** in the EPUB.
 - **Images**: same resolution, but small graphics are dropped (e.g. 150×27 title strips), and the poem stored as an image ("Sır Burcu") is **missing**.

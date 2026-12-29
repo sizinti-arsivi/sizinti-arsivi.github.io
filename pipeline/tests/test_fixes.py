@@ -1,7 +1,9 @@
 from pathlib import Path
 
+import pytest
+
 from sizinti.cd import CdArticle, CdCategory
-from sizinti.fixes import Fixes
+from sizinti.fixes import Fixes, author_names
 
 FIXES = Path(__file__).resolve().parents[1] / "fixes.yaml"
 
@@ -197,3 +199,25 @@ def test_damaged_letters_rules_are_scoped():
     assert f.restore_letters(257, 'felsef" ålu İmran, tabi" ki')[0] == "felsefî Âl-i İmran, tabiî ki"
     assert f.restore_letters(258, 'felsef" Allah?ın')[0] == 'felsef" Allah?ın'
     assert all(rule["issues"] and rule["reason"] for rule in f.damaged_letters)
+
+
+def test_author_variants():
+    f = Fixes(FIXES)
+    for name in ("Vitalii İvanaoviç Şeremet", "Vitalii İvanoviç Şeremet"):
+        assert f.fix_author(name)[0] == "Vitalii İvanoviç Şeremet"
+    # spacing and accents don't matter; the reason says which decision applied
+    new, reason = f.fix_author("M.Karlıdağ")
+    assert new == "Mustafa Karlıdağ" and reason.startswith("A12")
+    assert f.fix_author("Zülfe Eyles")[0] == "Zülfe Eyleş"
+    # the name to show needs no change
+    assert f.fix_author("Safvet Senih") == ("Safvet Senih", None)
+    # kept apart (section C): the initial fits two people
+    for name in ("S. Aydın", "Selim Aydın", "M. Ramazanoğlu", "Servet Senîh"):
+        assert f.fix_author(name) == (name, None)
+
+
+def test_author_variants_must_be_unambiguous():
+    with pytest.raises(ValueError, match="twice"):
+        author_names({"A B": {"names": ["C B"], "reason": ""}, "D B": {"names": ["C. B"], "reason": ""}})
+    with pytest.raises(ValueError, match="twice"):  # a shown name that another entry renames
+        author_names({"A B": {"names": ["D B"], "reason": ""}, "D B": {"names": ["E B"], "reason": ""}})

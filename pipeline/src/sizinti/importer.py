@@ -161,6 +161,11 @@ def _apply_article_fixes(g: Gathered, fixes: Fixes) -> None:
         if o := fixes.author_override(g.source, a.id):
             g.changes.append(Change(g.source, rec, "author", a.author, o["author"], o["reason"]))
             a.author, a.byline, a.author_title, a.sources["author"] = o["author"], o["byline"], None, "fixes"
+        if a.author:
+            name, reason = fixes.fix_author(a.author)
+            if reason:
+                g.changes.append(Change(g.source, rec, "author", a.author, name, reason))
+                a.author = name
         fix = fixes.article_fix(g.source, a.id)
         if "section" in fix and fix["section"] != a.section:
             g.changes.append(Change(g.source, rec, "section", a.section, fix["section"], fix["reason"]))

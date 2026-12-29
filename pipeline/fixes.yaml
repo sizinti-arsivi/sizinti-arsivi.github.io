@@ -48,6 +48,77 @@ title_variants:
   "Sağlık- Bilim- Teknoloji": "Sağlık-Bilim-Teknoloji"
   "Sağlık, Bilim, Teknoloji": "Sağlık-Bilim-Teknoloji"
 
+# One person under several names: the name to show → the other names in the sources, for every article in every
+# source. Names match as their page address does (dots, spaces and accents don't matter). Decided in
+# notes/author-names.md; the reason starts with the row there (A = proven by print, B = very likely).
+author_variants:
+  "Safvet Senih": {names: ["S. Senih"], reason: "A1: text of 92 is signed \"Safvet Senih\", the database says S. Senih"}
+  "C. Kemal Sümbül": {names: ["Kemal Sümbül", "Kemal Sünbül"], reason: "A2: banners of 151 and 156 and the byline of 206 print \"C. Kemal Sümbül\" where the database drops the C.; 141 prints \"C. Kemal Sünbül\""}
+  "M. Sami Polatöz": {names: ["Sami Polatöz", "Mehmed Sami Polatöz", "Mehmet Sami Polatöz"], reason: "A3: banners of 148 and 149 print \"M. Sami Polatöz\" where the database says Sami"}
+  "M. Reşid Soylu": {names: ["M.Reşit", "M.Reşit Soylu", "M. Reşid"], reason: "A4: 36 prints \"M. Reşid Soylu\"; 17, 22 and 35 print \"M. Reşid\"; same medical subjects, the surname appears from 36 on"}
+  "Salim Aydüz": {names: ["Selim Aydüz"], reason: "A5: 179 and 216 print \"Salim Aydüz\""}
+  "Muharrem Yıldız": {names: ["Muharren Yıldız"], reason: "A6: 45, 160 and 169 print \"Muharrem\": typo in the database"}
+  "S. Celaleddinoğlu": {names: ["S.Celaleddinoğlu", "S. Celalddinoğlu"], reason: "A7: 122 prints \"S. Celaleddinoğlu\": typo in the database"}
+  "Turan Güngör": {names: ["Güngör Turan"], reason: "A8: 169, 180, 201, 208 and 209 print \"Turan Güngör\" (201 is Güngör Turan in the database); only 227 prints \"Güngör Turan\""}
+  "Osman Karagöz": {names: ["Osman Özkaragöz", "O.Z. Karagöz"], reason: "A9: 31 prints \"Osman Karagöz\" where the database says Özkaragöz; 28 prints \"Osman Özkaragöz\"; B6: engineer, same years (25 prints \"Müh. O. Z. Karagöz\"); 274 is much later"}
+  "T. Numan Yiğiter": {names: ["T.Numan Yiğiter", "T. Numan Yiğitler", "Numan Yiğiter"], reason: "A10: 124 is signed \"T. Numan Yiğiter\"; 122 is signed \"Yiğitler\"; B7: medical subjects"}
+  "Ali Halid Aslantürk": {names: ["A. Halit Aslantürk", "Halid Aslantürk"], reason: "A11: 113 and 115 are signed \"A. Halit / A. Halid Aslantürk\" where the database says Ali Halid; Halid alone (123) is inferred"}
+  "Mustafa Karlıdağ": {names: ["M.Karlıdağ"], reason: "A12: 176 is signed \"Mustafa Karlıdağ\" where the database says M."}
+  "Fikri Cendel": {names: ["F. Cendel"], reason: "A13: 52 is signed \"Fikri Cendel\" where the database says F."}
+  "Ömer Faruk Noyan": {names: ["Ö. Faruk Noyan"], reason: "A14: 246 is signed \"Ömer Faruk Noyan\" where the database says Ö."}
+  "Ömer Said Gönüllü": {names: ["Ö. Said Gönüllü"], reason: "A15: 112 is signed \"Ömer Said Gönüllü\" where the database says Ö."}
+  "Ömer Faruk Özbey": {names: ["Ö. Faruk Özbey"], reason: "A16: 75 and 76 are signed \"Ö. Faruk Özbey\" where the database says Ömer"}
+  "Ahmet Mahir Pekşen": {names: ["A. Mahir Pekşen"], reason: "A17: 128 is signed \"A. Mahir Pekşen\" where the database says Ahmet"}
+  "Bünyamin Saygın": {names: ["B.Saygın"], reason: "A18: banner of 214 prints \"Bünyamin Saygın\" where the database says B."}
+  "B. Ramiz Gülen": {names: ["B.Ramiz Gülen", "Ramiz Gülen"], reason: "A19: 42 is signed \"B. Ramiz Gülen\" where the database drops the B."}
+  "Emin Manisalı": {names: ["E. Manisalı"], reason: "A20: same column (\"Damlalar\"), signed \"E. Manisalı\" in 75 and 77 where the database says Emin"}
+  "Mehmet Emin Arslan": {names: ["Mehmed Emin Arslan", "Mehmet Emin Aslan", "M.Emin Arslan"], reason: "B1: essays within 89–118; 94 is signed \"Mehmet Emin Arslan\""}
+  "Ali Haydar Polat": {names: ["A. Haydar Polat"], reason: "B2: same essays, same years; 246 prints \"Ali Haydar Polat\""}
+  "Muhammet Mertek": {names: ["Muhammed Mertek"], reason: "B3: 182 prints \"Muhammed\"; same years and subjects"}
+  "M. Sacit Arvasi": {names: ["M. Sacid Arvasi", "Sacit Arvasi"], reason: "B4: t/d spelling and a dropped initial, same essays"}
+  "Mutlu Kağan": {names: ["Mutlu Kaan", "M. Kağan"], reason: "B5: medical doctor; Vantuz Balığı (48) falls between Koala (47) and issue 52"}
+  "Mehmet Ramazanoğlu": {names: ["Mehmed Ramazanoğlu"], reason: "B8: both \"Dr.\", 133–158; 139 is signed \"Mehmet\" where the database says Mehmed"}
+  "Halid Yavaş": {names: ["Halit Yavaş"], reason: "B9: t/d spelling, 108–115"}
+  "Vitalii İvanoviç Şeremet": {names: ["Vitalii İvanaoviç Şeremet"], reason: "B10: typo"}
+  "Zülfe Eyleş": {names: ["Zülfe Eyles"], reason: "B11: 375 (joint article) has \"Eyleş\", 309 \"Eyles\": spelling only, same page address"}
+  "Yalkın Bektöre": {names: ["Yatkın Bektöre"], reason: "B12: both \"Op. Dr.\"; 128 itself prints \"Yatkın\", which is not a name"}
+  "Nizameddin Karaahmetoğulları": {names: ["Nizamaddin Karaahmetoğulları", "N. Karaahmedoğulları"], reason: "B13: rare surname; 110 is signed \"Nizameddin\""}
+  "İhsan Çomakoğlu": {names: ["İhsan Çomak"], reason: "B14: 207 is signed \"İhsan Çomak\" where the database says Çomakoğlu"}
+  "H. Ensar Sarpgül": {names: ["Ensar Sarpgül"], reason: "B15: rare surname, 149–165"}
+  "S. Savaş Şenel": {names: ["Savaş Şenel"], reason: "B16: 164–187, language and literature"}
+  "M. Said Güven": {names: ["Said Güven"], reason: "B17: memoirs, 429–443"}
+  "Y. Halit Kara": {names: ["Halit Kara"], reason: "B18: nature articles two issues apart"}
+  "Mustafa Y. Nutku": {names: ["Mustafa Nutku"], reason: "B19: with and without the middle name, 316–417"}
+  "Osman Nuri Süzen": {names: ["Osman Nuri Suzen", "Osman Süzen"], reason: "B20: history, 386–439"}
+  "B. Mümtaz Aydın": {names: ["Mümtaz Aydın"], reason: "B21: Ottoman history, 306–405"}
+  "Ali Erkan Uğuz": {names: ["Ali Uğuz"], reason: "B22: biology, 357–448"}
+  "B. Turgay Yalanız": {names: ["Bekir Yalanız"], reason: "B23: rare surname, 354–443 (B. = Bekir)"}
+  "Mehmet Cem Golo": {names: ["Mehmet Cem"], reason: "B24: nature articles, 367–421"}
+  "Mehmet Said Mutlu": {names: ["Mehmet Mutlu"], reason: "B25: with and without the middle name, 331–413"}
+  "Mehmet Akif Baysal": {names: ["Akif Baysal"], reason: "B26: with and without the first name, 84–89; 89 is signed \"M. Akif Baysal\""}
+  "M. Garib": {names: ["M. Garib Seyhoğlu"], reason: "B27: 75 falls inside the pen name's years; keep the pen name"}
+  "Ömer Salih Doğru": {names: ["Ömer Salih"], reason: "B28: nature and medicine, 149 falls inside 103–150"}
+  "Salih Rıza Sayın": {names: ["S.Rıza Sayın", "R. Sayın"], reason: "B29: engineering and technology; 131 is signed \"Salih Rıza Sayın\""}
+  "Muhammed Emin": {names: ["M. Emin"], reason: "B30: both \"Doç. Dr.\", food and biology"}
+  "Said Şahin": {names: ["S. Şahin", "A. S. Şahin"], reason: "B31: all \"Doç. Dr.\", 182–295"}
+  "Ahmet Akyüz": {names: ["A. Akyüz"], reason: "B32: same years and subjects"}
+  "Ahmet Gündüz Akıncı": {names: ["A. Gündüz Akıncı"], reason: "B33: same years and subjects"}
+  "Ahmet Pınar": {names: ["A.Pınar"], reason: "B34: science translations; 34 is much earlier than 107"}
+  "Abdullah Mesut Şahin": {names: ["A.Mesut Şahin"], reason: "B35: same years and subjects"}
+  "Abdülkadir Eryılmaz": {names: ["A. Kadir Eryılmaz"], reason: "B36: three issues in a row"}
+  "Abdülkadir Sema": {names: ["A. Kadir Sema"], reason: "B37: same years and subjects"}
+  "Ali Tokul": {names: ["A.Tokul"], reason: "B38: same years and subjects"}
+  "Arif Aygün": {names: ["A. Aygün"], reason: "B39: same years and subjects"}
+  "Furkan Osmanoğlu": {names: ["F. Osmanoğlu"], reason: "B40: both \"Doç. Dr.\", medicine"}
+  "Melih Yalçıneli": {names: ["M. Yalçıneli"], reason: "B41: same years and subjects"}
+  "Mustafa Yılmaz": {names: ["M.Yılmaz"], reason: "B42: both \"Mak. Yük. Müh.\""}
+  "Nevzat Bayhan": {names: ["N. Bayhan"], reason: "B43: both \"Jeo. Müh.\"; the texts often sign \"N. Bayhan\""}
+  "Osman Özsoy": {names: ["O. Özsoy"], reason: "B44: same years and subjects"}
+  "Ömer Faruk Şahin": {names: ["Ö.Faruk Şahin"], reason: "B45: same years and subjects"}
+  "Sabahaddin Altunhilal": {names: ["S. Altunhilal"], reason: "B46: rare surname"}
+  "Sabahaddin Darcan": {names: ["S. Darcan"], reason: "B47: rare surname"}
+  "Yusuf Doğaner": {names: ["Y. Doğaner"], reason: "B48: both \"Dr.\", 3–5; 3 is signed \"Y. Doğaner\""}
+
 # Style rules applied to every title after the corrections above (decision C; remove a line to switch it off).
 title_rules:
   lowercase_ve: {reason: "Title consistency (C): lowercase \"ve\" / \"veya\"; ALL-CAPS titles kept as printed"}

@@ -42,6 +42,7 @@ docs/       how-tos: build.md, deploy.md, add-source.md, handover.md
 - **Contents in printed page order** with page ranges ("s. 2–6": `page` from `SAYFA`, `page_end` = next article's page − 1).
 - **Ölçü** ("Ölçü veya Yoldaki Işıklar", aphorisms, no page number) is shown as its own block next to the covers on the issue page.
 - **Authors**: where the EPUB names an author but the magazine printed "Sızıntı" or "* * *", show the author plus the note "Dergide 'Sızıntı' imzasıyla yayımlandı" (`byline` field).
+- **One author, one name**: names that are the same person are merged by `author_variants` in `fixes.yaml` (decided in `notes/author-names.md`; its section C lists look-alikes to keep apart). The merged page has one address, so decide merges before launch.
 - **Design**: Direction A, "print character" (chosen 2026-12-26): Fraunces + Source Serif 4, paper tone, masthead red, red page boxes, printed opening banner first. The masthead is the magazine's logo, traced to SVG (`tools/logo/`, regenerate with its script). Tokens and rules: `notes/design.md`; pages: `site/src/routes/sayi/`. Cover popups use `<dialog>` + invoker commands, no framework JS.
 
 ## Sources: what to know

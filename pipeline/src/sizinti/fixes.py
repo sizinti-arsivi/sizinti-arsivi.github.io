@@ -7,6 +7,7 @@ from pathlib import Path
 import yaml
 
 from .cd import CdArticle, CdCategory
+from .slugs import slugify
 
 KONULAR = 5  # category ID of the KONULAR section
 
@@ -105,10 +106,23 @@ def restore_letters(html: str, rule: dict) -> tuple[str, int]:
     return "".join(part if i % 2 else repair(part) for i, part in enumerate(parts)), count
 
 
+def author_names(variants: dict[str, dict]) -> dict[str, tuple[str, str]]:
+    """`author_variants` as slug → (name to show, reason); the shown name's own slug is included."""
+    shown = {slugify(name): name for name in variants}
+    names = {}
+    for name, v in variants.items():
+        for slug in {slugify(name), *map(slugify, v["names"])}:
+            if slug in names or shown.get(slug, name) != name:
+                raise ValueError(f"fixes.yaml: author_variants lists {slug!r} twice")
+            names[slug] = (name, v["reason"])
+    return names
+
+
 class Fixes:
     def __init__(self, path: Path):
         data = yaml.safe_load(Path(path).read_text(encoding="utf-8")) or {}
         self.title_variants: dict[str, str] = data.get("title_variants") or {}
+        self.author_names = author_names(data.get("author_variants") or {})
         self.cds: dict[str, dict] = data.get("cds") or {}
         self.epubs: dict[str, dict] = data.get("epubs") or {}  # corrections to EPUB-only issues (2004–2016)
         self.categories: dict = data.get("categories") or {}
@@ -195,6 +209,11 @@ class Fixes:
         if "author" not in fix:
             return None
         return {"author": fix["author"], "byline": fix.get("byline"), "reason": fix["reason"]}
+
+    def fix_author(self, name: str) -> tuple[str, str | None]:
+        """The name to show for an author, and the reason when `author_variants` changes it."""
+        new, reason = self.author_names.get(slugify(name), (name, None))
+        return (new, reason) if new != name else (name, None)
 
     def apply_categories(
         self, source: str, categories: dict[int, CdCategory]
