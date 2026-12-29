@@ -102,7 +102,7 @@ Osmanlı uzun süre askerine; Allah korkusunu, itaati ve cesareti öğretmişti.
 
 Bütün bunların yanında; Osmanlı'nın asırlarca huzur ve müsamaha ile idare ettiği Balkanların, Ortadoğu gibi Osmanlı sonrası içine düştüğü durum çok mühimdir. Asıl ders budur. Bu devletler Osmanlı'dan sonra kendi içlerinde uzun süre savaşmışlardır. Günümüzde ise Romanya'da, Bulgaristan'da, Yugoslavya'da yaşananları görüyoruz. Kimbilir belki de bunlar Osmanlı'yı Balkan savaşlarında katleden milletlere karşı ilâhi adaletin birtecellisidir.
 
-Balkan savaşlarında Edirne müdâfi Şükrü Paşa'dan Yanya kahramanı Esat Paşa'ya kadar yüzbinlerce şehidimize rahmet gönderiyoruz.□
+Balkan savaşlarında Edirne müdâfi Şükrü Paşa'dan Yanya kahramanı Esat Paşa'ya kadar yüzbinlerce şehidimize rahmet gönderiyoruz.
 
 **DİPNOTLAR:**
 

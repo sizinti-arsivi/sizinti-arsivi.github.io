@@ -59,7 +59,7 @@ büyük müfessir “zamanın” getirdiği izahlarla farketmekteyiz.
 
 Pluton, güneş sistemi içerisinde en küçük ve güneşe en uzak olan gezegendir. En büyük teleskoplarla dahi bakıldığında ufak bir ışık lekesi olarak görülür.
 
-İlim adamları, Uranüs’ün keşfinden 60 sene sonra yapılan araştırmalarda bir gök cisminin bu gezegenin yörüngesine tesir ettiğini farkettiler. Bu tesir güneş sisteminin devleri olan Jüpiter ve Satürnden gelemezdi. Çünkü bunların Uranüs’ün yörüngesine yaptıkları tesirler ml£imdu. Böylece bunun hiç bilinmeyen yeni bir gök cisminden kaynaklandığı anlaşılmıştı. Fakat binlerce yıldız arasında bir yıldız gibi gizlenen gezegen nasıl bulunabilirdi? Şayet bulunacak olsa bile bu ancak hareketi sayesinde mümkündü.
+İlim adamları, Uranüs’ün keşfinden 60 sene sonra yapılan araştırmalarda bir gök cisminin bu gezegenin yörüngesine tesir ettiğini farkettiler. Bu tesir güneş sisteminin devleri olan Jüpiter ve Satürnden gelemezdi. Çünkü bunların Uranüs’ün yörüngesine yaptıkları tesirler malûmdu. Böylece bunun hiç bilinmeyen yeni bir gök cisminden kaynaklandığı anlaşılmıştı. Fakat binlerce yıldız arasında bir yıldız gibi gizlenen gezegen nasıl bulunabilirdi? Şayet bulunacak olsa bile bu ancak hareketi sayesinde mümkündü.
 
 İlim adamları meseleyi, riyazi hesaplarla çözdüler. Yapılan hesaplamalar öylesine sağlıklıydı ki astronom Galle gökyüzünü teleskopla tararken Neptün’ü hesapların sonucuna uygun olarak tahmin edilen yerde müşahade etti. Böylece 23 Eylül 1846’da Gottfried Galle, Neptün’ü keşfetmiş oldu.
 

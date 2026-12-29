@@ -62,6 +62,6 @@ Sadaka taşları, örneklerini kendi tarihinden çıkarmayı bilen bir millete, 
 
 Dipnotlar
 
-1\. Süheyl Ünver, Sadaka Taşları, http://www.os-ar.com/modules.php?name=News&amp;file;=article&amp;sid;=11540.
+1\. Süheyl Ünver, Sadaka Taşları, http://www.os-ar.com/modules.php?name=News&file=article&sid=11540.
 
 2\. Ziya Kazıcı, Osmanlı'da Hayır Müesseseleri ve Sadaka Taşları, İHH Dergisi, sayı: 35.

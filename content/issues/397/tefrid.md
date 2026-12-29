@@ -120,4 +120,4 @@ Dipnotlar
 
 3\. Duhâ Sûresi, 93/11.
 
-4\. Müslim, fedâil 3; Ebû Dâvûd, sünnet 13; Ahmed ?bnİbn Hanbel, el-Müsned 2/54
+4\. Müslim, fedâil 3; Ebû Dâvûd, sünnet 13; Ahmed İbn Hanbel, el-Müsned 2/54

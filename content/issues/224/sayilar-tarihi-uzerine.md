@@ -58,7 +58,7 @@ Eski Mısır’da rakamlar, bazı şekillerin yan yana gelmesiyle belirtiliyordu
 
 **B. Hind Dünyasında Sayılar**
 
-Hindistan milattan 300 yıl önce sayı ifadelerini rakamlamaya başladı ve 6. Asra doğru haneleri sağdan sola doğru olan, 1 ‘den 9’a kadar rakamlar ortaya çıktı. Bu rakamlar 660 yıllarında Hindistan dışında da tanınmaya başlandı. Hintli  **Aryabhatta** (476-550) Sanskrit dilinde bir matematik kitabı yazmış.  p  sayısı için 3.1416 değerini bulmuştur. Yine  **Brahmagupta** (598-665) ve **Bhaskara** (doğ. 1114) matematikle ilgili kitaplar yazmışlardır.
+Hindistan milattan 300 yıl önce sayı ifadelerini rakamlamaya başladı ve 6. Asra doğru haneleri sağdan sola doğru olan, 1 ‘den 9’a kadar rakamlar ortaya çıktı. Bu rakamlar 660 yıllarında Hindistan dışında da tanınmaya başlandı. Hintli  **Aryabhatta** (476-550) Sanskrit dilinde bir matematik kitabı yazmış.  π  sayısı için 3.1416 değerini bulmuştur. Yine  **Brahmagupta** (598-665) ve **Bhaskara** (doğ. 1114) matematikle ilgili kitaplar yazmışlardır.
 
 **C. İslâm Dünyasında Sayılar**
 

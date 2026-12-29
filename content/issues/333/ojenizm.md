@@ -130,13 +130,13 @@ Hz. Peygamber (sas): “Hepiniz Adem’densiniz, Adem de topraktandır.” söz�
 
 Kaynaklar
 
-1\. Thuillier, P., 1988 - Science et sociÃ©tÃ©. Fayard, Paris.
+1\. Thuillier, P., 1988 - Science et société. Fayard, Paris.
 
 2\. Singer, C., 1996 - A history of scientific ideas. Barnes & Noble Books, New York.
 
 3\. MacKenzie, D., 1976 - Eugenics in Britain. Social studies of science, vol. 6, September 1976, pp. 499-532.
 
-4\. Darmon, P., 1988 - La tentation eugÃ©nique. L’Histoire, no 108, FÃ©vrier.
+4\. Darmon, P., 1988 - La tentation eugénique. L’Histoire, no 108, Février.
 
 5\. Rifkin, J. & Howard, T., 1977 - Who should pay God? Dell.
 

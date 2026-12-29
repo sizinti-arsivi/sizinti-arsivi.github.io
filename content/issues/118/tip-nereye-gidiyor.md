@@ -74,5 +74,5 @@ Evet, tababetteki gelişmelere rağmen hastalık kalıyor; tabii yaşlılık da,
 Prof. Dr. Asaf Ataseven
 
 Kaynaklar:\
-1\) Munziri’: Et-tergıb Vet-terhib cilt 4 sh£4-67 Mısır baskı,, (1352), 1933.\
+1\) Munziri’: Et-tergıb Vet-terhib cilt 4 sh. 64-67 Mısır baskı,, (1352), 1933.\
 2\) Sünen-i Tirmizi: (Terc.O.Z. Molla Mehmetoğlu) cilt.3 429, stanbul.

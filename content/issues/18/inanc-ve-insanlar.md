@@ -50,7 +50,7 @@ Harward Üniversitesi’nde Felsefe Profesörü William James:’‘Üzüntüyü
 
 Dr. A, A. BrilI: Gerçekten dindar olan kimsenin ruh hastalığına yakalanmasının mümkün olmadığını söyler.
 
-Psikoloji uzmanları dua ve kuvvetli inancın; üzüntü, sıkıntı ve korkuyu önlediğini tesbit etmişlerdir. Bu üçü de (üzüntü, sıkıntı ve korku) hastalıklarımızın hemen yarısını doğuran sebeplerdir. Psikiyatristlerin en meşhurlarından biri olan Dr. Carl Jung,”Modern Man İn Sedrach Of Sovl” isimli kitabında şunları yazıyor: “Son otuz sene içinde dünyanın her tarafından hastalar bana müracaat ettiler. Yüzlercesini tedavi ettim. Otuz beş yaşını geçmiş olanların hasta olmalarının asıl sebebi, d?n? inançlarını kaybetmeleri idi. Bunlar hayata din açısından bakmıyorlar, dindar arkadaşları gibi davranmıyorlardı. D?n? inançlarına yeniden kavuşmadan da tamamen iyileşmiyorlardı.”
+Psikoloji uzmanları dua ve kuvvetli inancın; üzüntü, sıkıntı ve korkuyu önlediğini tesbit etmişlerdir. Bu üçü de (üzüntü, sıkıntı ve korku) hastalıklarımızın hemen yarısını doğuran sebeplerdir. Psikiyatristlerin en meşhurlarından biri olan Dr. Carl Jung,”Modern Man İn Sedrach Of Sovl” isimli kitabında şunları yazıyor: “Son otuz sene içinde dünyanın her tarafından hastalar bana müracaat ettiler. Yüzlercesini tedavi ettim. Otuz beş yaşını geçmiş olanların hasta olmalarının asıl sebebi, dînî inançlarını kaybetmeleri idi. Bunlar hayata din açısından bakmıyorlar, dindar arkadaşları gibi davranmıyorlardı. Dînî inançlarına yeniden kavuşmadan da tamamen iyileşmiyorlardı.”
 
 Budha’dan sonra Hindliler’in en büyük lideri olan Mahatma Gandhi: “Duaların yardımı olmasaydı, kısa zamanda çıldırırdım.” diyor.
 

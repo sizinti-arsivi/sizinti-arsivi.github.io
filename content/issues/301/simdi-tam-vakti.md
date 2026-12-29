@@ -43,4 +43,4 @@ Zaman şahit olsun bu manzaraya; ışık karanlığı boğuyor... Bu ne lütûf,
 
 Güzel şeyler söylemenin, dünyayı güllerle bezemenin, gül kokusunu doya doya içimize çekmenin, şimdi tam vakti.
 
-Şimdi tam vakti, elleri açmanın semaya, şükretmenin Hüdaya... Şimdi tam vakti, bir şarkıyı söylemenin; "Sen gelince, bahar gelir gül pembe..."
+Şimdi tam vakti, elleri açmanın semaya, şükretmenin Hüda’ya... Şimdi tam vakti, bir şarkıyı söylemenin; "Sen gelince, bahar gelir gül pembe..."

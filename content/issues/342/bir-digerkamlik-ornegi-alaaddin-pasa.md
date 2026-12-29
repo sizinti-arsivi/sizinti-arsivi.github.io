@@ -86,7 +86,7 @@ Osmanlıların Söğüt’te, ismiyle müsemma narin bir ağaç gibi başlayan m
 
 Nihayet mazinin sisli tayfları arasında Alâaddin Paşa’nın mahcup yüzü belli belirsiz görünüyor sanki; “Seni unuttular Paşam…” diyecek oluyorum, o tam aksine benim istediğim de buydu zaten dercesine munis çehresiyle etrafı süzüyor. Daha önce tıpkı saltanatı reddederken ki kalender ruh hâli ve hiçbir beklenti peşinde olmayan dervişâne tavrıyla elini göğsüne yaslıyor, yüreğinin derinliklerinde kabaran nefesini dönerek ilerleyen bir lâv topu hâlinde bırakıyor: “Eyvallahhh..!”
 
-KayÂnakÂlar
+Kaynaklar
 
 \- Neşrî Mehmet, Kitâb-ı Cihan-nümâ, Yay., M. A. Köymen – F. R. Unat, I. Ankara, 1948.
 

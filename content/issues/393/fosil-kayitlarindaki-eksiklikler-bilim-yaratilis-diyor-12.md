@@ -73,7 +73,7 @@ Dipnotlar
 
 1\. Darwin, C. (1859): Origin of Species, 280
 
-2\. Denton, M. (1985): Evolution: A Theory in Crisis. Adler&amp;Adler;, Bethesda, p.189–190.
+2\. Denton, M. (1985): Evolution: A Theory in Crisis. Adler&Adler, Bethesda, p.189–190.
 
 3\. Age, s.187.
 

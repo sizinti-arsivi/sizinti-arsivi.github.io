@@ -73,7 +73,7 @@ nının gaybın inayetlerine mazhar olduğu zamanlar, bu zamanlardır. Anlaşıl
 
 Başkomutan olan Sultan Murad, mutad üzere ordu merkezinde yer almıştı. Ordunun içinde "cesetteki ruh" gibi duran hünkârın önünde yeniçeriler ve onların önünde toplar vardı.(9)
 
-Düşman kuvvetinin çok faz¬la olması bir ara hükümdarı tereddüde düşürmüştü. Vezir-i azam Ali Paşa: "Muharebe de çokluğa bakılmaz, yardım ve zafer ancak Allah'ın tevfiki iledir. Ve Allah sabredenlerle beraberdir. Hünkarım, Allah'a şükürler olsun ki, ömrümüz boyunca mansur ve muzaffer ola-geldik. Yine zaferin bizim olması ümit olunur. (9) dedi.
+Düşman kuvvetinin çok fazla olması bir ara hükümdarı tereddüde düşürmüştü. Vezir-i azam Ali Paşa: "Muharebe de çokluğa bakılmaz, yardım ve zafer ancak Allah'ın tevfiki iledir. Ve Allah sabredenlerle beraberdir. Hünkarım, Allah'a şükürler olsun ki, ömrümüz boyunca mansur ve muzaffer ola-geldik. Yine zaferin bizim olması ümit olunur. (9) dedi.
 
 20 Haziran 1389 günü, düşmanın atmış olduğu topla başlayan savaş, Türk ordusunun kahramanlığı ve harp plânının mükemmel suretle düzenlenmiş ve tatbik edilmiş olması sayesinde, üstün kuvvetlere sahip olan düşman bozulmuş ve süratle çekilmeğe başlamışlardı.
 

@@ -122,7 +122,7 @@ Bütün bunlardan sonra, sadece bilimsel bir mesele olarak, meselâ dünya üzer
 
 **Kaynaklar**
 
-*1. Bergson, H/1986) &amp;ndash; Ahlâk ile Dinin İki Kaynağı (Les Deux Sources de la Morale et de la Religion, 1932; çeviren: Mehmet Karasun). MEB Basımevi: İstanbul.*
+*1. Bergson, H/1986) – Ahlâk ile Dinin İki Kaynağı (Les Deux Sources de la Morale et de la Religion, 1932; çeviren: Mehmet Karasun). MEB Basımevi: İstanbul.*
 
 *2. Dictionnaire de la sociologie. (1990) -lamı isse. Paris.*
 

@@ -76,7 +76,7 @@ Aslında durumunun iç açıcı olmadığının o da farkındaydı. Kan tahlille
 
 Bütün bunlara rağmen Metin Bey, hem eşini üzmek istemiyor, hem de hâlinden şikâyetçi olmaktan kaçınıyordu. Başına gelen her şeyi takdîr-i İlâhî olarak kabul ediyor ve O'na tevekkül ediyordu. Yavaşça yerinden kalktı ve gözlerini ayırmadığı kitaplıktan bir kitap aldı. Elindeki kitap, ‘Beyanların En Güzeli’ olan Kur'ân-ı Kerîm’den başkası değildi. O lâtif sesiyle Kehf Sûresi'ni okumaya başladığında eşi, şaşkın gözlerle onu izliyor, neden kaldıkları yeri değil de bu sûreyi okuduğunu anlamaya çalışıyordu. Sûrenin bitmesiyle merakını celbeden bu durumu sordu Metin Bey’e. Cevap mânidârdı:
 
-“Bir hadîs-i şerîfte Efendimiz (sas), bu sûrenin, cuma geceleri okunması hâlinde, ‘dubeyle’ye şifa olacağını ifade etmişler. Efendimiz (sas) dubeyle derken ne kastetti bilemiyorum; ama belki de günümüzdeki virüs, bakteri, mantar veya başka türlü bir parazit olma ihtimaline karşı, Efendimiz’e (sas) karşı olan itimadımdan bu sûreyi okudum. Þifa Allah’tandır.”
+“Bir hadîs-i şerîfte Efendimiz (sas), bu sûrenin, cuma geceleri okunması hâlinde, ‘dubeyle’ye şifa olacağını ifade etmişler. Efendimiz (sas) dubeyle derken ne kastetti bilemiyorum; ama belki de günümüzdeki virüs, bakteri, mantar veya başka türlü bir parazit olma ihtimaline karşı, Efendimiz’e (sas) karşı olan itimadımdan bu sûreyi okudum. Şifa Allah’tandır.”
 
 Metin Bey sonra şu kıssayı anlattı:
 

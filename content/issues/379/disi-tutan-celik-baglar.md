@@ -75,6 +75,6 @@ Periodontal ligamentin içinde bulunan zengin damar ve sinir ağı vasıtasıyla
 
 Kaynaklar
 
-\- Junqueira LC, Caneirod J, Kelley RO. Basic Histology. 6. baskı, Norwalk, Ct Appleton&amp;Lange;, 1989
+\- Junqueira LC, Caneirod J, Kelley RO. Basic Histology. 6. baskı, Norwalk, Ct Appleton&Lange, 1989
 
 \- Newman MG, Takei HH, Caranza Fa. Caranza's Periodontology, 9 baskı, W.B. Saunders Company, Philedelphia, 2002.

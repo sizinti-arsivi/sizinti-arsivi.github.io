@@ -41,7 +41,8 @@ first_published_in: null
 republished_in: []
 audio: null
 text_missing: null
-to_check: []
+to_check:
+- three characters are lost and shown as � (after "kırmızısı", "güzellikte" and "şifadır")
 sources:
   text: epub
   author: epub

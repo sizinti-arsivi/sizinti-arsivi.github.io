@@ -60,7 +60,7 @@ Fotoniğin diğer bir uygulama alanı ise malzeme analizleridir. Görüntü işl
 
 **FOTONİĞİN TEMEL KAYNAĞI**
 
-Görüldüğü gibi fotoniğin insanlığa sunduğu imkânlar pek çok sahaya yayılmıştır. Fotoniğin bu şekilde faydalı neticelerinin olmasının faktörleri nedir diye araştırdığımız zaman karşımıza dalga boyu 0.05 nm'den 1 mm'ye kadar değişen ışık dalgaları çıkmaktadır. Işığın 0.05 nm ile 1 nm arasındaki dalga boyuna sahip ışınlara X- ışınları, 1 nm ile 400 nm arasındaki dalga boyuna sahip ışınlara mor ötesi ışınlar (UV), 400 nm ile 750 nm arasındaki dalga boyuna sahip ışınlara görünebilir ışınlar, 750 nm ile 3 nm arasındaki dalga boyuna sahip ışınlara yakın kızıl ötesi ışınlar (NIR), 3 mm ile 30 mm arasındaki dalga boyuna sahip ışınlara orta kızıl ötesi ışınlar (MIR), 30 mm ile 1 mm arası dalga boyuna sahip ışınlara da uzak kızıl ötesi (FIR) ışınlar adı verilmektedir.5
+Görüldüğü gibi fotoniğin insanlığa sunduğu imkânlar pek çok sahaya yayılmıştır. Fotoniğin bu şekilde faydalı neticelerinin olmasının faktörleri nedir diye araştırdığımız zaman karşımıza dalga boyu 0.05 nm'den 1 mm'ye kadar değişen ışık dalgaları çıkmaktadır. Işığın 0.05 nm ile 1 nm arasındaki dalga boyuna sahip ışınlara X- ışınları, 1 nm ile 400 nm arasındaki dalga boyuna sahip ışınlara mor ötesi ışınlar (UV), 400 nm ile 750 nm arasındaki dalga boyuna sahip ışınlara görünebilir ışınlar, 750 nm ile 3 nm arasındaki dalga boyuna sahip ışınlara yakın kızıl ötesi ışınlar (NIR), 3 μm ile 30 μm arasındaki dalga boyuna sahip ışınlara orta kızıl ötesi ışınlar (MIR), 30 μm ile 1 mm arası dalga boyuna sahip ışınlara da uzak kızıl ötesi (FIR) ışınlar adı verilmektedir.5
 
 ![](fotonik-dunyasindan-mesajlar-3.webp){width=417 height=614}
 

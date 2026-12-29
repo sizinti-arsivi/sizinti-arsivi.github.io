@@ -62,7 +62,7 @@ Burçlar kuşağının meyl ve sapma derecelerini tespit eden ve yine Ay'ın ilk
 
 Terazi- denge-ölçme ve otomasyon sahasındaki çalışmaları
 
-Otomasyona ilgisi sebebiyle Pnömatik Sistemler ile ilgili çalışmalara kendini adamış olan Ahmed'in gayretleriyle Kitabü'l-Hiyel adında muhteşem bir eser kaleme almışlardır. Bu eserde hava, boşluk ve denge prensiplerini ele alan 100 düzenekten bahsedilmektedir. Bunların 73'ü sihirli ibrik, 15'i suyun seviyesinin sabit tutulmasını sağlayan temel alan araç, 7'si fıskiye, 3'ü lâmba, 1'i kaldıraç ve 1'i de körükten oluşan otomatik kontrol düzenekleridir. Bu eserin yanında Kitab Fi'l?Karastun adındaki çalışma, terazi, denge ve ölçme teorilerinden bahsetmekte ve teknik yönden bugün hâlâ kullanılmaktadır. Bu eserin yazma nüshaları, Topkapı Sarayı 3. Ahmed Kütüphanesi ile Vatikan ve Goethe müzesinde bulunmaktadır.
+Otomasyona ilgisi sebebiyle Pnömatik Sistemler ile ilgili çalışmalara kendini adamış olan Ahmed'in gayretleriyle Kitabü'l-Hiyel adında muhteşem bir eser kaleme almışlardır. Bu eserde hava, boşluk ve denge prensiplerini ele alan 100 düzenekten bahsedilmektedir. Bunların 73'ü sihirli ibrik, 15'i suyun seviyesinin sabit tutulmasını sağlayan temel alan araç, 7'si fıskiye, 3'ü lâmba, 1'i kaldıraç ve 1'i de körükten oluşan otomatik kontrol düzenekleridir. Bu eserin yanında Kitab Fi'l-Karastun adındaki çalışma, terazi, denge ve ölçme teorilerinden bahsetmekte ve teknik yönden bugün hâlâ kullanılmaktadır. Bu eserin yazma nüshaları, Topkapı Sarayı 3. Ahmed Kütüphanesi ile Vatikan ve Goethe müzesinde bulunmaktadır.
 
 Buluşları
 

@@ -70,7 +70,7 @@ Denizlerdeki Sıcaklık Farkı
 
 OTEC (OCEAN THERMAL ENERGV CONVERSION) adındaki sistemler ileride deniz suyu arıtma tesislerinde doğrudan doğruya işletilecek lüzumlu elektriğin üretilmesinde, bilhassa tatlı suyu olmayan adaların önünde kullanılabilecektir.
 
-Sistemin yapısı kapalı bir devr-i d£im esasına dayanmaktadır, bunun için de uygun bir sıvı (Amonyak, Propan ya da Klor Flor-Karbon bileşimleri) sıcak yüzey suyu tarafından buharlaştırılmakta ve bir türbini çalıştırmaktadır; bu derin deniz tabakalarından yukarıya pompalanan soğuk suyun yardımı ile soğutulmakta ve tekrar sıvı durumuna dönüşmektedir.”
+Sistemin yapısı kapalı bir devr-i dâim esasına dayanmaktadır, bunun için de uygun bir sıvı (Amonyak, Propan ya da Klor Flor-Karbon bileşimleri) sıcak yüzey suyu tarafından buharlaştırılmakta ve bir türbini çalıştırmaktadır; bu derin deniz tabakalarından yukarıya pompalanan soğuk suyun yardımı ile soğutulmakta ve tekrar sıvı durumuna dönüşmektedir.”
 
 Yer Isısından Faydalanma
 

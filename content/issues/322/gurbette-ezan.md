@@ -54,7 +54,7 @@ Evet, ezan bir nefhadır, bir çağrıdır Sonsuz’dan gelen ve Sonsuz’a göt
 
 Şehbâl açınca ruh-ı revân-ı Muhammedî;
 
-Ervâh cümleten görür‚ Allahü Ekber’i,
+Ervâh cümleten görür, Allahü Ekber’i,
 
 Akseyleyince arşa lisân-ı Muhammedî.”
 

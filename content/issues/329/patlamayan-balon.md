@@ -81,7 +81,7 @@ Rensselaer Polytechnic Institute’de yapılan bir araştırmada, yine karbon na
 
 Araştırmacılar nanoelektromekanik (NEMS) cihazları, virüsleri ortaya çıkarmak üzere kullanmaya başlamışlardır. Meselâ bir grup araştırmacı, ‘nanotel alan-etki transistörü’yle grip virüsünü gözlemeyi başarmıştır. Cornell Üniversitesi’nde 10-18 gram gibi küçük bir kütleyi ölçebilen nanoelektromekanik bir sistem geliştirilmiştir. Harvard Üniversitesi’nde aynı anda yüz değişik virüsü algılayabilecek cihazların geliştirilmesi üzerinde çalışmalar devam etmektedir.
 
-Purdue Üniversitesi’nde, dişleri DNA’dan yapılan bir vites sistemi ve çok küçük kuvvetleri ölçme kabiliyetine sahip nanoelektromekanik rezonatörler geliştirilmiştir. Texas A&amp;M; Üniversitesi’nde ise en küçük ölçekte malzeme taşıyabilen, lazerle çalışan moleküler lokomotif yapılmıştır.
+Purdue Üniversitesi’nde, dişleri DNA’dan yapılan bir vites sistemi ve çok küçük kuvvetleri ölçme kabiliyetine sahip nanoelektromekanik rezonatörler geliştirilmiştir. Texas A&M Üniversitesi’nde ise en küçük ölçekte malzeme taşıyabilen, lazerle çalışan moleküler lokomotif yapılmıştır.
 
 Nanoteknolojide hedefler
 
@@ -117,6 +117,6 @@ Kaynaklar
 
 \- http://www.gyte.edu.tr/ebulten/sayi2/nanoteknoloji.htm
 
-\- http://www.zaman.com.tr/?bl=ekonomi&amp;alt;=&amp;trh;=20050518&amp;hn;=174271
+\- http://www.zaman.com.tr/?bl=ekonomi&alt=&trh=20050518&hn=174271
 
 \- http://www.msnbc.msn.com/id/897616/

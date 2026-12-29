@@ -110,7 +110,7 @@ Gibi, içli birçok ölümsüz şiirler yazar. Akif'in Kurtuluş Savaşı yılla
 
 "Vatanlar nihayet bir toprak yığınıdır. Üzerlerindeki insanların maddesi, nihayet toprağın bir irtifâıdır. Bu toprak yığının asıl değeri bu irtifâın ruhundadır. Ruhların asıl değeri onların birer
 
-mihrakı olan dehalardadır." "Pakistan denen seksen milyonluk devletin bir İKBAL'i vardır ki, O'nu İkbâl'in bayrağı haline getirmiştir." Hicranla geçen bir öm¬rün meyvesi cennet bahçe-lerindedİr. Bu dünyanın hizmet yeri olup, ücret ve mükâfat mahalli olmadığını bilenler İslâm'ın gerçek ruhuna ermiş olanlardır. Büyük şair İkbâl bu saadet şehrinin ehlindendir. Hasret'İnİ çektiği büyük günü göremez. 21 Nisan 1938'de dünyadan ebediyete uçuverir.
+mihrakı olan dehalardadır." "Pakistan denen seksen milyonluk devletin bir İKBAL'i vardır ki, O'nu İkbâl'in bayrağı haline getirmiştir." Hicranla geçen bir ömrün meyvesi cennet bahçe-lerindedİr. Bu dünyanın hizmet yeri olup, ücret ve mükâfat mahalli olmadığını bilenler İslâm'ın gerçek ruhuna ermiş olanlardır. Büyük şair İkbâl bu saadet şehrinin ehlindendir. Hasret'İnİ çektiği büyük günü göremez. 21 Nisan 1938'de dünyadan ebediyete uçuverir.
 
 İKBAL VE AŞK ODU:
 

@@ -96,4 +96,4 @@ Zariyat, kırıp ufalayan veya savuran, toz-duman edip götüren kuvvetler demek
 
 Bediüzzaman Hazretleri, 25. Söz'de, 'arz'ı bir kafa, gökyüzünü bir ağız, yıldızları birer hikmetli kelime, birer hakikat nuru, deniz ve karaları birer lisan, bütün bitki ve hayvanları Allah'ı tesbih eden birer kelime şeklinde tasvir etmiştir.
 
-İnsanın vazifesi ise, kendisine bahşedilen akıl nimetini doğru yolda kullanarak arz ve semada kurulan cümleleri oku¬mak, O'nun (celle celaluhu) esma ve sıfatlarını anlama gayreti içerisinde olmak, bunları basamak yaparak marifetullah ve muhabbetullah ufkunda bir hayat yaşamaya çalışmaktır.
+İnsanın vazifesi ise, kendisine bahşedilen akıl nimetini doğru yolda kullanarak arz ve semada kurulan cümleleri okumak, O'nun (celle celaluhu) esma ve sıfatlarını anlama gayreti içerisinde olmak, bunları basamak yaparak marifetullah ve muhabbetullah ufkunda bir hayat yaşamaya çalışmaktır.

@@ -107,7 +107,7 @@ Kaynaklar
 
 \- http://www.sigarabirakmak.com/sigara\_menopoz.html
 
-\- http://www.ailehekimligi.gov.tr/index.php?option=com\_content&amp;view;=article&amp;id;=569:sigaranın-menopoz-adetten-kesilme-uezerine-etkisi&amp;catid;=77:kadn-sal&amp;Itemid;=236
+\- http://www.ailehekimligi.gov.tr/index.php?option=com\_content&view=article&id=569:sigaranın-menopoz-adetten-kesilme-uezerine-etkisi&catid=77:kadn-sal&Itemid=236
 
 \- Collodel G, Capitani S, Pammolli A, Giannerini V, Geminiani M, Moretti E. Semen quality of male idiopathic infertile smokers and nonsmokers: an ultrastructural study. J Androl. 2010; 31(2): 108-13.
 

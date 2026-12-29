@@ -73,4 +73,4 @@ Kaynaklar
 
 \- http://www.amazon.com/Diagnostic-Medical-Parasitology
 
-\- Lynne-Garcia/product-reviews/1555813801/ref=sr\_1\_1\_cm\_cr\_acr\_img?ie=UTF8&amp;showViewpoints;=1American Society for Microbiology; 5 edition , 2006.
+\- Lynne-Garcia/product-reviews/1555813801/ref=sr\_1\_1\_cm\_cr\_acr\_img?ie=UTF8&showViewpoints=1American Society for Microbiology; 5 edition , 2006.

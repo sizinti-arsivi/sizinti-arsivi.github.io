@@ -56,7 +56,7 @@ Kan.. Vücudumuzdaki mu’cizevî sıvı… Hayatımızın devamı, sebepler çe
 
 Sağlığımız, kanın sindirilen gıdaların ihtiyaç kadarını ve nefesle alınan temiz havayı vücudun her tarafına hiç şaşırmadan taşımasına, dönüşte atık maddelerin de toplanarak böbrek ve akciğerler üzerinden temizlenmesine bağlı…
 
-Kanın şekilli elemanları olan kan hücreleri, kemik iliklerindeki kök hücrelerinden üretilir. İliklerdeki kan yapımının devamlılığı, muhteşem kimyevî ve ﬁziki dengelerle sağlanır. Yetişkin vücudunda her saniyede 2,5 milyon kan hücresi üretilir. Ancak bilim henüz bu üretimin nasıl kontrol edildiği hakkında yeterli bilgiye sahip değil. Yeni üretilen kan hücrelerinde akyuvar veya alyuvarların daha fazla üretimi gibi dengesizlik olursa, bu durum kan kanseri türlerinden (lösemi, lenfoma ve miyelom) birine yol açabilir. İngiltere’de 30-000 kişiye her vıl kan kanseri teşhisi konmaktadır. Türkiye’de her yıl 16 yaşın altında 1.200—1500 yeni lösemili çocuk vakası bildirilmektedir.
+Kanın şekilli elemanları olan kan hücreleri, kemik iliklerindeki kök hücrelerinden üretilir. İliklerdeki kan yapımının devamlılığı, muhteşem kimyevî ve fiziki dengelerle sağlanır. Yetişkin vücudunda her saniyede 2,5 milyon kan hücresi üretilir. Ancak bilim henüz bu üretimin nasıl kontrol edildiği hakkında yeterli bilgiye sahip değil. Yeni üretilen kan hücrelerinde akyuvar veya alyuvarların daha fazla üretimi gibi dengesizlik olursa, bu durum kan kanseri türlerinden (lösemi, lenfoma ve miyelom) birine yol açabilir. İngiltere’de 30-000 kişiye her vıl kan kanseri teşhisi konmaktadır. Türkiye’de her yıl 16 yaşın altında 1.200—1500 yeni lösemili çocuk vakası bildirilmektedir.
 
 Dünyaca ünlü bir yazılım şirketi ile İngiltere’deki Cambridge Üniversitesi Kök Hücre Enstitüsü’nün iki
 

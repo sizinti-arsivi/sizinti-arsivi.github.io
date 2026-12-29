@@ -73,6 +73,6 @@ Hidrolojik devri-daimde diğer bir sistem büyük su depoları olan okyanus ve d
 
 ARA BİLGİ :“Yer yüzüne her saniye ortalama 6 milyen ton su inmekte, aynı miktarda da yeryüzünden buharlaşmaktadır.
 
-Modern Bilimin ortaya koyduğu bu gerçek 2400 yıl önce Yüce Rehberimiz (sav) tarafından: “Her sene yeryüzüne inen su miktarı eşittir. Sadec€, suyun indiği yerler muhteliftir” şeklinde ifade edilmiştir”
+Modern Bilimin ortaya koyduğu bu gerçek 2400 yıl önce Yüce Rehberimiz (sav) tarafından: “Her sene yeryüzüne inen su miktarı eşittir. Sadece, suyun indiği yerler muhteliftir” şeklinde ifade edilmiştir”
 
 YAZARI Zir. Müh. Dr. Harun Avcı

@@ -67,7 +67,7 @@ Kaynaklar
 
 \- Textbook of medical physiology. Guyton, Arthur C, 2006
 
-\- Goodman&amp;Gillman;'s The pharmacological basis of therapeutics. 2011
+\- Goodman&Gillman's The pharmacological basis of therapeutics. 2011
 
 \- Basic and Clinical Pharmacology. Katzung, Bertram G, 2008
 

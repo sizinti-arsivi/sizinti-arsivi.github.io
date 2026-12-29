@@ -69,10 +69,10 @@ Kaynaklar
 
 -Biltek-TUBİTAK, 2011. Phylum (Şube): Pyrrophyta (=Dinophyta) (Ateş rengi Algler). http://www.biltek.tubitak.gov.tr/bilgipaket/canlilar/protista/Pyrrophyta.htm
 
--Bülent Gözcelioğlu, http://www.biltek.tubitak.gov.tr/merak\_ettikleriniz/index.php?kategori\_id=5&amp;soru;\_id=408
+-Bülent Gözcelioğlu, http://www.biltek.tubitak.gov.tr/merak\_ettikleriniz/index.php?kategori\_id=5&soru\_id=408
 
 -Christen M. Herren, Alice L. Alldredge, James F. Case, 2003. Coastal bioluminescent marine snow: fine structure of bioluminescence distribution. Continental Shelf Research, 24 (2004), 413–429.
 
--Deniz Candaş, http://www.biltek.tubitak.gov.tr/merak\_ettikleriniz/index.php?kategori\_id=5&amp;soru;\_id=3157
+-Deniz Candaş, http://www.biltek.tubitak.gov.tr/merak\_ettikleriniz/index.php?kategori\_id=5&soru\_id=3157
 
 -M. Sami Polatöz, 1999. Derin Denizlerin Aydınlanma Teknolojisi. Sızıntı, Sayı: 245.

@@ -78,6 +78,6 @@ Sonuç itibarıyla, ABD Kongresi ve Savunma Bakanlığı yüzlerce sayfalık rap
 
 **KAYNAK**
 
-—Ikonicoff R. (1997) - Roswell, Cinquante anı de dÈlire.
+—Ikonicoff R. (1997) - Roswell, Cinquante anı de délire.
 
 —Science & Vie. Aout, no:959, Paris.

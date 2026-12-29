@@ -39,7 +39,8 @@ first_published_in: null
 republished_in: []
 audio: null
 text_missing: null
-to_check: []
+to_check:
+- '"(¹ Karyolenfa)" in the text: "≠" in the CD''s Symbol font, but the sense asks for "="'
 sources:
   category: cd
   author: cd

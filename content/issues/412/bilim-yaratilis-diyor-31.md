@@ -101,7 +101,7 @@ Dipnotlar
 
 3.Nilsson, Dan-E. and Pelger, S. (994): A Pessimistic Estimate of the Time Required for an Eye to Develop, Proceedings of the Royal Society of London 256: 53-58.
 
-4.Bakınız: A Scientific Scandal? David Berlinski & Critics: Commentary 116 (July-August 2003), http://www.discovery.org/scripts/viewDB/index.php?command=view&amp;id;=1509 (son erişme, February 21, 2007).
+4.Bakınız: A Scientific Scandal? David Berlinski & Critics: Commentary 116 (July-August 2003), http://www.discovery.org/scripts/viewDB/index.php?command=view&id=1509 (son erişme, February 21, 2007).
 
 5.Thwaites, W. M. (1992): Design: Can We See the Hand of Evolution in the Things It Has Wrought? Evolutionists Confront Creationists: Proceedings of the 63rd Annual Meeting of the Pacific Division, AAAS 1(3): 206-213
 

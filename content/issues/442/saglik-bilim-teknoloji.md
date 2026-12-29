@@ -55,13 +55,13 @@ Halk arasında; “Ne yiyorsun osun.” denir. Peki, yiyecekler zihin sağlığ�
 
 3\) Yoğurt, kefir gibi probiyotikler, bağırsakların faydalı bakterilerle dolmasını sağlar. Bu faydalı bakteriler zararlı olabilecek bakterileri uzaklaştırır; muafiyet sistemimizi kontrol altında tutar ve bizim için B vitamini imalinde rol alırlar. Bunların hepsi beynimiz açısından faydalıdır.
 
-Zihin sağlığımıza en faydalı beslenme tarzı, Akdeniz tipi beslenmedir. Akdeniz tipi beslenme meyve-sebze ağırlıklıdır; yağ olarak zeytinyağı tercih edilir, balık bolca tüketilir; kırmızı ete, raﬁne şekere ve una pek ağırlık verilmez. Yağlı balıklarda (somon ve uskumru, vs) omega-3 yağ asitleri, B12 vitamini, çinko, selenyum gibi beyne faydalı besin maddeleri bulunur. Bitter çikolata da ihtiva ettiği antioksidanlarla beyin için faydalıdır. (WebMD Health News 20.08.2015)
+Zihin sağlığımıza en faydalı beslenme tarzı, Akdeniz tipi beslenmedir. Akdeniz tipi beslenme meyve-sebze ağırlıklıdır; yağ olarak zeytinyağı tercih edilir, balık bolca tüketilir; kırmızı ete, rafine şekere ve una pek ağırlık verilmez. Yağlı balıklarda (somon ve uskumru, vs) omega-3 yağ asitleri, B12 vitamini, çinko, selenyum gibi beyne faydalı besin maddeleri bulunur. Bitter çikolata da ihtiva ettiği antioksidanlarla beyin için faydalıdır. (WebMD Health News 20.08.2015)
 
 Fotosentez ile Elektrik Üretmek
 
 İnsanoğlunun enerjiye bağımlılığı her geçen gün artıyor. Buna karşılık, mevcut enerji üretim tarzlarının her biri, farklı açılardan fıtrata aykırılık teşkil ediyor: fosil yakıtlar ve nükleer metotlar, atıkları ile; hidroelektrik santraller, çevreye olumsuz tesirleriyle; rüzgâr enerjisi türbinleri, gürültüleriyle; güneş paneli tarlaları, elverişli yerlerde tarıma engel teşkil etmeleriyle eleştiriliyor.
 
-Bilim çevreleri, enerji üretim metotlarının, bu tarzlarıyla uzun yıllar sürdürülebilir olmadığını fark ettiklerinden (ABD’de çok ortaklı Sun’î Fotosentez Merkezi, Joint Center of Artiﬁcial Photosynthesis: JCAP gibi), büyük bütçelerle hidrojen kaynaklı yeni enerji kaynaklarının keşfine çalışıyor.
+Bilim çevreleri, enerji üretim metotlarının, bu tarzlarıyla uzun yıllar sürdürülebilir olmadığını fark ettiklerinden (ABD’de çok ortaklı Sun’î Fotosentez Merkezi, Joint Center of Artificial Photosynthesis: JCAP gibi), büyük bütçelerle hidrojen kaynaklı yeni enerji kaynaklarının keşfine çalışıyor.
 
 Yeni teknolojiler, tabiattan ne kadar iyi kopya edilebilirse, o kadar zararsız olmaktadır. Bugün yaşanan -başta küresel ısınma olmak üzere- birçok çevre felâketinin altında, insanın hırsı ve buna bağlı olarak, tabiata zarar verici neticeleri olan teknolojilerin yaygınlaşması yatmaktadır. Zira bu teknolojiler, yaradılışa zıttır, dolayısıyla çevreye zararlı neticeler üretmektedir.
 

@@ -46,7 +46,7 @@ Bazı müzik türleri gürültü hâlini alabilir. Bunun yanısıra, bir zeminin
 
 Gürültünün ne kadarı zararlı?
 
-ISO (Milletlerarası Standartlaşma Organizasyonu) tarafından 1971 yılında alınan kararla 90 Â± 2,5 dBA (A, insan kulağının frekansa göre sesi filtrelemesidir) insan sağlığına zararlı gürültü seviyesi olarak kabul edilmiştir. Gürültüye mârûz kalan kişilerde geçici işitme kayıpları oluşabilmektedir. Yeterli dinlenme mümkün olduğunda bu kayıplar telâfi edilebilmekte, aksi takdirde işitme kayıpları kalıcı olmaya başlamaktadır.
+ISO (Milletlerarası Standartlaşma Organizasyonu) tarafından 1971 yılında alınan kararla 90 ± 2,5 dBA (A, insan kulağının frekansa göre sesi filtrelemesidir) insan sağlığına zararlı gürültü seviyesi olarak kabul edilmiştir. Gürültüye mârûz kalan kişilerde geçici işitme kayıpları oluşabilmektedir. Yeterli dinlenme mümkün olduğunda bu kayıplar telâfi edilebilmekte, aksi takdirde işitme kayıpları kalıcı olmaya başlamaktadır.
 
 Sınıflardaki gürültü seviyesinin ders esnasında ve teneffüslerde 72-119 dBA aralığında değiştiği tespit edilmiştir. Gürültü dozimetresi ile yapılan ölçümlere göre, 80 dBA’da 7,5 saat kalmak, % 100 doza tekabül ederken; 90 dBA seviyesindeki bir gürültülü mekânda 8 saat boyunca bulunmak, % 300’lük bir gürültü dozuna mârûz kalınması mânâsına gelir.
 
@@ -76,9 +76,9 @@ Bir sınıf için en pratik çözüm, tavanı akustik yutucu malzemeyle kaplamak
 
 İnce malzemeler ancak yüksek frekans, yani düşük dalga boyundaki sesleri yutabilir. Düşük frekans/yüksek dalga boyunu yutabilmek için ise daha kalın malzemelere ihtiyaç vardır.
 
-Ses yutucu malzemeler, sesin yüzeyden içeriye küçük titreşimlerle girebilmesi için gözenekli olarak tasarlanmıştır. Ses dalga enerjisi, havada hareket eden moleküllerin birbirine yakın dizilmiş fiberler arasında yavaşlatılmasıyla yutulur. En verimli ses yalıtımı için, gözenekli malzemenin Â¼ dalgaboyu arkasında sert yansıtıcı yüzeyin olduğu ve sesi gözenekli yapının içine odakladığı yutucu malzemeler kullanılmalıdır. Konuşma ses frekansları için yutucu malzemenin 6,5–7,5 cm kalınlığında olması gereklidir.
+Ses yutucu malzemeler, sesin yüzeyden içeriye küçük titreşimlerle girebilmesi için gözenekli olarak tasarlanmıştır. Ses dalga enerjisi, havada hareket eden moleküllerin birbirine yakın dizilmiş fiberler arasında yavaşlatılmasıyla yutulur. En verimli ses yalıtımı için, gözenekli malzemenin ¼ dalgaboyu arkasında sert yansıtıcı yüzeyin olduğu ve sesi gözenekli yapının içine odakladığı yutucu malzemeler kullanılmalıdır. Konuşma ses frekansları için yutucu malzemenin 6,5–7,5 cm kalınlığında olması gereklidir.
 
-Küçük boyutlu sınıflarda iyi bir iletişim ve sesin anlaşılabilirliği için 0,4-1 saniye arası aksisada süresi dikkate alınmalıdır. Gerekli ses yutucu malzeme miktarı (alanı), toplam Sabin’in (Sabin, 0,093 mÂ² alanlı bir malzemenin ses yutma birimidir) malzemenin ses yutma katsayısına bölünmesiyle elde edilebilir.
+Küçük boyutlu sınıflarda iyi bir iletişim ve sesin anlaşılabilirliği için 0,4-1 saniye arası aksisada süresi dikkate alınmalıdır. Gerekli ses yutucu malzeme miktarı (alanı), toplam Sabin’in (Sabin, 0,093 m² alanlı bir malzemenin ses yutma birimidir) malzemenin ses yutma katsayısına bölünmesiyle elde edilebilir.
 
 Sınıf ve koridorlarda gürültünün yükseltilmesini önlemek için yumuşak yüzeyli panolar/resimler asılabilir. Cam ve seramik gibi sert yüzeyli malzeme kullanmaktan kaçınmak gerekir. Zîrâ sert ve düzgün yüzeyler sesi daha çok yansıtır. Hele bu yüzeyler birbirine bakıyorsa yani birbirine paralel ise, sesin daha çok yükselmesine sebep olur.
 

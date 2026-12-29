@@ -74,7 +74,7 @@ Dipnotlar
 
 1\. DMA., Arşiv Belge No:509/102.
 
-2\. Зetinkaya Apatay, Ertuğrul Fırkateyni’nin
+2\. Çetinkaya Apatay, Ertuğrul Fırkateyni’nin
 
 Öyküsü, istanbul 1997, s.106.
 
@@ -98,4 +98,4 @@ Meselesi”, İÜEF. Yay., istanbul 1981.
 
 8\. Şakayık-ı Nu’maniyye Tercümesi, s.127.
 
-9\. Şihab-ı Bahrо, Seyir Defteri.
+9\. Şihab-ı Bahrî, Seyir Defteri.

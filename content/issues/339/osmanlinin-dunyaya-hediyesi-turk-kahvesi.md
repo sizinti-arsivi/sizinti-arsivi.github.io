@@ -71,7 +71,7 @@ Kahvenin Avusturya’ya giriş hikâyesi de oldukça enterasandır. 2. Viyana Ku
 
 Türk kıyafetlerinin Avrupalı hanımlar için model oluşturduğu, mehter müziğinin taklit edildiği o günlerde, 1669 yılında, Osmanlı Sefiri Süleyman Ağa’nın Paris’in mümtaz şahsiyetlerine kahve davetleri düzenlemesi, Fransa’da kahvenin daha büyük alâka görmesini sağladı. Hoşsohbet, nüktedan biri olan Süleyman Ağa’nın elçilik konağına kahve içmeye davet edilmek, Paris ileri gelenleri için büyük bir ayrıcalık sayılırdı.
 
-18\. yüzyıl Fransa’sında, Fransa Kralı XV. Lui’nin yakınlarından Madam Pompadur, Louvre Sarayı’nın bir odasını Türk odası olarak düzenler, bu odaya “Ã la Turca” yani “Türk usulü veya Türk üslubu” adını verir. Bu odanın en önemli özelliği saray hanımlarının Türk kadınları gibi giyinmesi, zarafet dili olarak Türkçenin konuşulması, içecek olarak da Türk kahvesinin içilmesidir.
+18\. yüzyıl Fransa’sında, Fransa Kralı XV. Lui’nin yakınlarından Madam Pompadur, Louvre Sarayı’nın bir odasını Türk odası olarak düzenler, bu odaya “À la Turca” yani “Türk usulü veya Türk üslubu” adını verir. Bu odanın en önemli özelliği saray hanımlarının Türk kadınları gibi giyinmesi, zarafet dili olarak Türkçenin konuşulması, içecek olarak da Türk kahvesinin içilmesidir.
 
 Kahvenin üretildiği yerler
 
@@ -93,7 +93,7 @@ Osmanlı’dan bu yana kız isteme esnasında, gelin adayı, kahveleri ikram edi
 
 Kahve, kültürümüzde mühim bir yere sahiptir. Günün ilk yemeğine ‘kahvaltı’ (kahve altı) denmesi de, sabahları kahve öncesi yenen yemek olmasındandır. Dilimizde kahveyle alâkalı “Bir fincan kahvenin kırk yıl hatırı vardır”, “Acı kahvesini içmek”, “Gönül, ne kahve ister ne kahvehane; gönül sohbet ister, kahve bahane” gibi deyim ve atasözleri vardır.
 
-“Türk kahvesi”, klâsik müzikte de unutulmazlar arasına girmiştir. J. S. Bach, o ünlü Kahve Kantatı’nı bir kahve tutkunu olduğu için bestelemiştir. Türklere sevgisiyle bilinen Fransız romancı Pierre Loti, kahveye ve İstanbul’a olan sevgisinden dolayı kahvehanelere sürekli gitmiştir. En sevdiği semt olan Eyüp’te bir kahvehane bugün onun adıyla anılmaktadır. 17. yy ve sonrasında Türk kahvesi tutkunu ünlü isimler arasında Victor Hugo, Alexandre Dumas, MoliÃ¨re, AndrÃ© Gide, Balzac da vardır.
+“Türk kahvesi”, klâsik müzikte de unutulmazlar arasına girmiştir. J. S. Bach, o ünlü Kahve Kantatı’nı bir kahve tutkunu olduğu için bestelemiştir. Türklere sevgisiyle bilinen Fransız romancı Pierre Loti, kahveye ve İstanbul’a olan sevgisinden dolayı kahvehanelere sürekli gitmiştir. En sevdiği semt olan Eyüp’te bir kahvehane bugün onun adıyla anılmaktadır. 17. yy ve sonrasında Türk kahvesi tutkunu ünlü isimler arasında Victor Hugo, Alexandre Dumas, Molière, André Gide, Balzac da vardır.
 
 Türk kahvesinin fayda ve zararları
 

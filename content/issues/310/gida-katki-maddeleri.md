@@ -201,7 +201,7 @@ Kaynaklar
 
 \- http://www.saglikvakfi.org.tr/kkatki.asp
 
-\- http://www.gidaraporu.com/modules.php?name=News&amp;file;=article&amp;sid;=4
+\- http://www.gidaraporu.com/modules.php?name=News&file=article&sid=4
 
 \- http://www.ekmekcilik.com/teknikbilgi/gidakatkimaddeleri.htm
 

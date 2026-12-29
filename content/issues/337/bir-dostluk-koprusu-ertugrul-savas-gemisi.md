@@ -97,7 +97,7 @@ Kaynaklar
 
 \- Osmanlı Araştırmaları
 
-(http://os-ar.com/modules.php?name=AvantGo&amp;file;=print&amp;sid;=11531)
+(http://os-ar.com/modules.php?name=AvantGo&file=print&sid=11531)
 
 \- Çetinkaya Apatay, Ertuğrul Fırkateyni’nin Öyküsü. XIX.yy’dan Bugüne Türk-Japon İlişkileri, Milliyet Yay., ist., 1998.
 

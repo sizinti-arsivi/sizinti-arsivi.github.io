@@ -90,7 +90,7 @@ Bunu anlamaya yönelik araştırmalar devam ediyor. Bunlardan birisi, dört teme
 
 Neden madde ve anti-madde?
 
-Dünya üzerinde büyük miktarlarda anti-madde depolamak hem zor, hem yüksek maliyetli, hem de tehlikeli. Çünkü anti-madde maddeye temas ettiğinde, her ikisi de büyük bir enerji açığa çıkararak ortadan kayboluyorlar. Dirac, anti-madde kütlelerinin Kâinat’ın uzak köşelerinde gizlenmiş olabileceğini düşünüyordu. Bu o gün için mümkün gözüküyordu: Çünkü anti-maddeden yaratılmış bir galaksi normal bir galaksiden ayırtedilemeyebilirdi. Spektroskopik analizler de bunların ayrı olduğunu söylemiyordu. Fakat bugün, anti-maddenin uzayın derinliklerinde de seyrek olduğu belirtiliyor. Elektronlar ve pozitronlar arasındaki temas neticesinde, karakteristik olarak 511 bin elektron volt gibi bir enerjiye sahip gama ışınları meydana geliyor. Eğer anti-madde galaksileri mevcut olmuş olsaydı, bunlar galaksilerarası uzayda yüzen olağan taneciklerle etkileşime girecek, ve mevcut galaksilerin etrafında gama ışını hâleleri meydana gelmesine yolaçacaktı. Bu gibi hâleler çok arandı fakat bulunamadı. Yani bir madde Kâinatı’nda yaşıyoruz (Berman, 2005). Fransız astrofizikçi Marc LachiÃ¨ze-Rey de, “Galaksimizde bir anti-madde asteroidi olsaydı, etrafındaki malzemeyle birlikte ortadan kalktığında hemen belirleyeceğimiz X ışınları yayardı.” diyor (Poirier & Greffoz, 2001).
+Dünya üzerinde büyük miktarlarda anti-madde depolamak hem zor, hem yüksek maliyetli, hem de tehlikeli. Çünkü anti-madde maddeye temas ettiğinde, her ikisi de büyük bir enerji açığa çıkararak ortadan kayboluyorlar. Dirac, anti-madde kütlelerinin Kâinat’ın uzak köşelerinde gizlenmiş olabileceğini düşünüyordu. Bu o gün için mümkün gözüküyordu: Çünkü anti-maddeden yaratılmış bir galaksi normal bir galaksiden ayırtedilemeyebilirdi. Spektroskopik analizler de bunların ayrı olduğunu söylemiyordu. Fakat bugün, anti-maddenin uzayın derinliklerinde de seyrek olduğu belirtiliyor. Elektronlar ve pozitronlar arasındaki temas neticesinde, karakteristik olarak 511 bin elektron volt gibi bir enerjiye sahip gama ışınları meydana geliyor. Eğer anti-madde galaksileri mevcut olmuş olsaydı, bunlar galaksilerarası uzayda yüzen olağan taneciklerle etkileşime girecek, ve mevcut galaksilerin etrafında gama ışını hâleleri meydana gelmesine yolaçacaktı. Bu gibi hâleler çok arandı fakat bulunamadı. Yani bir madde Kâinatı’nda yaşıyoruz (Berman, 2005). Fransız astrofizikçi Marc Lachièze-Rey de, “Galaksimizde bir anti-madde asteroidi olsaydı, etrafındaki malzemeyle birlikte ortadan kalktığında hemen belirleyeceğimiz X ışınları yayardı.” diyor (Poirier & Greffoz, 2001).
 
 Bu Kâinat’a anti-maddenin değil de maddenin hâkim kılınması konusunda fizikçilerin getirdiği hâl-i hazırdaki izah, fizik kanunlarının hafif tertip madde lehinde düzenlenmiş olduğu şeklindedir. Stanford Linear Accelerator Merkezi’nden bir ekip (2004), bazı madde ve anti-madde taneciklerinin davranışında küçük fakat temyiz edici bir farklılık tesbit edince bu açıklama destek buldu. Bu netice, fizik kanunlarında madde tarafı ağır basan bir tanzimi ima ediyordu.
 
@@ -116,7 +116,7 @@ Kaynaklar
 
 \- Weed, W.S., 2003 - Startrek. Discover. Vol 24, No 8, August.
 
-\- Poirier, H. & Greffoz, V., 2001 - AsteroÃ¯des: La menace se prÃ©cise. Science & Vie, No 1006, Juillet, Paris.
+\- Poirier, H. & Greffoz, V., 2001 - Asteroïdes: La menace se précise. Science & Vie, No 1006, Juillet, Paris.
 
 Dipnotlar
 

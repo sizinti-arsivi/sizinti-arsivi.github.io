@@ -45,7 +45,7 @@ Artık mağaradakiler yakaza uyku ile uyanıklık arası halinde... Mağara dı�
 
 Küfeyi taşıyan adam hüzünlü... Tedirgin... Yumurtaları koruma, bakımı-görümü adına... Omuzlarında ağır bir yük... İzi kalır mantığıyla çamurlar atılan bir bedeni... Sanki dünyayı taşıyor beli... Mağaradakilere ve mağara dışına uzanıyor dostluk ve diyalog eli...
 
-Yumurtalar olanlardan b"haber... Yumurtalar rahat... Yumurtalar küfeyi taşıyan adamın sıcaklığı ve şefkatiyle gelişiyor, gün sayıyor..
+Yumurtalar olanlardan bîhaber... Yumurtalar rahat... Yumurtalar küfeyi taşıyan adamın sıcaklığı ve şefkatiyle gelişiyor, gün sayıyor..
 
 Mağaradakiler yıllardır süregelen mezelletin, yaşanan hadiselerin tokadıyla sereserpeler... Uyku ve uykunun sersemliği ile yakapaçalar... Uykunun bitişi baharın başlangıcı. Çiçeklerin, binbir nağme ile öten kuşların cıvıltılarının müjdecisi...
 

@@ -68,7 +68,7 @@ Manyetik alanın bu yeni muhtemel dönüşüm süreci, ufak tefek hasarlar hâri
 
 Kaynaklar
 
-\- http://weltderwunder.de.msn.com/mensch-und-natur-article.aspx?cp-documentid=151880554&amp;page;=0
+\- http://weltderwunder.de.msn.com/mensch-und-natur-article.aspx?cp-documentid=151880554&page=0
 
 \- http://de.wikipedia.org/wiki/Erdmagnetfeld
 

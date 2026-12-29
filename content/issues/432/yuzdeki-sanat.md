@@ -56,6 +56,6 @@ Kaynaklar
 
 \- Keith L. Moore and T.V.N. Persaud. The Developing Human- Clinically oriented Embriyology. 6.İngilizce baskıdan çeviri, Çeviri editörleri: Yıldırım M., Okar İ., Dalçık H. İstanbul, 2002. Nobel Tıp Kitabevleri
 
-\- Şeftalioğlu A. Genel ve Özel İnsan Embriyolojisi, 3. Baskı, Genel Dağıtım Tıp&amp;Teknik; Yayıncılık. Ankara
+\- Şeftalioğlu A. Genel ve Özel İnsan Embriyolojisi, 3. Baskı, Genel Dağıtım Tıp&Teknik Yayıncılık. Ankara
 
 \- T.W.Sadler, Ph.D. Langman's Medical Embriyology. Lipincott Williams&Wilkins.9.; Baskıdan çeviri. Çeviri editörü: Başaklar C.A. Palme Yayınları. Ankara, 2005.

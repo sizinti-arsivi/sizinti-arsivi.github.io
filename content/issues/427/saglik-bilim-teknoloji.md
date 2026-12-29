@@ -35,7 +35,7 @@ sources:
 
 D Vitamini Seviyesinin Düşüklüğü, Hipertansiyonla Bağlantılı
 
-The Lancet Diabetes&amp;Endocrinology; dergisinde yayımlanan yeni bir çalışmanın neticelerine göre, D vitamini seviyesinin düşük olması, yüksek kan basıncının sebeplerinden biri olabilir. Önceki araştırmalar, düşük D vitamini seviyeleriyle hipertansiyon arasında kuvvetli irtibat olduğunu göstermiş; fakat doğrudan bir sebep-netice alâkası ortaya konulamamıştı.
+The Lancet Diabetes&Endocrinology dergisinde yayımlanan yeni bir çalışmanın neticelerine göre, D vitamini seviyesinin düşük olması, yüksek kan basıncının sebeplerinden biri olabilir. Önceki araştırmalar, düşük D vitamini seviyeleriyle hipertansiyon arasında kuvvetli irtibat olduğunu göstermiş; fakat doğrudan bir sebep-netice alâkası ortaya konulamamıştı.
 
 Avrupa ve Kuzey Amerika'da yaşayan 146.500'den fazla Avrupa menşeli kişinin -genetik veriler dâhil- analizleri yapıldı. Bu kişilerde D vitamini seviyesi % 10 arttığında, hipertansiyon gelişme riskinin % 8 azaldığı tespit edildi. Düşük D vitamini seviyelerinin yüksek kan basıncına sebep olabildiğini ve D vitamini desteğiyle hipertansiyon riskinin azaltabildiğini gösteren ileri çalışmalara ihtiyaç bulunmakla beraber bu araştırma, D vitamini seviyelerinin tansiyona nasıl tesir edebildiğini ortaya koyan mühim bir adımdır. (HealthDay News, 26.06.2014)
 

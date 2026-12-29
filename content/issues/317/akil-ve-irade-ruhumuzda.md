@@ -156,4 +156,4 @@ Kaynaklar
 
 \- Denton, D., 1993 - The Pinnacle of Life. Consciousness and Self-Awareness in Humans and Animals. Allen & Unwin, St Leonards.
 
-\- Eccles, J.C., 1994 - Evolution du cerveau et crÃ©ation de la conscience. Flammarion (Traduc)
+\- Eccles, J.C., 1994 - Evolution du cerveau et création de la conscience. Flammarion (Traduc)

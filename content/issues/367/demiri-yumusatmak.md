@@ -84,7 +84,7 @@ Hayatımızda büyük yer tutan diğer bir allotropik element de demirdir. Yery�
 
 Demir, 'dökme demir' ve 'çelik' olmak üzere başlıca iki şekilde kullanılır. Saf demir ise, ancak hususi gayeler için kullanılır. Çelik % 2'ye kadar karbon ihtiva eden demir-karbon alaşımıdır. Daha yüksek karbon miktarı dökme demirlerde bulunur. Ergimiş hâldeki demirin ihtiva ettiği karbon % 2 ve altına düşürülerek çelik elde edilir. Tabii ki, istenen özellikteki çeliğe göre, karbonun yanında başka alaşım elementleri de olabilir (Nikel, Wolfram, Vanadyum, Titan, Molibden, Krom, Çinko, vs).
 
-Demir, üç allotropa sahiptir .Oda sıcaklığında demir atomları hacim merkezli kübik (HMK) şekilde dizilir ki, buna ferrit denir. Sıcaklık 910 °C'ye yükseltildiğinde HMK yapı yüzey merkezli kübik (YMK) yapıya dönüşür. Buna da ostenit denir. Isıtmaya devam ettiğimiz takdirde ostenit de 1400 °C civarında delta () demirine dönüşür ki, bu da HMK yapıdadır. Bu dönüşümler ve hızları Yaratıcı tarafından öyle ayarlanmıştır ki, demirden azamî istifadeyi sağlayabilelim. Demir, delta hâlinden havada soğutulduğunda tekrar ostenite ve sonra da ferrite dönüşür.
+Demir, üç allotropa sahiptir .Oda sıcaklığında demir atomları hacim merkezli kübik (HMK) şekilde dizilir ki, buna ferrit denir. Sıcaklık 910 °C'ye yükseltildiğinde HMK yapı yüzey merkezli kübik (YMK) yapıya dönüşür. Buna da ostenit denir. Isıtmaya devam ettiğimiz takdirde ostenit de 1400 °C civarında delta (δ) demirine dönüşür ki, bu da HMK yapıdadır. Bu dönüşümler ve hızları Yaratıcı tarafından öyle ayarlanmıştır ki, demirden azamî istifadeyi sağlayabilelim. Demir, delta hâlinden havada soğutulduğunda tekrar ostenite ve sonra da ferrite dönüşür.
 
 Mıknatıs çekmeyen çelik
 

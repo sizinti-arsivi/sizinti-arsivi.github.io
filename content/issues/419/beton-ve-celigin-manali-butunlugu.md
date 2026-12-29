@@ -73,7 +73,7 @@ Kaynaklar
 
 \- Ersoy, U., Betonarme, Evrim Yayınevi, Ankara, 2007.
 
-\- http://www.insanvemekan.com/forum/viewtopic.php?f=141&amp;t;=726
+\- http://www.insanvemekan.com/forum/viewtopic.php?f=141&t=726
 
 \- http://www.yildiz.edu.tr/~devrimo/Devrim\_Ozhendekci\_Celik1\_Ders-Notu-1.pdf
 

@@ -104,7 +104,7 @@ Başındaki kabalağın gölgesine gömülen
 
 Süzük gözler, dikilmişti o süngüden mihrâba
 
-Hakkın büyük divanında, eli bağlı, dururken
+Hakk’ın büyük divanında, eli bağlı, dururken
 
 Artık o, can kaygısını almıyordu hesaba
 

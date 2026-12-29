@@ -94,4 +94,4 @@ Kaynaklar
 
 \- http://www.assh.org/AM/Template.cfm
 
-\- http://www.kuranmeali.com/ayetkarsilastirma.asp?sure=75&amp;ayet;=4
+\- http://www.kuranmeali.com/ayetkarsilastirma.asp?sure=75&ayet=4

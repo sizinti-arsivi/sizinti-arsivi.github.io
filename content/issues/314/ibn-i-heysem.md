@@ -74,7 +74,7 @@ Onun optik teorileri, deneylerle ortaya koyduğu temel prensiplere dayanır. Den
 
 Dipnotlar
 
-1 Roshdi Rashed, Les MathÃ©matiques infinitÃ©simales du IXe au XIe siÃ¨cle, 4 vols. (al-Furqan Islamic Heritage Foundation, London, 1993 to 2002).
+1 Roshdi Rashed, Les Mathématiques infinitésimales du IXe au XIe siècle, 4 vols. (al-Furqan Islamic Heritage Foundation, London, 1993 to 2002).
 
 2 M. Nazif, Al-Hasan İbn-i al-Haytham, Buhuthuhu wa kushufuhu al-basariyya, 2 vols. (Nuri Press, Cairo, 1942 to 1943).
 

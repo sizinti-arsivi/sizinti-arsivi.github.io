@@ -38,7 +38,7 @@ Fazla Meyve Yemek, Kalb Hastalığı Riskinin Azalmasına Vesile Olabilir
 
 Araştırmacılar, her gün meyve yemenin kalb hastalığı ve inme problemlerinin % 40'a kadar azalmasına vesile olacağını gösterdiler. Çalışma Çin'deki bir sağlık araştırmasına katılan 451.682 kişi üzerinde yapıldı ve neticeleri Barcelona'da tertip edilen Avrupa Kardiyoloji Cemiyeti Kongresi'nde sunuldu.
 
-Katılımcıların hiçbirinde başlangıçta kalb hastalığı hi¬kâ¬yesi yoktu. Yedikleri meyve miktarına göre katılımcılar beş gruba ayrıldı: Asla meyve yemeyenler, ayda bir, haftada 1–3 gün, haftada 4–6 gün ve her gün meyve yiyenler. Çalışmanın devam ettiği yedi yıl içerisinde 19.300 vak'ada kalb hastalığı, 19.689 vak'ada inme gelişti. Araştırıcılar, sık meyve yiyenlerin kan basınçlarının da düşük olduğunu ortaya koydular. Meyve yemeyle meydana gelen risk azalması; kalb hastalıkları için % 15, kan akımındaki azalmaya bağlı inme için % 25, kanamalı inme için % 40 idi.
+Katılımcıların hiçbirinde başlangıçta kalb hastalığı hikâyesi yoktu. Yedikleri meyve miktarına göre katılımcılar beş gruba ayrıldı: Asla meyve yemeyenler, ayda bir, haftada 1–3 gün, haftada 4–6 gün ve her gün meyve yiyenler. Çalışmanın devam ettiği yedi yıl içerisinde 19.300 vak'ada kalb hastalığı, 19.689 vak'ada inme gelişti. Araştırıcılar, sık meyve yiyenlerin kan basınçlarının da düşük olduğunu ortaya koydular. Meyve yemeyle meydana gelen risk azalması; kalb hastalıkları için % 15, kan akımındaki azalmaya bağlı inme için % 25, kanamalı inme için % 40 idi.
 
 Çalışmanın neticeleri European Heart Journal'da yayımlandı. Bu araştırmanın net bir şekilde gösterdiği gibi, Akdeniz tipi beslenmede olduğu hâliyle kâfi miktarda meyve tüketmek kalb sağlığı açısından faydalıdır. (WebMD News from HealthDay 02.09.2014)
 

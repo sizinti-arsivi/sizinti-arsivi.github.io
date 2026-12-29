@@ -97,7 +97,7 @@ Kaynaklar
 
 \- Saygı G (1998): Temel Tıbbi Parazitoloji, Baskı Esnaf Ofset Matbaacılık, Sivas
 
-\- SeppÃ¤nen M, Virolainen-Julkunen A, Kakko I, Vilkamaa P, Meri S (2004): Myiasis during Adventure Sports Race. Emerging infectious diseases, http://www.cdc.gov/ncidod/EID/vol10no1/02-0825-G.htm Volume 10, Number 1.
+\- Seppänen M, Virolainen-Julkunen A, Kakko I, Vilkamaa P, Meri S (2004): Myiasis during Adventure Sports Race. Emerging infectious diseases, http://www.cdc.gov/ncidod/EID/vol10no1/02-0825-G.htm Volume 10, Number 1.
 
 \- Unat EK, Yücel A, Altaş K, Samastı M (1995): Unat’ın Tıp Parazitolojisi, 5. baskı, İstanbul, Doyuran Matbaası.
 

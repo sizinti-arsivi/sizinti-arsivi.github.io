@@ -65,7 +65,7 @@ Padişahların temasları yanında, ticaret de kültürel alışverişin hızlan
 
 On yedinci yüzyıl: Avrupa’da Lâle Devri
 
-Osmanlı elçi heyetinin ziyaretleri Avrupa’da hep büyük alâka uyandırmıştır. Ziyaretlerin yansımaları kültür ve sanatta kendini çabuk gösterir. 1607’de Fransa’ya giden Osmanlı elçi heyetinin Paris’in güneyindeki Fontainebleau’yu ziyareti merakla takip edilmiş ve birkaç yıl sonra oynanan “Balet de Monseigneur le duc de Vendosme” adlı balede Türk kıyafeti giymiş müzisyenler yer almıştır. 1665 yılında Viyana’ya gönderilen ve aralarında Evliya Çelebi’nin de yer aldığı sanılan Kara Mehmed Ağa’nın elçilik heyeti ise, daha çok müzik sahasında tesirli olur. Heyetle birlikte giden mehter takımının Viyana’da yaptığı gösteriler, bu müziğin Avrupa’da tanınmasını sağlamıştır. Nitekim bu tanışmadan sonra Mozart gibi usta besteciler zaman zaman mehter müziğinin melodilerini kullanacaklardır. 1669’da XIV. Louis’ye gönderilen elçi Süleyman Ağa’nın ziyareti daha fazla ilgi uyandırmış, bundan sonra düzenlenen maskeli balolarda Türk elbiseleri giyme modası yerleşmiştir. Dönemin ünlü oyun yazarı MoliÃ¨re, “Le Bourgeois Gentilhomme” adlı oyununa Türk töreni eklemiş; 1702’de sahnelenen bu temsilde Türk kıyafetinde oyuncular yer almıştır. AndrÃ© Campra da ‘L’Europe Galante’ adlı opera-balesinde bir perdeyi Türklere ayırmıştır.10
+Osmanlı elçi heyetinin ziyaretleri Avrupa’da hep büyük alâka uyandırmıştır. Ziyaretlerin yansımaları kültür ve sanatta kendini çabuk gösterir. 1607’de Fransa’ya giden Osmanlı elçi heyetinin Paris’in güneyindeki Fontainebleau’yu ziyareti merakla takip edilmiş ve birkaç yıl sonra oynanan “Balet de Monseigneur le duc de Vendosme” adlı balede Türk kıyafeti giymiş müzisyenler yer almıştır. 1665 yılında Viyana’ya gönderilen ve aralarında Evliya Çelebi’nin de yer aldığı sanılan Kara Mehmed Ağa’nın elçilik heyeti ise, daha çok müzik sahasında tesirli olur. Heyetle birlikte giden mehter takımının Viyana’da yaptığı gösteriler, bu müziğin Avrupa’da tanınmasını sağlamıştır. Nitekim bu tanışmadan sonra Mozart gibi usta besteciler zaman zaman mehter müziğinin melodilerini kullanacaklardır. 1669’da XIV. Louis’ye gönderilen elçi Süleyman Ağa’nın ziyareti daha fazla ilgi uyandırmış, bundan sonra düzenlenen maskeli balolarda Türk elbiseleri giyme modası yerleşmiştir. Dönemin ünlü oyun yazarı Molière, “Le Bourgeois Gentilhomme” adlı oyununa Türk töreni eklemiş; 1702’de sahnelenen bu temsilde Türk kıyafetinde oyuncular yer almıştır. André Campra da ‘L’Europe Galante’ adlı opera-balesinde bir perdeyi Türklere ayırmıştır.10
 
 Osmanlı elçisi Süleyman Ağa aynı zamanda Paris’te kahve içme âdetine örnek olmuş, bu yeni âdet soylular arasında moda olmuştur. Fransa’ya yerleşen Rum ve Ermeniler, Osmanlıların kahve pişirme ve kahvehane adabını Fransızlara öğretir. Pascal adında bir Ermeni’nin de Paris’te ilk kahveci dükkanını açtığı bilinmektedir. Menşei Etiyopya olan kahve önce Yemen’de yayılmış, 15. yy ortalarında Hicaz ve Mısır’a gelmiş, sonra hacılar aracılığıyla Türklere kadar ulaşmıştır. Kahve 17. yüzyıldan itibaren de Avrupa’da kullanılmaya başlanmıştır. 1615 dolaylarında kahvenin Venedik’e ulaştığı ve ilk kahvehanenin 1630’da burada açıldığı söylenir. Avusturya ise Osmanlı ile yaptığı harplerde düşen esirlerinden ‘Türkentrank’, yani Türk içeceği dedikleri bu ‘sıcak siyah su’yu duymuştu. Bu esirler arasından serbest bırakılan askerî tarihçi Graf Luigi Ferdinando Marsigli (1658-1730) ‘Bevanda Asiatica’ adında kurduğu bir şirketle kahve ticaretine girecektir.
 
@@ -85,7 +85,7 @@ Osmanlı elçileri, Avrupalılar için o ana kadar gezginlerin yarı hayal yarı
 
 O dönemlerde Avrupa’da yapılan düğünlerde bile, Osmanlı izlerini görmek mümkündür. 1719’da Avusturya sarayından Maria Josepha ile evlenen Saksonya Prensi Friedrich August, düğünü için aynı boyda güçlü 315 kişiyi vazifelendirir. Bu gençler ‘moustache a la Turque’ yani Türk bıyığı bırakacak ve düğünde yeniçeri kıyafeti giyip, mehter eşliğinde de yürüyeceklerdi. Ayrıca yemekler, hilâl şeklindeki masada yine Osmanlı kıyafetindeki hizmetliler tarafından servis yapılmaktadır. Osmanlı elçisinin de davetli olduğu düğünde gelin Dresden yakınlarında yine Türk eserleriyle süslenmiş bir gemiden alınıyordu.20
 
-Edebiyat ve müzikte de Doğu modası çok yaygındır. Meselâ, C. S. Fvart Soliman ‘II ou Les Trois Sultanes’ adlı komedisinde Kanûnî ve Hürrem Sultan’ın muhabbetlerini ele alır. Rameau da ‘Les Indes Galantes’ adlı operasında Türk temasını işler. İlk olarak 1735’te sahnelenen bu operanın birinci perdesi ‘Le Turc gÃ©nÃ©reux’ (Gönlü Yüce Türk) ismini taşır. Sahne sanatlarında Türk karakterleri ve mehter melodileri, yüzyılın sonlarında Mozart’ın ünlü ‘Die Entführung aus dem Serail’ (Saraydan Kız Kaçırma) operasıyla daha da yayılacaktır. Mozart’ın ayrıca ‘Rondo alla Turca’ ve ‘Menuett alla Turca’ besteleri ve ‘Gran Partita’ sonatı Turquerie akımının örnekleridir. Mozart, Haydn ve daha sonra Beethoven ve Rossini gibi besteciler eserlerinde Türk nağmelerine yer vermiştir. Beethoven ‘Marcia alla Turca’ adlı bestesinde, Rossini ise ‘Il Turco in Italia’ adlı operasında Türk temasını ve melodilerini kullanır.
+Edebiyat ve müzikte de Doğu modası çok yaygındır. Meselâ, C. S. Fvart Soliman ‘II ou Les Trois Sultanes’ adlı komedisinde Kanûnî ve Hürrem Sultan’ın muhabbetlerini ele alır. Rameau da ‘Les Indes Galantes’ adlı operasında Türk temasını işler. İlk olarak 1735’te sahnelenen bu operanın birinci perdesi ‘Le Turc généreux’ (Gönlü Yüce Türk) ismini taşır. Sahne sanatlarında Türk karakterleri ve mehter melodileri, yüzyılın sonlarında Mozart’ın ünlü ‘Die Entführung aus dem Serail’ (Saraydan Kız Kaçırma) operasıyla daha da yayılacaktır. Mozart’ın ayrıca ‘Rondo alla Turca’ ve ‘Menuett alla Turca’ besteleri ve ‘Gran Partita’ sonatı Turquerie akımının örnekleridir. Mozart, Haydn ve daha sonra Beethoven ve Rossini gibi besteciler eserlerinde Türk nağmelerine yer vermiştir. Beethoven ‘Marcia alla Turca’ adlı bestesinde, Rossini ise ‘Il Turco in Italia’ adlı operasında Türk temasını ve melodilerini kullanır.
 
 Günümüze doğru
 
@@ -105,19 +105,19 @@ Dipnotlar
 
 5\. a.g.e, s.119
 
-6\. İnalcık&amp;Renda;, ss.1092-1096
+6\. İnalcık&Renda, ss.1092-1096
 
 7\. a.g.e., s.1054
 
 8\. Naciye Kayıpmaz. Türk El Halıcılık Kültürü Tarihi, url: www.halionline.net
 
-9\. İnalcık&amp;Renda;, s.1097
+9\. İnalcık&Renda, s.1097
 
 10\. a.g.e., ss.1103-1104
 
 11\. Tom Fürstner, “Tulpe und Kaffee- Neues aus dem Orient”, Karlsruher Türkenbeute, Badisches Landesmuseum. url: www.turkenbeute.de
 
-12\. İnalcık&amp;Renda;, s. 1087, 1089
+12\. İnalcık&Renda, s. 1087, 1089
 
 13\. Tom Fürstner.“Tulpe und Kaffee- Neues aus dem Orient.”
 
@@ -125,11 +125,11 @@ Dipnotlar
 
 15\. Alain Servante. “Batılıların Gözünde Türk İmajının Geçirdiği Değişimler”, Dünyada Türk İmgesi. s. 44
 
-16\. İnalcık&amp;Renda;, s.1107
+16\. İnalcık&Renda, s.1107
 
 17\. “Turquerie, Turkomanie, “alla turca”-Die Türkenmoden Europas”, Karlsruher Türkenbeute. url: www.turkenbeute.de
 
-18\. İnalcık&amp;Renda;, ss.1112-1113
+18\. İnalcık&Renda, ss.1112-1113
 
 19\. “Turquerie, Turkomanie, “alla turca”-Die Türkenmoden Europas.”
 

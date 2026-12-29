@@ -87,7 +87,7 @@ Bu azgın fırın içinde kalan bütün canlılar yok oldu. Taban kısmında yas
 
 Bombayı üreten ekip yaklaşık 0,8 kilometrelik bir genişliğe ulaşan ateş topuna bakmak için döndüler… Heyecanlı mırıltılarla başlayan sessiz tokalaşmalar, daha sonra sağır edici bir gürültüye dönüştü. Havayı yırtan bu çığlığı, tarih öncesi vahşilerin dinî törenleri intibaını veren çılgın bir hoplama takip etti…5
 
-Dr. Steve Daniels’e6 göre bu tür bombalarda, toprağın altındaki merkez sıcaklığı 7.000 ÂºC’ye yaklaşabilmekteydi. Şayet patlama havada olsaydı, merkezdeki sıcaklık 1.000.000 ÂºC’yi bulacaktı.
+Dr. Steve Daniels’e6 göre bu tür bombalarda, toprağın altındaki merkez sıcaklığı 7.000 ºC’ye yaklaşabilmekteydi. Şayet patlama havada olsaydı, merkezdeki sıcaklık 1.000.000 ºC’yi bulacaktı.
 
 Bütün bunların sonunda Japonya’nın yerle bir olmuş şehirlerinin enkaz görüntüleri arasında çok geç kalmışlığın pişmanlığıyla hatasını ve özrünü ifade eden Einstein, bu şekilde devam edilirse gelecekte yeniden taş devrine dönülebileceğini nükteli bir dille şöyle ifade etmektedir: “3. Dünya Savaşı’nın hangi silâhlarla yapılacağını bilemem; ama bir hususta eminim ki, 4. Dünya Savaşı taş ve sopalarla yapılacaktır.”
 

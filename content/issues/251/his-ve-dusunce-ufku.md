@@ -138,7 +138,7 @@ Evet dostum, herbir mısraı ahenk ve musiki ritmiyle örülmüş güzel şiirin
 
 *Gözlerimin uğrağına dönüşüyor gök yüzü.*
 
-*Güne§ el sallıyor ve sanki sonra*
+*Güneş el sallıyor ve sanki sonra*
 
 *Bir şeyler fısıldıyor,*
 

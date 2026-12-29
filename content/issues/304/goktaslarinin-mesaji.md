@@ -97,7 +97,7 @@ Asteroidler saatte 100.000, kuyruklu yıldızlar ise 150.000 kilometre hıza ula
 
 Diğer ihtimaller
 
-Peki, başımıza düşecek başka şey yok mu? Meselâ anti-madde. Kâinatta anti-maddenin varlığı tanecik-hızlandırıcılarda ortaya kondu. Bir santimetre büyüklükte anti-çakılın atmosfere girmesi, Hiroşima bombasının bıraktığından daha büyük bir enerji yumağı içinde madde ve anti-maddenin yok olması için yeterli olabilir. Bir kilometre çapında bir anti-asteroidin düşmesiyle ortaya çıkacak tablo ise tahmin bile edilemez. Fakat Fransız astrofizikçi Marc LachiÃ¨ze-Rey, "galaksimizde bir anti-madde asteroidi olsaydı, etrafındaki malzemeyle birlikte ortadan kalktığında hemen belirleyeceğimiz X ışınları yayardı." diyor.
+Peki, başımıza düşecek başka şey yok mu? Meselâ anti-madde. Kâinatta anti-maddenin varlığı tanecik-hızlandırıcılarda ortaya kondu. Bir santimetre büyüklükte anti-çakılın atmosfere girmesi, Hiroşima bombasının bıraktığından daha büyük bir enerji yumağı içinde madde ve anti-maddenin yok olması için yeterli olabilir. Bir kilometre çapında bir anti-asteroidin düşmesiyle ortaya çıkacak tablo ise tahmin bile edilemez. Fakat Fransız astrofizikçi Marc Lachièze-Rey, "galaksimizde bir anti-madde asteroidi olsaydı, etrafındaki malzemeyle birlikte ortadan kalktığında hemen belirleyeceğimiz X ışınları yayardı." diyor.
 
 Bir de Haziran 1908'de Toungouska'da (Rusya) 20. yüzyılın bilinen en büyük çarpması var. Burada küçük bir asteroidin, 2.000 km2'lik Sibirya ormanını dümdüz ettiği sanılıyor. Benzer bir hâdise, 18 Nisan 2001'de Ürdün semasını aydınlatan, kayalık bir alanın parçalanmasına yol açan garip bir patlamaydı. Sibirya'da 100 km çaplı Popigay kraterinin de göktaşı çarpmasıyla oluştuğu zannediliyor (Bottomley et al., 1997). Son sekiz yılda, nükleer patlama taraması yapan ABD uyduları, atmosferde küçük göktaşlarının (50-100 metre çapında) yol açtığı yaklaşık 300 optik parlama belirlediler.
 
@@ -137,7 +137,7 @@ Kaynaklar
 
 \- Osinski, G., (2003) - Shocked into life. New Scientist, 13 September 2003.
 
-\- Poirier, H. & Greffoz, V., (2001) - AsteroÃ¯des: La menace se prÃ©cise. Science & Vie, no 1006, Juillet, Paris.
+\- Poirier, H. & Greffoz, V., (2001) - Asteroïdes: La menace se précise. Science & Vie, no 1006, Juillet, Paris.
 
 \- Samuel, E., (2001) - Sting in the tail. New Scientist, 24 March 2001, no 2283.
 

@@ -290,7 +290,7 @@ c) Razi
 
 d) Battani
 
-**25- Pi (p) sayısını tam doğru olarak ilk defa hesaplayan bilgin kimdir ve ne zaman hesaplamıştır?**
+**25- Pi (π) sayısını tam doğru olarak ilk defa hesaplayan bilgin kimdir ve ne zaman hesaplamıştır?**
 
 a) Biruni, 12. asır
 

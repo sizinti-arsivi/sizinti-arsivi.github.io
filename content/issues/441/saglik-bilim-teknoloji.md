@@ -62,4 +62,4 @@ Bu hâliyle çevreye zararı olmayan bu buluşun, ilerleyen zamanlarda fıtrata 
 
 Kaynak
 
-\- http://arstechnica.com/cars/2O15/07/boeing-patents-laser-powered-fusion-ﬁssion-jet-engine-for-airplanes-spacecraft/
+\- http://arstechnica.com/cars/2O15/07/boeing-patents-laser-powered-fusion-fission-jet-engine-for-airplanes-spacecraft/

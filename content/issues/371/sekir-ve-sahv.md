@@ -147,10 +147,10 @@ Bundan başka sahv, hayat mülâhazasıyla da sımsıkı irtibatlı ve cem-i ira
 
 \[2\] Ey sâki! Bana bir kadeh şarap doldur.
 
-\[3\] el-Hakîm et-Tirmîzî, Nevâdiru'l-usûl, 3/81; İbn Kesîr, Tefsîru'l-Kur'âni'l-azim, 2/580; İbn Hacer, Fet¬hu'l-bârî, 11/344.
+\[3\] el-Hakîm et-Tirmîzî, Nevâdiru'l-usûl, 3/81; İbn Kesîr, Tefsîru'l-Kur'âni'l-azim, 2/580; İbn Hacer, Fethu'l-bârî, 11/344.
 
 \[4\] Müslim, tevbe 7.
 
 \[5\] Hicr sûresi, 15/99.
 
-\[6\] el-Hakîm et-Tirmîzî, Nevadiru'l-Usûl, 3/81; İbn Kesîr, Tefsîru'l-Kur'âni'l-azim, 2/580; İbn Hacer, Fet¬hu'l-bârî, 11/344.
+\[6\] el-Hakîm et-Tirmîzî, Nevadiru'l-Usûl, 3/81; İbn Kesîr, Tefsîru'l-Kur'âni'l-azim, 2/580; İbn Hacer, Fethu'l-bârî, 11/344.

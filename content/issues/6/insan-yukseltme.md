@@ -66,7 +66,7 @@ Biz şimdilik ne şu muhteşem zahire, ne bu menşurla az buçuk sezebildiğimiz
 
 Onda bir (niyet) ve geleceğin (büyük adamı) olma remzinden ibaret olan bu istidatlar, ancak talim ve terbiye ile inkişaf ettirilir, iç-müşahede ve murakabe ile buutlaştırılır. Onu insiyaklarına terk etmek ise en mükemmel şey olma yolundaki bir nüveyi veya nüveler topluluğunu, en pes bayağı, en sefil ve en acınacak halde bırakmak demektir.
 
-Arslan kendisi için gerekli olan pençesiyle, sığır boynuzuyla, köpek de dişiyle dünyaya geldikten halde, insan bütün müdafaa v€taarruz vasıtalarını kendi hazırlama pozisyonuyla buraya gelir.
+Arslan kendisi için gerekli olan pençesiyle, sığır boynuzuyla, köpek de dişiyle dünyaya geldikten halde, insan bütün müdafaa ve taarruz vasıtalarını kendi hazırlama pozisyonuyla buraya gelir.
 
 Hayatı için gerekli her şeyi celp etmede, zararlı herşeyi de defetmede, basiret ve zekâsıyla, irade ve aklıyla icat ettiği şeyleri kullanacak ve bunlarla ferdi ve insani dünyasının huzurlu kalacaktır. Sonra da meydana getirdiği eserleri, gönül ve fikir dünyasında yaşattığı gelecek nesillere bırakacaktır. Böyle yapacaktır; zira o, sadece içinde bulunduğu (anı) yaşamaz; geçmiş ve gelecek zamanlar onun nazarında diri ve mevcudiyetinden birer parçadırlar. Onun için geçmişten bugüne tefekkür ve ilim hayatımıza hizmet edenler, say ve gayretlerinin semerelerini bizzat görmemelerine rağmen, fütur getirmemiş ve nemelazımcılığa düşmemişlerdir. İnsanlık için çalışmış, didinmiş, ilim ve kültür adına yığın yığın miras bırakmışlardır. Eğer böyle olmasaydı, bugün yeryüzünde ne ilimden, ne de medeniyetten söz etmek mümkün olmayacaktı.
 

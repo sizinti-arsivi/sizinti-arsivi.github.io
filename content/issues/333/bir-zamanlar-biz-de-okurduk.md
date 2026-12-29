@@ -83,14 +83,14 @@ Dipnotlar
 
 Kaynaklar
 
-\- Corci Zeydan, Medeniyet-i Ýslamiye Tarihi, Ýstanbul 1968.
+\- Corci Zeydan, Medeniyet-i İslamiye Tarihi, İstanbul 1968.
 
-\- Halil Ersin Avcý, Tapýnaðýn Gizli Tarihi, Truva Yay., Ýstanbul 2005.
+\- Halil Ersin Avcı, Tapınağın Gizli Tarihi, Truva Yay., İstanbul 2005.
 
-\- Ahmet Gürkan, Ýslam Medeniyeti’nin Avrupa Kültürü Üzerindeki Etkileri, Feza Yayýnevi, Ankara.
+\- Ahmet Gürkan, İslam Medeniyeti’nin Avrupa Kültürü Üzerindeki Etkileri, Feza Yayınevi, Ankara.
 
-\- Osman Turan, Ýslam Medeniyeti, Boðaziçi Yayýnlarý, Ýstanbul 1995.
+\- Osman Turan, İslam Medeniyeti, Boğaziçi Yayınları, İstanbul 1995.
 
-\- Ýbn’ül-Esir, Ýslam Tarihi, Kahire 1958.
+\- İbn’ül-Esir, İslam Tarihi, Kahire 1958.
 
-\- Ýbn Kesir, Ýslam Tarihi, Kahire 1956.
+\- İbn Kesir, İslam Tarihi, Kahire 1956.

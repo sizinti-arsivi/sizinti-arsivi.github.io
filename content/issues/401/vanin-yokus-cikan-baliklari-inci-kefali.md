@@ -51,13 +51,13 @@ Van Gölü'nün tuzlu-sodalı suları, inci kefalinin yumurtadan yeni çıkacak 
 
 Balıkların şelaleleri tırmanmak için gösterdikleri gayret, insanı hayretler içinde bırakır. Van'a sadece bu tırmanışı görmeye gelen insanlar vardır. Çünkü inci kefalleri, somon balıkları gibi göçü izlenebilen nadir balıklardandır. Hattâ inci kefallerinin bu göçü, somonların göçünden çok daha heyecan vericidir. İnci kefallerinin gürül gürül akan suyun tersine yüzmeleri, onlarca hattâ yüzlercesinin küçük çağlayanları aşmak için bir ânda sıçrayışları görülmeye değerdir.
 
-Hedef, yumurtaların bırakılacağı uygun noktaları bulmak olunca, balıklar kimi zaman 20?30 kilometre yol almak zorunda kalırlar. Anne inciler, 10.000 civarındaki yumurtayı nehrin akıntısı az, hafif çakıllı, kumlu veya bazen su bitkileriyle kaplı yerlerine bırakırlar. Yolculuk boyunca anneyi takip eden baba inci ise, bırakılan bu yumurtaları döller.1,2,4
+Hedef, yumurtaların bırakılacağı uygun noktaları bulmak olunca, balıklar kimi zaman 20–30 kilometre yol almak zorunda kalırlar. Anne inciler, 10.000 civarındaki yumurtayı nehrin akıntısı az, hafif çakıllı, kumlu veya bazen su bitkileriyle kaplı yerlerine bırakırlar. Yolculuk boyunca anneyi takip eden baba inci ise, bırakılan bu yumurtaları döller.1,2,4
 
 Bu uzun yolculuk inci kefallerini oldukça yıpratır. Bu sebeple ebeveynlerin bir kısmının hayatları göle geri dönmeden sona erer. Kendinde dönme gücü bulanlar ise, Van Gölü'ne doğru yola koyulur. Balıklar, ırmakların gölle buluştuğu kavşaklarda yine bir süre dinlenirler. Daha sonra da gölün bereketli kıyı kesimlerinde beslenmeye başlarlar. Zîrâ, bir sonraki yıla hazırlık lâzımdır. İnci kefallerinin somonlardan farklı olarak, Allah ömür verirse önlerinde dört seferleri daha vardır.
 
 Yumurtadan ergine
 
-Yumurtalar, su sıcaklığı 13 °C'nin üzerine çıkana kadar hareketsiz bekler. Isınan su, kuluçka görevi görür. Her şeyin başlangıcı ve sonu rahmet ve şefkat olunca,5 anne olmasa da ılık ılık akan su, şefkatle sarar sarmalar yumurtaları. Kuluçka süresinin sonunda (3?7 gün) çatlayan yumurtalardan çıkan yavru inci kefalleri kendilerini suyun içinde bulurlar. Yavrular, ebeveynlerinden hatıra olarak sırtlarında bir yumurta kesesi taşıdıklarından, keseli yavru (lârva) olarak anılırlar. Her bebek gibi inci yavruları da aczlerinin büyüklüğüyle mütenasip biçimde kendilerine yeter hâle gelene kadar gıdalarını sırtlarındaki keseden zahmetsizce temin ederler (4?6 gün). Suda kendilerine rızık olarak sunulan plânktonlarla (mikroskobik canlılar) beslenebilecek büyüklüğe geldiklerinde ise keseleri düşer.2
+Yumurtalar, su sıcaklığı 13 °C'nin üzerine çıkana kadar hareketsiz bekler. Isınan su, kuluçka görevi görür. Her şeyin başlangıcı ve sonu rahmet ve şefkat olunca,5 anne olmasa da ılık ılık akan su, şefkatle sarar sarmalar yumurtaları. Kuluçka süresinin sonunda (3–7 gün) çatlayan yumurtalardan çıkan yavru inci kefalleri kendilerini suyun içinde bulurlar. Yavrular, ebeveynlerinden hatıra olarak sırtlarında bir yumurta kesesi taşıdıklarından, keseli yavru (lârva) olarak anılırlar. Her bebek gibi inci yavruları da aczlerinin büyüklüğüyle mütenasip biçimde kendilerine yeter hâle gelene kadar gıdalarını sırtlarındaki keseden zahmetsizce temin ederler (4–6 gün). Suda kendilerine rızık olarak sunulan plânktonlarla (mikroskobik canlılar) beslenebilecek büyüklüğe geldiklerinde ise keseleri düşer.2
 
 Yavrular, nehrin akıntısı az olan korunaklı bölgelerinde yaşarlar. Önceleri sevk-i İlâhî ile plânktonlar içerisinden bünyeleri için uygun olan fitoplânktonları (mikroskobik bitkicikler) seçerek beslenirler. Sonra yavaş yavaş avlanması da hazmı da daha güç olan zooplânktonlara (mikroskobik hayvancıklara) yönlendirilirler. Bir müddet sonra ise gıdalarının büyük kısmını zooplânktonlar oluşturur.4 Yavrular, iyice gelişip, serpildiklerinde ve çevresindeki saldırganlardan rahatlıkla kaçabilecek olgunluğa ulaştıklarında Van Gölü'ne doğru yola koyulurlar.
 
@@ -79,7 +79,7 @@ Dipnotlar
 
 2\. Mustafa Sarı, (2009), İnci Kefalinin Üreme Öyküsü. http://www.incikefali.net.
 
-3\. Muhammed Arabacı and Mustafa Sarı 2004. Induction of ovulation in endemic pearl mullet (Chalcalburnus tarichi), living in the highly alkaline Lake Van, using GnRHa (\[D-Ser(tBu)6,Pro9-Net\]-GnRH) combined with haloperidol. Aquaculture 238 (2004) 529?535.
+3\. Muhammed Arabacı and Mustafa Sarı 2004. Induction of ovulation in endemic pearl mullet (Chalcalburnus tarichi), living in the highly alkaline Lake Van, using GnRHa (\[D-Ser(tBu)6,Pro9-Net\]-GnRH) combined with haloperidol. Aquaculture 238 (2004) 529–535.
 
 4\. Selçuk Seçer ve Sertel Seçer, (2007), İnci Kefali (Chalcarburnus tarichi, PALLAS 1811). Anadolu'nun Özgün Hayvanları, 75 Cilt: 78 Sayı: 4.
 

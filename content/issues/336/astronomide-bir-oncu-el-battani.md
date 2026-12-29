@@ -46,7 +46,7 @@ Battânî, ilimdeki gâyesini şu esas üzerine bina eder: “İnsan, Allah’ı
 
 Güneş sistemini tespiti
 
-Battânî’nin çalışmalarının tamamı astronomiyle ilgilidir. Battânî bugünkü Halep’in 160 km doğusunda Fırat nehri kıyısındaki Rakka şehrinde bir rasathane (gözlem evi) yapmış; Güneş ve Ay’ın görünür çaplarında yıl boyunca meydana gelen değişiklikleri ölçmede, önceki ilim adamlarının yaptığı çalışmalara katkılarda bulunmuş; Güneş, Ay ve gezegenlerin hareketlerini, yörüngelerini daha doğru bir şekilde belirlemeye çalışmıştır. Güneş’in Dünya’dan en uzak bulunduğu noktadaki hareketini keşfetmiş, Dünya’nınkine göre Güneş’in yörünge eğimini ve Dünya’nın dönüş eksenindeki değişme değerlerini bulmuştur. Kendisinden beş asır sonra gelen Kopernik’in 23Â° 35ı olarak bulduğu Dünya’nın ekliptik eğimini o, 23Â° olarak hesaplamış, bugün bilinen açı değerini yaklaşık yarım dakikalık bir farkla bulmayı başarmıştır.
+Battânî’nin çalışmalarının tamamı astronomiyle ilgilidir. Battânî bugünkü Halep’in 160 km doğusunda Fırat nehri kıyısındaki Rakka şehrinde bir rasathane (gözlem evi) yapmış; Güneş ve Ay’ın görünür çaplarında yıl boyunca meydana gelen değişiklikleri ölçmede, önceki ilim adamlarının yaptığı çalışmalara katkılarda bulunmuş; Güneş, Ay ve gezegenlerin hareketlerini, yörüngelerini daha doğru bir şekilde belirlemeye çalışmıştır. Güneş’in Dünya’dan en uzak bulunduğu noktadaki hareketini keşfetmiş, Dünya’nınkine göre Güneş’in yörünge eğimini ve Dünya’nın dönüş eksenindeki değişme değerlerini bulmuştur. Kendisinden beş asır sonra gelen Kopernik’in 23° 35ı olarak bulduğu Dünya’nın ekliptik eğimini o, 23° olarak hesaplamış, bugün bilinen açı değerini yaklaşık yarım dakikalık bir farkla bulmayı başarmıştır.
 
 Güneş ve Ay tutulmaları
 
@@ -96,7 +96,7 @@ Astronomi ve küre trigonometrisinin gelişmesinde belirleyici tesiri olan bu ki
 
 Tycho Brahe’nin ve G.B. Ricioli’nin eserlerinde Kitabe’l-Zic’den ne kadar çok iktibas yaptıkları, Kepler ve Galile’nin de Battânî’nin tespitleriyle yakından ilgilendikleri bilinmektedir. Kitabın, 20. yüzyılın başlarında Arapça aslıyla birlikte yeniden baskısı yapılmıştır.
 
-2\) Kitâb ü Mârifeti’l-Metâlii’l-Bürûc fî mâ Beyne Erbaati’l-Felek: Astronomiye dâir bu eserde, 12 burcun gök küresinin dörtte birindeki doğuş noktalarından, Ay ve yıldızların doğuş yerlerinden ve Ay’ın tutulmasından bahsedilir. Battânî’nin, boylamları 0Â°’den 36Â°’ye tekabül eden yıldızların doğuş yerlerini gösteren cetveline benzer cetveller bugün modern astronomide kullanılmaktadır.
+2\) Kitâb ü Mârifeti’l-Metâlii’l-Bürûc fî mâ Beyne Erbaati’l-Felek: Astronomiye dâir bu eserde, 12 burcun gök küresinin dörtte birindeki doğuş noktalarından, Ay ve yıldızların doğuş yerlerinden ve Ay’ın tutulmasından bahsedilir. Battânî’nin, boylamları 0°’den 36°’ye tekabül eden yıldızların doğuş yerlerini gösteren cetveline benzer cetveller bugün modern astronomide kullanılmaktadır.
 
 3\) Risâletü’n fi Tahkik-i Akdari’l-İttisalat: Yıdızların yan yana gelme ölçülerinin araştırılmasıyla alâkalı olan bu eserde yıldızların ışıklarını göndermeleri, enlemlerden ve küre trigonometrisinden faydalanılarak izâh edilmektedir.
 

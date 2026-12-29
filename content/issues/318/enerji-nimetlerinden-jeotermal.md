@@ -82,7 +82,7 @@ Jeotermal akışkanı meydana getiren sıcak sular, genellikle yağmur suların�
 
 Jeotermal enerji nerelerde kullanılır?
 
-Jeotermal enerji, ısı enerjisinin elektrik enerjisine dönüştürülmesinde; ısıtma ve kurutma işlemlerinde (şeker, kâğıt, tekstil, ilâç, konserve, meyve suyu, deri, süt, orman ve su ürünleri gibi); merkezî sistemle ev ve sera ısıtılmasında (seraların, toprağın ve hayvan barınaklarının, sert iklim şartlarında yolların, toplu konutların, kampüslerin ve kent merkezlerinin ısıtılması veya soğutulması); kimyevî madde üretiminde \[tatlı su, mineral üretimi, kimyevî tuzlar, ağır su (nükleer santrallerde kullanılan reaksiyon suyu), karbondioksit buzu, amonyum bikarbonat ve sülfirik asit vb. elde edilmesinde\]; ayrıca tedavi maksatlı olarak kaplıcalarda ve kültür balıkçılığında (30 ÂºC) kullanılır.
+Jeotermal enerji, ısı enerjisinin elektrik enerjisine dönüştürülmesinde; ısıtma ve kurutma işlemlerinde (şeker, kâğıt, tekstil, ilâç, konserve, meyve suyu, deri, süt, orman ve su ürünleri gibi); merkezî sistemle ev ve sera ısıtılmasında (seraların, toprağın ve hayvan barınaklarının, sert iklim şartlarında yolların, toplu konutların, kampüslerin ve kent merkezlerinin ısıtılması veya soğutulması); kimyevî madde üretiminde \[tatlı su, mineral üretimi, kimyevî tuzlar, ağır su (nükleer santrallerde kullanılan reaksiyon suyu), karbondioksit buzu, amonyum bikarbonat ve sülfirik asit vb. elde edilmesinde\]; ayrıca tedavi maksatlı olarak kaplıcalarda ve kültür balıkçılığında (30 ºC) kullanılır.
 
 Jeotermal enerjinin avantajları
 

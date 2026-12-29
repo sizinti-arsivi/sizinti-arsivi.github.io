@@ -214,7 +214,7 @@ Kaynaklar
 
 4- Science News, Dust, the thermostat, 2001, 160:200
 
-5- Nature, Control of atmospheric dustâ¦1997, 387:691
+5- Nature, Control of atmospheric dust…1997, 387:691
 
 6- J Geophysical Res, Enhancement of dust source area during past glacial periods, 2001, 106:18477
 

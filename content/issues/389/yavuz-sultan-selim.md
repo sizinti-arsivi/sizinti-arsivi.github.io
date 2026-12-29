@@ -55,7 +55,7 @@ sources:
   glosses: epub
 ---
 
-Yavuz Sultan Selim; kudreti¸ imanı¸ cesareti ve mefkûresi ile Osmanlı padişahları arasında müstesna bir yere sahiptir. O, Osmanlı sultanlarının dokuzuncusu, İslâm halifelerinin ise, yetmiş dördüncüsüdür. Babası, Sultan İkinci Bayezid, annesi Dulkadirli ailesinden Aişe Hatun'dur. 1470 yılında Amasya'da doğmuştur.
+Yavuz Sultan Selim; kudreti, imanı, cesareti ve mefkûresi ile Osmanlı padişahları arasında müstesna bir yere sahiptir. O, Osmanlı sultanlarının dokuzuncusu, İslâm halifelerinin ise, yetmiş dördüncüsüdür. Babası, Sultan İkinci Bayezid, annesi Dulkadirli ailesinden Aişe Hatun'dur. 1470 yılında Amasya'da doğmuştur.
 
 ![](yavuz-sultan-selim-1.webp){width=200 height=251}
 
@@ -107,9 +107,9 @@ Tarihçiler, Yavuz Sultan Selim'i sekiz yıla seksen yıllık iş sığdırmış
 
 Kaynaklar
 
-\- İsmail Hakkı Uzunçarşılı, Osmanlı Tarihi¸ Cilt 2- Ank., 1995.
+\- İsmail Hakkı Uzunçarşılı, Osmanlı Tarihi, Cilt 2- Ank., 1995.
 
-\- Osman Turan, Türk Cihan Hâkimiyeti Mefkûresi Tarihi¸ Cilt 2- İst., 1999.
+\- Osman Turan, Türk Cihan Hâkimiyeti Mefkûresi Tarihi, Cilt 2- İst., 1999.
 
 \- Ahmed Akgündüz, Said Öztürk, Bilinmeyen Osmanlı, Osmanlı Araştırmaları Vakfı yay., İst., 1999.
 

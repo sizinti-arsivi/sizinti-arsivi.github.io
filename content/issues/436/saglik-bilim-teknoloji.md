@@ -38,7 +38,7 @@ Yeni bir çalışma, kadınların neredeyse yarısının hamilelikte tavsiye edi
 
 Tıp Enstitüsü (ABD), hamilelikte vücut ağırlığı gebeliğin başlangıcında normalse 11,0–15,9; normalden azsa, 12,7–18,1; normalden fazlaysa, 6,8–11,3; kadın şişmansa, 5,0–9,0 kg alınabileceğini tavsiye etmektedir. Hamilelikten önce kilolu veya şişman olanların tavsiye edilenden fazla kilo alma ihtimalleri, normal kilolulara göre iki ila üç kat daha fazladır.
 
-Neticeleri Obstetrics&amp;Gynecology; dergisinde yayımlanan bir araştırmada, 2010 ve 2011 yıllarında Amerika Birleşik Devletleri’nin 28 eyaletinde doğum yapan 44.000’den fazla kadının verileri incelendi. Gebelikte fazla kilo alan kadınların normalden ağır bebek doğurma ve bu bebeklerin ileride şişman olma ihtimalleri daha yüksek bulundu. Hamilelikte öncelikli olarak proteini fazla, yağı az olan yoğurt, fındık, ceviz, mercimek, yumurta beyazı gibi gıdaları tercih etmek vücut ağırlığı artışını kontrol etmenin bir yoludur. (HealthDay News 11.03.2015)
+Neticeleri Obstetrics&Gynecology dergisinde yayımlanan bir araştırmada, 2010 ve 2011 yıllarında Amerika Birleşik Devletleri’nin 28 eyaletinde doğum yapan 44.000’den fazla kadının verileri incelendi. Gebelikte fazla kilo alan kadınların normalden ağır bebek doğurma ve bu bebeklerin ileride şişman olma ihtimalleri daha yüksek bulundu. Hamilelikte öncelikli olarak proteini fazla, yağı az olan yoğurt, fındık, ceviz, mercimek, yumurta beyazı gibi gıdaları tercih etmek vücut ağırlığı artışını kontrol etmenin bir yoludur. (HealthDay News 11.03.2015)
 
 Stresin Sebep Olduğu Kalb Hastalığı Riski Artışını, Egzersiz Azaltamayabilir
 

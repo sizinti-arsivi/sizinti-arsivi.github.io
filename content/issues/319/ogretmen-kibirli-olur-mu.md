@@ -49,7 +49,7 @@ sources:
   glosses: epub
 ---
 
-"Yeryüzüne sağnak sağnak, Allah'ın varlığıyla, birliğiyle alâkalı âyetler akıverse, kibirlenen, b?bürlenenlerin bunlardan istifade etmesine imkân yoktur. Bir yerde Allah Rasûlü de (sas): 'Kalbinde zerre kadar kibir olan kimse cennete giremez.' buyurarak bu hakikate parmak basar. Evet, kibir ve gururla âlûde bir insanın, yani Allah'a aît "izâr" ve "ridâyı" kendine aitmiş gibi kullanan bir kişinin imana uyanması, iman? hakikatlerden istifade edebilmesi imkânsızdır."
+"Yeryüzüne sağnak sağnak, Allah'ın varlığıyla, birliğiyle alâkalı âyetler akıverse, kibirlenen, böbürlenenlerin bunlardan istifade etmesine imkân yoktur. Bir yerde Allah Rasûlü de (sas): 'Kalbinde zerre kadar kibir olan kimse cennete giremez.' buyurarak bu hakikate parmak basar. Evet, kibir ve gururla âlûde bir insanın, yani Allah'a aît "izâr" ve "ridâyı" kendine aitmiş gibi kullanan bir kişinin imana uyanması, iman? hakikatlerden istifade edebilmesi imkânsızdır."
 
 \* Bir öğretmenin, sınıf ortamında ve diğer vasatlarda mütevazı olması neden önemlidir?
 

@@ -121,15 +121,15 @@ Kemiğin özgül ağırlığı 1,75
 
 Uyluk kemiğinin boyun kısmı ile gövdesinin yaptığı açı
 
-Yeni doğanlarda 150Âº
+Yeni doğanlarda 150º
 
-3 yaşındaki çocukta 140Âº
+3 yaşındaki çocukta 140º
 
-15 yaşındaki gençte 133Âº
+15 yaşındaki gençte 133º
 
-Erişkin insanda 125Âº
+Erişkin insanda 125º
 
-Yaşlı insanda 115Âº
+Yaşlı insanda 115º
 
 İskelet sisteminden geçen kan miktarı 200-400 ml/dakika
 

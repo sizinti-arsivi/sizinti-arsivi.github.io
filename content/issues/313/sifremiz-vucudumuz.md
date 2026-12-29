@@ -92,7 +92,7 @@ Tek yumurta ikizleri de dahil olmak üzere herkes, eşsiz parmak izlerine sahipt
 
 Derin kesik ve yaralar olmadığı sürece, parmak izlerindeki bu hatlar, insan hayatı boyunca değişmez. Parmak izlerinin bu değişmez ve herkes için farklı özellikleri (tek yumurta ikizlerinde bile bu farklılık mevcuttur), onları kimlik tespiti konusunda çok kullanılan bir özellik haline getirmiştir. Yaratıcı, parmak izlerine o kadar fazla eşsiz bilgiyi derc etmiştir ki, doğru tanımlama için parmak izinin küçük bir parçası bile yeterli olmaktadır.
 
-Parmak izlerinin ferdi tanıma gayesiyle kullanılması fikri, 1890Â´lı yıllarda, HindistanÂ´da görev yapan İngiliz polis şefi Sir Edward Henry tarafından ortaya atılmıştır. Bu teknik günümüzde en yaygın kullanılan biyometridir.
+Parmak izlerinin ferdi tanıma gayesiyle kullanılması fikri, 1890´lı yıllarda, Hindistan´da görev yapan İngiliz polis şefi Sir Edward Henry tarafından ortaya atılmıştır. Bu teknik günümüzde en yaygın kullanılan biyometridir.
 
 Güçlü bir biyometri olan parmak izlerine, Kur'an-ı Kerim'de; "İnsan zanneder mi ki ölümünden sonra Biz kemiklerini toplayıp onu diriltmeyeceğiz? Evet, toplarız, hem de parmak uçlarına varıncaya kadar eski halinde düzenleriz." (Kıyamet, 3-4) beyanıyla işaret edilmektedir. Bu âyet-i kerimede geçen ifadenin, parmak izi olduğu hususunda genel bir mutabakat vardır.
 

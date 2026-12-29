@@ -50,7 +50,7 @@ Bir kömür işletmesinin bulunduğu Romanya'nın "Siyah Kasaba'sı Copsa Mica'd
 
 Avrupa Çevre Politikası'nın bir uzantısı olan bağımsız bir kuruluşun, Paris bölge müdürü Carla Ripa di Meana da, şöyle bîr itirafta bulunuyor: "Çevre temizliği için gösterilen gayretler bir lüks meselesi değil, hayatta kalma mücadelesidir."
 
-Sanayi alanında temel yakıt olarak linyit kömürü kullanan Doğu Bloku ülkeleri, atmosfere her sene 26 milyon ton sülfürdioksit atmaktadır. Tabii bunlar da asit yağmuru şeklinde geriye dönmektedir. Yanan linyit kömürünün diğer yan ürünleri, kanser yapıcı mad¬delerdir. Karbondioksit ve karbonmonoksit uzun vade¬de iklim değişikliklerine sebep olabilir. Kimyevi've sanayi artıklar, yetersiz kanalizasyon sistemi, çöp meselesi Batı Avrupa'nın da başına çorap örmekte olan diğer problemlerdir.
+Sanayi alanında temel yakıt olarak linyit kömürü kullanan Doğu Bloku ülkeleri, atmosfere her sene 26 milyon ton sülfürdioksit atmaktadır. Tabii bunlar da asit yağmuru şeklinde geriye dönmektedir. Yanan linyit kömürünün diğer yan ürünleri, kanser yapıcı maddelerdir. Karbondioksit ve karbonmonoksit uzun vadede iklim değişikliklerine sebep olabilir. Kimyevi've sanayi artıklar, yetersiz kanalizasyon sistemi, çöp meselesi Batı Avrupa'nın da başına çorap örmekte olan diğer problemlerdir.
 
 ![](cevre-kirliligi-3.webp){.right width=350 height=297}
 

@@ -62,7 +62,7 @@ Kaynaklar
 
 \- Schremmer, Fritz: Wechselbeziehungen zwischen Tieren und Pflanzen. In: Grzimeks Buch der Ökologie (Ergänzungsband zu Grzimeks Tierleben). München 1973.
 
-\- Hrg. von Konrad Dettner und Werner Peters: Lehrbuch der Entomologie. Kapitel: Insekten und Pflanzen. S. 502 ? 510. Heidelberg / Berlin 2003
+\- Hrg. von Konrad Dettner und Werner Peters: Lehrbuch der Entomologie. Kapitel: Insekten und Pflanzen. S. 502 – 510. Heidelberg / Berlin 2003
 
 \- Zwölfer, H. (1990): Disteln und ihre Insektenfauna : Makroevolution in einem Phytophagen Pflanzen-System. In : 8. Streit (Hrg.): Evolutionsprozesse im Tierreich. S. 255-278. Birkhäuser Verlag, Basel
 
@@ -70,4 +70,4 @@ Kaynaklar
 
 \- Meyer, J.: Plant Galls and Gall Inducer. Borntraeger, Berlin , Stuttgart 1987
 
-\- Aus: Insekten und Pflanzen ? S. 509 ? Galarisi
+\- Aus: Insekten und Pflanzen – S. 509 – Galarisi

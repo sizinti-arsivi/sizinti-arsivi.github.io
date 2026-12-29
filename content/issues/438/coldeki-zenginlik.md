@@ -83,7 +83,7 @@ KAYNAKLAR
 
 \- Çobanoğlu, B., Çöller ve Harika Canlıları, Ekoloji Magazin, Sayı: 11, 2006.
 
-\- Zülal, A., Yeryüzünün Gizemli Toprakları: Çöller, http://www.fenokulu.net/portal/Sayfa.php?Git=KonuKategorileri&amp;Sayfa;=KonuBaslikListesi&amp;baslikid;=47&amp;KonuID;=514
+\- Zülal, A., Yeryüzünün Gizemli Toprakları: Çöller, http://www.fenokulu.net/portal/Sayfa.php?Git=KonuKategorileri&Sayfa=KonuBaslikListesi&baslikid=47&KonuID=514
 
 \- Çöl Kumuyla Gelen Nimet: Demir http://www.genbilim.com/content/view/290576/84/
 

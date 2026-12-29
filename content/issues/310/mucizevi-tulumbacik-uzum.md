@@ -51,7 +51,7 @@ sources:
 
 Üzüm, yetiştiriciliği MÖ 5.000 yılına kadar dayanan bir meyvedir. Asmanın anavatanı, Anadolu ve Kafkasya'yı da içine alan "Küçük Asya"dır.
 
-Üzümün 10 binin üzerinde çeşidi olduğu tahmin edilmektedir. Yurdumuzda 1.200'ün üzerinde üzüm çeşidi vardır. Fakat bunlardan ancak 50-60 kadarı ekonomik değere sahiptir ve geniş çapta yetiştirilmektedir. Ülkemizde en geniş bağ alanına Ege sahiptir. Akdeniz ve Trakya da üzüm yetiştiriciliği bakımından oldukça önemlidir. Güneydoğu Anadolu (Gaziantep) ve Doğu Anadolu?da da (Elazığ, Erzincan, Iğdır) iyi cins üzümler yetiştirilir. Ülkemiz, yılda yaklaşık 3.600.000 ton taze üzüm üretimiyle dünyada beşinci sırada bulunmaktadır.
+Üzümün 10 binin üzerinde çeşidi olduğu tahmin edilmektedir. Yurdumuzda 1.200'ün üzerinde üzüm çeşidi vardır. Fakat bunlardan ancak 50-60 kadarı ekonomik değere sahiptir ve geniş çapta yetiştirilmektedir. Ülkemizde en geniş bağ alanına Ege sahiptir. Akdeniz ve Trakya da üzüm yetiştiriciliği bakımından oldukça önemlidir. Güneydoğu Anadolu (Gaziantep) ve Doğu Anadolu'da da (Elazığ, Erzincan, Iğdır) iyi cins üzümler yetiştirilir. Ülkemiz, yılda yaklaşık 3.600.000 ton taze üzüm üretimiyle dünyada beşinci sırada bulunmaktadır.
 
 Üzümün şekli, rengi ve büyüklüğü türüne göre değişir; çekirdekli veya çekirdeksiz cinsleri vardır. Olgun üzüm meyveleri yeşil, sarı veya mor (siyah) olabilir. Memleketimizdeki üzüm çeşitlerinin başında razaki, çavuş, kara, kürt, müşküle, misket, keçi memesi, çekirdeksiz sultaniye ve yapıncak gelir.
 
