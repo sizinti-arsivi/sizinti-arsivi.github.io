@@ -11,7 +11,7 @@ page: 13
 page_end: 15
 section: null
 category: astronomi
-author: o-faruk-noyan
+author: omer-faruk-noyan
 author_title: Yrd. Doç. Dr
 byline: null
 images:

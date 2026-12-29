@@ -11,7 +11,7 @@ page: 401
 page_end: 402
 section: null
 category: edebiyat
-author: m-emin-arslan
+author: mehmet-emin-arslan
 author_title: null
 byline: null
 images:

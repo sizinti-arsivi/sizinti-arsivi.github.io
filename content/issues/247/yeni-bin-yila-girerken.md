@@ -11,7 +11,7 @@ page: 27
 page_end: 29
 section: null
 category: inceleme
-author: o-said-gonullu
+author: omer-said-gonullu
 author_title: Yrd. Doç.Dr.
 byline: null
 images:

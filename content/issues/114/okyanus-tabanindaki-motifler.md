@@ -11,7 +11,7 @@ page: 238
 page_end: 240
 section: null
 category: inceleme
-author: omer-salih
+author: omer-salih-dogru
 author_title: null
 byline: null
 images:

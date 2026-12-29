@@ -11,7 +11,7 @@ page: 66
 page_end: 67
 section: null
 category: sosyoloji
-author: mehmed-ramazanoglu
+author: mehmet-ramazanoglu
 author_title: Dr
 byline: null
 images:

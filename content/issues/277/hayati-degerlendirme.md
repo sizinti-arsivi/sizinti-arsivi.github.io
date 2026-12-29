@@ -11,7 +11,7 @@ page: 14
 page_end: 15
 section: null
 category: edebiyat
-author: a-haydar-polat
+author: ali-haydar-polat
 author_title: null
 byline: null
 images:

@@ -11,7 +11,7 @@ page: 398
 page_end: 401
 section: null
 category: zooloji
-author: o-faruk-noyan
+author: omer-faruk-noyan
 author_title: Yrd. Doç. Dr
 byline: null
 images:

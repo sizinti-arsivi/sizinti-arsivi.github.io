@@ -11,7 +11,7 @@ page: 18
 page_end: 18
 section: null
 category: zooloji
-author: o-faruk-ozbey
+author: omer-faruk-ozbey
 author_title: null
 byline: null
 images:

@@ -11,7 +11,7 @@ page: 11
 page_end: 13
 section: null
 category: inceleme
-author: s-darcan
+author: sabahaddin-darcan
 author_title: null
 byline: null
 images:

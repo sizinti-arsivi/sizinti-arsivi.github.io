@@ -11,7 +11,7 @@ page: 559
 page_end: 560
 section: null
 category: inceleme
-author: kemal-sumbul
+author: c-kemal-sumbul
 author_title: null
 byline: null
 images:

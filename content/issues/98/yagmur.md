@@ -11,7 +11,7 @@ page: 36
 page_end: 38
 section: null
 category: tabiat
-author: a-aygun
+author: arif-aygun
 author_title: null
 byline: null
 images:

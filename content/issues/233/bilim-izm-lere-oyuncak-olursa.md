@@ -11,7 +11,7 @@ page: 200
 page_end: 204
 section: null
 category: bilim-felsefesi
-author: o-faruk-noyan
+author: omer-faruk-noyan
 author_title: Yrd. Doç. Dr
 byline: null
 images:

@@ -11,7 +11,7 @@ page: 159
 page_end: 161
 section: null
 category: zooloji
-author: halit-yavas
+author: halid-yavas
 author_title: null
 byline: null
 images:

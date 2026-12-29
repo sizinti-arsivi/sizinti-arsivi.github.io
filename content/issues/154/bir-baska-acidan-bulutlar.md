@@ -11,7 +11,7 @@ page: 436
 page_end: 438
 section: null
 category: tabiat
-author: m-karlidag
+author: mustafa-karlidag
 author_title: null
 byline: null
 images:

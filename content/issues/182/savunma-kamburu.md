@@ -11,7 +11,7 @@ page: 38
 page_end: 38
 section: null
 category: zooloji
-author: muhammed-mertek
+author: muhammet-mertek
 author_title: null
 byline: null
 images:

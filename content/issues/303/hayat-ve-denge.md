@@ -11,7 +11,7 @@ page: null
 page_end: null
 section: null
 category: deneme
-author: a-haydar-polat
+author: ali-haydar-polat
 author_title: null
 byline: null
 images:

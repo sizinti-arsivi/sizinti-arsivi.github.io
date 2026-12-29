@@ -11,7 +11,7 @@ page: 8
 page_end: 13
 section: null
 category: inceleme
-author: o-faruk-noyan
+author: omer-faruk-noyan
 author_title: Yrd. Doç. Dr
 byline: null
 images:

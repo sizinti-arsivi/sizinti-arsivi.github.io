@@ -11,7 +11,7 @@ page: 21
 page_end: 22
 section: null
 category: gida-muh
-author: kemal-sunbul
+author: c-kemal-sumbul
 author_title: Doç.Dr.
 byline: null
 images:

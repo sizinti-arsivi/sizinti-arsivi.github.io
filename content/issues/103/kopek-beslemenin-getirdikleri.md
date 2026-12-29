@@ -11,7 +11,7 @@ page: 12
 page_end: 13
 section: null
 category: inceleme
-author: a-halit-aslanturk
+author: ali-halid-aslanturk
 author_title: null
 byline: null
 images:

@@ -11,7 +11,7 @@ page: 8
 page_end: 9
 section: null
 category: sosyoloji
-author: a-akyuz
+author: ahmet-akyuz
 author_title: null
 byline: null
 images:

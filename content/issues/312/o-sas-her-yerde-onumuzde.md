@@ -11,7 +11,7 @@ page: null
 page_end: null
 section: null
 category: hikaye
-author: m-sacid-arvasi
+author: m-sacit-arvasi
 author_title: null
 byline: null
 images: []

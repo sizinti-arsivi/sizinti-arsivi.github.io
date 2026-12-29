@@ -11,7 +11,7 @@ page: 16
 page_end: 17
 section: null
 category: inceleme
-author: m-kagan
+author: mutlu-kagan
 author_title: Dr.
 byline: null
 images:

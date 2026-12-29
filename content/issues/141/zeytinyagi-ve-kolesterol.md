@@ -11,7 +11,7 @@ page: 403
 page_end: 404
 section: null
 category: tip
-author: kemal-sumbul
+author: c-kemal-sumbul
 author_title: null
 byline: null
 images:

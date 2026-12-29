@@ -11,7 +11,7 @@ page: null
 page_end: null
 section: null
 category: gida
-author: m-emin
+author: muhammed-emin
 author_title: Doç. Dr.
 byline: null
 images:

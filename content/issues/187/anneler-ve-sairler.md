@@ -11,7 +11,7 @@ page: 9
 page_end: 9
 section: null
 category: edebiyat
-author: savas-senel
+author: s-savas-senel
 author_title: null
 byline: null
 images:

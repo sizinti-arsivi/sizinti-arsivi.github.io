@@ -11,7 +11,7 @@ page: 520
 page_end: 520
 section: null
 category: fen-ve-teknoloji-dunyasindan
-author: o-said-gonullu
+author: omer-said-gonullu
 author_title: null
 byline: null
 images:

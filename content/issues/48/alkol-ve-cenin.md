@@ -11,7 +11,7 @@ page: 13
 page_end: 13
 section: null
 category: tip
-author: a-kadir-sema
+author: abdulkadir-sema
 author_title: null
 byline: null
 images:

@@ -11,7 +11,7 @@ page: 32
 page_end: 35
 section: null
 category: biyoloji
-author: m-karlidag
+author: mustafa-karlidag
 author_title: Doç.Dr.
 byline: null
 images:

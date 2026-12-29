@@ -11,7 +11,7 @@ page: 292
 page_end: 294
 section: null
 category: psikoloji
-author: o-faruk-noyan
+author: omer-faruk-noyan
 author_title: Yrd. Doç. Dr
 byline: null
 images:

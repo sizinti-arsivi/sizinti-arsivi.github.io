@@ -11,7 +11,7 @@ page: 326
 page_end: 328
 section: null
 category: biyoloji
-author: s-riza-sayin
+author: salih-riza-sayin
 author_title: null
 byline: null
 images:

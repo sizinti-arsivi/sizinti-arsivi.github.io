@@ -11,7 +11,7 @@ page: 397
 page_end: 400
 section: null
 category: bilim-felsefesi
-author: r-sayin
+author: salih-riza-sayin
 author_title: null
 byline: null
 images:

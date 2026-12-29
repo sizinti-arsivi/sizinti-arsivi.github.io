@@ -11,7 +11,7 @@ page: 30
 page_end: 31
 section: null
 category: edebiyat
-author: e-manisali
+author: emin-manisali
 author_title: null
 byline: null
 images:

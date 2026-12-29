@@ -11,7 +11,7 @@ page: 36
 page_end: 36
 section: null
 category: edebiyat
-author: o-faruk-ozbey
+author: omer-faruk-ozbey
 author_title: null
 byline: null
 images:

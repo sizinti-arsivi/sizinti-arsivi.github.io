@@ -11,7 +11,7 @@ page: 396
 page_end: 398
 section: null
 category: tarih
-author: gungor-turan
+author: turan-gungor
 author_title: null
 byline: null
 images:

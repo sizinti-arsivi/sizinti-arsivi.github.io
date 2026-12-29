@@ -11,7 +11,7 @@ page: 144
 page_end: 144
 section: null
 category: siirler
-author: n-karaahmedogullari
+author: nizameddin-karaahmetogullari
 author_title: null
 byline: null
 images:

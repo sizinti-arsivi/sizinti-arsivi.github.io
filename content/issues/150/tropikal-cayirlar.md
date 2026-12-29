@@ -11,7 +11,7 @@ page: 255
 page_end: 257
 section: null
 category: tabiat
-author: omer-salih
+author: omer-salih-dogru
 author_title: null
 byline: null
 images:

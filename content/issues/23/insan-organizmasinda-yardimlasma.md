@@ -11,7 +11,7 @@ page: 11
 page_end: 12
 section: null
 category: anatomi
-author: m-resit
+author: m-resid-soylu
 author_title: null
 byline: null
 images: []

@@ -11,7 +11,7 @@ page: 75
 page_end: 79
 section: null
 category: gida-muh
-author: kemal-sumbul
+author: c-kemal-sumbul
 author_title: null
 byline: null
 images:

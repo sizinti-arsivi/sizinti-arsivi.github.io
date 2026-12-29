@@ -11,7 +11,7 @@ page: 308
 page_end: 309
 section: null
 category: edebiyat
-author: mehmed-ramazanoglu
+author: mehmet-ramazanoglu
 author_title: Dr
 byline: null
 images:

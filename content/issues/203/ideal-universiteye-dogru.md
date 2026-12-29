@@ -11,7 +11,7 @@ page: 512
 page_end: 515
 section: null
 category: pedagoji
-author: m-karlidag
+author: mustafa-karlidag
 author_title: null
 byline: null
 images:

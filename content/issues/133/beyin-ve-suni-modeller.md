@@ -11,7 +11,7 @@ page: 20
 page_end: 21
 section: null
 category: muhendislik
-author: a-kadir-sema
+author: abdulkadir-sema
 author_title: null
 byline: null
 images:

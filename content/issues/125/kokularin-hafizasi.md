@@ -11,7 +11,7 @@ page: 5
 page_end: 7
 section: null
 category: inceleme
-author: a-mahir-peksen
+author: ahmet-mahir-peksen
 author_title: null
 byline: null
 images:

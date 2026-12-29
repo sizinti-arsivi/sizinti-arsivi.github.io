@@ -11,7 +11,7 @@ page: null
 page_end: null
 section: null
 category: tip
-author: f-osmanoglu
+author: furkan-osmanoglu
 author_title: Doç. Dr.
 byline: null
 images: []

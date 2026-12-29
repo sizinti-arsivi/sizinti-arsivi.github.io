@@ -11,7 +11,7 @@ page: 199
 page_end: 199
 section: null
 category: botanik
-author: omer-salih
+author: omer-salih-dogru
 author_title: null
 byline: null
 images:

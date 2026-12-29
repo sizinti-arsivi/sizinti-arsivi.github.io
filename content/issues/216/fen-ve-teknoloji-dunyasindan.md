@@ -11,7 +11,7 @@ page: 568
 page_end: 568
 section: null
 category: fen-ve-teknoloji-dunyasindan
-author: s-riza-sayin
+author: salih-riza-sayin
 author_title: null
 byline: null
 images:

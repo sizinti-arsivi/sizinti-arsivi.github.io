@@ -11,7 +11,7 @@ page: 265
 page_end: 265
 section: null
 category: din-ve-ahlak
-author: n-karaahmedogullari
+author: nizameddin-karaahmetogullari
 author_title: null
 byline: null
 images:

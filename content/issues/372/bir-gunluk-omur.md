@@ -11,7 +11,7 @@ page: null
 page_end: null
 section: null
 category: inceleme
-author: mehmet-cem
+author: mehmet-cem-golo
 author_title: null
 byline: null
 images: []

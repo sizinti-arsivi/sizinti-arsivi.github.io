@@ -11,7 +11,7 @@ page: null
 page_end: null
 section: null
 category: deneme
-author: a-gunduz-akinci
+author: ahmet-gunduz-akinci
 author_title: null
 byline: null
 images: []

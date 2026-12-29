@@ -11,7 +11,7 @@ page: 10
 page_end: 12
 section: null
 category: biyoloji
-author: y-doganer
+author: yusuf-doganer
 author_title: Dr.
 byline: null
 images:

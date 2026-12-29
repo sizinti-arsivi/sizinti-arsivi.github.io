@@ -11,7 +11,7 @@ page: 11
 page_end: 12
 section: null
 category: fizik
-author: t-numan-yigitler
+author: t-numan-yigiter
 author_title: null
 byline: null
 images:

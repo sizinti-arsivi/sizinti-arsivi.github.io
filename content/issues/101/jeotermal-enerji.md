@@ -11,7 +11,7 @@ page: 27
 page_end: 28
 section: null
 category: inceleme
-author: n-bayhan
+author: nevzat-bayhan
 author_title: Jeo.Y.Müh.
 byline: null
 images:

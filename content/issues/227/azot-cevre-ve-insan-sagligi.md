@@ -11,7 +11,7 @@ page: 491
 page_end: 495
 section: null
 category: ekoloji
-author: o-faruk-noyan
+author: omer-faruk-noyan
 author_title: Yrd. Doç. Dr
 byline: null
 images:

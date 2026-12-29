@@ -11,7 +11,7 @@ page: 30
 page_end: null
 section: null
 category: zooloji
-author: mutlu-kaan
+author: mutlu-kagan
 author_title: Dr.
 byline: null
 images:

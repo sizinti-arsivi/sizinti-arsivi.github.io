@@ -11,7 +11,7 @@ page: 32
 page_end: 34
 section: null
 category: tip
-author: a-pinar
+author: ahmet-pinar
 author_title: null
 byline: null
 images:

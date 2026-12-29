@@ -11,7 +11,7 @@ page: 198
 page_end: null
 section: null
 category: siirler
-author: a-tokul
+author: ali-tokul
 author_title: null
 byline: null
 images:

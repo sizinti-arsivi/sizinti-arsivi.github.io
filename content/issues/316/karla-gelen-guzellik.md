@@ -11,7 +11,7 @@ page: null
 page_end: null
 section: null
 category: ekoloji
-author: mustafa-nutku
+author: mustafa-y-nutku
 author_title: Prof. Dr.
 byline: null
 images: []

@@ -11,7 +11,7 @@ page: 28
 page_end: 29
 section: null
 category: tip
-author: m-resid
+author: m-resid-soylu
 author_title: Stj. Dr.
 byline: null
 images:

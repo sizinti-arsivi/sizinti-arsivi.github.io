@@ -11,7 +11,7 @@ page: 27
 page_end: 28
 section: null
 category: inceleme
-author: f-cendel
+author: fikri-cendel
 author_title: null
 byline: null
 images:

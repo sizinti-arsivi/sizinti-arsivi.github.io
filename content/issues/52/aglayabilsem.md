@@ -11,7 +11,7 @@ page: 29
 page_end: 31
 section: null
 category: edebiyat
-author: f-cendel
+author: fikri-cendel
 author_title: null
 byline: null
 images:

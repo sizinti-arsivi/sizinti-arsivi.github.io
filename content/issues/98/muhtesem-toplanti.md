@@ -11,7 +11,7 @@ page: 32
 page_end: 34
 section: null
 category: tabiat
-author: mehmet-sami-polatoz
+author: m-sami-polatoz
 author_title: null
 byline: null
 images:

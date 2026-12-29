@@ -11,7 +11,7 @@ page: 109
 page_end: 111
 section: null
 category: null
-author: selim-ayduz
+author: salim-ayduz
 author_title: null
 byline: null
 images:

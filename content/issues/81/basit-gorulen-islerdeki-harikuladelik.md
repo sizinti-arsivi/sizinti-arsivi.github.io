@@ -11,7 +11,7 @@ page: 7
 page_end: 8
 section: null
 category: inceleme
-author: mehmed-sami-polatoz
+author: m-sami-polatoz
 author_title: Müh.
 byline: null
 images:

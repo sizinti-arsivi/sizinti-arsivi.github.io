@@ -11,7 +11,7 @@ page: 25
 page_end: 26
 section: null
 category: siirler
-author: a-mesut-sahin
+author: abdullah-mesut-sahin
 author_title: null
 byline: null
 images:

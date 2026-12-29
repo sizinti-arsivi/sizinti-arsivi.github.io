@@ -11,7 +11,7 @@ page: 389
 page_end: 392
 section: null
 category: inceleme
-author: m-karlidag
+author: mustafa-karlidag
 author_title: null
 byline: null
 images:

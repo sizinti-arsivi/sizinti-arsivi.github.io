@@ -11,7 +11,7 @@ page: 4
 page_end: 6
 section: null
 category: biyoloji
-author: m-resit
+author: m-resid-soylu
 author_title: null
 byline: null
 images:

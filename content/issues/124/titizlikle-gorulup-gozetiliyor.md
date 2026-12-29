@@ -11,7 +11,7 @@ page: 10
 page_end: 11
 section: null
 category: inceleme
-author: t-numan-yigitler
+author: t-numan-yigiter
 author_title: null
 byline: null
 images:

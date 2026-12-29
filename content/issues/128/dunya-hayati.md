@@ -11,7 +11,7 @@ page: 8
 page_end: 8
 section: null
 category: edebiyat
-author: yatkin-bektore
+author: yalkin-bektore
 author_title: Op. Dr.
 byline: null
 images:

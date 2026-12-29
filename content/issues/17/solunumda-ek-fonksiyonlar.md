@@ -11,7 +11,7 @@ page: 10
 page_end: 11
 section: null
 category: tip
-author: m-resit
+author: m-resid-soylu
 author_title: null
 byline: null
 images:

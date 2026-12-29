@@ -11,7 +11,7 @@ page: 365
 page_end: 367
 section: null
 category: inceleme
-author: o-said-gonullu
+author: omer-said-gonullu
 author_title: null
 byline: null
 images:

@@ -11,7 +11,7 @@ page: 27
 page_end: 29
 section: null
 category: tabiat
-author: s-riza-sayin
+author: salih-riza-sayin
 author_title: null
 byline: null
 images:

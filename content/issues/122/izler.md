@@ -11,7 +11,7 @@ page: 25
 page_end: 25
 section: null
 category: siirler
-author: s-celalddinoglu
+author: s-celaleddinoglu
 author_title: null
 byline: null
 images:

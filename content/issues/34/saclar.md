@@ -11,7 +11,7 @@ page: 13
 page_end: 15
 section: null
 category: anatomi
-author: a-pinar
+author: ahmet-pinar
 author_title: null
 byline: null
 images:

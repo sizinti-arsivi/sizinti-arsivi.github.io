@@ -11,7 +11,7 @@ page: 168
 page_end: 170
 section: null
 category: biyoloji
-author: sami-polatoz
+author: m-sami-polatoz
 author_title: null
 byline: null
 images:

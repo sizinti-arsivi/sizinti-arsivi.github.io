@@ -11,7 +11,7 @@ page: 228
 page_end: 231
 section: null
 category: paleontoloji
-author: o-said-gonullu
+author: omer-said-gonullu
 author_title: null
 byline: null
 images:

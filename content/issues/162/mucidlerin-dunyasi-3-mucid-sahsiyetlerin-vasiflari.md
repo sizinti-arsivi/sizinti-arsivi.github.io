@@ -11,7 +11,7 @@ page: 16
 page_end: 16
 section: null
 category: inceleme
-author: m-yalcineli
+author: melih-yalcineli
 author_title: null
 byline: null
 images:

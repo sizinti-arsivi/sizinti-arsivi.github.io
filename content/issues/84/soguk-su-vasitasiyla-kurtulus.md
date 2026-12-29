@@ -11,7 +11,7 @@ page: 38
 page_end: null
 section: null
 category: inceleme
-author: akif-baysal
+author: mehmet-akif-baysal
 author_title: null
 byline: null
 images:

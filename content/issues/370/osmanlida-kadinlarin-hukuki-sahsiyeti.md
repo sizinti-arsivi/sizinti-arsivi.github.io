@@ -11,7 +11,7 @@ page: null
 page_end: null
 section: null
 category: tarih
-author: mumtaz-aydin
+author: b-mumtaz-aydin
 author_title: Dr.
 byline: null
 images:

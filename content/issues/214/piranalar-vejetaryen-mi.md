@@ -11,7 +11,7 @@ page: 450
 page_end: 452
 section: null
 category: zooloji
-author: b-saygin
+author: bunyamin-saygin
 author_title: null
 byline: null
 images:

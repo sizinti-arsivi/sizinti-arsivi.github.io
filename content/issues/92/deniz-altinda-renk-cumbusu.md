@@ -11,7 +11,7 @@ page: 296
 page_end: 298
 section: null
 category: inceleme
-author: s-senih
+author: safvet-senih
 author_title: null
 byline: null
 images:

@@ -11,7 +11,7 @@ page: 219
 page_end: 222
 section: null
 category: sosyoloji
-author: m-karlidag
+author: mustafa-karlidag
 author_title: null
 byline: null
 images:

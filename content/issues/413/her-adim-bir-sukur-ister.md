@@ -11,7 +11,7 @@ page: null
 page_end: null
 section: null
 category: tip
-author: mehmet-mutlu
+author: mehmet-said-mutlu
 author_title: null
 byline: null
 images:

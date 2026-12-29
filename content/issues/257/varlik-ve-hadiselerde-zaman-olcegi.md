@@ -11,7 +11,7 @@ page: 238
 page_end: 241
 section: null
 category: bilim-felsefesi
-author: m-karlidag
+author: mustafa-karlidag
 author_title: Prof. Dr.
 byline: null
 images:

@@ -11,7 +11,7 @@ page: 5
 page_end: 7
 section: null
 category: tip
-author: s-sahin
+author: said-sahin
 author_title: Doç.Dr.
 byline: null
 images:

@@ -11,7 +11,7 @@ page: 496
 page_end: 497
 section: null
 category: edebiyat
-author: o-z-karagoz
+author: osman-karagoz
 author_title: Müh.
 byline: null
 images:

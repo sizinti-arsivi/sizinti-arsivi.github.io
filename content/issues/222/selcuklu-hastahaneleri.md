@@ -11,7 +11,7 @@ page: 249
 page_end: 251
 section: null
 category: tarih
-author: selim-ayduz
+author: salim-ayduz
 author_title: null
 byline: null
 images:

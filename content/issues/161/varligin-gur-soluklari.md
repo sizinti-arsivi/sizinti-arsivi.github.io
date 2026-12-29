@@ -11,7 +11,7 @@ page: 20
 page_end: 20
 section: null
 category: felsefe
-author: ensar-sarpgul
+author: h-ensar-sarpgul
 author_title: null
 byline: null
 images:

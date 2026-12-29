@@ -11,7 +11,7 @@ page: 385
 page_end: 389
 section: null
 category: edebiyat
-author: a-mesut-sahin
+author: abdullah-mesut-sahin
 author_title: null
 byline: null
 images:

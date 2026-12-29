@@ -11,7 +11,7 @@ page: 9
 page_end: 12
 section: null
 category: tip
-author: kemal-sunbul
+author: c-kemal-sumbul
 author_title: Doç.Dr.
 byline: null
 images:

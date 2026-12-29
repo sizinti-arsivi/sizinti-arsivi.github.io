@@ -11,7 +11,7 @@ page: 87
 page_end: 87
 section: null
 category: edebiyat
-author: a-tokul
+author: ali-tokul
 author_title: null
 byline: null
 images:

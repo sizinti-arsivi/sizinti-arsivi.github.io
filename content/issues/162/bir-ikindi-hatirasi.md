@@ -11,7 +11,7 @@ page: 6
 page_end: 6
 section: null
 category: edebiyat
-author: ensar-sarpgul
+author: h-ensar-sarpgul
 author_title: null
 byline: null
 images:

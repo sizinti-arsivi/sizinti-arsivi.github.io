@@ -11,7 +11,7 @@ page: 112
 page_end: 115
 section: null
 category: kimya
-author: m-karlidag
+author: mustafa-karlidag
 author_title: Prof. Dr.
 byline: null
 images:

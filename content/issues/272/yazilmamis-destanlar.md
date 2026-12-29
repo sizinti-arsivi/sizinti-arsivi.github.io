@@ -11,7 +11,7 @@ page: 406
 page_end: 407
 section: null
 category: edebiyat
-author: gungor-turan
+author: turan-gungor
 author_title: null
 byline: null
 images:

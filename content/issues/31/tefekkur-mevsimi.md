@@ -11,7 +11,7 @@ page: 5
 page_end: 5
 section: null
 category: inceleme
-author: osman-ozkaragoz
+author: osman-karagoz
 author_title: Mak. Müh.
 byline: null
 images:

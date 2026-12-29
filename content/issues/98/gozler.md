@@ -11,7 +11,7 @@ page: 23
 page_end: 25
 section: null
 category: tabiat
-author: s-altunhilal
+author: sabahaddin-altunhilal
 author_title: null
 byline: null
 images:

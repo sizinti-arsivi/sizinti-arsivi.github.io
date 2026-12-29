@@ -11,7 +11,7 @@ page: 206
 page_end: 209
 section: null
 category: pedagoji
-author: sami-polatoz
+author: m-sami-polatoz
 author_title: null
 byline: null
 images:

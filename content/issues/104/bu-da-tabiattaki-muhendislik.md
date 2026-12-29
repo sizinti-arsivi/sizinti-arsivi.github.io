@@ -11,7 +11,7 @@ page: 34
 page_end: 35
 section: null
 category: biyomuhendislik
-author: mehmed-sami-polatoz
+author: m-sami-polatoz
 author_title: Y.Mak.Müh
 byline: null
 images:

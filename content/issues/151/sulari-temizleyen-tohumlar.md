@@ -11,7 +11,7 @@ page: 304
 page_end: 306
 section: null
 category: tabiat
-author: kemal-sumbul
+author: c-kemal-sumbul
 author_title: null
 byline: null
 images:

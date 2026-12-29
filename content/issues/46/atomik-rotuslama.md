@@ -11,7 +11,7 @@ page: 4
 page_end: 5
 section: null
 category: biyomuhendislik
-author: a-kadir-eryilmaz
+author: abdulkadir-eryilmaz
 author_title: null
 byline: null
 images:

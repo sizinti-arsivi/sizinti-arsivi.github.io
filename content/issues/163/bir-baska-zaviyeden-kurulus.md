@@ -11,7 +11,7 @@ page: 14
 page_end: 14
 section: null
 category: tarih
-author: ihsan-comak
+author: ihsan-comakoglu
 author_title: null
 byline: null
 images:

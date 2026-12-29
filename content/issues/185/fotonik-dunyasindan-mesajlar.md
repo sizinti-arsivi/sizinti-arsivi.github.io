@@ -11,7 +11,7 @@ page: 20
 page_end: 22
 section: null
 category: muhendislik
-author: m-yilmaz
+author: mustafa-yilmaz
 author_title: Mak.Yük.Müh.
 byline: null
 images:

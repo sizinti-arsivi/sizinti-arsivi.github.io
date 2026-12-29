@@ -11,7 +11,7 @@ page: 36
 page_end: null
 section: null
 category: siirler
-author: a-mahir-peksen
+author: ahmet-mahir-peksen
 author_title: null
 byline: null
 images:

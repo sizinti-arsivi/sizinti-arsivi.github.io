@@ -11,7 +11,7 @@ page: 5
 page_end: 7
 section: null
 category: tip
-author: numan-yigiter
+author: t-numan-yigiter
 author_title: null
 byline: null
 images:

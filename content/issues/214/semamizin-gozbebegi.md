@@ -11,7 +11,7 @@ page: 446
 page_end: 447
 section: null
 category: ekoloji
-author: m-karlidag
+author: mustafa-karlidag
 author_title: null
 byline: null
 images:

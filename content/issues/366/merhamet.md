@@ -11,7 +11,7 @@ page: null
 page_end: null
 section: null
 category: makale
-author: bekir-yalaniz
+author: b-turgay-yalaniz
 author_title: null
 byline: null
 images: []

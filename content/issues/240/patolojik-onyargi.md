@@ -11,7 +11,7 @@ page: 559
 page_end: 562
 section: null
 category: psikoloji
-author: o-said-gonullu
+author: omer-said-gonullu
 author_title: null
 byline: null
 images:

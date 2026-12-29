@@ -11,7 +11,7 @@ page: 161
 page_end: 165
 section: null
 category: pedagoji
-author: m-karlidag
+author: mustafa-karlidag
 author_title: Prof. Dr.
 byline: null
 images:

@@ -11,7 +11,7 @@ page: 12
 page_end: 13
 section: null
 category: muhendislik
-author: o-z-karagoz
+author: osman-karagoz
 author_title: Müh.
 byline: null
 images:

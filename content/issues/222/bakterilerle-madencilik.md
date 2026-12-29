@@ -11,7 +11,7 @@ page: 280
 page_end: null
 section: null
 category: fen-ve-teknoloji-dunyasindan
-author: m-karlidag
+author: mustafa-karlidag
 author_title: Prof. Dr.
 byline: null
 images:

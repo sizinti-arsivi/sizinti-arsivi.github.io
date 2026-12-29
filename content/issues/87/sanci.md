@@ -11,7 +11,7 @@ page: 96
 page_end: 97
 section: null
 category: edebiyat
-author: o-ozsoy
+author: osman-ozsoy
 author_title: null
 byline: null
 images:

@@ -11,7 +11,7 @@ page: 318
 page_end: 320
 section: null
 category: inceleme
-author: gungor-turan
+author: turan-gungor
 author_title: null
 byline: null
 images:

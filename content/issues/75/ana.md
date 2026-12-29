@@ -11,7 +11,7 @@ page: 38
 page_end: null
 section: null
 category: edebiyat
-author: m-garib-seyhoglu
+author: m-garib
 author_title: null
 byline: null
 images: []

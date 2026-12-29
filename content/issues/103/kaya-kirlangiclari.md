@@ -11,7 +11,7 @@ page: 23
 page_end: 24
 section: null
 category: zooloji
-author: omer-salih
+author: omer-salih-dogru
 author_title: null
 byline: null
 images:

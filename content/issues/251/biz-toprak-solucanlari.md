@@ -11,7 +11,7 @@ page: 40
 page_end: 41
 section: null
 category: zooloji
-author: nizamaddin-karaahmetogullari
+author: nizameddin-karaahmetogullari
 author_title: null
 byline: null
 images:

@@ -11,7 +11,7 @@ page: 301
 page_end: 304
 section: null
 category: ekoloji
-author: a-halit-aslanturk
+author: ali-halid-aslanturk
 author_title: null
 byline: null
 images:

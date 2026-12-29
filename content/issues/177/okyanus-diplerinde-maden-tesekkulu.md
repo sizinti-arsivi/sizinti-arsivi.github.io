@@ -11,7 +11,7 @@ page: 18
 page_end: 20
 section: null
 category: jeoloji
-author: m-karlidag
+author: mustafa-karlidag
 author_title: Doç.Dr.
 byline: null
 images:

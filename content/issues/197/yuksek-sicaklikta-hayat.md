@@ -11,7 +11,7 @@ page: 219
 page_end: 221
 section: null
 category: biyoloji
-author: mehmed-emin-arslan
+author: mehmet-emin-arslan
 author_title: null
 byline: null
 images:

@@ -11,7 +11,7 @@ page: 11
 page_end: 13
 section: null
 category: tabiat
-author: a-mahir-peksen
+author: ahmet-mahir-peksen
 author_title: null
 byline: null
 images:

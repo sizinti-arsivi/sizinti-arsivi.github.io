@@ -11,7 +11,7 @@ page: 431
 page_end: 432
 section: null
 category: jeoloji
-author: o-said-gonullu
+author: omer-said-gonullu
 author_title: null
 byline: null
 images:

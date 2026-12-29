@@ -11,7 +11,7 @@ page: 292
 page_end: 292
 section: null
 category: norofizyoloji
-author: o-z-karagoz
+author: osman-karagoz
 author_title: Müh.
 byline: null
 images:

@@ -11,7 +11,7 @@ page: 28
 page_end: 29
 section: null
 category: edebiyat
-author: s-senih
+author: safvet-senih
 author_title: null
 byline: null
 images:

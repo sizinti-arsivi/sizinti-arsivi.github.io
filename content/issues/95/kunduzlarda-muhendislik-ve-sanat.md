@@ -11,7 +11,7 @@ page: 462
 page_end: 465
 section: null
 category: zooloji
-author: a-halit-aslanturk
+author: ali-halid-aslanturk
 author_title: null
 byline: null
 images:

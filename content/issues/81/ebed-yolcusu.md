@@ -11,7 +11,7 @@ page: 17
 page_end: 18
 section: null
 category: siirler
-author: o-faruk-ozbey
+author: omer-faruk-ozbey
 author_title: null
 byline: null
 images:

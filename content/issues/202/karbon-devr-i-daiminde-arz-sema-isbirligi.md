@@ -11,7 +11,7 @@ page: 438
 page_end: 441
 section: null
 category: jeoloji
-author: m-karlidag
+author: mustafa-karlidag
 author_title: null
 byline: null
 images:

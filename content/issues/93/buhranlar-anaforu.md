@@ -11,7 +11,7 @@ page: 332
 page_end: 333
 section: null
 category: psikoloji
-author: o-faruk-ozbey
+author: omer-faruk-ozbey
 author_title: null
 byline: null
 images:

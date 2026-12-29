@@ -11,7 +11,7 @@ page: 207
 page_end: 208
 section: null
 category: ekoloji
-author: halit-kara
+author: y-halit-kara
 author_title: null
 byline: null
 images:

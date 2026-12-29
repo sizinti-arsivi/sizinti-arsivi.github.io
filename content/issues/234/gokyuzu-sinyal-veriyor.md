@@ -11,7 +11,7 @@ page: 258
 page_end: 259
 section: null
 category: ekoloji
-author: s-riza-sayin
+author: salih-riza-sayin
 author_title: null
 byline: null
 images:

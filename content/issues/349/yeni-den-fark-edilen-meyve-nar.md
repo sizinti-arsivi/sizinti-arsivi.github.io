@@ -11,7 +11,7 @@ page: null
 page_end: null
 section: null
 category: saglik
-author: kemal-sumbul
+author: c-kemal-sumbul
 author_title: null
 byline: null
 images: []

@@ -11,7 +11,7 @@ page: 25
 page_end: null
 section: null
 category: inceleme
-author: muharren-yildiz
+author: muharrem-yildiz
 author_title: null
 byline: null
 images:

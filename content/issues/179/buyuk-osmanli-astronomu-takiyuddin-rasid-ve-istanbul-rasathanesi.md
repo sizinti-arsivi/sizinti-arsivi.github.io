@@ -11,7 +11,7 @@ page: 26
 page_end: 26
 section: null
 category: inceleme
-author: selim-ayduz
+author: salim-ayduz
 author_title: Arş.Gör.
 byline: null
 images:

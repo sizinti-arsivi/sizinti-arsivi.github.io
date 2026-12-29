@@ -11,7 +11,7 @@ page: 6
 page_end: 7
 section: null
 category: dil
-author: ramiz-gulen
+author: b-ramiz-gulen
 author_title: null
 byline: null
 images:

@@ -11,7 +11,7 @@ page: 149
 page_end: 151
 section: null
 category: inceleme
-author: sami-polatoz
+author: m-sami-polatoz
 author_title: null
 byline: null
 images:

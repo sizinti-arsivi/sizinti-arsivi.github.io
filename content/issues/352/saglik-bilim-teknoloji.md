@@ -11,7 +11,7 @@ page: null
 page_end: null
 section: null
 category: saglik
-author: s-riza-sayin
+author: salih-riza-sayin
 author_title: null
 byline: null
 images: []

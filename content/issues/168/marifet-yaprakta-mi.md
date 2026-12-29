@@ -11,7 +11,7 @@ page: 4
 page_end: 4
 section: null
 category: botanik
-author: m-karlidag
+author: mustafa-karlidag
 author_title: Doç Dr.
 byline: null
 images:

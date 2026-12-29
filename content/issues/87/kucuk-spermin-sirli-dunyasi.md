@@ -11,7 +11,7 @@ page: 82
 page_end: 84
 section: null
 category: biyoloji
-author: o-faruk-ozbey
+author: omer-faruk-ozbey
 author_title: null
 byline: null
 images:

@@ -11,7 +11,7 @@ page: 22
 page_end: 25
 section: null
 category: biyoteknoloji
-author: b-saygin
+author: bunyamin-saygin
 author_title: null
 byline: null
 images:

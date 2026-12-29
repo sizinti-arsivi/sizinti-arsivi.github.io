@@ -11,7 +11,7 @@ page: 23
 page_end: 25
 section: null
 category: jeoloji
-author: n-bayhan
+author: nevzat-bayhan
 author_title: Jeo.Müh.
 byline: null
 images:

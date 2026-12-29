@@ -11,7 +11,7 @@ page: 2
 page_end: 2
 section: null
 category: astronomi
-author: s-riza-sayin
+author: salih-riza-sayin
 author_title: null
 byline: null
 images:

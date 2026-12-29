@@ -11,7 +11,7 @@ page: 71
 page_end: 71
 section: null
 category: edebiyat
-author: nizamaddin-karaahmetogullari
+author: nizameddin-karaahmetogullari
 author_title: null
 byline: null
 images:

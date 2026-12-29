@@ -11,7 +11,7 @@ page: 107
 page_end: 107
 section: null
 category: kimya
-author: o-said-gonullu
+author: omer-said-gonullu
 author_title: null
 byline: null
 images:

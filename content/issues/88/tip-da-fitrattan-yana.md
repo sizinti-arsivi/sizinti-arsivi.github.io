@@ -11,7 +11,7 @@ page: 136
 page_end: 136
 section: null
 category: anatomi
-author: o-faruk-ozbey
+author: omer-faruk-ozbey
 author_title: null
 byline: null
 images:

@@ -11,7 +11,7 @@ page: null
 page_end: null
 section: null
 category: biyografi
-author: osman-suzen
+author: osman-nuri-suzen
 author_title: null
 byline: null
 images: []

@@ -11,7 +11,7 @@ page: 13
 page_end: 16
 section: null
 category: sosyoloji
-author: o-said-gonullu
+author: omer-said-gonullu
 author_title: null
 byline: null
 images:

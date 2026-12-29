@@ -11,7 +11,7 @@ page: null
 page_end: null
 section: null
 category: zooloji
-author: ali-uguz
+author: ali-erkan-uguz
 author_title: null
 byline: null
 images:

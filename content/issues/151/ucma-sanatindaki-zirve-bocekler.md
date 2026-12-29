@@ -11,7 +11,7 @@ page: 319
 page_end: 321
 section: null
 category: biyografi
-author: sami-polatoz
+author: m-sami-polatoz
 author_title: null
 byline: null
 images:

@@ -11,7 +11,7 @@ page: 311
 page_end: 314
 section: null
 category: edebiyat
-author: mehmet-emin-aslan
+author: mehmet-emin-arslan
 author_title: null
 byline: null
 images:

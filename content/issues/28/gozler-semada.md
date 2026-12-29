@@ -11,7 +11,7 @@ page: 23
 page_end: 25
 section: null
 category: astronomi
-author: osman-ozkaragoz
+author: osman-karagoz
 author_title: Mak. Müh.
 byline: null
 images:

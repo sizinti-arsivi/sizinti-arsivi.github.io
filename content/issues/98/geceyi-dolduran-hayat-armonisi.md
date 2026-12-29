@@ -11,7 +11,7 @@ page: 7
 page_end: 10
 section: null
 category: tabiat
-author: o-faruk-ozbey
+author: omer-faruk-ozbey
 author_title: null
 byline: null
 images:

@@ -11,7 +11,7 @@ page: 11
 page_end: 11
 section: null
 category: tabiat
-author: halid-aslanturk
+author: ali-halid-aslanturk
 author_title: null
 byline: null
 images:

@@ -11,7 +11,7 @@ page: 16
 page_end: 17
 section: null
 category: din-ve-ahlak
-author: a-haydar-polat
+author: ali-haydar-polat
 author_title: null
 byline: null
 images:
