@@ -6,15 +6,16 @@ A static website archive of **Sızıntı dergisi** (1979–2016): every issue, a
 
 | Folder | What it's for |
 |---|---|
-| `specs/` | Scope and design: `BRD.md` (what and why), `HLD.md` (architecture), `TECH-SPEC.md` (technologies and formats) |
-| `notes/` | Findings and decisions: the source data and its problems, title corrections |
-| `tasks/` | Work plan as stories and tasks; finished ones in `tasks/done/` |
-| `sources/` | Original CDs and EPUBs. The files themselves are not in git; `sources/README.md` lists them with checksums |
+| `sources/` | Lists of the original CDs, EPUBs, PDFs and recordings, with checksums, and the scripts that prepare them. The files themselves are not in git (`sources/README.md`) |
 | `pipeline/` | Python tool that turns the sources into `content/` |
 | `content/` | The archive itself: articles as Markdown, indexes as JSON, images as WebP |
 | `site/` | SvelteKit app that builds the static website from `content/` |
 | `docs/` | How-tos: build, deploy, add a source, hand over the project |
 
+## Notes and specs
+
+Files here mention `specs/` (scope and design) and `notes/` (findings and decisions about the data). Those are in the private repository `sizinti-arsivi/workspace`, in its folder `sizinti/`.
+
 ## Status
 
-Pilot: issue 252 (Ocak 2000) end to end. See `tasks/`.
+All 449 issues are in. The site is not listed in search engines until the rights holder agrees.

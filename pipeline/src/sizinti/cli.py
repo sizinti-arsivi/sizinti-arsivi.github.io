@@ -6,9 +6,8 @@ from . import gaps
 from .cd import Cd
 from .importer import import_issue, prune_indexes
 from .issues import cd_folder, epub_folder, issue
+from .paths import EXTRACTED, LISTS, ROOT
 from .review import write_review
-
-ROOT = Path(__file__).resolve().parents[3]  # repository root
 
 
 def issue_range(text: str) -> list[int]:
@@ -34,7 +33,7 @@ def main(argv: list[str] | None = None) -> int:
     p.add_argument(
         "--sources",
         type=Path,
-        default=ROOT / "sources" / "extracted",
+        default=EXTRACTED,
         help="folder with the extracted CDs and EPUBs",
     )
     p.add_argument("--content", type=Path, default=ROOT / "content", help="output folder")
@@ -63,7 +62,7 @@ def main(argv: list[str] | None = None) -> int:
         if args.dry_run:
             continue
         try:
-            r = import_issue(n, args.sources, args.content, args.fixes)
+            r = import_issue(n, args.sources, args.content, args.fixes, LISTS)
         except SystemExit as e:
             print(f"Issue {n}: {e}", file=sys.stderr)
             failed.append(n)

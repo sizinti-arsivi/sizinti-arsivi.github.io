@@ -1,10 +1,9 @@
-from pathlib import Path
-
 import pytest
 
 from sizinti.cd import Cd, clean_text, to_int
+from sizinti.paths import EXTRACTED
 
-CD_21_25 = Path(__file__).resolve().parents[2] / "sources" / "extracted" / "cd-21-25"
+CD_21_25 = EXTRACTED / "cd-21-25"
 
 
 def numeric(n: int, negative: bool = False) -> bytes:

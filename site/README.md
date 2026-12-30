@@ -9,4 +9,4 @@ npm run build    # static site in build/
 npm run check    # type check
 ```
 
-Stack and conventions: `../specs/TECH-SPEC.md`.
+Stack and conventions: `specs/TECH-SPEC.md` in the private repository `sizinti-arsivi/workspace` (folder `sizinti/`).

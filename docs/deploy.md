@@ -22,9 +22,9 @@ The site is plain files in `site/build/`. They run on any static host. The proje
 4. **Pages.** In the repository, open Settings → Pages → Build and deployment → Source, and choose **GitHub Actions**. (Or: `gh api -X POST repos/sizinti-arsivi/sizinti-arsivi.github.io/pages -f build_type=workflow`.)
 5. **Sources repository.** Create a **private** repository, e.g. `sizinti-arsivi/sources`. Make a release (e.g. `v1`) and attach the 13 archives listed in `sources/README.md`. Release assets can be up to 2 GB each. GitHub turns spaces in asset names into dots, so upload the CD archives without spaces (`SIZINTI-01-05.rar`).
 
-6. **Recordings repository.** Create a **public** repository named `ses-1`. Its content is `sources/extracted/audio/ses-1/`, plus a README and an empty `.nojekyll`. In Settings → Pages choose **Deploy from a branch**, `main`, `/ (root)`. It is served at `/ses-1/` on the site's address. Steps for new recordings: docs/add-source.md.
+6. **Recordings repository.** Create a **public** repository named `ses-1`. Clone it next to this repository: `sources/make_audio.py` writes the recordings there. Add a README and an empty `.nojekyll`. In Settings → Pages choose **Deploy from a branch**, `main`, `/ (root)`. It is served at `/ses-1/` on the site's address. Steps for new recordings: docs/add-source.md.
 
-The current setup: organization `sizinti-arsivi`; site repository `sizinti-arsivi.github.io` (live at https://sizinti-arsivi.github.io/); private `sources` with release `v1`; public `ses-1` with the recordings.
+The current setup: organization `sizinti-arsivi`; site repository `sizinti-arsivi.github.io` (live at https://sizinti-arsivi.github.io/); private `sources` with release `v1`; public `ses-1` with the recordings; private `workspace` with the notes, specs and tasks.
 
 ## Every deploy
 

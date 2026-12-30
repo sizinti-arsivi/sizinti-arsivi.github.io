@@ -43,7 +43,7 @@ cds:
 - Spellings that should be the same everywhere go under `title_variants`.
 - One author under several names goes under `author_variants`: the name to show, the other names, a reason. It applies to every source.
 - Article IDs are unique **per CD only**, so fixes are listed under the CD's folder name.
-- Decisions are the project owner's (after handover, the rights holder's). Show the evidence and a suggestion first. Record the decision in `notes/` as well as in `fixes.yaml`.
+- Decisions are the project owner's (after handover, the rights holder's). Show the evidence and a suggestion first. Record the decision in `notes/` (private repository `workspace`, folder `sizinti/`) as well as in `fixes.yaml`.
 
 After changing `fixes.yaml`, re-import the issues it affects.
 
@@ -51,9 +51,9 @@ After changing `fixes.yaml`, re-import the issues it affects.
 
 Issues listed in `sources/printed-pdfs.csv` get a "PDF olarak indir" button on their page. The files are assets of the release `pdf` in this repository, not part of the site (GitHub Pages allows 1 GB) or of git. Deleting an asset takes the PDF offline.
 
-1. Check, copy and list it: `uv run --no-project --with pymupdf --with ./pipeline python sources/add_pdf.py 400 <file.pdf> <where it was found>`. It also saves the first and last pages as the covers (`sources/extracted/covers-pdf/400-front.png`, `400-back.png`); they replace a recovered front cover. For a PDF of page images (no text), look at the covers yourself and add `--scan`. If it finds no matching DPP number on the last page, look at the back image and delete it if it isn't the cover.
+1. Check, copy and list it: `uv run --no-project --with pymupdf --with ./pipeline python sources/add_pdf.py 400 <file.pdf> <where it was found>`. It also saves the first and last pages as the covers (`materials/extracted/covers-pdf/400-front.png`, `400-back.png`); they replace a recovered front cover. For a PDF of page images (no text), look at the covers yourself and add `--scan`. If it finds no matching DPP number on the last page, look at the back image and delete it if it isn't the cover.
 2. Re-import the issue: `cd pipeline && uv run sizinti-import --issue 400`
-3. **Before** deploying, upload it: `gh release upload pdf sources/archives/print-2004-2016/sizinti-400-mayis-2012.pdf`
+3. **Before** deploying, upload it: `gh release upload pdf ../../materials/archives/print-2004-2016/sizinti-400-mayis-2012.pdf`
 
 To take one offline: `gh release delete-asset pdf <file>`, remove its line from the list, re-import the issue. The covers stay until you delete their images in `covers-pdf/` too.
 
@@ -67,16 +67,16 @@ When a printed issue has an article that is in neither the CDs nor the EPUBs, it
 
 ## Recordings
 
-Articles listed in `sources/audio.csv` can be listened to on their page. The files are not in this repository: they are in the public repository `sizinti-arsivi/ses-1` (then `ses-2`…), which GitHub Pages serves at `/ses-1/`.
+Articles listed in `sources/audio.csv` can be listened to on their page. The files are not in this repository: they are in the public repository `sizinti-arsivi/ses-1` (then `ses-2`…), which GitHub Pages serves at `/ses-1/`. Clone it next to this repository.
 
-1. Put the original in `sources/archives/audio/` and add a line to `notes/audio.csv` (which recording belongs to which article; `also_in`: other issues that printed the same text; `part`: what is read, when it isn't the whole article). A track with source `SoundCloud` is linked, not copied.
+1. Put the original in `materials/archives/audio/` and add a line to `sources/audio-matches.csv` (which recording belongs to which article; `also_in`: other issues that printed the same text; `part`: what is read, when it isn't the whole article). A track with source `SoundCloud` is linked, not copied.
 2. Make the files and the list: `uv run --no-project --with imageio-ffmpeg python sources/make_audio.py`. It converts only what is new, and starts `ses-2` when `ses-1` is nearly full (1 GB is the limit).
 3. Re-import the issues: `cd pipeline && uv run sizinti-import --issue 415`
-4. **Before** deploying the site, commit and push the new files in the clone of `ses-1` and wait until one opens at `https://sizinti-arsivi.github.io/ses-1/<issue>/<slug>.mp3`. A new repository is set up as in docs/deploy.md.
+4. **Before** deploying the site, commit and push the new files in `ses-1` and wait until one opens at `https://sizinti-arsivi.github.io/ses-1/<issue>/<slug>.mp3`. A new repository is set up as in docs/deploy.md.
 
-To take one offline: delete the file in `ses-1`, remove its line from `notes/audio.csv`, delete the local copy in `sources/extracted/audio/`, run `make_audio.py` again and re-import the issue.
+To take one offline: delete the file in `ses-1`, remove its line from `sources/audio-matches.csv`, run `make_audio.py` again and re-import the issue.
 
-When a corrected title changes an article's address (slug), update it in `notes/audio.csv` too, and rename the file in `sources/extracted/audio/` and in `ses-1`.
+When a corrected title changes an article's address (slug), update it in `sources/audio-matches.csv` too, and rename the file in `ses-1`.
 
 ## A cover found on its own
 

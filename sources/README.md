@@ -3,11 +3,13 @@
 The original material the archive is built from. The files themselves are not in git (see below); this README and `manifest.json` record exactly what they are.
 
 ```
-sources/
-  archives/     original files as received (gitignored)
-  extracted/    one folder per archive (gitignored)
-  extract.py    copies archives here and extracts them
-  manifest.json size, SHA-256 and file count of every archive
+materials/        two folders above this repository, or where SIZINTI_MATERIALS points (paths.py)
+  archives/       original files as received
+  extracted/      one folder per archive, and the covers taken from PDFs
+sources/          this folder
+  extract.py      copies archives into materials/ and extracts them
+  manifest.json   size, SHA-256 and file count of every archive
+  *.csv           lists of the covers, PDFs and recordings
 ```
 
 ## Archives
@@ -29,7 +31,7 @@ sources/
 | `Sizinti_2014-2016.epub` | 9.4 MB | `28356d0b007ebe22…` | `extracted/epub-2014-2016/` | 664 files, 12 MB |
 | `covers-2004-2016.zip` | 5.1 MB | `ea6044c8a74c81ab…` | `extracted/covers-2004-2016/` | 141 files, 5 MB |
 
-Total: 1.03 GB of CD archives, 0.40 GB of EPUBs. What's inside each, and the known data problems: `notes/sources.md`.
+Total: 1.03 GB of CD archives, 0.40 GB of EPUBs. What's inside each, and the known data problems: `notes/sources.md` in the private repository `workspace`.
 
 ## Covers 2004–2016
 

@@ -85,6 +85,6 @@ COVERS_2004_2016 = (
 
 
 def cover_folder(sources: Path) -> Path | None:
-    """sources/extracted/covers-2004-2016 (<issue>.webp + index.csv), if we have it."""
+    """materials/extracted/covers-2004-2016 (<issue>.webp + index.csv), if we have it."""
     d = sources / COVERS_2004_2016
     return d if d.is_dir() else None

@@ -7,12 +7,15 @@ How to turn the sources into content, build the website, and check it. Written f
 - Linux, or Windows with WSL (Ubuntu). Extracting the CD archives needs WSL: see step 1.
 - Python 3.12 and [uv](https://docs.astral.sh/uv/) for the pipeline.
 - Node.js 22 and npm for the site.
-- About 3 GB of disk for the extracted sources.
+- About 5 GB of disk for the source archives and what is extracted from them.
 
 ```
-git clone <repository url> sizinti
-cd sizinti
+mkdir -p sizinti/repos && cd sizinti/repos
+git clone <repository url>
+cd sizinti-arsivi.github.io
 ```
+
+The source files go two folders above the repository, in `sizinti/materials/`. To keep them somewhere else, set `SIZINTI_MATERIALS` to that folder. Commands below start in the repository.
 
 ## 1. Get the sources (only to import issues)
 
@@ -25,7 +28,7 @@ The CD archives and EPUBs are not in git (too big, and not ours to publish). The
    python3 sources/extract.py ~/sizinti-sources
    ```
 
-   This fills `sources/archives/` and `sources/extracted/` and rewrites `sources/manifest.json`. Check that the SHA-256 values in the manifest match `sources/README.md`.
+   This fills `materials/archives/` and `materials/extracted/` and rewrites `sources/manifest.json`. Check that the SHA-256 values in the manifest match `sources/README.md`.
 
 The CD archives are RAR files. Linux's own extractor fails on them, so the script uses Windows' built-in `tar.exe`. That is why it needs WSL.
 
@@ -90,4 +93,4 @@ uv run --with playwright python tools/shots.py /tmp/shots home=/ issue=/sayi/252
 | `site/src/routes/` | the pages: `sayi/` (issues, articles), `cilt/`, `yazar/`, `konu/`, `ara/` (search) |
 | `site/src/lib/server/` | reads `content/` at build time |
 | `site/src/app.css` | design tokens (colors, fonts) |
-| `specs/`, `notes/` | scope, design, decisions and findings |
+| `specs/`, `notes/` | scope, design, decisions and findings: in the private repository `workspace`, folder `sizinti/` |

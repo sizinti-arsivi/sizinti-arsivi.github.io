@@ -14,11 +14,12 @@ from pathlib import Path
 
 import pymupdf
 from add_pdf import render
+from paths import EXTRACTED
 from PIL import Image
 
 HERE = Path(__file__).resolve().parent
 LIST = HERE / "covers-found.csv"
-IMAGES = HERE / "extracted" / "covers-found"
+IMAGES = EXTRACTED / "covers-found"
 FIELDS = ["issue", "side", "note", "found_at"]
 
 

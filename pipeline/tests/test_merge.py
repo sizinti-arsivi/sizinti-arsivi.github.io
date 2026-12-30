@@ -1,5 +1,3 @@
-from pathlib import Path
-
 import pytest
 from bs4 import BeautifulSoup
 
@@ -7,9 +5,10 @@ from sizinti.cd import Cd, CdArticle, CdCategory
 from sizinti.epub import Epub, EpubArticle, parse_header
 from sizinti.issues import issue_number, parse_label
 from sizinti.merge import match_epub, merge, parse_notes, split_cd_author
+from sizinti.paths import EXTRACTED
 from sizinti.slugs import slugify, unique
 
-SRC = Path(__file__).resolve().parents[2] / "sources" / "extracted"
+SRC = EXTRACTED
 
 
 @pytest.mark.parametrize(

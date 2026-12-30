@@ -2,8 +2,8 @@
 
 uv run --no-project --with pymupdf --with ./pipeline python sources/add_pdf.py 400 <file.pdf> <where it was found>
 
-The copy goes to archives/print-2004-2016/ (gitignored) under the name the site offers for download, and
-its first and last pages, the covers, to extracted/covers-pdf/<issue>-front.png and -back.png for the import.
+The copy goes to materials/archives/print-2004-2016/ (not in git) under the name the site offers for download, and
+its first and last pages, the covers, to materials/extracted/covers-pdf/ as <issue>-front.png and -back.png for the import.
 A PDF of page images has no text to check: look at its cover and back cover, then add --scan.
 Then re-import the issue and upload the file to the GitHub release "pdf" (docs/add-source.md).
 """
@@ -16,6 +16,7 @@ import sys
 from pathlib import Path
 
 import pymupdf
+from paths import ARCHIVES, EXTRACTED
 from PIL import Image
 from sizinti.issues import issue
 from sizinti.slugs import slugify
@@ -23,7 +24,7 @@ from sizinti.slugs import slugify
 HERE = Path(__file__).resolve().parent
 LIST = HERE / "printed-pdfs.csv"
 FIELDS = ["issue", "file", "bytes", "pages", "sha256", "found_at"]
-COVERS = HERE / "extracted" / "covers-pdf"
+COVERS = EXTRACTED / "covers-pdf"
 COVER_DPI = 150  # the embedded photos are 96 to 150 dpi; the text is vector and stays sharp
 MAX_WHITE_EDGE = 60  # px: some PDFs have white around the cover
 MIN_PAGES = 40  # the magazine had 52 pages with covers; fewer means an extract
@@ -81,7 +82,7 @@ def main(number: int, pdf: Path, found_at: str, scan: bool) -> None:
         sys.exit(f"{pdf.name}: encrypted or with attached files; look at it by hand")
 
     name = f"sizinti-{number}-{slugify(label)}.pdf"
-    target = HERE / "archives" / "print-2004-2016" / name
+    target = ARCHIVES / "print-2004-2016" / name
     target.parent.mkdir(parents=True, exist_ok=True)
     if pdf.resolve() != target:
         shutil.copyfile(pdf, target)

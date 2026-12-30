@@ -6,9 +6,11 @@ The archive is built to be handed to the rights holder, Çağlayan dergisi. Ever
 
 | Thing | Where | What handing it over means |
 |---|---|---|
-| Code, content, specs, docs | GitHub repository `sizinti-arsivi/sizinti-arsivi.github.io` | transfer through the organization (below) |
+| Code, content, how-tos | GitHub repository `sizinti-arsivi/sizinti-arsivi.github.io` | transfer through the organization (below) |
 | The live site | GitHub Pages of that repository | moves with the repository |
 | Source archives (5 CDs, 8 EPUBs) | private repository `sizinti-arsivi/sources`, as release assets | moves with the organization |
+| Specs, notes, finished tasks | private repository `sizinti-arsivi/workspace`, folder `sizinti/` | moves with the organization; copy the folder out if the other project in it stays behind |
+| PDFs of printed issues | assets of the release `pdf` in the site's repository | move with the repository |
 | Domain (if any) | the registrar account that owns it | the registrar's own transfer or "push" to the new owner's account |
 | Recordings the site plays | public repositories `sizinti-arsivi/ses-1` (then `ses-2`…), each with GitHub Pages | move with the organization |
 | 15 readings on SoundCloud | links in `content/` | only links; the account belongs to whoever uploaded |
@@ -26,10 +28,12 @@ There are no passwords, API keys or tokens in the repository. Deployment uses Gi
 4. **Knowledge.** Point them to:
    - `README.md`: folders
    - `docs/build.md`, `docs/deploy.md`, `docs/add-source.md`: how to work
-   - `specs/BRD.md`, `specs/TECH-SPEC.md`: what and why
-   - `notes/sources.md`: everything known about the sources and their problems
-   - `notes/design.md`: the design and its rules
-   - `pipeline/fixes.yaml` and `notes/title-typos.md`: every correction made, with reasons
+   - in the repository `workspace`, folder `sizinti/`:
+     - `specs/BRD.md`, `specs/TECH-SPEC.md`: what and why
+     - `notes/sources.md`: everything known about the sources and their problems
+     - `notes/design.md`: the design and its rules
+     - `notes/title-typos*.md`, `notes/author-names.md`: how the corrections were decided
+   - `pipeline/fixes.yaml`: every correction made, with reasons
 
 ## What the new owner decides
 

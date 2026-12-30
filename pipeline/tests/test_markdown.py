@@ -6,8 +6,9 @@ import pytest
 from sizinti.cd import Cd
 from sizinti.fixes import Fixes
 from sizinti.markdown import html_to_markdown
+from sizinti.paths import EXTRACTED
 
-SRC = Path(__file__).resolve().parents[2] / "sources" / "extracted"
+SRC = EXTRACTED
 
 
 def fake(src):

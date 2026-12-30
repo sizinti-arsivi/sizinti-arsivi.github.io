@@ -19,12 +19,15 @@ def test_epub_covers_prefer_the_pdf(tmp_path):
     (tmp_path / "covers-found.csv").write_text(
         "issue,side,note,found_at\n416,back,no-text,http://x\n421,front,,http://x\n"
     )
-    assert _epub_covers(416, sources) == ((None, None), (None, None))  # listed, but the image isn't here
+    assert _epub_covers(416, sources, tmp_path) == (
+        (None, None),
+        (None, None),
+    )  # listed, but the image isn't here
     back, front, unlisted = found / "416-back.png", found / "421-front.png", found / "421-back.png"
     for path in (back, front, unlisted):
         path.touch()
-    assert _epub_covers(416, sources) == ((None, back), (None, "no-text"))
-    assert _epub_covers(421, sources) == ((front, None), (None, None))
+    assert _epub_covers(416, sources, tmp_path) == ((None, back), (None, "no-text"))
+    assert _epub_covers(421, sources, tmp_path) == ((front, None), (None, None))
     better = pdf / "416-back.png"
     better.touch()
-    assert _epub_covers(416, sources) == ((None, better), (None, None))
+    assert _epub_covers(416, sources, tmp_path) == ((None, better), (None, None))

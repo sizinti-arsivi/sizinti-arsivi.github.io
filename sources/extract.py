@@ -1,15 +1,15 @@
-"""Copy the source archives (CD .rar files and .epub files) into sources/archives/
-and extract each into sources/extracted/<name>/. Writes sources/manifest.json.
+"""Copy the source archives (CD .rar files and .epub files) into materials/archives/
+and extract each into materials/extracted/<name>/ (sources/paths.py says where that is). Writes sources/manifest.json.
 
 Usage (WSL): python3 sources/extract.py <folder with the archives>   e.g. "/mnt/c/Users/<you>/Downloads"
 Re-running skips anything already copied or extracted.
 """
 import os, re, shutil, zipfile, hashlib, json, sys
+from paths import ARCHIVES as ARCH, EXTRACTED as EXT
 if len(sys.argv) < 2:
     sys.exit(__doc__)
 SRC = sys.argv[1]
 WS = os.path.dirname(os.path.abspath(__file__))
-ARCH, EXT = f"{WS}/archives", f"{WS}/extracted"
 os.makedirs(ARCH, exist_ok=True); os.makedirs(EXT, exist_ok=True)
 files = sorted(f for f in os.listdir(SRC) if re.match(r"(?i)sizinti.*\.(rar|epub)$", f))
 manifest = []

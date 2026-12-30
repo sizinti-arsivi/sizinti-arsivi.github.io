@@ -110,18 +110,19 @@ def _recording(r: dict) -> dict:
     return where | {"seconds": int(r["seconds"])} | part
 
 
-def import_issue(number: int, sources: Path, content: Path, fixes_path: Path) -> ImportResult:
+def import_issue(number: int, sources: Path, content: Path, fixes_path: Path, lists: Path) -> ImportResult:
+    """`sources`: the extracted CDs and EPUBs. `lists`: the repository's sources/ folder."""
     iss, fixes = issue(number), _fixes(fixes_path)
     cd_dir, ep_dir = cd_folder(sources, iss.volume), epub_folder(sources, iss.year)
     if cd_dir:
         g = _gather_cd(number, cd_dir, ep_dir, fixes)
     elif ep_dir:
-        g = _gather_epub(number, ep_dir, fixes)
-        g.covers, g.cover_notes = _epub_covers(number, sources)
+        g = _gather_epub(number, ep_dir, fixes, lists)
+        g.covers, g.cover_notes = _epub_covers(number, sources, lists)
     else:
         raise SystemExit(f"No source covers issue {number}.")
-    g.pdf = _printed_pdfs(sources.parent / "printed-pdfs.csv").get(number)
-    g.recordings = _recordings(sources.parent / "audio.csv")
+    g.pdf = _printed_pdfs(lists / "printed-pdfs.csv").get(number)
+    g.recordings = _recordings(lists / "audio.csv")
     return _write_issue(number, g, content, fixes)
 
 
@@ -149,7 +150,7 @@ def _gather_cd(number: int, cd_dir: Path, ep_dir: Path | None, fixes: Fixes) -> 
     return g
 
 
-def _gather_epub(number: int, ep_dir: Path, fixes: Fixes) -> Gathered:
+def _gather_epub(number: int, ep_dir: Path, fixes: Fixes, lists: Path) -> Gathered:
     """2004–2016: the EPUB is the only source. No page numbers or covers; its order is the printed order.
 
     Page numbers, and the order they give, come from the printed issue where we have it (`printed`).
@@ -175,7 +176,7 @@ def _gather_epub(number: int, ep_dir: Path, fixes: Fixes) -> Gathered:
         articles.append(a)
     g = Gathered(ep_dir.name, articles, changes, epub_dir=ep_dir, text_root=ep.root)
     g.printed = fixes.printed.get(number) or {}
-    _add_printed_articles(g, number, ep_dir.parents[1] / "printed-articles")
+    _add_printed_articles(g, number, lists / "printed-articles")
     _apply_article_fixes(g, fixes)
     _apply_printed(g, number)
     return g
@@ -243,10 +244,10 @@ def _recovered_front_cover(number: int, folder: Path | None) -> tuple[tuple, tup
     return (path, None), (note, None)
 
 
-def _epub_covers(number: int, sources: Path) -> tuple[tuple, tuple]:
+def _epub_covers(number: int, sources: Path, lists: Path) -> tuple[tuple, tuple]:
     """Both covers of an EPUB-only issue: from its PDF, else one found on its own, else a recovered front."""
     covers, notes = map(list, _recovered_front_cover(number, cover_folder(sources)))
-    found = _found_covers(sources.parent / "covers-found.csv")
+    found = _found_covers(lists / "covers-found.csv")
     for i, side in enumerate(("front", "back")):
         name = f"{number}-{side}.png"
         if (number, side) in found and (path := sources / "covers-found" / name).exists():

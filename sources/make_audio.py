@@ -1,16 +1,17 @@
-"""Make the recordings the site plays, from sources/archives/audio/ and the matches in notes/audio.csv.
+"""Make the recordings the site plays, from materials/archives/audio/ and the
+matches in sources/audio-matches.csv.
 
     uv run --no-project --with imageio-ffmpeg python sources/make_audio.py [--dry-run]
 
 One recording per article, as mono 48 kbit/s MP3 (speech; about a third of the original size), without the
 original file's tags. Writes:
 
-- sources/extracted/audio/ses-1/<issue>/<slug>.mp3: the content of the repository `ses-1`, which serves it
+- ses-1/<issue>/<slug>.mp3, in the clone of the repository `ses-1` next to this repository, which serves it
   at /ses-1/. When that is full, new files go to `ses-2` (at /ses-2/), and so on.
 - sources/audio.csv, which the pipeline reads: issue, article ID, file, link, seconds, bytes, source, part
   (what is read, when it isn't the whole article).
-  Tracks we have no copy of get a link instead of a file. Issues in `also_in` of notes/audio.csv printed the
-  same text: their article plays the same file.
+  Tracks we have no copy of get a link instead of a file. Issues in `also_in` of audio-matches.csv
+  printed the same text: their article plays the same file.
 
 Files that exist are kept: delete one to make it again. Steps: docs/add-source.md.
 """
@@ -24,9 +25,11 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.parse import unquote
 
-ROOT = Path(__file__).resolve().parents[1]
-ARCHIVE = ROOT / "sources" / "archives" / "audio"
-OUT = ROOT / "sources" / "extracted" / "audio"
+from paths import ARCHIVES, ROOT
+
+ARCHIVE = ARCHIVES / "audio"
+OUT = ROOT.parent  # the folder with the clones of our repositories
+MATCHES = ROOT / "sources" / "audio-matches.csv"
 LIST = ROOT / "sources" / "audio.csv"
 FIELDS = ["issue", "id", "file", "link", "seconds", "bytes", "source", "part"]
 JOBS = 8
@@ -40,7 +43,7 @@ def key(name: str) -> str:
 
 
 def original(url: str, by_name: dict[str, Path]) -> Path:
-    """The local copy of a recording listed in notes/audio.csv."""
+    """The local copy of a recording listed in audio-matches.csv."""
     name = unquote(url).split("?")[0].rsplit("/", 1)[-1]
     if m := re.search(r"/(\d+)\.zip#(.+)$", unquote(url)):
         return ARCHIVE / "wayback" / m[1] / m[2].rsplit("/", 1)[-1]
@@ -94,7 +97,7 @@ def main(dry_run: bool) -> None:
 
     by_name = {key(f.name): f for f in (ARCHIVE / "archive.org").rglob("*") if f.is_file()}
     articles = defaultdict(list)
-    with (ROOT / "notes" / "audio.csv").open(encoding="utf-8") as f:
+    with MATCHES.open(encoding="utf-8") as f:
         for row in csv.DictReader(f):
             articles[row["issue"], row["slug"]].append(row)
     sizes = defaultdict(int)

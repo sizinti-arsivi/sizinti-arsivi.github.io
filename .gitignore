@@ -1,7 +1,8 @@
-# Source material: too big for git (one RAR is 244 MB; GitHub rejects files over 100 MB).
-# sources/manifest.json and sources/README.md record exactly what these are (sizes, SHA-256).
-sources/archives/
-sources/extracted/
+# Source material is kept outside this repository (sources/paths.py). These are here in case
+# SIZINTI_MATERIALS points into it: too big for git, and not ours to publish.
+/materials/
+/sources/archives/
+/sources/extracted/
 
 # Recordings live in the organization's repositories ses-1, ses-2… (docs/add-source.md), never here.
 *.mp3
