@@ -4,6 +4,7 @@ uv run --no-project --with pymupdf --with ./pipeline python sources/add_pdf.py 4
 
 The copy goes to archives/print-2004-2016/ (gitignored) under the name the site offers for download, and
 its first and last pages, the covers, to extracted/covers-pdf/<issue>-front.png and -back.png for the import.
+A PDF of page images has no text to check: look at its cover and back cover, then add --scan.
 Then re-import the issue and upload the file to the GitHub release "pdf" (docs/add-source.md).
 """
 
@@ -66,13 +67,15 @@ def save_covers(doc: pymupdf.Document, number: int) -> None:
         print(f"back cover: no matching DPP number on the last page. Look at {target}; delete it if it's an ad")
 
 
-def main(number: int, pdf: Path, found_at: str) -> None:
+def main(number: int, pdf: Path, found_at: str, scan: bool) -> None:
     label = issue(number).label
     doc = pymupdf.open(pdf)
     text = " ".join(page.get_text() for page in doc).replace("İ", "i").lower()
     if len(doc) < MIN_PAGES:
         sys.exit(f"{pdf.name}: only {len(doc)} pages, not a whole issue")
-    if label.lower() not in text or str(number) not in text:
+    if scan and not text.strip():
+        print("no text layer: the issue number is taken as checked by eye")
+    elif label.lower() not in text or str(number) not in text:
         sys.exit(f"{pdf.name}: the text doesn't mention {number} and {label}; check the issue number")
     if doc.is_encrypted or doc.embfile_count():
         sys.exit(f"{pdf.name}: encrypted or with attached files; look at it by hand")
@@ -99,6 +102,7 @@ def main(number: int, pdf: Path, found_at: str) -> None:
 
 
 if __name__ == "__main__":
-    if len(sys.argv) != 4:
+    args = [a for a in sys.argv[1:] if a != "--scan"]
+    if len(args) != 3:
         sys.exit(__doc__)
-    main(int(sys.argv[1]), Path(sys.argv[2]), sys.argv[3])
+    main(int(args[0]), Path(args[1]), args[2], "--scan" in sys.argv)

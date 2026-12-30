@@ -7,8 +7,10 @@ original file's tags. Writes:
 
 - sources/extracted/audio/ses-1/<issue>/<slug>.mp3: the content of the repository `ses-1`, which serves it
   at /ses-1/. When that is full, new files go to `ses-2` (at /ses-2/), and so on.
-- sources/audio.csv, which the pipeline reads: issue, article ID, file, link, seconds, bytes, source.
-  Tracks we have no copy of get a link instead of a file.
+- sources/audio.csv, which the pipeline reads: issue, article ID, file, link, seconds, bytes, source, part
+  (what is read, when it isn't the whole article).
+  Tracks we have no copy of get a link instead of a file. Issues in `also_in` of notes/audio.csv printed the
+  same text: their article plays the same file.
 
 Files that exist are kept: delete one to make it again. Steps: docs/add-source.md.
 """
@@ -26,7 +28,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ARCHIVE = ROOT / "sources" / "archives" / "audio"
 OUT = ROOT / "sources" / "extracted" / "audio"
 LIST = ROOT / "sources" / "audio.csv"
-FIELDS = ["issue", "id", "file", "link", "seconds", "bytes", "source"]
+FIELDS = ["issue", "id", "file", "link", "seconds", "bytes", "source", "part"]
 JOBS = 8
 BYTES_PER_SECOND = 48_000 // 8
 FULL = 950_000_000  # GitHub Pages allows 1 GB per repository
@@ -104,12 +106,16 @@ def main(dry_run: bool) -> None:
         best = sorted(found, key=preference)[0]
         parts = [r for r in found if re.search(r"_\d_yusuf", r["url"])] or [best]  # 361 comes in two parts
         row = {"issue": issue, "id": article_id, "seconds": sum(int(r["seconds"]) for r in parts)}
-        row["source"] = best["source"]
+        row |= {"source": best["source"], "part": best["part"]}
         if best["source"] == "SoundCloud":
             rows.append(row | {"link": best["url"]})
             continue
         out = place(f"{issue}/{slug}.mp3", row["seconds"], sizes)
-        rows.append(row | {"file": out.relative_to(OUT).as_posix()})
+        row["file"] = out.relative_to(OUT).as_posix()
+        rows.append(row)
+        for other in best["also_in"].split():  # issues that printed the same text play the same file
+            if (other, slug) not in articles:
+                rows.append(row | {"issue": other, "id": front_matter(other, slug)[0]})
         if not out.exists():
             jobs.append(([original(r["url"], by_name) for r in parts], out, title, issue))
     hours = sum(r["seconds"] for r in rows) / 3600

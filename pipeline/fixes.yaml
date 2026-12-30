@@ -677,14 +677,36 @@ epubs:
       329: {author: "Murat Duman", reason: "The text begins \"Murat Duman, Kasım 2015\""}  # issue 442
       344: {author: "Murat Duman", reason: "The text begins \"Murat Duman, Aralık 2015\""}  # issue 443
 
-# Read in the printed issues (PDFs from the Wayback Machine; decided by the project owner, 2026-12-30).
+# Read in the printed issues (PDFs; decided by the project owner, 2026-12-30).
 # One block per issue: `from` is the evidence and the reason in the reports; `articles` gives, by article ID,
 # the first page and whatever print has differently (title, author, author_title, byline); `box: true` is a short
 # text set in a box on another article's page; `page_end` is given when the next article starts partway down
 # this one's last page (else it is the page before the next article). When every article has a page, the pages set the order.
 # `olcu: false`: no "Ölçü veya Yoldaki Işıklar" was printed. `missing`: what was printed but is not in the EPUB;
 # it goes on the to-recover list, and a section that is not a box also ends the article before it.
+# `added`: an article the EPUB lacks, with its text taken from the PDF (sources/printed-articles/).
 printed:
+  325:
+    from: "Printed: contents (p. 50) and article pages of the issue's PDF"
+    olcu: false
+    articles:
+      327: {page: 2, byline: "Sızıntı"}
+      328: {page: 6}
+      329: {page: 9}
+      330: {page: 12, author_title: "Doç. Dr."}
+      331: {page: 16}
+      332: {page: 19}
+      333: {page: 26, byline: "* * *"}
+      334: {page: 23, author_title: "Dr."}
+      335: {page: 29}
+      336: {page: 32}
+      337: {page: 35}
+      338: {page: 37}
+      339: {page: 41}
+    missing:
+      - {page: 43, title: "Bulmaca"}
+      - {page: 44, title: "Sağlık-Bilim-Teknoloji (İ. Hakkı İhsanoğlu, Yusuf Demir, S. Rıza Sayın)"}
+      - {page: 46, title: "Damlalar"}
   355:
     from: "Printed: contents (p. 362) and article pages of the issue's PDF"
     olcu: false
@@ -777,6 +799,27 @@ printed:
       - {page: 143, title: "Kitaplık: \"Çocuğum İnternet Ağında\" Diyen Annelere...", box: true}
       - {page: 147, title: "Bulmaca"}
       - {page: 150, title: "Damlalar"}
+  388:
+    from: "Printed: contents (p. 206) and article pages of the issue's PDF"
+    olcu: false
+    articles:
+      410: {page: 158, byline: "Sızıntı"} # contents: 159, but the title and the first lines are on 158
+      411: {page: 161}
+      412: {page: 165}
+      413: {page: 167}
+      414: {page: 168, page_end: 172}
+      415: {page: 172}
+      416: {page: 174}
+      417: {page: 178, author_title: "Doç. Dr."} # contents: "Dr."
+      418: {page: 181, byline: "* * *"}
+      419: {page: 182}
+      420: {page: 184}
+      421: {page: 188, author_title: "Doç. Dr."}
+      422: {page: 194}
+      423: {page: 200, author: "İ. Hakkı İhsanoğlu", author_title: "Prof. Dr."}
+    missing:
+      - {page: 199, title: "Bulmaca"}
+      - {page: 202, title: "Damlalar"}
   393:
     from: "Printed: contents (p. 466) and article pages of the issue's PDF"
     olcu: false
@@ -862,6 +905,34 @@ printed:
     missing:
       - {page: 303, title: "Bulmaca"}
       - {page: 306, title: "Damlalar"}
+  430:
+    from: "Printed: contents (p. 518) and article pages of the issue's PDF"
+    olcu: false
+    articles:
+      145: {page: 470, byline: "Sızıntı"}
+      146: {page: 474}
+      147: {page: 480, author_title: "Prof. Dr."}
+      148: {page: 484}
+      149: {page: 488}
+      150: {page: 491}
+      151: {page: 492}
+      152: {page: 494}
+      153: {page: 498}
+      154: {page: 501}
+      155: {page: 504}
+      156: {page: 506}
+      157: {page: 508}
+      158: {page: 512}
+    added: # text in sources/printed-articles/; ID = issue and page
+      - id: 430477
+        page: 477
+        title: "Sinemamızda Aşağılanan Dinî İsimler"
+        author: "Mehmet Akif Enderun"
+        author_title: "Dr."
+        category: "Sinema"
+        text: 430-477.html
+    missing:
+      - {page: 514, title: "Damlalar"}
   435:
     from: "Printed: contents (p. 154) and article pages of the issue's PDF"
     olcu: false

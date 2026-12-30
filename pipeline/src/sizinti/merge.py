@@ -7,6 +7,7 @@ Every merged field records its source.
 
 import re
 from dataclasses import dataclass, field
+from pathlib import Path
 
 from .cd import CdArticle, CdCategory
 from .epub import EpubArticle
@@ -42,6 +43,7 @@ class Article:
     first_published_in: int | None = None
     republished_in: list[int] = field(default_factory=list)
     epub_file: str | None = None
+    text_root: Path | None = None  # where the images of an article added from print are
     sources: dict[str, str] = field(default_factory=dict)
     warnings: list[str] = field(default_factory=list)
 

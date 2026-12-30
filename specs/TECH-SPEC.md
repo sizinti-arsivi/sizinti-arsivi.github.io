@@ -63,6 +63,7 @@ Merge rules:
   - title typos, as decided in `notes/title-typos.md`
   - volumes 1–20 (`notes/title-typos-1979-1999.md`): title typos and one spelling per recurring column; the rules `lowercase_ve` and `colon_spacing` (`title_rules`) for every title; untitled articles named after their category; author names with a trailing title split ("Suat Yıldırım Doç. Dr."); duplicates dropped; `text: missing` where the sources hold another article's text, `text: epub` where only the EPUB has the right one; `section: null` for a book review titled like the Ölçü column
   - `printed:` what was read in a printed issue or its PDF, one block per issue: first pages, printed titles, authors, academic titles and bylines, whether an Ölçü was printed, and printed sections the EPUB lacks. The last two go to `issue.json` as `printed: {olcu, missing}`, for the to-recover list only
+  - `added:` in a `printed` block: an article the EPUB lacks, with its text taken from the issue's PDF (`sources/printed-articles/`)
   - `text_from:` (EPUB-only issues) for an empty record whose text sits in another record
   - `check:` notes on anything uncertain; they go to the article's `to_check` and the to-recover list
   - 2004–2016 (`notes/title-typos-2004-2016.md`): title typos and series spellings under `epubs:`; the rule `series_number` (" - 2") for every title
@@ -95,7 +96,7 @@ images: [ben-hasanin-bobregiyim-1.webp, ben-hasanin-bobregiyim-2.webp]
 glosses: {asgarî: asgar, biyokimyevî: biyokimyevi}  # word as written → gloss key (from the EPUB)
 first_published_in: null # issue number, when this is a reprint
 republished_in: []       # issue numbers where it was printed again
-audio: null              # recording: {file: ses-1/415/<slug>.mp3, bytes, seconds} or {link, seconds}
+audio: null              # recording: {file: ses-1/415/<slug>.mp3, bytes, seconds} or {link, seconds}; part when it isn't the whole article
 text_missing: null       # why the text is missing, when the sources hold another article's text (page says so)
 to_check: []             # what to compare with the printed issue; listed in content/reports/to-recover.md
 sources: {author: cd, category: cd, glosses: epub}   # where each merged field came from (cd / epub / fixes / print)

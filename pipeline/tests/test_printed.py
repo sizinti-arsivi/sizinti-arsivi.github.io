@@ -3,7 +3,7 @@ from pathlib import Path
 import pytest
 
 from sizinti.fixes import Fixes
-from sizinti.importer import Gathered, _apply_printed, _page_ends
+from sizinti.importer import Gathered, _add_printed_articles, _apply_printed, _page_ends
 from sizinti.merge import Article
 
 FIXES = Path(__file__).resolve().parents[1] / "fixes.yaml"
@@ -40,6 +40,19 @@ def test_one_known_page_leaves_the_order():
     g = _gathered({"from": "x", "articles": {2: {"page": 5}}}, range(1, 4))
     _apply_printed(g, 355)
     assert [(a.id, a.page) for a in g.articles] == [(1, None), (2, 5), (3, None)]
+
+
+def test_an_article_the_epub_lacks(tmp_path):
+    (tmp_path / "355-12.html").write_text("<p>Metin</p>", encoding="utf-8")
+    entry = {"id": 355012, "page": 12, "title": "Eksik", "author": "A B", "category": "Sinema"}
+    printed = {"from": "x", "articles": {1: {"page": 10}, 2: {"page": 14}}}
+    g = _gathered(printed | {"added": [entry | {"text": "355-12.html"}]}, range(1, 3))
+    _add_printed_articles(g, 355, tmp_path)
+    _apply_printed(g, 355)
+    assert [(a.id, a.page) for a in g.articles] == [(1, 10), (355012, 12), (2, 14)]
+    added = g.articles[1]
+    assert (added.html, added.text_root, added.sources["text"]) == ("<p>Metin</p>", tmp_path, "print")
+    assert _page_ends(g)[355012] == 13
 
 
 def test_an_unknown_article_is_an_error():

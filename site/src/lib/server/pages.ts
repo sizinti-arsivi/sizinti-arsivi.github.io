@@ -47,7 +47,7 @@ export interface ArticlePage {
 		textMissing: boolean;
 	};
 	isOlcu: boolean;
-	recording: { src: string; seconds: number } | { link: string } | null;
+	recording: { src: string; seconds: number; part: string | null } | { link: string } | null;
 	opening: Image | null;
 	html: string;
 	aphorisms: string[] | null; // Ölçü only
@@ -135,7 +135,7 @@ function recording(a: Article): ArticlePage['recording'] {
 	if (!a.audio) return null;
 	return 'link' in a.audio
 		? { link: a.audio.link }
-		: { src: audioUrl(a.audio.file), seconds: a.audio.seconds };
+		: { src: audioUrl(a.audio.file), seconds: a.audio.seconds, part: a.audio.part ?? null };
 }
 
 export function issuePage(number: number): IssuePage | undefined {

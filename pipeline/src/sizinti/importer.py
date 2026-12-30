@@ -106,7 +106,8 @@ def _recordings(path: Path) -> dict[tuple[int, int], dict]:
 
 def _recording(r: dict) -> dict:
     where = {"link": r["link"]} if r["link"] else {"file": r["file"], "bytes": int(r["bytes"])}
-    return where | {"seconds": int(r["seconds"])}
+    part = {"part": r["part"]} if r["part"] else {}
+    return where | {"seconds": int(r["seconds"])} | part
 
 
 def import_issue(number: int, sources: Path, content: Path, fixes_path: Path) -> ImportResult:
@@ -174,9 +175,22 @@ def _gather_epub(number: int, ep_dir: Path, fixes: Fixes) -> Gathered:
         articles.append(a)
     g = Gathered(ep_dir.name, articles, changes, epub_dir=ep_dir, text_root=ep.root)
     g.printed = fixes.printed.get(number) or {}
+    _add_printed_articles(g, number, ep_dir.parents[1] / "printed-articles")
     _apply_article_fixes(g, fixes)
     _apply_printed(g, number)
     return g
+
+
+def _add_printed_articles(g: Gathered, number: int, folder: Path) -> None:
+    """Articles the EPUB lacks, with their text taken from the issue's PDF (`added` in a `printed` block)."""
+    for x in g.printed.get("added") or []:
+        html = (folder / x["text"]).read_text(encoding="utf-8")
+        a = Article(x["id"], x["title"], number, x["page"], html, None, text_root=folder)
+        a.category_name, a.author, a.author_title = x["category"], x["author"], x.get("author_title")
+        a.sources = dict.fromkeys(("text", "page", "title", "author"), "print") | {"category": "fixes"}
+        g.articles.append(a)
+        reason = g.printed["from"]
+        g.changes.append(Change(g.source, f"article {a.id}", "added", None, x["title"], reason))
 
 
 PRINTED_FIELDS = ("page", "title", "author", "author_title", "byline")
@@ -323,7 +337,7 @@ def _write_issue(number: int, g: Gathered, content: Path, fixes: Fixes) -> Impor
     for a in articles:
         slug = slugs[a.id]
         fix, rec = fixes.article_fix(g.source, a.id), f"article {a.id}"
-        html, resolver, text_missing = a.html, images.resolver(slug, g.text_root), None
+        html, resolver, text_missing = a.html, images.resolver(slug, a.text_root or g.text_root), None
         if fix.get("text") == "missing":
             html, text_missing = "", fix["reason"]
             g.changes.append(

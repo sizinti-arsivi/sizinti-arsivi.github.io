@@ -63,7 +63,7 @@
 
 ### 4.1 Future user capabilities
 
-* **Audio** (started 2026-12-30, with the rights holder's agreement): 176 articles can be listened to on their page. More recordings are added as they are found (`notes/audio.md`).
+* **Audio** (started 2026-12-30, with the rights holder's agreement): 206 articles can be listened to on their page. More recordings are added as they are found (`notes/audio.md`).
 * **Tags** beyond the original categories (added by hand or generated).
 * **Issues not on our CDs**: volumes 1–20 and issues from 2004–2016, once sources are found.
 * Page-scan or PDF view of the printed issue.

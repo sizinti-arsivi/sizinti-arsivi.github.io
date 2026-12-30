@@ -51,17 +51,25 @@ After changing `fixes.yaml`, re-import the issues it affects.
 
 Issues listed in `sources/printed-pdfs.csv` get a "PDF olarak indir" button on their page. The files are assets of the release `pdf` in this repository, not part of the site (GitHub Pages allows 1 GB) or of git. Deleting an asset takes the PDF offline.
 
-1. Check, copy and list it: `uv run --no-project --with pymupdf --with ./pipeline python sources/add_pdf.py 400 <file.pdf> <where it was found>`. It also saves the first and last pages as the covers (`sources/extracted/covers-pdf/400-front.png`, `400-back.png`); they replace a recovered front cover. If it finds no matching DPP number on the last page, look at the back image and delete it if it isn't the cover.
+1. Check, copy and list it: `uv run --no-project --with pymupdf --with ./pipeline python sources/add_pdf.py 400 <file.pdf> <where it was found>`. It also saves the first and last pages as the covers (`sources/extracted/covers-pdf/400-front.png`, `400-back.png`); they replace a recovered front cover. For a PDF of page images (no text), look at the covers yourself and add `--scan`. If it finds no matching DPP number on the last page, look at the back image and delete it if it isn't the cover.
 2. Re-import the issue: `cd pipeline && uv run sizinti-import --issue 400`
 3. **Before** deploying, upload it: `gh release upload pdf sources/archives/print-2004-2016/sizinti-400-mayis-2012.pdf`
 
 To take one offline: `gh release delete-asset pdf <file>`, remove its line from the list, re-import the issue. The covers stay until you delete their images in `covers-pdf/` too.
 
+## An article the sources lack
+
+When a printed issue has an article that is in neither the CDs nor the EPUBs, its text can come from the PDF:
+
+1. Put the text in `sources/printed-articles/<issue>-<page>.html` (paragraphs, italics and bold as printed; words divided at line ends joined again) and its pictures beside it. Compare every line with print.
+2. List it under `added` in the issue's `printed` block in `pipeline/fixes.yaml`: `id` (issue and page: 430477), `page`, `title`, `author`, `author_title`, `category`, `text`.
+3. Re-import the issue. `sources: {text: print}` in the front matter shows where it came from.
+
 ## Recordings
 
 Articles listed in `sources/audio.csv` can be listened to on their page. The files are not in this repository: they are in the public repository `sizinti-arsivi/ses-1` (then `ses-2`…), which GitHub Pages serves at `/ses-1/`.
 
-1. Put the original in `sources/archives/audio/` and add a line to `notes/audio.csv` (which recording belongs to which article). A track with source `SoundCloud` is linked, not copied.
+1. Put the original in `sources/archives/audio/` and add a line to `notes/audio.csv` (which recording belongs to which article; `also_in`: other issues that printed the same text; `part`: what is read, when it isn't the whole article). A track with source `SoundCloud` is linked, not copied.
 2. Make the files and the list: `uv run --no-project --with imageio-ffmpeg python sources/make_audio.py`. It converts only what is new, and starts `ses-2` when `ses-1` is nearly full (1 GB is the limit).
 3. Re-import the issues: `cd pipeline && uv run sizinti-import --issue 415`
 4. **Before** deploying the site, commit and push the new files in the clone of `ses-1` and wait until one opens at `https://sizinti-arsivi.github.io/ses-1/<issue>/<slug>.mp3`. A new repository is set up as in docs/deploy.md.

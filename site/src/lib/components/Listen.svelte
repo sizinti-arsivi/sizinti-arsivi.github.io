@@ -39,7 +39,7 @@
 				<path class="icon-pause" d="M6 4.5h4.2v15H6zM13.8 4.5H18v15h-4.2z" />
 			</svg>
 		</button>
-		<span class="invite"><strong>Bu yazıyı dinle</strong><small>{minutes} dakika</small></span>
+		<span class="invite"><strong>Bu yazıyı dinle</strong><small>{minutes} dakika{recording.part ? ` · ${recording.part}` : ''}</small></span>
 		<button class="small back control" type="button" aria-label="15 saniye geri">−15</button>
 		<input class="control" type="range" min="0" max={recording.seconds} step="1" value="0" aria-label="Konum" />
 		<span class="clock control"></span>
