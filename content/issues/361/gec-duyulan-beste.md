@@ -36,7 +36,8 @@ first_published_in: null
 republished_in: []
 audio: null
 text_missing: null
-to_check: []
+to_check:
+- 'a quotation mark in front of the first word was removed as stray: check that print has none'
 sources:
   text: epub
   author: epub
@@ -44,7 +45,7 @@ sources:
   glosses: epub
 ---
 
-"Onu ilk, annemin dudaklarından dinledim ve ruhuma sindirdim. O nağme ile içim bir hoş olmuştu. Bir yüksek duvar vardı sanki mutluluk ile aramda. O ses ile eridi ufaldı ve silindi gitti o mehîp duvar, o yüksek sur... "Elhamdülillahirabbil âlemin" diyordu annemin dudakları. Gözlerinde yakamoz sarısı bir ışık vardı. Bakışları derindi. Onun içinde gecenin yıldızları ve mehtabı ışıyordu devamlı. Evet, miracî bir çizgi görüyordum o karanlık içinden ötelere yürüyüp giden ve ardı sıra nice yolcuya 'Gel!' diyen... Bir çizgi, bir iz, bir ince yol...
+Onu ilk, annemin dudaklarından dinledim ve ruhuma sindirdim. O nağme ile içim bir hoş olmuştu. Bir yüksek duvar vardı sanki mutluluk ile aramda. O ses ile eridi ufaldı ve silindi gitti o mehîp duvar, o yüksek sur... "Elhamdülillahirabbil âlemin" diyordu annemin dudakları. Gözlerinde yakamoz sarısı bir ışık vardı. Bakışları derindi. Onun içinde gecenin yıldızları ve mehtabı ışıyordu devamlı. Evet, miracî bir çizgi görüyordum o karanlık içinden ötelere yürüyüp giden ve ardı sıra nice yolcuya 'Gel!' diyen... Bir çizgi, bir iz, bir ince yol...
 
 "Âlemlerin Rabbi olan Allah'a hamd" ile başlıyordu bu çizgi, bu yol. O'na şükür ile başlıyordu... Evet, boyun eğmeden içe dalma mümkün mü? Başını öne eğmeden öze bakma ve kalbe nazar etme imkânı var mı? Elbette yok...
 

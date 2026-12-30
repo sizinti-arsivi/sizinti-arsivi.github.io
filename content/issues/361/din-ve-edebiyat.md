@@ -52,7 +52,8 @@ first_published_in: null
 republished_in: []
 audio: null
 text_missing: null
-to_check: []
+to_check:
+- 'a quotation mark in front of the first word was removed as stray: check that print has none'
 sources:
   text: epub
   author: epub
@@ -60,7 +61,7 @@ sources:
   glosses: epub
 ---
 
-"Edebiyatla din arasında ne gibi ve ne ölçüde bir münasebet vardır? Dinî meseleler, edebî eserlere konu olabilir mi? Dinî konuların edebî eserlerde işlenmesi, bunun da ötesinde dinin, edebî eserleri şekillendirmesi, hattâ edebî eserlerin bir dinin tebliğ ve telkin vasıtası olarak kullanılması edebiyatın özüne uygun mudur? Bu ve benzeri sorular, yüzyıllardır edebiyat teorisinin en önemli tartışma konularından biri olmuştur. Bu tartışmalar genel olarak iki ana grupta toplanır:
+Edebiyatla din arasında ne gibi ve ne ölçüde bir münasebet vardır? Dinî meseleler, edebî eserlere konu olabilir mi? Dinî konuların edebî eserlerde işlenmesi, bunun da ötesinde dinin, edebî eserleri şekillendirmesi, hattâ edebî eserlerin bir dinin tebliğ ve telkin vasıtası olarak kullanılması edebiyatın özüne uygun mudur? Bu ve benzeri sorular, yüzyıllardır edebiyat teorisinin en önemli tartışma konularından biri olmuştur. Bu tartışmalar genel olarak iki ana grupta toplanır:
 
 Kimi edebiyat teorisyenlerine göre, edebiyatın yegâne fonksiyonu, estetik zevk ve heyecan uyandırmaktır. Bu yüzden edebiyatın, bir fikrin, bir davanın, bir ideolojinin, bir inancın, bir dinin, tebliğ ve telkin vasıtası olarak kullanılması, onun mahiyetine aykırıdır. Edebiyatın gayesi, sadece edebiyattır. Edebiyat, okuyucuda, hoş ve ilgi çekici bir duygu, salt bir güzellik duygusu uyandırdığı zaman, fonksiyonunu yerine getirmiş olur. Yani edebiyatın, edebiyattan başka gayesi yoktur. Klâsik ifadesiyle söyleyecek olursak, "sanat sanat içindir", "edebiyat şahsî ve muhteremdir." Edebiyat, kendisi dışında hiçbir maksat için kullanılamaz. Dolayısıyla dini ve dinî değerleri işleyen bir edebiyattan söz edilemez. Edebiyat lâdinidir, yani dinle bir ilgisi yoktur. Onun konusu, aşk, tabiat ve insandır. Edebiyat, insanın tarihi süreç içerisinde sahip olduğu evrensel-dünyevi değerleri işler. Meselâ, Batı'da Sembolistler, bu anlayışın tipik bir misâlini teşkil eder. Onlara göre edebiyat, şiir, "dinin bile yerini tutabilir." Batılı ünlü yazar ve Nobel mükâfatlı edebiyat tenkitçisi T. S. Eliot ise, "Ne bu dünyada, ne de öteki dünyada hiçbir şey, diğer bir şeyin yerini alamaz"1 diyerek, bütün bu görüşlere karşı çıkar. Fakat Batı edebiyatında, Albert Camus, Nietzsche, Türk edebiyatında, Beşir Fuat, Abdullah Cevdet, Baha Tevfik gibi yazarlar hiçbir dine inanmaz ve dinle edebiyat arasında hiçbir münasebet kurmazlar.
 

@@ -62,7 +62,7 @@ sources:
   page: print
 ---
 
-"Adalet mülkün temeli, zulüm bu temele yerleştirilmiş bir dinamit; adalet, Hakk'ı ve halkı hoşnut etmenin en emin yolu, zulüm bu yolda yürekleri hoplatacak bir gulyabanî; adalet hakkın sesi ve soluğu, zulüm bir nefsânîlik hırıltısı; adalet, dünya ve âhiretin biricik emniyet vesilesi, zulüm bir gadr ü cevr dumanı, sisi; adalet, ubûdiyet de dediğimiz hakikatin Kur'ân'daki adı, zulüm hakikî insanî değerlere karşı saygısızlığın bir unvanı; adalet evrensel barışın en sağlam köprüsü, zulüm insanî ufku kirleten bayağılığın en denîsi...
+Adalet mülkün temeli, zulüm bu temele yerleştirilmiş bir dinamit; adalet, Hakk'ı ve halkı hoşnut etmenin en emin yolu, zulüm bu yolda yürekleri hoplatacak bir gulyabanî; adalet hakkın sesi ve soluğu, zulüm bir nefsânîlik hırıltısı; adalet, dünya ve âhiretin biricik emniyet vesilesi, zulüm bir gadr ü cevr dumanı, sisi; adalet, ubûdiyet de dediğimiz hakikatin Kur'ân'daki adı, zulüm hakikî insanî değerlere karşı saygısızlığın bir unvanı; adalet evrensel barışın en sağlam köprüsü, zulüm insanî ufku kirleten bayağılığın en denîsi...
 
 ![](zulum-1.webp){width=233 height=216}
 

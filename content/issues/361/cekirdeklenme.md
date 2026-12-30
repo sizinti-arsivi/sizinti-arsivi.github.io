@@ -31,7 +31,8 @@ first_published_in: null
 republished_in: []
 audio: null
 text_missing: null
-to_check: []
+to_check:
+- 'a quotation mark in front of the first word was removed as stray: check that print has none'
 sources:
   text: epub
   author: epub
@@ -39,7 +40,7 @@ sources:
   glosses: epub
 ---
 
-"Çay ve yemek için evimizde her gün su kaynatırız. Sıcak yaz aylarında ise, dolapta bir şişe buzlu suyumuz çoğu zaman vardır. Bazılarımız suyu buzlu, bazılarımız biraz ılıştırıp da içer. Böylece teknolojinin imkânlarını kullanarak, Yaratıcı'nın her şeye onunla hayat verdiği suyu bir hâlden diğerine çevirir dururuz. Bütün bunları yaparken suyun kaynama veya donma noktası çoğu zaman aklımıza gelmez. Tek farkında olduğumuz mevzu, suyu sadece soğutacaksak şişeyi buzdolabının kapağına, donduracaksak buzluğa koyacağımızdır. Buzdolabının kapağı sıfırın üstünde, buzluk ise, sıfırın altında bir sıcaklıktadır. Peki, suyu 0 ºC'ye indirip orada tutarsak ne olur?
+Çay ve yemek için evimizde her gün su kaynatırız. Sıcak yaz aylarında ise, dolapta bir şişe buzlu suyumuz çoğu zaman vardır. Bazılarımız suyu buzlu, bazılarımız biraz ılıştırıp da içer. Böylece teknolojinin imkânlarını kullanarak, Yaratıcı'nın her şeye onunla hayat verdiği suyu bir hâlden diğerine çevirir dururuz. Bütün bunları yaparken suyun kaynama veya donma noktası çoğu zaman aklımıza gelmez. Tek farkında olduğumuz mevzu, suyu sadece soğutacaksak şişeyi buzdolabının kapağına, donduracaksak buzluğa koyacağımızdır. Buzdolabının kapağı sıfırın üstünde, buzluk ise, sıfırın altında bir sıcaklıktadır. Peki, suyu 0 ºC'ye indirip orada tutarsak ne olur?
 
 ![](cekirdeklenme-1.webp){width=300 height=306}
 

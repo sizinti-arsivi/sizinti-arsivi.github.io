@@ -40,7 +40,7 @@ sources:
   page: print
 ---
 
-"Tasfiye cihazı böbrekler ve idrar yolları
+Tasfiye cihazı böbrekler ve idrar yolları
 
 ![](insan-denen-mechul-22-tasfiye-cihazi-bobrekler-ve-idrar-yollari-1.webp){width=233 height=280}
 

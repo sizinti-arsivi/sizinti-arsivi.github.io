@@ -28,7 +28,8 @@ first_published_in: null
 republished_in: []
 audio: null
 text_missing: null
-to_check: []
+to_check:
+- 'a quotation mark in front of the first word was removed as stray: check that print has none'
 sources:
   text: epub
   author: epub
@@ -36,7 +37,7 @@ sources:
   glosses: epub
 ---
 
-"Hayat hikâyemi anlatmaya nereden başlayacağımı bilemiyorum. En iyisi, yaratıldığım andan başlayayım. Ben bir ışık parçacığı, yani fotonum. Yaratıldığım yer, sıcak mı sıcaktı; sizin ölçülerinizle yaklaşık 15 milyon derece… Bulunduğum yer, Güneş'in merkezi... Kâinatın yaratılışı esnasında, Yüce Yaratıcı'nın hidrojen çekirdeklerinde depoladığı enerjiden var edildim.
+Hayat hikâyemi anlatmaya nereden başlayacağımı bilemiyorum. En iyisi, yaratıldığım andan başlayayım. Ben bir ışık parçacığı, yani fotonum. Yaratıldığım yer, sıcak mı sıcaktı; sizin ölçülerinizle yaklaşık 15 milyon derece… Bulunduğum yer, Güneş'in merkezi... Kâinatın yaratılışı esnasında, Yüce Yaratıcı'nın hidrojen çekirdeklerinde depoladığı enerjiden var edildim.
 
 ![](fotonun-hikayesi-1.webp){width=250 height=178}
 

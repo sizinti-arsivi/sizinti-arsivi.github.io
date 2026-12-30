@@ -58,7 +58,7 @@ sources:
   page: print
 ---
 
-""Bir zaman, Hazret-i Gavs-ı Âzam (k.s.) Şeyh Geylânî'nin terbiyesinde, nazdar ve ihtiyare bir hanımın bir tek evlâdı bulunuyormuş. O muhterem ihtiyare, gitmiş oğlunun hücresine, bakıyor ki, oğlu bir parça kuru ve siyah ekmek yiyor. O riyazattan zaafiyetiyle, validesinin şefkatini celb etmiş. Ona acımış. Sonra Hazret-i Gavs'ın yanına şekvâ için gitmiş. Bakmış ki, Hazret-i Gavs, kızartılmış bir tavuk yiyor. Nazdarlığından demiş:
+"Bir zaman, Hazret-i Gavs-ı Âzam (k.s.) Şeyh Geylânî'nin terbiyesinde, nazdar ve ihtiyare bir hanımın bir tek evlâdı bulunuyormuş. O muhterem ihtiyare, gitmiş oğlunun hücresine, bakıyor ki, oğlu bir parça kuru ve siyah ekmek yiyor. O riyazattan zaafiyetiyle, validesinin şefkatini celb etmiş. Ona acımış. Sonra Hazret-i Gavs'ın yanına şekvâ için gitmiş. Bakmış ki, Hazret-i Gavs, kızartılmış bir tavuk yiyor. Nazdarlığından demiş:
 
 ![](beslenmede-denge-ve-irade-1.webp){width=238 height=237}
 

@@ -33,7 +33,8 @@ first_published_in: null
 republished_in: []
 audio: null
 text_missing: null
-to_check: []
+to_check:
+- 'a quotation mark in front of the first word was removed as stray: check that print has none'
 sources:
   text: epub
   author: epub
@@ -41,7 +42,7 @@ sources:
   glosses: epub
 ---
 
-"İnsanoğlunun ancak zaman içinde tespit edebildiği çeşitli tipteki sarsıntılar, bazı hayvanların vücutlarına yerleştirilmiş mükemmel sistemler sayesinde rahatlıkla algılanabilmektedir. Sismik haberleşmede kullandıkları bu sistemler sayesinde hayvanlar, çok küçük sarsıntıları bile tespit edebilmektedir.
+İnsanoğlunun ancak zaman içinde tespit edebildiği çeşitli tipteki sarsıntılar, bazı hayvanların vücutlarına yerleştirilmiş mükemmel sistemler sayesinde rahatlıkla algılanabilmektedir. Sismik haberleşmede kullandıkları bu sistemler sayesinde hayvanlar, çok küçük sarsıntıları bile tespit edebilmektedir.
 
 ![](hayvanlarda-sismik-haberlesme-1.webp){width=219 height=368}
 

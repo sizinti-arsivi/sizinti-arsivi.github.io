@@ -38,7 +38,7 @@ Sesli Dinle
 
 ![](bize-birakilmayan-kalbimiz-1.webp){width=377 height=300}
 
-"Kanın bir ömür boyu dışarıdan yardım alınmaksızın pompalanması ve kirlenen kanın temizleneceği yere ulaştırılması gibi kalbe gördürülen harikulâde işler, aklını kullananlar için bir tefekkür tablosudur. Açık kalb ameliyatlarında hasta genel anestezi ile uyutulduktan sonra göğüs kafesi cerrahî olarak açılmakta ve kalb bir süreliğine devre dışı bırakılmaktadır. Bu zaman zarfında kalbin fonksiyonu, kalb-akciğer pompası denen sun’î akciğer mekanizmasıyla yerine getirilmektedir. Çalışır hâldeki bir araba motorunu tamir etmenin zorluğu gibi, çalışan bir kalbin ameliyat edilmesi de zordur. Bu sebeple, son derece dikkat gerektiren kalb ameliyatlarını yapabilmek için, kalbin bir süreliğine durdurulması gerekmektedir.
+Kanın bir ömür boyu dışarıdan yardım alınmaksızın pompalanması ve kirlenen kanın temizleneceği yere ulaştırılması gibi kalbe gördürülen harikulâde işler, aklını kullananlar için bir tefekkür tablosudur. Açık kalb ameliyatlarında hasta genel anestezi ile uyutulduktan sonra göğüs kafesi cerrahî olarak açılmakta ve kalb bir süreliğine devre dışı bırakılmaktadır. Bu zaman zarfında kalbin fonksiyonu, kalb-akciğer pompası denen sun’î akciğer mekanizmasıyla yerine getirilmektedir. Çalışır hâldeki bir araba motorunu tamir etmenin zorluğu gibi, çalışan bir kalbin ameliyat edilmesi de zordur. Bu sebeple, son derece dikkat gerektiren kalb ameliyatlarını yapabilmek için, kalbin bir süreliğine durdurulması gerekmektedir.
 
 Kalb durdurulduğu zaman...
 
