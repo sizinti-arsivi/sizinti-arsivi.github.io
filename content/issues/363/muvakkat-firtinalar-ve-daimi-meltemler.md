@@ -1,8 +1,8 @@
 ---
 id: 43
 source: epub-2009-2013
-title: Muvakkat Fırtınalar Daimî Meltemler
-slug: muvakkat-firtinalar-daimi-meltemler
+title: Muvakkat Fırtınalar ve Daimî Meltemler
+slug: muvakkat-firtinalar-ve-daimi-meltemler
 issue: 363
 volume: 31
 year: 2009
@@ -15,7 +15,7 @@ author: m-fethullah-gulen
 author_title: null
 byline: Sızıntı
 images:
-- muvakkat-firtinalar-daimi-meltemler-1.webp
+- muvakkat-firtinalar-ve-daimi-meltemler-1.webp
 glosses:
   Yed-i Kudret'e: yed-i-kudret
   ahvâl-i âdiye: ahval-i-adiye
@@ -48,11 +48,12 @@ sources:
   section: epub
   glosses: epub
   page: print
+  title: print
 ---
 
 Her şeye rağmen zaman, beklenen eşref günlere, eşref saatlere de kayıyor gibi.. gerçi hâlâ şerlere açık o "eyyâm-ı nahisât"a1 dâyelik yapan uğursuz günlerin gölgesi üzerlerimizde ve yer yer fırtınalar şiddetli esmeye devam ediyor, tahribe kilitlenmiş bir kısım çılgın ruhlar hız kesmeden yıkmalarını sürdürüyor ve her yanda fitne ocakları tutuşturarak inanan insanların seslerini kesmeye çalışıyorlar ama büyük çoğunluk itibarıyla bizler –inşâallah öyleyizdir– sürekli güzellikleri kolluyor, güzellikler arkasında koşuyor, hülyalarımızı güzelliklerle süslüyor ve neş'elerimizi gıcıklayan en derin hazlarla ötedeki saadet saraylarına ait kapıların aralandığını hissediyor ve gıcırtılarını duyar gibi oluyoruz.. duyar gibi oluyor ve bulunduğumuz yerden cennetlere atlıyormuşçasına masmavi ve aydınlık bir dünyayı temâşâ etme noktasında bulunuyor olma ruh hâletiyle dıştaki tipi-borana rağmen –zaman zaman da olsa– kendimizi bir haz zemzemesi içinde sanıyoruz. İmanın ve Hakk'a itimadın içimize saldığı nurlar sayesinde ne çevremizde oluşturulmak istenen gürültü ve velveleyle sarsılıyor, ne her yanı saran toz duman karşısında panikliyor ne de üst üste üzerimize gelen zulme, zalime ve zulümâta "eyvallah" ediyoruz. Allah'a güveniyor, hikmetle donanıyor ve her yörede soluklamaya çalışıyoruz dini-diyaneti, Hak rızasını ve kendi kültür değerlerimizi.
 
-![](muvakkat-firtinalar-daimi-meltemler-1.webp){width=200 height=241}
+![](muvakkat-firtinalar-ve-daimi-meltemler-1.webp){width=200 height=241}
 
 Şimdilerde her yeni gün ve onun içindeki nevzuhur inayetler –o inayetler arkasındaki Yed-i Kudret'e ruhlarımız feda olsun– bizleri bütün dünyayı kuşatan bilmem o kaç asırlık sisten dumandan arındırıp, güzellikleri, nefâseti ve imrendiriciliğiyle hepimizi ve inanan herkesi âdeta Cennet kasırlarını hâvî bir âleme yükseltiyor gibi.. umurumuzda değil sağımızda solumuzda kuduran kinler, nefretler ve gayzla köpürmeler. Öyle ki, herkesi korkutan, zayıf yüreklere ümitsizlik salan en korkunç fırtınaları, tayfunları, tipileri-boranları ayaklarımızın altından geçip giden ve kılımıza bile dokunmayan "ahvâl-i âdiye"den hâdiseler gibi görüyor ve yürüyoruz hız kesmeden yüce mefkûremizin tüllendiği zirvelere, her zaman ruhumuzda canlandırdığımız aydınlık günler istikametinde ve atalarımızın kalb ve ruh dünyaları iklimine doğru.
 

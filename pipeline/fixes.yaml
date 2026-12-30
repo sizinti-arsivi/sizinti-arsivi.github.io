@@ -119,6 +119,8 @@ author_variants:
   "Sabahaddin Altunhilal": {names: ["S. Altunhilal"], reason: "B46: rare surname"}
   "Sabahaddin Darcan": {names: ["S. Darcan"], reason: "B47: rare surname"}
   "Yusuf Doğaner": {names: ["Y. Doğaner"], reason: "B48: both \"Dr.\", 3–5; 3 is signed \"Y. Doğaner\""}
+  "Âdem Arıkanlı": {names: ["Adem Arıkanlı"], reason: "396 prints \"Âdem Arıkanlı\" (article p. 18 and contents); decided 2026-12-30"}
+  "Ferid el-Ensârî": {names: ["Ferid El-ensâri"], reason: "359 prints \"Ferid el-Ensârî\" (contents) and \"Ferid el-Ensâri\" (article): small \"el-\" in both; decided 2026-12-30"}
 
 # Style rules applied to every title after the corrections above (decision C; remove a line to switch it off).
 title_rules:
@@ -809,7 +811,7 @@ printed:
     from: "Printed: contents (p. 154) and article pages of the issue's PDF"
     olcu: false
     articles:
-      43: {page: 106, byline: "Sızıntı"}
+      43: {page: 106, title: "Muvakkat Fırtınalar ve Daimî Meltemler", byline: "Sızıntı"}  # "ve" on the cover and the article page, and in the first publication (330); only the contents page lacks it
       44: {page: 109}
       45: {page: 111}
       46: {page: 114}
