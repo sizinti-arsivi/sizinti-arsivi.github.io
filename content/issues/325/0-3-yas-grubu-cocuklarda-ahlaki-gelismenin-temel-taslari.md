@@ -7,8 +7,8 @@ issue: 325
 volume: 28
 year: 2006
 month: 2
-page: null
-page_end: null
+page: 32
+page_end: 34
 section: null
 category: pedagoji
 author: hasan-aydinli
@@ -50,6 +50,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Güzel ahlâklı çocuklar yetiştirmek, her anne-babanın arzusudur. İnsanın aile ve toplum içindeki saygınlığını belirleyen en önemli vasıflardan olan güzel ahlâk, sağlam şahsiyete sahip kişilerde tebârüz etmiş bir özelliktir. Aile ve toplumdaki problemlerin çoğunun temelinde ahlâkî kurallara uyulmaması vardır. “Ben güzel ahlâkı tamamlamak üzere gönderildim.” buyuran Efendimiz’in (sas) ümmeti olarak bizlere düşen mühim vazifelerden birisi de, çocuk ve gençlerimize güzel ahlâk kazandırmaya çalışmaktır. Bundan dolayı, çocuklarımızın ahlâklarının güzel, karakterinin sağlam olması, bütün anne-baba ve eğitimcileri yakından ilgilendirmektedir.

@@ -43,7 +43,10 @@ glosses:
   şirazesi: şiraze
 first_published_in: 248
 republished_in: []
-audio: null
+audio:
+  file: ses-1/248/insani-sevmek.mp3
+  bytes: 5205753
+  seconds: 868
 text_missing: null
 to_check: []
 sources:

@@ -38,7 +38,10 @@ glosses:
   şerarelerin: şerare
 first_published_in: 194
 republished_in: []
-audio: null
+audio:
+  file: ses-1/194/huysuz-ruhlar.mp3
+  bytes: 4409575
+  seconds: 735
 text_missing: null
 to_check: []
 sources:

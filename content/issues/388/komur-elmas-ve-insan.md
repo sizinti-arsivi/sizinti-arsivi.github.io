@@ -7,8 +7,8 @@ issue: 388
 volume: 33
 year: 2011
 month: 5
-page: null
-page_end: null
+page: 184
+page_end: 187
 section: null
 category: fizik
 author: ibrahim-ozbek
@@ -46,6 +46,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Dünyanın sahip olduğu bütün fizikî ve kimyevî şartlar, canlı hayatını sürdürecek şekilde yaratılmıştır. Yerküremizin kâinat içerisindeki konumu; ısı, ışık, su ve hava gibi unsurlar, canlıların ihtiyaç duyduğu özelliklere sahiptir. Makro âlemdeki bu mükemmeliyet, mikroskoplarla görülebilen element ve moleküller âleminde de geçerlidir. Yerkabuğunun yaklaşık % 0,2'sini meydana getiren karbon atomu, elementler arasında çok özel bir yere sahiptir. Bütün canlı maddeler karbon esaslı bileşiklerden, moleküllerden meydana gelir. Bileşiklerin % 94'ü -yani 4 milyondan fazlası- karbon atomu ihtiva eder. Belirli karbon bileşikleri, canlılardaki maddenin yaklaşık % 18'ini oluşturur. Geri kalanı çoğunlukla sudur. Bu bileşikler, hücre yapımında yapıtaşları olarak kullanılır.

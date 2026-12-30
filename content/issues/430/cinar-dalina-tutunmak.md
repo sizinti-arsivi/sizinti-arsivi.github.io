@@ -7,8 +7,8 @@ issue: 430
 volume: 36
 year: 2014
 month: 11
-page: null
-page_end: null
+page: 501
+page_end: 503
 section: null
 category: deneme
 author: ahmet-gunduz-akinci
@@ -42,6 +42,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Kökleri mazinin derinliklerine çınar kadar sağlam inen kaç ağaç vardır? Ne yağmur, ne tufan, ne kar, ne tipi dinleyen, dimdik ayakta durabilen…

@@ -7,8 +7,8 @@ issue: 325
 volume: 28
 year: 2006
 month: 2
-page: null
-page_end: null
+page: 37
+page_end: 40
 section: null
 category: biyoloji
 author: omer-arifagaoglu
@@ -47,6 +47,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 \* Her nefes alış-verişimizde ne kadar hassas bir şekilde korunduğumuzun farkında mıyız?

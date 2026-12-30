@@ -7,8 +7,8 @@ issue: 325
 volume: 28
 year: 2006
 month: 2
-page: null
-page_end: null
+page: 35
+page_end: 36
 section: null
 category: hatirat
 author: mehmet-erdogan
@@ -40,6 +40,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 İş yerimizin Büyük Çamlıca’ya bakan yakasında, betonlar arasında uzun bir botanik bahçesi veya güzellik koridoru diyebileceğimiz bir alan vardır. Çimen, çiçek ve ağaçlarla kaplı bu güzellik koridorunda arkadaşımla yürüyoruz. Çayırgüzelleri rüzgârda ekinler gibi salınıyor. Sütleğen otu, papatyalar ve ismini bilmediğimiz birçok sarı, mavi, pembe çiçek yanlarından geçerken bize tebessüm ediyor. Bir çiçek âdeta yolumuzu kesiyor. Duruyoruz. Pembe yapraklarıyla bize nazlı nazlı bakıyor. Sanki çiçeklerini koklamamız için bize davetiye çıkarıyor. Eğiliyoruz. Lâtif, pek lâtif bir kokusu var bu çiçeğin. Ama bu koku bizlere bir başka çiçeği çağrıştırıyor: Çiçeklerin sultanı gül… Evet, bu çiçeğin bir yaban gülü olma ihtimali var.

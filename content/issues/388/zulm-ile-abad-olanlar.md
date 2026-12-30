@@ -7,13 +7,13 @@ issue: 388
 volume: 33
 year: 2011
 month: 5
-page: null
-page_end: null
+page: 181
+page_end: 181
 section: null
 category: siir
 author: m-fethullah-gulen
 author_title: null
-byline: null
+byline: '* * *'
 images:
 - zulm-ile-abad-olanlar-1.webp
 glosses:
@@ -32,9 +32,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   category: epub
   glosses: epub
+  page: print
 ---
 
 Her yanda zulme göre bir nizam kuruluyor,

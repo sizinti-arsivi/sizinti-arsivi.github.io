@@ -7,8 +7,8 @@ issue: 325
 volume: 28
 year: 2006
 month: 2
-page: null
-page_end: null
+page: 19
+page_end: 22
 section: null
 category: fizik
 author: osman-cakmak
@@ -37,6 +37,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Fransız bilim adamı Jean Guitton, temel parçacıklar arasındaki devasa ‘boşluk’tan söz ederken konunun daha iyi anlaşılması için şöyle bir misâl verir:

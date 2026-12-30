@@ -7,8 +7,8 @@ issue: 430
 volume: 36
 year: 2014
 month: 11
-page: null
-page_end: null
+page: 484
+page_end: 487
 section: null
 category: biyografi
 author: abdullah-aymaz
@@ -40,6 +40,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Türkçeye tercüme edilmiş "İslâm'ın Güleryüzü" ve "Duanın Ruhu" gibi önemli kitapların yazarı Prof. Dr. Eva de Vitray Meyerovitch, Hazreti Mevlâna vesilesiyle Hakk'a âşık olmuş bir talihli...

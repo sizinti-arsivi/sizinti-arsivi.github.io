@@ -47,7 +47,10 @@ glosses:
   şeb-i arûs: şeb-i-arus
 first_published_in: 253
 republished_in: []
-audio: null
+audio:
+  file: ses-1/253/huzur-ufku.mp3
+  bytes: 5874340
+  seconds: 979
 text_missing: null
 to_check: []
 sources:

@@ -7,8 +7,8 @@ issue: 325
 volume: 28
 year: 2006
 month: 2
-page: null
-page_end: null
+page: 41
+page_end: 42
 section: null
 category: hatirat
 author: arslan-mayda
@@ -34,6 +34,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Gece nöbetlerimin birinde, sessiz bir vakitte, hastaların eksik dosyalarını dolduruyordum. Birden yükselen gür bir ses, servisteki hastaları uyandırdı.

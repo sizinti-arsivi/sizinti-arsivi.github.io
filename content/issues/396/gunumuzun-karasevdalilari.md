@@ -51,7 +51,10 @@ glosses:
   şehrahlarına: şehrah
 first_published_in: 284
 republished_in: []
-audio: null
+audio:
+  file: ses-1/284/gunumuzun-karasevdalilari.mp3
+  bytes: 10777849
+  seconds: 1796
 text_missing: null
 to_check: []
 sources:

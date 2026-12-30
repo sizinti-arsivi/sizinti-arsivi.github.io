@@ -47,7 +47,10 @@ glosses:
   Âkif: akif
 first_published_in: 256
 republished_in: []
-audio: null
+audio:
+  file: ses-1/256/hususi-bir-acidan-iman.mp3
+  bytes: 6631507
+  seconds: 1105
 text_missing: null
 to_check: []
 sources:

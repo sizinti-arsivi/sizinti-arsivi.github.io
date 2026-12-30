@@ -7,8 +7,8 @@ issue: 325
 volume: 28
 year: 2006
 month: 2
-page: null
-page_end: null
+page: 9
+page_end: 11
 section: null
 category: iletisim
 author: abdulhak-tekiner
@@ -44,6 +44,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 İnsana, hayatını devam ettirebilmesi için, fizikî âlemle irtibatını sağlayacak çeşitli vasıtalar bahşedilmiştir. Bu vasıtaların önde geleni, görüntü sinyallerinin beyne iletilmesinde rol alan gözdür. Göz, nesnelerin ne olduklarını ilk algılama sürecinde rol alan önemli organların başında gelir. Buradan yola çıkılacak olursa görme, bir bilgi-işleme ameliyesi ile beyinde ortaya çıkarılan neticedir. ‘Görmenin teknik ve anatomik’ yönlerinin yanında, ‘neyi, nasıl görmeli’ meselesiyle görmenin fert ve toplum üzerindeki tesiri de incelenmeye değer konulardandır.

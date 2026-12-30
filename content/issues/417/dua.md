@@ -51,7 +51,10 @@ glosses:
   şerh: şerh
 first_published_in: 255
 republished_in: []
-audio: null
+audio:
+  file: ses-1/255/dua.mp3
+  bytes: 7593405
+  seconds: 1265
 text_missing: null
 to_check: []
 sources:

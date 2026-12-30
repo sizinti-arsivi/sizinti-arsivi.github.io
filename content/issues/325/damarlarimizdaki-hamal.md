@@ -7,12 +7,12 @@ issue: 325
 volume: 28
 year: 2006
 month: 2
-page: null
-page_end: null
+page: 12
+page_end: 15
 section: null
 category: biyoloji
 author: ihsan-omeroglu
-author_title: null
+author_title: Doç. Dr.
 byline: null
 images:
 - damarlarimizdaki-hamal-1.webp
@@ -50,9 +50,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   category: epub
   glosses: epub
+  page: print
 ---
 
 Omurgalı canlıların kanlarında oksijen taşımakla vazifeli molekül hemoglobin, aynı zamanda kanın kırmızı renginin de sebebidir. Demirli bir bileşik olan ‘hem’ ile protein olan ‘globin’ alt birimlerinden inşa edilen bu muhteşem molekül, hayatiyet için önemli bir vesiledir. ‘Hem’ ve dört ‘globin’ zinciri birleşerek, hemoglobini meydana getirir. Metalloporfirinler (Metal+porfirin) grubundan olan hem, hemoglobinde bulunan demirli-porfirin proteindir. ‘Hem’ başlıca kemik iliği ve karaciğerde sentezlenir.

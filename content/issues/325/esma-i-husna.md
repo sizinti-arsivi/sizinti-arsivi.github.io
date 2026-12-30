@@ -7,13 +7,13 @@ issue: 325
 volume: 28
 year: 2006
 month: 2
-page: null
-page_end: null
+page: 26
+page_end: 28
 section: kalbin-zumrut-tepeleri
 category: kalbin-zumrut-tepelerinde
 author: m-fethullah-gulen
 author_title: null
-byline: null
+byline: '* * *'
 images: []
 glosses:
   Cenâb-ı Hakk'ın: cenab-ı-hak
@@ -55,10 +55,11 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   section: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Cenâb-ı Hakk'ın güzellerden güzel isimleri diyeceğimiz "esmâ-i hüsnâ", ta devr-i risaletpenâhiden itibaren, "Zât-ı ulûhiyet"i evsâf-ı celâliye ve cemâliyesine uygun şekilde bilme ve tanıma adına yanıltmayan bir kaynak olmuş; onları doğru okuyup anlayanları inhiraflardan korumuş ve bu korunmuşlara ulûhiyet hakikatinin "hadd-i tâmm"ı ölçüsünde bilgi ifaza etmişlerdir. Mârifet yolculuğuna çıkan herkes, esmâ-i hüsnânın aydınlık çehrelerinde ve onların tecelli alanlarında imanda derinleşmeye yürümüş; mârifet, muhabbet ve zevk-i ruhanî avlamış; O'nu "mahiyet-i nefsü'l-emriye"sine uygun bilme hesabına bu isimleri birer sırlı anahtar gibi zâhir ve bâtın hâsselerinin eline vermiş ve onların araladığı kapılardan sızan ziya-i hakikatle O'nu görme, bilme ve duyma ufkuna yönelmiştir.

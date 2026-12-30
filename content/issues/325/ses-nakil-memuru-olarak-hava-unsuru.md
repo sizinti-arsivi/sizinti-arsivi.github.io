@@ -7,8 +7,8 @@ issue: 325
 volume: 28
 year: 2006
 month: 2
-page: null
-page_end: null
+page: 29
+page_end: 31
 section: null
 category: fizik
 author: ahmet-eser
@@ -34,6 +34,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 \* Gök cisimlerin çarpışması veya patlaması neticesinde ortaya çıkan büyük ses dalgalarının atmosfere iletilmesi nasıl engellenmektedir?

@@ -7,8 +7,8 @@ issue: 430
 volume: 36
 year: 2014
 month: 11
-page: null
-page_end: null
+page: 474
+page_end: 476
 section: null
 category: biyoloji
 author: yunus-metta
@@ -43,6 +43,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 İnsan vücudu çok sayıda sistemden müteşekkildir. Her sistem organlardan, organlar dokulardan, dokular ise hücrelerden inşa edilmiştir. Canlılığın devamı için bu sistemlerin her birinin ahenk içerisinde çalışması gerekir. Meselâ, kalb tarafından bir orkestra şefi gibi yönetilen dolaşım sistemi, bunların en mühimlerindendir. Dolaşım sisteminde farklı vazifeler üstlenen hücreler, birbirleriyle uyum içerisinde çalıştırılmaktadır. Bazı hücreler bir organ yapısına katılmadan dolaşım sisteminde hayatî vazifeler alır. Dolaşım sisteminin vazgeçilmez üyelerinden trombositler bunlardandır. Kanda küçük pulcuklar şeklinde bulunan trombositler, normal bir hücreden 100 defa daha küçüktür ve kanın pıhtılaşmasında çok mühim rol oynar.

@@ -7,8 +7,8 @@ issue: 430
 volume: 36
 year: 2014
 month: 11
-page: null
-page_end: null
+page: 491
+page_end: 491
 section: null
 category: tarih
 author: mehmet-haleoglu
@@ -39,6 +39,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 II. Süleyman’ın Tahta Çıkışı (8 Kasım 1687)

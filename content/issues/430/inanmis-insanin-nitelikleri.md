@@ -7,13 +7,13 @@ issue: 430
 volume: 36
 year: 2014
 month: 11
-page: null
-page_end: null
+page: 470
+page_end: 473
 section: basyazi
 category: null
 author: m-fethullah-gulen
 author_title: null
-byline: null
+byline: Sızıntı
 images:
 - inanmis-insanin-nitelikleri-1.webp
 glosses:
@@ -49,9 +49,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   section: epub
   glosses: epub
+  page: print
 ---
 
 Günümüzde her şeyden daha çok, Allah'a karşı vazifesini yerine getirme şuuruyla gerilmiş mesuliyet nesillerine ve topluma rehber olabilecek ideal insanlara ihtiyaç var. İnsanlığı, birkaç asırdan beri içinde bocalayıp durduğu ilhad, cehalet, dalâlet ve anarşi gayyalarından kurtararak, imana, irfana, istikamete ve huzura ulaştıracak ideal rehberlere. Hemen her bunalım döneminde, dinî, fikrî, içtimaî, iktisadî ve ahlâkî buhranlarla kıvranan yığınlara ışık tutmuş, insan, kâinat ve topyekün varlığı, hatta varlığın perde arkasını yeniden yorumlamış, duygu ve düşüncelerimizdeki tıkanıklıkları açmış bu cins dimağlar sayesinde, şimdiye kadar insanoğlu elli defa kefeni gömlek yapmış.. elli defa eşya ve hâdiseleri yeni baştan yorumlamış.. sığ mantıklar nazarında renk atmış, matlaşmış ve abes rengini almış varlık kitabını yeniden bütün derinlikleriyle hem de duyarak, hissederek bir mûsıkî gibi seslendirmiş.. bir meşher gibi temâşâ edebilmiş.. bütün eşyayı fasıl fasıl, paragraf paragraf tahlile tâbi tutup kâinatın ruhundaki gizli hakikatleri ortaya çıkarmıştır.

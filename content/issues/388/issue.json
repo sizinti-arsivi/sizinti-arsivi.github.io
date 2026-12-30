@@ -8,10 +8,15 @@
     "front": {
       "src": "cover-front.webp",
       "thumb": "cover-front-tn.webp",
-      "width": 465,
-      "height": 651
+      "width": 1600,
+      "height": 2241
     },
-    "back": null
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 1600,
+      "height": 2241
+    }
   },
   "articles": [
     "hakka-adanmis-ruhlar",
@@ -30,6 +35,24 @@
     "saglik-bilim-teknoloji"
   ],
   "olcu": null,
+  "pdf": {
+    "file": "sizinti-388-mayis-2011.pdf",
+    "bytes": 24654759,
+    "pages": 52
+  },
+  "printed": {
+    "olcu": false,
+    "missing": [
+      {
+        "page": 199,
+        "title": "Bulmaca"
+      },
+      {
+        "page": 202,
+        "title": "Damlalar"
+      }
+    ]
+  },
   "sources": {
     "cd": null,
     "epub": "epub-2009-2013"

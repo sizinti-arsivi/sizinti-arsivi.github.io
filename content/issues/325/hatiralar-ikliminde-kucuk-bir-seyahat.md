@@ -7,13 +7,13 @@ issue: 325
 volume: 28
 year: 2006
 month: 2
-page: null
-page_end: null
+page: 2
+page_end: 5
 section: basyazi
 category: null
 author: m-fethullah-gulen
 author_title: null
-byline: null
+byline: Sızıntı
 images: []
 glosses:
   azimeti: azimet
@@ -58,9 +58,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   section: epub
   glosses: epub
+  page: print
 ---
 
 Acı olanı da var hatıraların bal-kaymak gibi tatlı olanı da. Acı hatıralar çok defa mürûr-u zamanla birer zevkli hikâyeye dönüşür ve her hatırlanışında insana çok keyifli anlar yaşatır. Tatlı olanları ise, bizi o eski nur-zulmet münâvebesi içinde görüp tattığımız zamanlarda, ikamet ettiğimiz farklı ikametgâhlarda, koşup durduğumuz değişik güzergâhlarda ve kadîm dost, sadık yol arkadaşlarıyla paylaştığımız gün ve gecelerde dolaştırır durur.

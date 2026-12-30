@@ -52,7 +52,10 @@ glosses:
 first_published_in: null
 republished_in:
 - 425
-audio: null
+audio:
+  file: ses-1/425/sukutun-cigliklari.mp3
+  bytes: 8368435
+  seconds: 1395
 text_missing: null
 to_check: []
 sources:

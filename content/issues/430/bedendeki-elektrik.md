@@ -7,8 +7,8 @@ issue: 430
 volume: 36
 year: 2014
 month: 11
-page: null
-page_end: null
+page: 498
+page_end: 500
 section: null
 category: tip
 author: omer-arifagaoglu
@@ -46,6 +46,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Normal şartlarda bir atomda eşit sayıda elektron ve proton bulunur. Bir atom, fazladan bir elektron kazandığında, negatif; bir elektron kaybettiğinde de pozitif yüklü olur ve denge bozulur. Bu durumda elektron akımı başlar; işte, elektrik budur. Elektronların hareketiyle de enerji oluşur. Biz genellikle, elektrikle lâmbaların yandığını, insan yapısı âletlerin çalıştığını düşünürüz. Fakat Allah'ın (celle celâluhu) yarattığı insan bedeni de elektrik enerjisi olmadan çalışamaz. Bunun farkında olmasak da, dünyaya geldiğimiz ândan itibaren elektrik enerjisine bağlı mekanizmalarla görmeye başlar, bunlarla çevremizi tanır ve gelişiriz. Görme, işitme, tatma, dokunma, koku alma, yürüme, koşma, kalbin kan pompalaması, sevme, öfkelenme, düşünme, rüya görme gibi insana ait her hareket ve hissin yaratılmasında birer aslî sebep olmasalar da, hücrelerde üretilen elektrik sinyallerine çok önemli roller verilmiştir. Bedenin farklı noktalarındaki mesajları ilgili yerlere yeterli hızda taşıyan tek şey elektriktir. Aksi takdirde kişi ya felç olur veya ölür. Çünkü elektrik üretimi ve nakli olmadığında canlılık faaliyetleri durur.

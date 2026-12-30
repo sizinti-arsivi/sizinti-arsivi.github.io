@@ -47,7 +47,10 @@ glosses:
   şirk: şirk
 first_published_in: 317
 republished_in: []
-audio: null
+audio:
+  file: ses-1/317/zulum.mp3
+  bytes: 6234048
+  seconds: 1039
 text_missing: null
 to_check: []
 sources:

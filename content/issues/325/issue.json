@@ -8,10 +8,15 @@
     "front": {
       "src": "cover-front.webp",
       "thumb": "cover-front-tn.webp",
-      "width": 440,
-      "height": 628
+      "width": 1600,
+      "height": 2280
     },
-    "back": null
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 1600,
+      "height": 2280
+    }
   },
   "articles": [
     "hatiralar-ikliminde-kucuk-bir-seyahat",
@@ -20,8 +25,8 @@
     "damarlarimizdaki-hamal",
     "on-ikiye-bir-kala",
     "atomlar-ve-maddenin-temeli",
-    "esma-i-husna",
     "osmanli-barisi-pax-ottomana",
+    "esma-i-husna",
     "ses-nakil-memuru-olarak-hava-unsuru",
     "0-3-yas-grubu-cocuklarda-ahlaki-gelismenin-temel-taslari",
     "kir-cicekleri",
@@ -29,6 +34,28 @@
     "sigara-tercihli-elveda"
   ],
   "olcu": null,
+  "pdf": {
+    "file": "sizinti-325-subat-2006.pdf",
+    "bytes": 23985751,
+    "pages": 52
+  },
+  "printed": {
+    "olcu": false,
+    "missing": [
+      {
+        "page": 43,
+        "title": "Bulmaca"
+      },
+      {
+        "page": 44,
+        "title": "Sağlık-Bilim-Teknoloji (İ. Hakkı İhsanoğlu, Yusuf Demir, S. Rıza Sayın)"
+      },
+      {
+        "page": 46,
+        "title": "Damlalar"
+      }
+    ]
+  },
   "sources": {
     "cd": null,
     "epub": "epub-2004-2008"

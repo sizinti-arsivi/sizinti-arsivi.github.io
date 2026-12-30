@@ -7,12 +7,12 @@ issue: 430
 volume: 36
 year: 2014
 month: 11
-page: null
-page_end: null
+page: 480
+page_end: 483
 section: null
 category: astronomi
 author: ihsan-kose
-author_title: Dr.
+author_title: Prof. Dr.
 byline: null
 images:
 - iki-yildizli-gezegenler-1.webp
@@ -47,9 +47,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   category: epub
   glosses: epub
+  page: print
 ---
 
 Güneş'in gezegenleri, birçok sistemdeki gezegenler gibi, tek bir yıldızın etrafında döndürülür. Genel kâide bu olmakla birlikte, astrofizikçilerin yaptığı son çalışmalar, iki yıldızın etrafında herhangi bir düzensizliğe yol açmayacak şekilde döndürülen gezegenlerin de bulunduğunu göstermektedir. İki yıldız etrafında dönen gezegenler, yeni bir gezegen sınıfı olarak kabul edilmektedir; yapılan hesaplamalara göre, Samanyolu galaksisinde bunlardan on milyonlarca olduğu tahmin edilmektedir.

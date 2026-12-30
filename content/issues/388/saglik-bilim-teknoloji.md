@@ -7,12 +7,12 @@ issue: 388
 volume: 33
 year: 2011
 month: 5
-page: null
-page_end: null
+page: 200
+page_end: 201
 section: null
 category: saglik
-author: ibrahim-ozbek
-author_title: Doç. Dr.
+author: i-hakki-ihsanoglu
+author_title: Prof. Dr.
 byline: null
 images:
 - saglik-bilim-teknoloji-1.webp
@@ -42,9 +42,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   category: epub
   glosses: epub
+  page: print
 ---
 
 BİRÇOK KİŞİDE D VİTAMİNİ EKSİKLİĞİ VAR

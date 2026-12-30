@@ -7,8 +7,8 @@ issue: 325
 volume: 28
 year: 2006
 month: 2
-page: null
-page_end: null
+page: 16
+page_end: 18
 section: null
 category: deneme
 author: tahir-taner
@@ -45,6 +45,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Milletler arası üstün zekâlılar topluluğuna üye arkadaşımın anlattıklarıyla ruh hâli arasında bir irtibat kuramamanın şaşkınlığını yaşıyordum. Arkadaşımın, konuşması bittiğinde şaşkın ve biraz da mahcup, söylediklerinin gerçek olup olmadığını sormuştum. “Dokuz yaşımda ‘deha’ olmadığımı anladığım zaman, üç gün yemek yememiş ve gözlerim kan çanağına dönünceye kadar ağlamıştım.” diyordu arkadaşım. İlgi ve iltifatlarla yetiştirilen bu insan ‘deha’ olduğu telkinleriyle büyümüş, dokuz yaşında okulda kendisinden daha başarılı biriyle karşılaştığında, çevresinin ve özellikle öğretmeninin ilgisi o arkadaşına yönelince, büyük bir hayal kırıklığı; psikolojik bir yıkım yaşamıştı...

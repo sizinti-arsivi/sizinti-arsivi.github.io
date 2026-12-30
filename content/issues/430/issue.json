@@ -8,15 +8,20 @@
     "front": {
       "src": "cover-front.webp",
       "thumb": "cover-front-tn.webp",
-      "width": 300,
-      "height": 400,
-      "note": "straightened"
+      "width": 1181,
+      "height": 1654
     },
-    "back": null
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 1181,
+      "height": 1654
+    }
   },
   "articles": [
     "inanmis-insanin-nitelikleri",
     "trombositler",
+    "sinemamizda-asagilanan-dini-isimler",
     "iki-yildizli-gezegenler",
     "bir-hakk-asigi-meyerovitch",
     "bitki-sanilan-hayvanciklar-mercanlar",
@@ -31,6 +36,20 @@
     "saglik-bilim-teknoloji"
   ],
   "olcu": null,
+  "pdf": {
+    "file": "sizinti-430-kasim-2014.pdf",
+    "bytes": 5892990,
+    "pages": 52
+  },
+  "printed": {
+    "olcu": false,
+    "missing": [
+      {
+        "page": 514,
+        "title": "Damlalar"
+      }
+    ]
+  },
   "sources": {
     "cd": null,
     "epub": "epub-2014-2016"

@@ -51,7 +51,10 @@ glosses:
   zulmetin: zulmet
 first_published_in: 333
 republished_in: []
-audio: null
+audio:
+  file: ses-1/333/tarihi-tekerrurler-devr-i-daimi-araligina-bagli-bir-uzun-temenni.mp3
+  bytes: 8601904
+  seconds: 1434
 text_missing: null
 to_check: []
 sources:

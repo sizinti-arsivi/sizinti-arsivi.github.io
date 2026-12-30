@@ -50,7 +50,10 @@ glosses:
   şeb-i arûs: şeb-i-arus
 first_published_in: 267
 republished_in: []
-audio: null
+audio:
+  file: ses-1/267/catlayan-ruya.mp3
+  bytes: 7572969
+  seconds: 1262
 text_missing: null
 to_check: []
 sources:

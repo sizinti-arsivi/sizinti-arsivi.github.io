@@ -7,8 +7,8 @@ issue: 388
 volume: 33
 year: 2011
 month: 5
-page: null
-page_end: null
+page: 168
+page_end: 172
 section: null
 category: astronomi
 author: c-hamza-aydin
@@ -52,6 +52,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 İçinde yaşadığımız kâinat ve tabiat hangi özellikleriyle muhteşem çeşitlilikteki hayata ve canlı türlerine ev sahipliği yapmaktadır? Dünya'nın gezegenler içinden seçilmesine ve Yüce Beyan'da arzın semayla birlikte zikredilmesine sebep olan hususiyetleri nelerdir? Hayatın ilk izlerini ortaya çıkarmak için Güneş Sistemi'nde yoğun araştırmalar yapılmaktadır. Astronomi, astrofizik, astrobiyoloji ve kozmokimya gibi bilim dallarında yapılan araştırmalar, kâinatın başlangıç ânından itibaren hayatın yaratılmasına vesile olacak şekilde inşa edildiğini, canlılığın yapıtaşları olan biyomoleküllerin inşasında kullanılan elementlerin orijinal olduğunu, bir başka gezegende istenen nispetlerde ve bütünüyle bulunmadığını, art arda ve hikmetli yürütülen hâdiselerin neticesinde ortaya çıktığını göstermiştir. Yer-küredeki hayatın ilk tohumları, kozmik ölçekte birbirine denk düşen hâdiselerle atılmıştır. Meselâ, yıl-dızlarda nükleer sentez esnasında hidrojen ve helyumun dışındaki elementlerin üretimini mümkün kılan organik kimyevî işlemler, organik bileşiklerin sentezi için gerekli elementlerin yeterli miktarda sentezi, yıldızlar arası ortamda aminoasitlerin üretimi, yerkürede hidrosfer ve atmosferin yaratılması, yeryüzünü canlılar için ev şeklinde inşa etme sürecinin hazırlıklarıdır. Kısacası içinde yaşadığımız kâinatın, hayata dost ve onu destekleyici bir yapı ve işleyiş sırasına sahip olduğu gösterilmiştir. Yerkürenin hayata ev sahipliği yapmasının görünen sebepleri arasında fizikî kanunları tanımlayan parametrelerin değerlerinin dar aralıklarda tercih edilmesi vardır. Kâinatın sürekli genişlediğini ve soğuduğunu îmâ eden ve astronomların mutabık kaldığı dört gözlem vardır. Bunlar, uzak galaksilerin spektrumlarının kırmızıya kayması, kozmik mikrodalganın arka zemininin (tabii fon) termal ve 2,73 K (Kelvin) değerinde olması, deuteryum, helyum gibi hafif elementlerin geçmişte yüksek sıcaklık fazında sentezlenmiş olmaları, uzak kâinattaki galaksilerin daha genç olduğuna dâir ve Büyük Patlama modeliyle uyumlu tespitlerdir. Kâinatın sürekli genişleyen bir durumda olmasının arka plânında, çekim kuvvetleri ve bunlarla bağlantılı kozmolojik bir sabite vardır. Bu husus dergimizde ele alınmıştır.1 Kâinattaki genişlemenin durabilmesinin veya devam etmesinin, Omega sabitesi olarak ifade edilen değerin, 1'den büyük veya küçük olmasına bağlı olduğu vurgulanmıştır.

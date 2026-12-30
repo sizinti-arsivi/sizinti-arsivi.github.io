@@ -7,8 +7,8 @@ issue: 388
 volume: 33
 year: 2011
 month: 5
-page: null
-page_end: null
+page: 174
+page_end: 177
 section: null
 category: makale
 author: zubeyir-selim
@@ -56,6 +56,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Yıl 2000... İstanbul Küçükyalı'da acemi birliğinde askerim. Koğuş nöbetim sebebiyle bir gündüz vakti koğuştayım. Koğuşta bir de hasta arkadaş var, yatıyor. Ben bir o yana, bir bu yana gidip geliyorum. Erzurumlu İbrahim Hakkı Hazretleri'nin meşhur Tefviznâme'sinden bir bölümü tekrarlayıp duruyorum:

@@ -36,7 +36,10 @@ glosses:
   şiarımız: şiar
 first_published_in: 350
 republished_in: []
-audio: null
+audio:
+  file: ses-1/350/insanlik-sevgiye-hasret-gidiyor.mp3
+  bytes: 4060395
+  seconds: 677
 text_missing: null
 to_check: []
 sources:

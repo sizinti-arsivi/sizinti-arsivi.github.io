@@ -7,12 +7,12 @@ issue: 325
 volume: 28
 year: 2006
 month: 2
-page: null
-page_end: null
+page: 23
+page_end: 25
 section: null
 category: tarih
 author: b-mumtaz-aydin
-author_title: null
+author_title: Dr.
 byline: null
 images:
 - osmanli-barisi-pax-ottomana-1.webp
@@ -40,9 +40,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   category: epub
   glosses: epub
+  page: print
 ---
 
 Demirperde’nin yıkıldığı ve buna bağlı olarak Asya ve Balkanlarda asayişin bozulduğu 1990’lı yıllardı. Bu dönemde asayişi bozulmuş ülkelerden biri olan Arnavutluk, bir taraftan yeni yönetim şeklini arıyor, diğer taraftan da eski rejimin kalıntılarından kurtulmaya çalışıyordu. İnsanlar sokaklara dökülmüş, yürüyüş yapıyorlardı. Bu hâdiseleri haber olarak veren televizyon kanalının kamerası bir gencin taşıdığı ‘PAX OTTOMANA’ yazılı pankarta odaklanmıştı. Bu sırada spikerin de tercümesini verdiği pankarttaki “OSMANLI ADALETİ İSTİYORUZ” yazısı, doğrusu, insanlığa çok şey anlatıyordu.

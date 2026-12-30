@@ -7,8 +7,8 @@ issue: 388
 volume: 33
 year: 2011
 month: 5
-page: null
-page_end: null
+page: 194
+page_end: 198
 section: null
 category: bilim-felsefesi
 author: arif-sarsilmaz
@@ -59,6 +59,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Hayvan şubeleri (phylumlar) birbirinden çok farklı temel plânlara göre inşa edilmeleriyle ayrılır. Benzer şekilde, bir phylum içindeki sınıflar arasında da çok bariz bir mahiyet farkı görülür. Halkalı solu-canlarla, eklembacaklılar, derisidikenliler veya yumuşakçalar şubeleri arasındaki farklar temel inşa plânlarında hemen göze çarpar. Omurgalılara dâhil olan balıklar, amfibiler, sürüngenler, kuşlar ve memeliler sınıfları arasındaki farklar ise, organlar seviyesinde hemen kendini belli eder. Balıkların yüzgeciyle, sürüngenlerin bacakları, kuşların kanatları ve atların toynakları arasındaki farklar; solun-gaçlar ile akciğerler arasındaki, kalblerin odacıkları ve ana kan damarları şebekesindeki hususi vazifeler, yumurtlayarak veya doğurarak üreme gibi temel embriyolojik farklar, vücut boşlukları, böbrekler, deri türevlerinin (kıl, pul, tüy) farklı yapılarındaki hususi gâyeler gözetilerek inşa edilen hikmetli icraatlar, modern evrimcilere göre mutasyonlarla ve makroevrimle meydana gelmektedir. Yüksek derecede kompleks ve sanatlı yapılar olan ve farklı vazifeler için yapılmış organların kaynağının mutasyon olup olmadığı konusu, biyologların büyük çoğunluğu için ciddi şüpheler taşımaktadır.

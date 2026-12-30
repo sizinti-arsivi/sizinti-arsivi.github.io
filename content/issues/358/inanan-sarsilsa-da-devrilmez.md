@@ -50,7 +50,10 @@ glosses:
   şevki: şevk
 first_published_in: 268
 republished_in: []
-audio: null
+audio:
+  file: ses-1/268/inanan-sarsilsa-da-devrilmez.mp3
+  bytes: 7685592
+  seconds: 1281
 text_missing: null
 to_check: []
 sources:

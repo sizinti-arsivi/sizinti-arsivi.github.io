@@ -44,7 +44,10 @@ glosses:
   âgâh: agah
 first_published_in: 259
 republished_in: []
-audio: null
+audio:
+  file: ses-1/259/bir-gonul-insani-portresi.mp3
+  bytes: 4771463
+  seconds: 795
 text_missing: null
 to_check: []
 sources:

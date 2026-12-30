@@ -7,12 +7,12 @@ issue: 388
 volume: 33
 year: 2011
 month: 5
-page: null
-page_end: null
+page: 178
+page_end: 180
 section: null
 category: inceleme
 author: ihsan-kose
-author_title: Dr.
+author_title: Doç. Dr.
 byline: null
 images:
 - canli-davranislarinda-bir-motif-levy-ucusu-1.webp
@@ -45,9 +45,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   category: epub
   glosses: epub
+  page: print
 ---
 
 Bütün canlılar, yaşamaları için yiyeceğe ihtiyaç duyar ve hayatlarını idame ettirebilmek için, kendilerine tahsis edilen nimetleri aramaya koyulur. Fakat yiyecekler, yerküre üzerine eşit dağıtılmamıştır. Her yörenin kendine has yiyecek türleri vardır. Hattâ birbirine çok yakın yerlerdeki aynı cins iki meyve veya sebze türünün tatları dahi farklı olabilir. Hayvanların, kendisine tahsis edilen bu yiyecekleri ararken izledikleri strateji merak konusu olmuştur. Bu stratejilerden birisi "Levy Uçuşu" olarak adlandırılmaktadır. Levy Uçuşu, fizikte sıklıkla kullanılan bir matematik kavramdır ve çok basamaklı bir yolculuktur. Bu yolculuk sırasında ziyaret edilen yerler arasındaki mesafeler, birkaçı istisna olmak üzere kısadır. Öyle ki, Levy Uçuşu gerçekleştiren kuş türlerinin, harekete başladıkları bölge civarında küçük mesafeli uçuşlar yaptıktan sonra yeni ve uzak bölgelere geçmeleri dikkat çekici bulunmuştur. Bu hareket stratejisi sadece hayvanlarla alâkalı değildir; âdeta uçsuz bucaksız kâinat içindeki birçok galaksi sisteminde, akışkanların türbülânsında da müşahede edilmektedir. Hayvanlar âleminde gözlediğimiz uzun mesafeleri kapsayan Levy uçuşları, sadece yakınlardakini değil, aynı zamanda çok uzaklardaki yiyecek kaynaklarını bulma konusunda da mükemmel ve etkin bir strateji gerektirir. Hayvanların bu mükemmel stratejiyi nasıl gerçekleştirdiklerini merak eden bilim insanları, bu sahada birçok araştırma gerçekleştirmiştir. Bu araştırmaların neticesinde, takip edilen stratejide (Levy Uçuşu'nda) matematik hesaplamaların var olduğu ve davranış modeli olarak fraktal-desenlerin bulunduğu tespit edilmiştir.

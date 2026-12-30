@@ -7,8 +7,8 @@ issue: 430
 volume: 36
 year: 2014
 month: 11
-page: null
-page_end: null
+page: 512
+page_end: 513
 section: null
 category: saglik
 author: i-hakki-ihsanoglu
@@ -28,6 +28,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Daha Fazla Balık Yemek, İşitme Bozulmasına Mâni Olur mu?

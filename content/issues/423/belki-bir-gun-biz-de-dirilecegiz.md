@@ -45,7 +45,10 @@ glosses:
   şart-ı âdî: şart-ı-adi
 first_published_in: 329
 republished_in: []
-audio: null
+audio:
+  file: ses-1/329/belki-bir-gun-biz-de-dirilecegiz.mp3
+  bytes: 4855852
+  seconds: 809
 text_missing: null
 to_check: []
 sources:

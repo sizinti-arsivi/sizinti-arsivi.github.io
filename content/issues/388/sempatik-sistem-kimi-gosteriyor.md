@@ -7,8 +7,8 @@ issue: 388
 volume: 33
 year: 2011
 month: 5
-page: null
-page_end: null
+page: 161
+page_end: 164
 section: null
 category: tip
 author: omer-arifagaoglu
@@ -49,6 +49,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Konya'da sağlık ocağında hekim olarak çalışırken, kayınpederimin tanıdığı bir mühendis, baş ağrısı şikâyetiyle geldi. Baş ağrısının önemli bir sebebi de yüksek tansiyon olabileceğinden, hemşire arkadaşımız tansiyonunu ölçtü. Tansiyonu epeyce yüksekti. Yapılan diğer muayenelerin neticesinde hastanın günde bir tansiyon düşürücü ilâç kullanmasını söyledim ve reçetesini yazdım. İlâçları kullanmaya başlayan hasta, birkaç gün sonra ağır baş dönmesi şikâyetiyle tekrar muayeneye geldi. Baş ağrısı yüksek tansiyon belirtisi iken, baş dönmesi düşük tansiyon belirtisiydi. Bu sebeple, verilen ilâç fazla geldiğinden tansiyon düşmesine bağlı baş dönmesi mi ortaya çıktı diyerek, hastanın tansiyonunu tekrar ölçtük. Tansiyonun yine yüksekti. Hastaya tansiyonunun yüksek olduğunu, ilâcı kullanmaya devam etmesi gerektiğini tavsiye ederek gönderdik. Ancak hasta, kısa bir süre sonra baş dönmesi şikâyetlerinin devam ettiğini söyleyerek tekrar geldi. Hastada,"Beyaz gömlek" yüksek tansiyonu denen nadir durumun olabileceğinden şüphelenerek, tansiyonunu evde kendisinin ölçmesini tavsiye ettik ve tansiyon ölçümünü kısaca tarif edip gönderdik. Evde kendisi ölçtüğünde, tansiyonunun tamamen normal olduğunu, sadece bir hemşire veya doktor tarafından ölçüldüğünde hastanın tansiyonunun yükseldiğini öğrenmiş olduk. Bu duruma tıp dilinde "beyaz gömlek hipertansiyonu" denmektedir. Buna heyecan veya korku ile harekete geçen sempatik sinir sistemi sebep olmaktadır. Sempatik sistem, irademiz dışında çalıştırılan otonom sinir sisteminin bir kısmıdır. Omurilikten çıkan sinirlerin bir kısmı sempatik sisteme ait köklerdir, bunlar temel olarak vücudu herhangi bir kargaşaya karşı hazırlayan organların fonksiyonlarını uyarır. Aynı zamanda bu fonksiyon için gerekli olmayan organlara kan akımını azaltır.

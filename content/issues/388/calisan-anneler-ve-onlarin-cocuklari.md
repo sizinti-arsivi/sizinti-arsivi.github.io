@@ -7,12 +7,12 @@ issue: 388
 volume: 33
 year: 2011
 month: 5
-page: null
-page_end: null
+page: 188
+page_end: 193
 section: null
 category: inceleme
 author: hasan-aydinli
-author_title: Dr.
+author_title: Doç. Dr.
 byline: null
 images:
 - calisan-anneler-ve-onlarin-cocuklari-1.webp
@@ -41,9 +41,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   category: epub
   glosses: epub
+  page: print
 ---
 
 Değişen içtimaî yapı, ekonomik şartlar ve şehir hayatı, her seviyede çalışan insanların, dolayısıyla çalışan annelerin sayısını artırmaktadır. Sanayileşme ve belli zamanlarda artan işgücü ihtiyacı, birçok kadın için çalışma alanı oluşturduğu gibi, tüketim toplumunda artan ekonomik sıkıntı ve buna bağlı olarak ihtiyaçları karşılama düşüncesi de bu artışı körüklemektedir. Bu husus, aile yapısı ve hayatında, çocukların gelişiminde müspet veya menfî yönleriyle kendini çeşitli şekillerde göstermektedir. Annelerin çalışması ile çocukların ruh yapısında neler olmaktadır? Hangi dönemlerde çalışmak ve çalışmamak önemlidir? Ailenin sağlıklı sürdürülmesinde çalışmaya bağlı problemler doğabilir mi? Çalışan anneler nelere dikkat edilmelidir? Bu soruların cevabını bulmaya çalışalım.

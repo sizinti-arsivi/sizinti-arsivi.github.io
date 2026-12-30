@@ -38,7 +38,10 @@ glosses:
   şevk: şevk
 first_published_in: 285
 republished_in: []
-audio: null
+audio:
+  file: ses-1/285/eskimeyen-milli-ruh.mp3
+  bytes: 4731133
+  seconds: 788
 text_missing: null
 to_check: []
 sources:

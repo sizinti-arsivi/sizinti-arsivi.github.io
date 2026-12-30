@@ -7,8 +7,8 @@ issue: 388
 volume: 33
 year: 2011
 month: 5
-page: null
-page_end: null
+page: 172
+page_end: 173
 section: null
 category: inceleme
 author: nihat-dagli
@@ -30,6 +30,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 An gelir, kendimi bulduğum odamda kapıyı kapatır, perdeleri çekerim. Altımı çizen, kalbimin örtülerini kaldıran, zihnimi açan seslere açık olmak adına 'dışarı'yı dışarıda bırakır, büsbütün 'içeri'ye düşerim. Kütüphanemin önüne geçer, geçmiş zamanda okuduğum ve raflara yerleştirdiğim kitaplara öylece bakarım. Bu raflarda yaptığım gezintiler evvelime/tarihime bir yolculuk olur. Harcımda birer tuğla olduğunu bildiğim kitapları açar, sayfalarına düşer, altını çizdiğim yerleri bir kez daha okurum. Bilirim ki, o kadar cümlenin birikimi ve toplamı bir şeyim. Tarihime doğru yaptığım bu yolculuklar saatlerimi alır, dönmekte zorlanırım.

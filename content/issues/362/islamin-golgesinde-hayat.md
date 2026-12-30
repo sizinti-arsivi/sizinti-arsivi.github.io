@@ -51,7 +51,10 @@ glosses:
   şevk u tarâblarını: şevk-u-tarab
 first_published_in: 262
 republished_in: []
-audio: null
+audio:
+  file: ses-1/262/islamin-golgesinde-hayat.mp3
+  bytes: 7298374
+  seconds: 1216
 text_missing: null
 to_check: []
 sources:

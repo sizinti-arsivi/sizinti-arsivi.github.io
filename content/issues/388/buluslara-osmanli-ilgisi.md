@@ -7,8 +7,8 @@ issue: 388
 volume: 33
 year: 2011
 month: 5
-page: null
-page_end: null
+page: 165
+page_end: 166
 section: null
 category: tarih
 author: safvet-senih
@@ -36,6 +36,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Osmanlı Devleti'nde daha kuruluş yıllarından itibaren ilme ve âlime büyük bir değer verilmiştir. Bu durum Osmanlı Devleti'nin gerileme ve çöküş devrinde de devam etmiştir. Sultan 2. Abdülhamid, bir yandan zor günler yaşayan devleti içine düştüğü zor durumdan kurtarmaya çalışırken, bir yandan da modern dünyadaki ilmî ve teknolojik gelişmelere büyük alâka duymuş ve onları yakından takip etmiştir. Osmanlı arşivlerindeki pek çok belge, bunu açıkça ortaya koymaktadır.

@@ -7,8 +7,8 @@ issue: 430
 volume: 36
 year: 2014
 month: 11
-page: null
-page_end: null
+page: 492
+page_end: 493
 section: null
 category: ictimai
 author: sinan-tarik-karacokak
@@ -36,6 +36,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 1799 yılında Fransa'nın başına geçen Napolyon, ideallerini yaymak üzere Avrupa ülkelerini işgale başladı. Monarşi ve aristokrasiye düşmanlık, yeni rejimin en belirgin özelliği idi. Ancak, zaferler arka arkaya gelmeye başlayınca idealler unutuldu. Napolyon 1804'te kendini Fransa İmparatoru ilân etti. Fethettiği ülkelere kardeşlerini kral atadı. Avusturya'yı aldığında, Avusturya hanedanından Marie Louise ile evlendi. Bundan sonra tarihçiler Napolyon hakkında şu hükmü verdiler: "Eski dünyayı yıkıp yeni bir dünya kurmak için yola çıktı; ama eski dünyaya damat oldu." İşte bu ve benzeri çelişkiler yüzünden, Napolyon İmparatorluğu daha on yıl bile geçmeden tarihin mezarlığına gömülüp gitti.

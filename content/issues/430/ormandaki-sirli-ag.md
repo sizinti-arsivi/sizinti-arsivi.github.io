@@ -7,8 +7,8 @@ issue: 430
 volume: 36
 year: 2014
 month: 11
-page: null
-page_end: null
+page: 504
+page_end: 505
 section: null
 category: zooloji
 author: nuh-ozdin
@@ -32,6 +32,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Misafir olduğumuz Yerküre'de neredeyse her gün yeni bir yaratılış, yeni bir hikmet keşfedilmektedir. Amazon Ormanları'ndaki sırlı ağlar, bunlardan biridir.

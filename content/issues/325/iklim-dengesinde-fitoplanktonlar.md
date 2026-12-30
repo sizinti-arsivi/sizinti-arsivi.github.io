@@ -7,8 +7,8 @@ issue: 325
 volume: 28
 year: 2006
 month: 2
-page: null
-page_end: null
+page: 6
+page_end: 8
 section: null
 category: botanik
 author: ali-kurtoglu
@@ -44,6 +44,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Okyanus sahillerinde iyotlu bir deniz kokusu hissedilir. Bu koku, köpük ve dalgalardan rüzgârla yayılan tuz kokusudur. Bu kokuya ayrıca okyanuslarda yaşayan mikroskobik bitkilerin (fitoplanktonlar) sentezlendiği gazlar da karıştırılmaktadır. Bu bitkilerin birçok türü mevcuttur. Okyanuslarda bolca yetişen fitoplanktonlar, ideal şartlarda sadece bir veya iki gün yaşar; öldüklerinde ise dibe çökerler. ‘Deniz çimleri’ olarak da adlandırılan bu tek hücreli canlılar, okyanuslardaki besin zincirinin en önemli halkalarındandır. Bu canlılara ayrıca karbon devr-i dâiminde de vazife verilmiştir; bu sayede atmosferdeki ısı dengesi sağlanmakta ve hayatın devamı için gereken oksijen miktarı kontrol altında tutulmaktadır. Bu sebeple fitoplanktonlar, okyanus bilimcilerin önemli ilgi alanlarından olmuştur.

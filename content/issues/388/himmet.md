@@ -7,8 +7,8 @@ issue: 388
 volume: 33
 year: 2011
 month: 5
-page: null
-page_end: null
+page: 182
+page_end: 183
 section: kalbin-zumrut-tepeleri
 category: kalbin-zumrut-tepelerinde
 author: m-fethullah-gulen
@@ -47,6 +47,7 @@ sources:
   section: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Gayret etme, çalışıp çabalama ve yüksek iradeli olma mânâlarına gelir himmet. Bu mânâdaki himmet için, Bâkî merhum: "Bir mesele-yi meşhurdur dağlar dayanmaz himmete/Himmet-i merdân ile âsân olur her müşkil iş." der. Aynı mazmunu değişik şekilde ifade eden bir Arapça sözde de şöyle denir: : هِمَّةُ الرِّجَالِ تَقْلَعُ الْجِبَال "Gayret ve irade erlerinin himmeti, dağları yerinden söker."

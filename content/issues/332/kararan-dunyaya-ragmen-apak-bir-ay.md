@@ -44,7 +44,10 @@ glosses:
   şebnemler: şebnem
 first_published_in: 309
 republished_in: []
-audio: null
+audio:
+  file: ses-1/309/kararan-dunyaya-ragmen-apak-bir-ay.mp3
+  bytes: 5525166
+  seconds: 921
 text_missing: null
 to_check: []
 sources:

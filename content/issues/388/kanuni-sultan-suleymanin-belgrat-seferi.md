@@ -7,8 +7,8 @@ issue: 388
 volume: 33
 year: 2011
 month: 5
-page: null
-page_end: null
+page: 167
+page_end: 167
 section: null
 category: tarih
 author: mehmet-haleoglu
@@ -38,6 +38,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Kanunî Sultan Süleyman, babası Yavuz Sultan Selim'in vefatı üzerine 1520 yılında Osmanlı tahtına çıkmıştır. Yavuz'un saltanatı sekiz yıl sürmüş, özellikle doğu ve güneyde birçok fetih gerçekleştirilmiş, devlet hazinesi ağzına kadar doldurulmuştur. Neticede; Osmanlı dünya çapında bir devlet hâline gelmiştir. Onun için bu dönem ikindi vaktine benzetilir. Yani süresi kısa; fakat gölgesi ve tesirleri uzun bir dönem. Yavuz döneminde Batı ile ilişkiler ikinci plânda kalmıştı. Çünkü sultanın öncelikli gayesi, "ittihad-ı İslâm"dı; İslâm milletlerinin arasına tefrika girmemesiydi. Dolayısıyla sultan, farklı Müslüman devletlerin tek idare altında toplanması için elinden geleni yapmıştı. Bu dönemde İran hâriç, Doğu emniyet altına alındığından, Kanunî Batı'ya yönelmiştir. Nitekim ilk seferler, Belgrat ve Rodos üzerine yapılmıştır. Yavuz; İran, Suriye ve Mısır seferlerine çıkarken, Şehzade Süleyman'ı İstanbul'da bırakarak Rumeli ve Balkanların muhafazası ile görevlendirmişti. Muhtemelen bundan dolayı Kanunî'nin ilgisi daha çok Batı'ya olmuştur.

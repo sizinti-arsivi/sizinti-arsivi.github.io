@@ -7,8 +7,8 @@ issue: 430
 volume: 36
 year: 2014
 month: 11
-page: null
-page_end: null
+page: 508
+page_end: 511
 section: null
 category: bilim-felsefesi
 author: arif-sarsilmaz
@@ -53,6 +53,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Yaratıcı'nın (celle celâluhu) ilim ve kudretinin bir tecelli yeri olan kâinattaki ölçü, hesap ve hikmet, her varlıkta perdelenmiş olarak farklı farklı görülür. Varlıklar, lisân-ı hâlleriyle kendilerinde sergilenen hikmetli hesapları seslendirirler. Yaratılıştaki muhteşem sanatı ve mahlûkatın formunda, organların biçiminde tezahür eden hikmetli tasarrufu görmek istiyorsanız, biraz matematik ve geometri bilmeniz gerekir. Varlıklar; uzay-zamanla, kısacası kâinattaki her şeyle tam bir uyum içinde yaratılmıştır.

@@ -7,8 +7,8 @@ issue: 430
 volume: 36
 year: 2014
 month: 11
-page: null
-page_end: null
+page: 494
+page_end: 497
 section: kalbin-zumrut-tepeleri
 category: kalbin-zumrut-tepelerinde
 author: m-fethullah-gulen
@@ -59,6 +59,7 @@ sources:
   section: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Ehadiyet; birlik, teklik mânâsına, "ehad" kelimesinden türetilmiştir. "Bir" demek olan, ferd ve vâhid mânâlarını da ihtiva eden ehad, mâadâyı nefyetmede emsali kelimelerden daha mübalâğalı ve ikincisi olmayan bir rakamdır. Bu itibarla da vâhid kelimesinin isbatta kullanılmasına karşılık ehad lafzı hep nefiyde kullanılagelmiştir. Ehad, hiçbir şeyin ona, onun da hiçbir şeye nisbeti söz konusu olmayan bir kelimedir ve Zât ı Ehad u Samed'in has sıfatıdır. Ehadiyet âlemi ise böyle bir sıfatın tecellî ve inkişaf ufkudur. Vâhidiyet, sıfâtta iştiraki nefyetmesine mukabil, ehadiyet tam tenzihe bakması itibarıyla Zât-ı Mutlaka ve Sırfe'ye –esmâ ve sıfât mânâları meknî– nâzırdır. Hulâsa ehadiyet, bütün kesretlerin kendisinde fenâ bulup gittiği, bütün lâhutî hakâikin onda meknuz bulunduğu, umum varlığı kâmilen tutan, ezeliyet ve ebediyeti birden ifade eden bir hakikat-i mukaddesenin unvanıdır.

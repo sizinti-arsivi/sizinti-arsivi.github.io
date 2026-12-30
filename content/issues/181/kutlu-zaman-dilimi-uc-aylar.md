@@ -50,7 +50,10 @@ glosses:
 first_published_in: null
 republished_in:
 - 400
-audio: null
+audio:
+  file: ses-1/400/kutlu-zaman-dilimi-uc-aylar.mp3
+  bytes: 7270151
+  seconds: 1212
 text_missing: null
 to_check: []
 sources:

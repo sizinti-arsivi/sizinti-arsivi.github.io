@@ -7,8 +7,8 @@ issue: 430
 volume: 36
 year: 2014
 month: 11
-page: null
-page_end: null
+page: 506
+page_end: 507
 section: null
 category: ictimai
 author: m-ali-sengul
@@ -43,6 +43,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Âhiret'i kazanmanın yolları varken, dünya için Âhiret'i kaybetmek neden? Dünya hayatının çok tatlı ve çekici gelmesinin bir sebebi, insanın burada ölmeyecek gibi bir hisse kapılmasıdır. Akıl bahşedilen insan bu yanlışlığa düşmemelidir. Çünkü bir imtihan olan dünya hayatında zaman çok hızlı geçiyor, insan istemese de ölüm hakikatiyle karşılaşıyor. İnsanın Hz. Âdem (as) ve Şeytan'la başlayan bu dünyadaki imtihanı, kıyamete kadar devam edecektir. Bu imtihandakiler kazanma ile kaybetme arasındadırlar. İlâhî mesajlara kulak veren ve bunları hayatlarına uygulayanların kazanç içinde olma ihtimali yüksek iken, kulak vermeyenler, dünya ve Âhiret hayatını kaybetme riskiyle karşı karşıyadırlar. Bu hayat yolculuğunda, sâdıklar ve kâzipler, mutilerle isyankârlar, tahripçilerle tamirciler hep olmuş ve Kıyamet'e kadar da olacaktır. Burada asıl olan, yanlışlıkları gördükten sonra hakikate dönebilmektir.

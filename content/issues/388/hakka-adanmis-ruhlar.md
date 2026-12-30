@@ -7,13 +7,13 @@ issue: 388
 volume: 33
 year: 2011
 month: 5
-page: null
-page_end: null
+page: 158
+page_end: 160
 section: basyazi
 category: null
 author: m-fethullah-gulen
 author_title: null
-byline: null
+byline: Sızıntı
 images:
 - hakka-adanmis-ruhlar-1.webp
 - hakka-adanmis-ruhlar-2.webp
@@ -53,9 +53,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   section: epub
   glosses: epub
+  page: print
 ---
 
 Hayatlarını Allah rızasını kazanma yolunda, O'nu sevip O'nun tarafından sevilme idealine bağlamış adanmışların en çarpıcı yanları, en önemli güç kaynakları, maddî-mânevî herhangi bir beklentilerinin olmamasında aranmalıdır. Onların hesap ve planlarında, ehl-i dünyanın çok önem verdiği maliyet-kâr-emek-kazanç-servet-refah... gibi hususların hiçbir kıymeti yoktur; asla değer ifade etmezler ve ölçü de kabul edilemezler.

@@ -46,7 +46,10 @@ glosses:
 first_published_in: null
 republished_in:
 - 408
-audio: null
+audio:
+  file: ses-1/408/sen-fail-i-muhtarsin-dua-zamani-3.mp3
+  bytes: 7938463
+  seconds: 1323
 text_missing: null
 to_check: []
 sources:

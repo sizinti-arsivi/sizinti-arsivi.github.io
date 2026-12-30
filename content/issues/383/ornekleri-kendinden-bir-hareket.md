@@ -44,7 +44,10 @@ glosses:
   üslûp: üslup
 first_published_in: 271
 republished_in: []
-audio: null
+audio:
+  file: ses-1/271/ornekleri-kendinden-bir-hareket.mp3
+  bytes: 5659226
+  seconds: 943
 text_missing: null
 to_check: []
 sources:
