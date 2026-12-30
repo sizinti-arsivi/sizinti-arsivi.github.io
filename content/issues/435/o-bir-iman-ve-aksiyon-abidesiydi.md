@@ -50,7 +50,10 @@ glosses:
   şehrahta: şehrah
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/435/o-bir-iman-ve-aksiyon-abidesiydi.mp3
+  bytes: 14482109
+  seconds: 2414
 text_missing: null
 to_check: []
 sources:

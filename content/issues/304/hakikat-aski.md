@@ -43,7 +43,10 @@ glosses:
   âfâk: afak
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/304/hakikat-aski.mp3
+  bytes: 5540984
+  seconds: 923
 text_missing: null
 to_check: []
 sources:

@@ -44,7 +44,10 @@ glosses:
   çerağlardan: çerağ
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/245/islamin-buyusu.mp3
+  bytes: 5404046
+  seconds: 901
 text_missing: null
 to_check: []
 sources:

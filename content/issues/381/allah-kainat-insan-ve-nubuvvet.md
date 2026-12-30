@@ -51,7 +51,10 @@ glosses:
   ümmetlerine: ümmet
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/381/allah-kainat-insan-ve-nubuvvet.mp3
+  bytes: 8741406
+  seconds: 1457
 text_missing: null
 to_check: []
 sources:

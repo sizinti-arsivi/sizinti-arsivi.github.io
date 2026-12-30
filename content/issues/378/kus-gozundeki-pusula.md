@@ -44,7 +44,10 @@ glosses:
   triptofan: triptofan
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/378/kus-gozundeki-pusula.mp3
+  bytes: 3755969
+  seconds: 626
 text_missing: null
 to_check: []
 sources:

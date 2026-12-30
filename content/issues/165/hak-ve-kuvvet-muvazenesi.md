@@ -38,7 +38,10 @@ glosses:
   şuâlarından: şua
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/165/hak-ve-kuvvet-muvazenesi.mp3
+  bytes: 3791250
+  seconds: 632
 text_missing: null
 to_check: []
 sources:

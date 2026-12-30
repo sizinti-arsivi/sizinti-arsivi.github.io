@@ -50,7 +50,10 @@ glosses:
   üslûp: üslup
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/325/hatiralar-ikliminde-kucuk-bir-seyahat.mp3
+  bytes: 8602884
+  seconds: 1434
 text_missing: null
 to_check: []
 sources:

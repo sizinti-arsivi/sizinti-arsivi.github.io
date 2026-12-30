@@ -49,7 +49,10 @@ first_published_in: null
 republished_in:
 - 369
 - 436
-audio: null
+audio:
+  file: ses-1/253/huzur-ufku.mp3
+  bytes: 5874340
+  seconds: 979
 text_missing: null
 to_check: []
 sources:

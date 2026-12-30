@@ -38,7 +38,10 @@ glosses:
   şerh: şerh
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/308/kalbin-soluklari.mp3
+  bytes: 4481867
+  seconds: 747
 text_missing: null
 to_check: []
 sources:

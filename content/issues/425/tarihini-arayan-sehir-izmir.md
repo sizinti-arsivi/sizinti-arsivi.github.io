@@ -47,7 +47,10 @@ glosses:
   şeyhülislamı: şeyhülislam
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/425/tarihini-arayan-sehir-izmir.mp3
+  bytes: 6210024
+  seconds: 1035
 text_missing: null
 to_check: []
 sources:

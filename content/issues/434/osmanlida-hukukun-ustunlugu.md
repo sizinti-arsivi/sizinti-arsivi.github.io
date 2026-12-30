@@ -51,7 +51,10 @@ glosses:
   şümullü: şümullü
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/434/osmanlida-hukukun-ustunlugu.mp3
+  bytes: 6822748
+  seconds: 1137
 text_missing: null
 to_check: []
 sources:

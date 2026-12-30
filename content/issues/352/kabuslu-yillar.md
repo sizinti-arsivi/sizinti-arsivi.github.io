@@ -34,7 +34,10 @@ glosses:
   teâzum: teazum
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/352/kabuslu-yillar.mp3
+  bytes: 3369034
+  seconds: 561
 text_missing: null
 to_check: []
 sources:

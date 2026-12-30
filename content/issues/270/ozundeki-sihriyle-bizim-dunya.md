@@ -51,7 +51,10 @@ glosses:
   çerağ: çerağ
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/270/ozundeki-sihriyle-bizim-dunya.mp3
+  bytes: 8000522
+  seconds: 1333
 text_missing: null
 to_check: []
 sources:

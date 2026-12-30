@@ -41,7 +41,10 @@ glosses:
   Şühudu'l-Müslimîn: şühudul-müslimin
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/433/zulum-ile-payidar-kalmaz-memleket.mp3
+  bytes: 4137725
+  seconds: 690
 text_missing: null
 to_check: []
 sources:

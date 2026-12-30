@@ -36,7 +36,10 @@ glosses:
   vahidiyet: vahidiyet
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/378/bir-universite-dersi-kaosun-icindeki-ahenk.mp3
+  bytes: 5003032
+  seconds: 834
 text_missing: null
 to_check: []
 sources:

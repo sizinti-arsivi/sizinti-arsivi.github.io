@@ -32,7 +32,10 @@ glosses:
   rızık: rızık
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/415/hikmet-dolu-yosunlar.mp3
+  bytes: 2311646
+  seconds: 385
 text_missing: null
 to_check: []
 sources:

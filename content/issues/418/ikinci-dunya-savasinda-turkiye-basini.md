@@ -27,7 +27,9 @@ glosses:
   gayretleri: gayret
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  link: https://soundcloud.com/sizintidergisi/ikinci-dunya-savasinda-turkiye
+  seconds: 744
 text_missing: null
 to_check: []
 sources:

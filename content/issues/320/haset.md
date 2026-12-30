@@ -50,7 +50,10 @@ glosses:
 first_published_in: null
 republished_in:
 - 395
-audio: null
+audio:
+  file: ses-1/320/haset.mp3
+  bytes: 6922799
+  seconds: 1154
 text_missing: null
 to_check: []
 sources:

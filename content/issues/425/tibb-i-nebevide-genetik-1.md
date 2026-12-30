@@ -48,7 +48,10 @@ glosses:
   teslimiyete: teslimiyet
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/425/tibb-i-nebevide-genetik-1.mp3
+  bytes: 4616809
+  seconds: 769
 text_missing: null
 to_check: []
 sources:

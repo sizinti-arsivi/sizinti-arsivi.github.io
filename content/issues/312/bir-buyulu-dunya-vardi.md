@@ -41,7 +41,10 @@ glosses:
   şair-i şehîrimizin: şair-i-şehir
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/312/bir-buyulu-dunya-vardi.mp3
+  bytes: 5547765
+  seconds: 925
 text_missing: null
 to_check: []
 sources:

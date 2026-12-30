@@ -45,7 +45,10 @@ glosses:
   âhireti: ahiret
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/315/sefahet.mp3
+  bytes: 6707522
+  seconds: 1118
 text_missing: null
 to_check: []
 sources:

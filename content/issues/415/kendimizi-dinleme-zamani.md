@@ -45,7 +45,10 @@ glosses:
   ülü'l-azmâne: ulül-azm
 first_published_in: 250
 republished_in: []
-audio: null
+audio:
+  file: ses-1/415/kendimizi-dinleme-zamani.mp3
+  bytes: 7014835
+  seconds: 1169
 text_missing: null
 to_check: []
 sources:

@@ -41,7 +41,10 @@ glosses:
   vuslat: vuslat
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/310/bir-bakis-acisi.mp3
+  bytes: 4997102
+  seconds: 833
 text_missing: null
 to_check: []
 sources:

@@ -48,7 +48,9 @@ glosses:
   şevk: şevk
 first_published_in: 250
 republished_in: []
-audio: null
+audio:
+  link: https://soundcloud.com/sizintidergisi/orta-sayfa
+  seconds: 956
 text_missing: null
 to_check: []
 sources:

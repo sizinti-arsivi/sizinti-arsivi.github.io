@@ -34,7 +34,10 @@ glosses:
   âlemindeki: alem
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/378/ustun-ozellikleriyle-yun.mp3
+  bytes: 4279126
+  seconds: 713
 text_missing: null
 to_check: []
 sources:

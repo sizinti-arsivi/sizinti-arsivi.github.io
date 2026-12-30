@@ -29,7 +29,9 @@ glosses:
   vârislerine: varis
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  link: https://soundcloud.com/sizintidergisi/sut-dislerine-iyi-bakalim
+  seconds: 400
 text_missing: null
 to_check: []
 sources:

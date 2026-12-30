@@ -51,7 +51,10 @@ glosses:
   âlemşümul: alemşümul
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/378/islam-ruhu.mp3
+  bytes: 7685285
+  seconds: 1281
 text_missing: null
 to_check: []
 sources:

@@ -35,7 +35,10 @@ glosses:
   şümullü: şümullü
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/408/ortak-ata-mi-ortagi-olmayan-yaratici-mi.mp3
+  bytes: 4558794
+  seconds: 760
 text_missing: null
 to_check:
 - 'title case and comma fixed: check the printed title'

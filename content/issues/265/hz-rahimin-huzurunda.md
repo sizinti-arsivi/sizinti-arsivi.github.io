@@ -45,7 +45,10 @@ glosses:
   şeb-i yeldaya: şeb-i-yelda
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/265/hz-rahimin-huzurunda.mp3
+  bytes: 5466544
+  seconds: 911
 text_missing: null
 to_check: []
 sources:

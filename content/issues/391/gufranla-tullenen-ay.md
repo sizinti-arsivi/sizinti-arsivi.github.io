@@ -41,7 +41,10 @@ glosses:
   zemzemesi: zemzeme
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/391/gufranla-tullenen-ay.mp3
+  bytes: 4591311
+  seconds: 765
 text_missing: null
 to_check: []
 sources:

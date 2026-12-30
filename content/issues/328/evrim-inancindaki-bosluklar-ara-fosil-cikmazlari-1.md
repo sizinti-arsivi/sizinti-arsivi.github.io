@@ -40,7 +40,10 @@ glosses:
   zigotunda: zigot
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/328/evrim-inancindaki-bosluklar-ara-fosil-cikmazlari-1.mp3
+  bytes: 4497316
+  seconds: 749
 text_missing: null
 to_check: []
 sources:

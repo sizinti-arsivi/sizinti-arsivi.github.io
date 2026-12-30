@@ -45,7 +45,10 @@ glosses:
 first_published_in: null
 republished_in:
 - 398
-audio: null
+audio:
+  file: ses-1/248/insani-sevmek.mp3
+  bytes: 5205753
+  seconds: 868
 text_missing: null
 to_check: []
 sources:

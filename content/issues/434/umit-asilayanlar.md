@@ -30,7 +30,10 @@ glosses:
   yakaza: yakaza
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/434/umit-asilayanlar.mp3
+  bytes: 3187165
+  seconds: 531
 text_missing: null
 to_check: []
 sources:

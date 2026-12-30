@@ -47,7 +47,10 @@ glosses:
   ülfetlerin: ülfet
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/264/bir-kere-daha-bayram.mp3
+  bytes: 6347822
+  seconds: 1058
 text_missing: null
 to_check: []
 sources:

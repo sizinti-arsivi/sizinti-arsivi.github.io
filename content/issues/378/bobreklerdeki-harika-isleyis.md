@@ -38,7 +38,10 @@ glosses:
   venül: venül
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/378/bobreklerdeki-harika-isleyis.mp3
+  bytes: 4204106
+  seconds: 701
 text_missing: null
 to_check: []
 sources:

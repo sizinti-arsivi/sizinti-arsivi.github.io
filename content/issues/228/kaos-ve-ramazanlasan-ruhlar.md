@@ -48,7 +48,10 @@ glosses:
   şeb-i arûsu: şeb-i-arus
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/228/kaos-ve-ramazanlasan-ruhlar.mp3
+  bytes: 5280934
+  seconds: 880
 text_missing: null
 to_check: []
 sources:

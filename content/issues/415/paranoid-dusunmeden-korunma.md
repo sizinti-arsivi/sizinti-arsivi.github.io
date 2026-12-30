@@ -44,7 +44,10 @@ glosses:
   zikir: zikir
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/415/paranoid-dusunmeden-korunma.mp3
+  bytes: 4035480
+  seconds: 672
 text_missing: null
 to_check: []
 sources:

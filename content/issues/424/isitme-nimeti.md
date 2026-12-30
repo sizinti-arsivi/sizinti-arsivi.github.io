@@ -39,7 +39,10 @@ glosses:
   şemsiye: şems
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/424/isitme-nimeti.mp3
+  bytes: 4126905
+  seconds: 688
 text_missing: null
 to_check: []
 sources:

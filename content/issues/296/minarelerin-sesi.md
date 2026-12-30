@@ -51,7 +51,10 @@ glosses:
   Şehbal: şehbal
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/296/minarelerin-sesi.mp3
+  bytes: 8011594
+  seconds: 1335
 text_missing: null
 to_check: []
 sources:

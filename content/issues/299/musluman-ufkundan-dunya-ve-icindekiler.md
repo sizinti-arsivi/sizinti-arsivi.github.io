@@ -51,7 +51,10 @@ glosses:
   zayi: zayi
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/299/musluman-ufkundan-dunya-ve-icindekiler.mp3
+  bytes: 7716133
+  seconds: 1286
 text_missing: null
 to_check: []
 sources:

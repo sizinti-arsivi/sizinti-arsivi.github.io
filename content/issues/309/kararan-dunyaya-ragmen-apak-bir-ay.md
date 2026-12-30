@@ -46,7 +46,10 @@ first_published_in: null
 republished_in:
 - 332
 - 379
-audio: null
+audio:
+  file: ses-1/309/kararan-dunyaya-ragmen-apak-bir-ay.mp3
+  bytes: 5525166
+  seconds: 921
 text_missing: null
 to_check: []
 sources:

@@ -45,7 +45,10 @@ glosses:
   şirke: şirk
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/293/allah-sevgisi.mp3
+  bytes: 13542199
+  seconds: 2257
 text_missing: null
 to_check: []
 sources:

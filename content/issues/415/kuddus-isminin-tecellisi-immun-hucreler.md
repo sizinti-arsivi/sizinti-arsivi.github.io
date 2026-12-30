@@ -38,7 +38,10 @@ glosses:
   trombositlerdir: trombosit
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/415/kuddus-isminin-tecellisi-immun-hucreler.mp3
+  bytes: 3669735
+  seconds: 611
 text_missing: null
 to_check: []
 sources:

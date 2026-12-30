@@ -52,7 +52,10 @@ glosses:
 first_published_in: null
 republished_in:
 - 358
-audio: null
+audio:
+  file: ses-1/268/inanan-sarsilsa-da-devrilmez.mp3
+  bytes: 7685592
+  seconds: 1281
 text_missing: null
 to_check: []
 sources:

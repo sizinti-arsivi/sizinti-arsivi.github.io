@@ -29,7 +29,9 @@ glosses:
   trigliserit: trigliserit
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  link: https://soundcloud.com/sizintidergisi/saglik-bilim-teknoloji-1
+  seconds: 337
 text_missing: null
 to_check: []
 sources:

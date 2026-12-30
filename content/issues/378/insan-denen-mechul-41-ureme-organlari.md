@@ -36,7 +36,10 @@ glosses:
   ürik asit: ürik-asit
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/378/insan-denen-mechul-41-ureme-organlari.mp3
+  bytes: 3941319
+  seconds: 657
 text_missing: null
 to_check: []
 sources:

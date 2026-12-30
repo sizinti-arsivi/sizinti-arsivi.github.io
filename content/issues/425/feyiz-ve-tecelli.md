@@ -50,7 +50,10 @@ glosses:
   zevk-i ruhanîye: zevk-i-ruhani
 first_published_in: 218
 republished_in: []
-audio: null
+audio:
+  file: ses-1/425/feyiz-ve-tecelli.mp3
+  bytes: 7900283
+  seconds: 1317
 text_missing: null
 to_check: []
 sources:

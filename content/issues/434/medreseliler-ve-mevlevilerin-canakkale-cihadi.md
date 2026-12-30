@@ -44,7 +44,10 @@ glosses:
   şahadete: şahadet
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/434/medreseliler-ve-mevlevilerin-canakkale-cihadi.mp3
+  bytes: 4463897
+  seconds: 743
 text_missing: null
 to_check: []
 sources:

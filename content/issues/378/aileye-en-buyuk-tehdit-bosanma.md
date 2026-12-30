@@ -46,7 +46,10 @@ glosses:
   şöhret: şöhret
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/378/aileye-en-buyuk-tehdit-bosanma.mp3
+  bytes: 6685948
+  seconds: 1114
 text_missing: null
 to_check: []
 sources:

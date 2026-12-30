@@ -47,7 +47,10 @@ glosses:
   şevk: şevk
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/378/arif-tekmile.mp3
+  bytes: 4598936
+  seconds: 766
 text_missing: null
 to_check: []
 sources:

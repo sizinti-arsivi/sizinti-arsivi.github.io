@@ -36,7 +36,9 @@ glosses:
   refleksiyle: refleks
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  link: https://soundcloud.com/sizintidergisi/ari-zehrindeki-sifa
+  seconds: 554
 text_missing: null
 to_check: []
 sources:

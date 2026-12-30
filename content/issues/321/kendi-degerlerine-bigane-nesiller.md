@@ -39,7 +39,10 @@ glosses:
   Şeref-i Nev-i İnsan: şeref-i-nev-i-insan
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/321/kendi-degerlerine-bigane-nesiller.mp3
+  bytes: 3771389
+  seconds: 628
 text_missing: null
 to_check: []
 sources:

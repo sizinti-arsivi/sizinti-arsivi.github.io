@@ -33,7 +33,10 @@ glosses:
   müteşekkil: müteşekkil
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/415/revanin-fethi-8-agustos-1633.mp3
+  bytes: 1818603
+  seconds: 303
 text_missing: null
 to_check: []
 sources:

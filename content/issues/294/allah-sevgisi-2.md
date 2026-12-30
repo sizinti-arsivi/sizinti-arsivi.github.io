@@ -51,7 +51,10 @@ glosses:
   şiarıdır: şiar
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/294/allah-sevgisi-2.mp3
+  bytes: 13542203
+  seconds: 2257
 text_missing: null
 to_check: []
 sources:

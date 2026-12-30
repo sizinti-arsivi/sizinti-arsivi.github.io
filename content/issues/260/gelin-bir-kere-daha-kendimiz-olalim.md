@@ -42,7 +42,10 @@ glosses:
   vetire: vetire
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/260/gelin-bir-kere-daha-kendimiz-olalim.mp3
+  bytes: 5226078
+  seconds: 871
 text_missing: null
 to_check: []
 sources:

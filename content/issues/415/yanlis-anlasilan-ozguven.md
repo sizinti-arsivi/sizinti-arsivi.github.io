@@ -49,7 +49,10 @@ glosses:
   şirke: şirk
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/415/yanlis-anlasilan-ozguven.mp3
+  bytes: 5933832
+  seconds: 988
 text_missing: null
 to_check: []
 sources:

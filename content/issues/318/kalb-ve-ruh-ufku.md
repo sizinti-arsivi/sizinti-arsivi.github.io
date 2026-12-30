@@ -50,7 +50,10 @@ glosses:
   âhiri: ahir
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/318/kalb-ve-ruh-ufku.mp3
+  bytes: 8404714
+  seconds: 1401
 text_missing: null
 to_check: []
 sources:

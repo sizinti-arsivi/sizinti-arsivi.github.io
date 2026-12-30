@@ -43,7 +43,10 @@ glosses:
   vetiresinin: vetire
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/425/yaratilista-matematik-ve-geometri-2.mp3
+  bytes: 5327602
+  seconds: 888
 text_missing: null
 to_check: []
 sources:

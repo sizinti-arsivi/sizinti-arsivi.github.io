@@ -32,7 +32,10 @@ glosses:
   zaviye: zaviye
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/378/ilim-ve-hosgoru-ile-bezenen-bir-selcuklu-beyligi-artuklular.mp3
+  bytes: 3564348
+  seconds: 594
 text_missing: null
 to_check: []
 sources:

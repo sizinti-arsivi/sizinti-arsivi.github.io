@@ -48,7 +48,10 @@ glosses:
   İhtidâ: ihtida
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/408/muhtesem-bir-devletin-mimari-osman-gazi.mp3
+  bytes: 4785300
+  seconds: 797
 text_missing: null
 to_check: []
 sources:

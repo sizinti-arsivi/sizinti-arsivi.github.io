@@ -46,7 +46,10 @@ glosses:
   âyet-i kerîmeler: ayet-i-kerime
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/425/bir-valide-sultan-eseri-yeni-cami-kulliyesi.mp3
+  bytes: 4631511
+  seconds: 772
 text_missing: null
 to_check: []
 sources:

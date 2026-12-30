@@ -51,7 +51,10 @@ glosses:
   çerağı: çerağ
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/434/ve-gaybin-son-habercisi.mp3
+  bytes: 14032534
+  seconds: 2338
 text_missing: null
 to_check: []
 sources:

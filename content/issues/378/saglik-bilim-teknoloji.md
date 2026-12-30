@@ -27,7 +27,10 @@ glosses:
   muhtevası: muhteva
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/378/saglik-bilim-teknoloji.mp3
+  bytes: 2254050
+  seconds: 376
 text_missing: null
 to_check: []
 sources:

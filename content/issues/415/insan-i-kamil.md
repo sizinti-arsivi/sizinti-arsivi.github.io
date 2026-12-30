@@ -50,7 +50,10 @@ glosses:
   şuûnât-ı zâtiyesinin: şuunat-ı-zatiye
 first_published_in: 255
 republished_in: []
-audio: null
+audio:
+  file: ses-1/415/insan-i-kamil.mp3
+  bytes: 8939674
+  seconds: 1489
 text_missing: null
 to_check: []
 sources:

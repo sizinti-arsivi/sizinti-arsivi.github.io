@@ -50,7 +50,10 @@ glosses:
   şevk: şevk
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/263/herseye-ragmen-bizdeki-ramazanlar.mp3
+  bytes: 6120749
+  seconds: 1020
 text_missing: null
 to_check: []
 sources:

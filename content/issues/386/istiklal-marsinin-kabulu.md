@@ -27,7 +27,9 @@ glosses:
   İtilâf Devletleri: itilaf-devletleri
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  link: https://soundcloud.com/sizintidergisi/istiklal-marsinin-kabulu
+  seconds: 301
 text_missing: null
 to_check: []
 sources:

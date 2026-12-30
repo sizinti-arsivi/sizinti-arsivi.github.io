@@ -34,7 +34,10 @@ glosses:
   şiar: şiar
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/425/su.mp3
+  bytes: 1787036
+  seconds: 298
 text_missing: null
 to_check: []
 sources:

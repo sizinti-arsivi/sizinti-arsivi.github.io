@@ -51,7 +51,10 @@ glosses:
   İbn Sina'ya: ibn-i-sina
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/305/ilim-ve-arastirma-aski.mp3
+  bytes: 6701637
+  seconds: 1117
 text_missing: null
 to_check: []
 sources:

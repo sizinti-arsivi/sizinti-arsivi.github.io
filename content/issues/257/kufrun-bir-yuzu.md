@@ -46,7 +46,10 @@ glosses:
   tuğyan: tuğyan
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/257/kufrun-bir-yuzu.mp3
+  bytes: 5795437
+  seconds: 966
 text_missing: null
 to_check: []
 sources:

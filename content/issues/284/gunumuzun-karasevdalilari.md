@@ -52,7 +52,10 @@ glosses:
 first_published_in: null
 republished_in:
 - 396
-audio: null
+audio:
+  file: ses-1/284/gunumuzun-karasevdalilari.mp3
+  bytes: 10777849
+  seconds: 1796
 text_missing: null
 to_check: []
 sources:

@@ -29,7 +29,10 @@ glosses:
   şefkat: şefkat
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/415/beyindeki-harika-koordinasyon.mp3
+  bytes: 3874343
+  seconds: 645
 text_missing: null
 to_check: []
 sources:

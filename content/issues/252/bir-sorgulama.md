@@ -51,7 +51,10 @@ glosses:
   şecerenin: şecere
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/252/bir-sorgulama.mp3
+  bytes: 9644119
+  seconds: 1607
 text_missing: null
 to_check: []
 sources:

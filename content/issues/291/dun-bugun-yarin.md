@@ -48,7 +48,10 @@ glosses:
   varidatının: varidat
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/291/dun-bugun-yarin.mp3
+  bytes: 6478716
+  seconds: 1080
 text_missing: null
 to_check: []
 sources:

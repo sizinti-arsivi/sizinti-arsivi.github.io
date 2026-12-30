@@ -49,7 +49,10 @@ first_published_in: null
 republished_in:
 - 331
 - 360
-audio: null
+audio:
+  file: ses-1/317/zulum.mp3
+  bytes: 6234048
+  seconds: 1039
 text_missing: null
 to_check: []
 sources:

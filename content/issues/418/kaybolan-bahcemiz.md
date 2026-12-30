@@ -39,7 +39,9 @@ glosses:
   İbn Sina'ya: ibn-i-sina
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  link: https://soundcloud.com/sizintidergisi/kaybolan-bahcemiz
+  seconds: 725
 text_missing: null
 to_check: []
 sources:

@@ -51,7 +51,10 @@ glosses:
   şifahaneler: şifahane
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/266/mabedlerin-buyulu-dunyasi-veya-mabed-medeniyeti.mp3
+  bytes: 7866478
+  seconds: 1311
 text_missing: null
 to_check: []
 sources:

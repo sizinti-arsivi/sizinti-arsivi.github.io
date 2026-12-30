@@ -46,7 +46,10 @@ glosses:
   şefkat: şefkat
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/408/galile-davasi.mp3
+  bytes: 6488072
+  seconds: 1081
 text_missing: null
 to_check: []
 sources:

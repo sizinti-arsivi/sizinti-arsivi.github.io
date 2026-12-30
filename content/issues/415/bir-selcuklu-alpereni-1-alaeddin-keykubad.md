@@ -42,7 +42,10 @@ glosses:
   şöhret: şöhret
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/415/bir-selcuklu-alpereni-1-alaeddin-keykubad.mp3
+  bytes: 4164952
+  seconds: 694
 text_missing: null
 to_check: []
 sources:

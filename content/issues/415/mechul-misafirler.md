@@ -27,7 +27,10 @@ glosses:
   şevkle: şevk
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/415/mechul-misafirler.mp3
+  bytes: 4650204
+  seconds: 774
 text_missing: null
 to_check: []
 sources:

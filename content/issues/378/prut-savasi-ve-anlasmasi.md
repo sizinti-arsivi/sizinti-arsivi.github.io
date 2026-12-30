@@ -28,7 +28,10 @@ glosses:
   tabyalara: tabya
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/378/prut-savasi-ve-anlasmasi.mp3
+  bytes: 2191126
+  seconds: 365
 text_missing: null
 to_check: []
 sources:

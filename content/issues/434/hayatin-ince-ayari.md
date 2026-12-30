@@ -37,7 +37,10 @@ glosses:
   tecelli: tecelli
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/434/hayatin-ince-ayari.mp3
+  bytes: 2664735
+  seconds: 444
 text_missing: null
 to_check: []
 sources:

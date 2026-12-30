@@ -39,7 +39,10 @@ glosses:
   İttihat: ittihat
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/434/talat-pasanin-oldurulmesi-15-mart-1921.mp3
+  bytes: 3974584
+  seconds: 662
 text_missing: null
 to_check: []
 sources:

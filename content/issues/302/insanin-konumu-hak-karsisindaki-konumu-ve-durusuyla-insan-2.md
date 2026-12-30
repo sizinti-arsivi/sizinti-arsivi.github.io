@@ -41,7 +41,10 @@ glosses:
   şakî: şaki
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/302/insanin-konumu-hak-karsisindaki-konumu-ve-durusuyla-insan-2.mp3
+  bytes: 5102848
+  seconds: 850
 text_missing: null
 to_check: []
 sources:

@@ -36,7 +36,10 @@ glosses:
   Ömer Hayyam: ömer-hayyam
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/322/kendi-kultur-dunyamiz.mp3
+  bytes: 2837107
+  seconds: 473
 text_missing: null
 to_check: []
 sources:

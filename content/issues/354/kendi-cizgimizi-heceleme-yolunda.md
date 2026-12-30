@@ -37,7 +37,10 @@ glosses:
   şeb-i arus: şeb-i-arus
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/354/kendi-cizgimizi-heceleme-yolunda.mp3
+  bytes: 4503339
+  seconds: 750
 text_missing: null
 to_check: []
 sources:

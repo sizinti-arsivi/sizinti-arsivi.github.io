@@ -37,7 +37,10 @@ glosses:
   âkıbetini: akıbet
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/327/gafletle-gecen-yillar.mp3
+  bytes: 3959153
+  seconds: 660
 text_missing: null
 to_check: []
 sources:

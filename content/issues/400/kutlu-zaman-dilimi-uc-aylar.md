@@ -49,7 +49,10 @@ glosses:
   şehrâyinden: şehrayin
 first_published_in: 181
 republished_in: []
-audio: null
+audio:
+  file: ses-1/400/kutlu-zaman-dilimi-uc-aylar.mp3
+  bytes: 7270151
+  seconds: 1212
 text_missing: null
 to_check: []
 sources:

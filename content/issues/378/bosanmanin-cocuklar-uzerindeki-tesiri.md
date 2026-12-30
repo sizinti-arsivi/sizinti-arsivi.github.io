@@ -23,7 +23,10 @@ glosses:
   müessesedir: müesses
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/378/bosanmanin-cocuklar-uzerindeki-tesiri.mp3
+  bytes: 2189267
+  seconds: 365
 text_missing: null
 to_check: []
 sources:

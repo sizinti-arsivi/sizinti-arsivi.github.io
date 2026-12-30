@@ -41,7 +41,10 @@ glosses:
   zâhir: zahir
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/328/allah-karsisindaki-durusuyla-mumin.mp3
+  bytes: 4645761
+  seconds: 774
 text_missing: null
 to_check: []
 sources:

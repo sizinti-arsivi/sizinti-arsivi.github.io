@@ -45,7 +45,10 @@ glosses:
 first_published_in: null
 republished_in:
 - 390
-audio: null
+audio:
+  file: ses-1/259/bir-gonul-insani-portresi.mp3
+  bytes: 4771463
+  seconds: 795
 text_missing: null
 to_check: []
 sources:

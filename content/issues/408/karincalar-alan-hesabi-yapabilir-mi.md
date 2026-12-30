@@ -33,7 +33,10 @@ glosses:
   âlemindeki: alem
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/408/karincalar-alan-hesabi-yapabilir-mi.mp3
+  bytes: 4181073
+  seconds: 697
 text_missing: null
 to_check: []
 sources:

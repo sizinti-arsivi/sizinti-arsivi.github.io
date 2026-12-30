@@ -43,7 +43,10 @@ glosses:
   şirazeden: şiraze
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/319/kibir.mp3
+  bytes: 5708447
+  seconds: 951
 text_missing: null
 to_check: []
 sources:

@@ -41,7 +41,10 @@ glosses:
   şumûl: şumul
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/140/mescid-i-aksa.mp3
+  bytes: 4932871
+  seconds: 822
 text_missing: null
 to_check: []
 sources:

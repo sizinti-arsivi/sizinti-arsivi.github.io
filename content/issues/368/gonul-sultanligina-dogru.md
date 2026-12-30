@@ -50,7 +50,10 @@ glosses:
   tâli: tali
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/368/gonul-sultanligina-dogru.mp3
+  bytes: 6615672
+  seconds: 1102
 text_missing: null
 to_check: []
 sources:

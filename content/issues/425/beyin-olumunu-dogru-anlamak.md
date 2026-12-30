@@ -40,7 +40,10 @@ glosses:
   ultrasonografide: ultrasonografi
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/425/beyin-olumunu-dogru-anlamak.mp3
+  bytes: 4374602
+  seconds: 729
 text_missing: null
 to_check: []
 sources:

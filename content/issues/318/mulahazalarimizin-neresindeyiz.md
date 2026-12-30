@@ -50,7 +50,10 @@ glosses:
   zilletinden: zillet
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/318/mulahazalarimizin-neresindeyiz.mp3
+  bytes: 9314526
+  seconds: 1552
 text_missing: null
 to_check: []
 sources:

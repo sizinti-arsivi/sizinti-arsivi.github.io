@@ -46,7 +46,10 @@ first_published_in: null
 republished_in:
 - 373
 - 423
-audio: null
+audio:
+  file: ses-1/329/belki-bir-gun-biz-de-dirilecegiz.mp3
+  bytes: 4855852
+  seconds: 809
 text_missing: null
 to_check: []
 sources:

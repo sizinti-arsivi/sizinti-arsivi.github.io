@@ -39,7 +39,10 @@ glosses:
 first_published_in: null
 republished_in:
 - 376
-audio: null
+audio:
+  file: ses-1/285/eskimeyen-milli-ruh.mp3
+  bytes: 4731133
+  seconds: 788
 text_missing: null
 to_check: []
 sources:

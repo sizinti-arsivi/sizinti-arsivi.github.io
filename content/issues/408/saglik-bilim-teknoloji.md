@@ -23,7 +23,10 @@ glosses:
   müspet: müspet
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/408/saglik-bilim-teknoloji.mp3
+  bytes: 1937106
+  seconds: 323
 text_missing: null
 to_check: []
 sources:

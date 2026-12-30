@@ -50,7 +50,10 @@ glosses:
   Şahid-i Ezeli: şahid-i-ezeli
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/254/olumun-oteki-yuzu.mp3
+  bytes: 5122529
+  seconds: 854
 text_missing: null
 to_check: []
 sources:

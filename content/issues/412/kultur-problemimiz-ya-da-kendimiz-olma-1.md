@@ -50,7 +50,10 @@ glosses:
   İstikbal: istikbal
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/412/kultur-problemimiz-ya-da-kendimiz-olma-1.mp3
+  bytes: 5742758
+  seconds: 957
 text_missing: null
 to_check: []
 sources:

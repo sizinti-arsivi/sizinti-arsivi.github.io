@@ -47,7 +47,10 @@ glosses:
 first_published_in: null
 republished_in:
 - 415
-audio: null
+audio:
+  file: ses-1/250/kendimizi-dinleme-zamani.mp3
+  bytes: 9966979
+  seconds: 1661
 text_missing: null
 to_check: []
 sources:

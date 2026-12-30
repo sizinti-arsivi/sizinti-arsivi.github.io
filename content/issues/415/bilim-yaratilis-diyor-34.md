@@ -36,7 +36,10 @@ glosses:
   İndirgenemez: indirgenemez
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/415/bilim-yaratilis-diyor-34.mp3
+  bytes: 7194553
+  seconds: 1198
 text_missing: null
 to_check: []
 sources:

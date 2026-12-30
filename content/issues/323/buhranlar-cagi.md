@@ -40,7 +40,10 @@ glosses:
   Âkif: akif
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/323/buhranlar-cagi.mp3
+  bytes: 5126987
+  seconds: 854
 text_missing: null
 to_check: []
 sources:

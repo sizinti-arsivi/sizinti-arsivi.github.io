@@ -36,7 +36,10 @@ glosses:
   şehrâyin: şehrayin
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/351/hayali-cihan-deger.mp3
+  bytes: 4588717
+  seconds: 765
 text_missing: null
 to_check: []
 sources:

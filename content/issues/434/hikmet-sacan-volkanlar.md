@@ -37,7 +37,10 @@ glosses:
   tedricen: tedricen
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/434/hikmet-sacan-volkanlar.mp3
+  bytes: 5345009
+  seconds: 890
 text_missing: null
 to_check: []
 sources:

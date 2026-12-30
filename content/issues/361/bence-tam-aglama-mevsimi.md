@@ -51,7 +51,10 @@ glosses:
   âgâh: agah
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/361/bence-tam-aglama-mevsimi.mp3
+  bytes: 10414963
+  seconds: 1736
 text_missing: null
 to_check: []
 sources:

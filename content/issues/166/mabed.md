@@ -40,7 +40,10 @@ glosses:
   üslup: üslup
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/166/mabed.mp3
+  bytes: 4025953
+  seconds: 671
 text_missing: null
 to_check: []
 sources:

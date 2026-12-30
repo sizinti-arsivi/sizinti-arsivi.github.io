@@ -35,7 +35,10 @@ glosses:
   îtimaddan: itimad
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/192/inanan-gonuller.mp3
+  bytes: 3001116
+  seconds: 501
 text_missing: null
 to_check: []
 sources:

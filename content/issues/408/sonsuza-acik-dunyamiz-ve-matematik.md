@@ -42,7 +42,10 @@ glosses:
   âlemde: alem
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/408/sonsuza-acik-dunyamiz-ve-matematik.mp3
+  bytes: 4701056
+  seconds: 783
 text_missing: null
 to_check: []
 sources:

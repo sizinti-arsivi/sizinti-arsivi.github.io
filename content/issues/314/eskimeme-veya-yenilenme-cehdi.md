@@ -39,7 +39,10 @@ glosses:
 first_published_in: null
 republished_in:
 - 411
-audio: null
+audio:
+  file: ses-1/314/eskimeme-veya-yenilenme-cehdi.mp3
+  bytes: 6039527
+  seconds: 1006
 text_missing: null
 to_check: []
 sources:

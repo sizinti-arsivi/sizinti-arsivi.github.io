@@ -23,7 +23,10 @@ glosses:
   yarıiletkenler: yarıiletken
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/415/saglik-bilim-teknoloji.mp3
+  bytes: 2470914
+  seconds: 411
 text_missing: null
 to_check: []
 sources:

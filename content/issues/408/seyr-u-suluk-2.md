@@ -50,7 +50,10 @@ glosses:
   İhlâs: ihlas
 first_published_in: 243
 republished_in: []
-audio: null
+audio:
+  file: ses-1/408/seyr-u-suluk-2.mp3
+  bytes: 8318746
+  seconds: 1386
 text_missing: null
 to_check: []
 sources:

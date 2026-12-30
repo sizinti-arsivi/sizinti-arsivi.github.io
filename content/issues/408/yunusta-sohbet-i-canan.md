@@ -44,7 +44,10 @@ glosses:
   Şeyda: şeyda
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/408/yunusta-sohbet-i-canan.mp3
+  bytes: 4586273
+  seconds: 764
 text_missing: null
 to_check: []
 sources:

@@ -35,7 +35,9 @@ glosses:
   İbn-i Mâce: ibn-i-mace
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  link: https://soundcloud.com/sizintidergisi/gulun-baskenti-ve-ilim-sehri
+  seconds: 530
 text_missing: null
 to_check: []
 sources:

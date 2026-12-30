@@ -51,7 +51,10 @@ glosses:
   İbni Haldun: ibn-i-haldun
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/425/osmanlinin-yikilisina-farkli-bir-bakis.mp3
+  bytes: 5554843
+  seconds: 926
 text_missing: null
 to_check: []
 sources:

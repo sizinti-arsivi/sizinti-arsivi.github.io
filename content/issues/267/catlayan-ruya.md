@@ -52,7 +52,10 @@ glosses:
 first_published_in: null
 republished_in:
 - 442
-audio: null
+audio:
+  file: ses-1/267/catlayan-ruya.mp3
+  bytes: 7572969
+  seconds: 1262
 text_missing: null
 to_check: []
 sources:

@@ -36,7 +36,10 @@ glosses:
   zehâbına: zehab
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/42/imtihan.mp3
+  bytes: 2661121
+  seconds: 443
 text_missing: null
 to_check: []
 sources:

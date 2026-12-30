@@ -30,7 +30,10 @@ glosses:
   zigotun: zigot
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/433/buyuk-vazifeler-ustlenen-tuycukler.mp3
+  bytes: 2247873
+  seconds: 375
 text_missing: null
 to_check: []
 sources:

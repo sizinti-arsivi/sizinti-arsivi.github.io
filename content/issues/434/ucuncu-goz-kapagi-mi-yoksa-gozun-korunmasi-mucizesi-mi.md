@@ -37,7 +37,10 @@ glosses:
   morfolojik: morfolojik
 first_published_in: null
 republished_in: []
-audio: null
+audio:
+  file: ses-1/434/ucuncu-goz-kapagi-mi-yoksa-gozun-korunmasi-mucizesi-mi.mp3
+  bytes: 3116941
+  seconds: 519
 text_missing: null
 to_check: []
 sources:
