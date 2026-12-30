@@ -102,6 +102,11 @@ def restore_letters(html: str, rule: dict) -> tuple[str, int]:
             count += n
         return text
 
+    if starts := rule.get("stray_opening"):
+        lead = re.search(r'<p class="lead">"', html)
+        if lead and re.sub(r"<[^>]*>", "", html[lead.end() :]).startswith(tuple(starts)):
+            html = html[: lead.end() - 1] + html[lead.end() :]
+            count += 1
     parts = re.split(r"(<[^>]*>)", html)  # odd parts are tags
     return "".join(part if i % 2 else repair(part) for i, part in enumerate(parts)), count
 

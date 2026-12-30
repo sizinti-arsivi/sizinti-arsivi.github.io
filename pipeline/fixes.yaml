@@ -142,6 +142,7 @@ categories:
 #                 semicolons ("A&M;"), number_dashes ("1587?1629"), apostrophes ("Allah?ın")
 #   quote_letter  what a " stands for in the listed words (any letter case), except in the `keep` phrases,
 #                 where the same word ends in a real quotation mark
+#   stray_opening the words after a " that opens an article and never closes: the " is removed
 damaged_letters:
   - issues: [257]
     reason: "Mac text read as Windows text, on the CD and in the EPUB: every \"î\" became a quotation mark, \"Â\" became \"å\", \"…\" became \"É\""
@@ -379,6 +380,30 @@ damaged_letters:
     reason: '"fi" ligature (search didn''t find these words)'
     letters:
       'ﬁ': 'fi'
+  - issues: [359, 360, 361]
+    reason: 'Stray quotation mark in front of the article: never closed, and not in print (359 and 360 compared with their PDFs; 361 has none, same pattern). Approved by the project owner, 2026-12-30'
+    stray_opening:
+      # 359
+      - 'Kâinat kitabı daha fazla'
+      - 'İmanlarımız ve ümitlerimizle'
+      - 'Bir an gözlerimizi kapatıp'
+      - 'Tasfiye cihazı böbrekler'
+      - '‘Aromaterapi'
+      # 360; two open with a real quotation, whose mark was doubled
+      - 'Adalet mülkün temeli'
+      - 'Canlıların hücrelerine'
+      - 'Kanın bir ömür boyu'
+      - 'Zamanı kolayca kavrayamasak'
+      - '"Bir zaman, Hazret-i Gavs'
+      - '"İnsanın fıtratında'
+      - 'Vücuttaki suyun ve tuzların'
+      - 'Sert Kabuklu Yemişler'
+      # 361
+      - 'Onu ilk, annemin'
+      - 'İnsanoğlunun ancak zaman'
+      - 'Hayat hikâyemi anlatmaya'
+      - 'Çay ve yemek için'
+      - 'Edebiyatla din arasında'
 
 cds:
   cd-21-25:
@@ -638,6 +663,11 @@ epubs:
       769: {title: "Bir Moleküle Pek Çok Vazife: PROSTAGLANDİNLER", reason: "Title typo (A); the text: \"prostaglandin\""}  # issue 359
   epub-2009-2013:
     articles:
+      18: {check: "a quotation mark in front of the first word was removed as stray: check that print has none", reason: "Stray quotation mark"}  # issue 361
+      19: {check: "a quotation mark in front of the first word was removed as stray: check that print has none", reason: "Stray quotation mark"}  # issue 361
+      22: {check: "a quotation mark in front of the first word was removed as stray: check that print has none", reason: "Stray quotation mark"}  # issue 361
+      23: {check: "a quotation mark in front of the first word was removed as stray: check that print has none", reason: "Stray quotation mark"}  # issue 361
+      24: {check: "a quotation mark in front of the first word was removed as stray: check that print has none", reason: "Stray quotation mark"}  # issue 361
       79: {title: "Hatt-ı Hümâyun", reason: "Title typo (A); the text: \"hatt-ı hümâyun\""}  # issue 365
       146: {title: "Tûfan Hâdisesinin Fizikî Unsurlarına Bir Yaklaşım", reason: "Title typo (A)"}  # issue 370
       205: {title: "İnsan Denen Meçhul - 37 (Hipofiz Hormonları)", reason: "Title typo (A); the text: \"hipofiz\""}  # issue 374

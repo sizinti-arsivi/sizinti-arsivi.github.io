@@ -159,6 +159,7 @@ Found from a reader's-eye report ("felsef"" in issue 257) and a scan of every un
 | Visible soft hyphens ("yön¬len¬di¬ril") | 137, 371, 430 | removed |
 | "A&M;", "&sid;=4": a semicolon added by the source site | 23 issues, 310–438 | removed |
 | A garbled copy of a phrase in front of the intact one | 391, 397, 400 | garbled copy removed |
+| A stray `"` in front of the article, never closed (in two articles of 360, a real opening quote doubled) | 359 (5 articles), 360 (8), 361 (5) | removed (approved 2026-12-30). The PDFs of 359 and 360 don't have it; 361 has no PDF, so its five are on the to-recover list |
 | Single letters ("Güne§", "v€taarruz", "d?n?") | 24 issues | restored where only one reading is possible |
 
 - In issue 257, "ålu İmran" decodes to "Âlu İmran"; changed to "Âl-i İmran", the magazine's usual form, at the project owner's request.

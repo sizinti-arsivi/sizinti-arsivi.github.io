@@ -201,6 +201,26 @@ def test_damaged_letters_rules_are_scoped():
     assert all(rule["issues"] and rule["reason"] for rule in f.damaged_letters)
 
 
+def test_stray_opening_quote():
+    from sizinti.fixes import restore_letters
+
+    def opened(html):
+        return restore_letters(html, {"stray_opening": ["Kanın bir", '"İnsanın']})
+
+    # the first word may be a gloss; a later quotation of the same words stays
+    assert opened('<p>Sesli Dinle</p><p class="lead">"<span>Kanın</span> bir ömür</p><p>"Kanın bir"</p>') == (
+        '<p>Sesli Dinle</p><p class="lead"><span>Kanın</span> bir ömür</p><p>"Kanın bir"</p>',
+        1,
+    )
+    # a doubled mark keeps the real one
+    assert opened('<p class="lead">""İnsanın fıtratı"</p>') == ('<p class="lead">"İnsanın fıtratı"</p>', 1)
+    # other opening quotations stay
+    assert opened('<p class="lead">"Hayat faaliyettir."</p>') == (
+        '<p class="lead">"Hayat faaliyettir."</p>',
+        0,
+    )
+
+
 def test_author_variants():
     f = Fixes(FIXES)
     for name in ("Vitalii İvanaoviç Şeremet", "Vitalii İvanoviç Şeremet"):
