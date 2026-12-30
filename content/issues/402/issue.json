@@ -8,11 +8,15 @@
     "front": {
       "src": "cover-front.webp",
       "thumb": "cover-front-tn.webp",
-      "width": 100,
-      "height": 140,
-      "note": "thumbnail"
+      "width": 1182,
+      "height": 1654
     },
-    "back": null
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 1182,
+      "height": 1654
+    }
   },
   "articles": [
     "ve-gonuller-rikkatle-carparken",
