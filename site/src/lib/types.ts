@@ -42,7 +42,8 @@ export interface ArticleMeta {
 	glosses: Record<string, string>;
 	first_published_in: number | null;
 	republished_in: number[];
-	audio: string | null;
+	// a reading: our own file (served at /ses-1/, /ses-2/…) or a page on another site, e.g. SoundCloud
+	audio: ({ seconds: number } & ({ file: string; bytes: number } | { link: string })) | null;
 	text_missing: string | null; // why the text is missing (the sources hold another article's text)
 	to_check: string[]; // what to compare with the printed issue (content/reports/to-recover.md)
 	sources: Record<string, string>;

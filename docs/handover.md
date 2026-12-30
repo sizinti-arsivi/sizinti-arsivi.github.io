@@ -10,7 +10,8 @@ The archive is built to be handed to the rights holder, Çağlayan dergisi. Ever
 | The live site | GitHub Pages of that repository | moves with the repository |
 | Source archives (5 CDs, 8 EPUBs) | private repository `sizinti-arsivi/sources`, as release assets | moves with the organization |
 | Domain (if any) | the registrar account that owns it | the registrar's own transfer or "push" to the new owner's account |
-| Audio (later) | SoundCloud links in `content/` | only links; the SoundCloud accounts belong to whoever uploaded |
+| Recordings the site plays | public repositories `sizinti-arsivi/ses-1` (then `ses-2`…), each with GitHub Pages | move with the organization |
+| 15 readings on SoundCloud | links in `content/` | only links; the account belongs to whoever uploaded |
 
 There are no passwords, API keys or tokens in the repository. Deployment uses GitHub's built-in Actions token.
 
@@ -18,8 +19,8 @@ There are no passwords, API keys or tokens in the repository. Deployment uses Gi
 
 1. **GitHub organization.**
    - Add the new owners to `sizinti-arsivi` as **Owners** (Organization → People → Invite).
-   - Once they've accepted and can see both repositories and the Actions runs, remove the previous owners, or keep them as members if both sides want that.
-   - Alternatively, transfer the two repositories to an organization the new owner already has (Settings → Danger Zone → Transfer). The new organization's site repository must then be renamed to `<their-organization>.github.io`, or given a custom domain (docs/deploy.md).
+   - Once they've accepted and can see all repositories and the Actions runs, remove the previous owners, or keep them as members if both sides want that.
+   - Alternatively, transfer all the repositories to an organization the new owner already has (Settings → Danger Zone → Transfer). The new organization's site repository must then be renamed to `<their-organization>.github.io`, or given a custom domain (docs/deploy.md).
 2. **Domain.** If the site uses a domain, transfer it at the registrar, or register a new one in the new owner's name and set it in Settings → Pages → Custom domain. Old `github.io` links redirect to the custom domain automatically.
 3. **Check.** Have the new owner push a small change (e.g. a word in `README.md`) and watch the Actions run deploy it.
 4. **Knowledge.** Point them to:

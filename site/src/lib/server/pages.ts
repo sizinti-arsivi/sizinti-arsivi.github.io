@@ -1,6 +1,6 @@
 // Page data for issue and article pages, shared by every design. Plain serializable objects.
 import type { Article, Cover, CoverImage, Image, Issue } from '#lib/types.js';
-import { SECTIONS, bylineNote, formatPages, formatSize, formatTitle, imageUrl, pdfUrl } from '#lib/format.js';
+import { SECTIONS, audioUrl, bylineNote, formatPages, formatSize, formatTitle, imageUrl, pdfUrl } from '#lib/format.js';
 import { allArticles, authors, categories, getArticle, getIssue, issueArticles, issueNumbers, volumes } from './content';
 import { renderAphorisms, renderArticle } from './markdown';
 
@@ -27,6 +27,7 @@ export interface ContentsEntry extends Byline {
 	pageEnd: number | null;
 	section: string | null; // display label, e.g. "Başyazı"
 	category: string | null; // display name, e.g. "Tıp"
+	minutes: number | null; // length of the recording, when there is one
 }
 
 export interface IssuePage {
@@ -46,6 +47,7 @@ export interface ArticlePage {
 		textMissing: boolean;
 	};
 	isOlcu: boolean;
+	recording: { src: string; seconds: number } | { link: string } | null;
 	opening: Image | null;
 	html: string;
 	aphorisms: string[] | null; // Ölçü only
@@ -124,8 +126,16 @@ function entry(a: Article): ContentsEntry {
 		page: a.page,
 		pageEnd: a.page_end,
 		section,
-		category: sameAsSection ? null : categoryName
+		category: sameAsSection ? null : categoryName,
+		minutes: a.audio ? Math.max(1, Math.round(a.audio.seconds / 60)) : null
 	};
+}
+
+function recording(a: Article): ArticlePage['recording'] {
+	if (!a.audio) return null;
+	return 'link' in a.audio
+		? { link: a.audio.link }
+		: { src: audioUrl(a.audio.file), seconds: a.audio.seconds };
 }
 
 export function issuePage(number: number): IssuePage | undefined {
@@ -167,6 +177,7 @@ export function articlePage(number: number, slug: string): ArticlePage | undefin
 			textMissing: Boolean(a.text_missing)
 		},
 		isOlcu,
+		recording: recording(a),
 		opening,
 		html,
 		aphorisms: isOlcu ? renderAphorisms(number, a.body) : null,

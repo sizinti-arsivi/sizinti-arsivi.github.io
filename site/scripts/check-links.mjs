@@ -29,6 +29,7 @@ for (const page of pages) {
 	const pageUrl = '/' + relative(root, page).split('\\').join('/').replace(/index\.html$/, '');
 	for (const [, attr, value] of html.matchAll(/\s(href|src)="([^"]*)"/g)) {
 		if (!value || /^(https?:|mailto:|tel:|data:|#|javascript:)/.test(value)) continue;
+		if (/^\/ses-\d+\//.test(value)) continue; // recordings are served by the repositories `ses-1`, `ses-2`…, not by this build
 		const urlPath = value.startsWith('/') ? value : posix.join(posix.dirname(pageUrl + 'x'), value);
 		checked++;
 		if (!existsSync(target(urlPath))) broken.push(`${relative(root, page)}: ${attr}="${value}"`);

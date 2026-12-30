@@ -18,7 +18,13 @@ export default defineConfig({
 			adapter: adapter(),
 			// Root-absolute links ("/sayi/252/"): the site is served at the domain root, and 404.html is
 			// served at whatever path was requested, where relative links would break.
-			paths: { relative: false }
+			paths: { relative: false },
+			// Recordings are served by the repositories `ses-1`, `ses-2`…, so they are missing from this build.
+			prerender: {
+				handleHttpError: ({ path, message }) => {
+					if (!/^\/ses-\d+\//.test(path)) throw new Error(message);
+				}
+			}
 		})
 	]
 });

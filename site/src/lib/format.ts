@@ -18,6 +18,11 @@ export function pdfUrl(file: string): string {
 	return PDF_RELEASE + file;
 }
 
+/** Recordings are not in this repository: the organization's `ses-1` serves them at /ses-1/, `ses-2` at /ses-2/… */
+export function audioUrl(file: string): string {
+	return `/${file}`;
+}
+
 /** 8113093 → "8,1 MB". */
 export function formatSize(bytes: number): string {
 	return `${(bytes / 1e6).toLocaleString('tr', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} MB`;

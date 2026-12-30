@@ -1,10 +1,11 @@
 <script lang="ts">
 	import { href } from '#lib/href.js';
+	import Listen from '#lib/components/Listen.svelte';
 	import { issueLabel } from '#lib/format.js';
 	import type { PageProps } from './$types';
 
 	let { data }: PageProps = $props();
-	let { issue, article, opening, html, aphorisms, prev, next, isOlcu } = $derived(data);
+	let { issue, article, opening, html, aphorisms, prev, next, isOlcu, recording } = $derived(data);
 
 	const no = $derived(String(data.issue.number));
 	const issueHref = $derived(href('/sayi/[no]', { no }));
@@ -54,6 +55,12 @@
 			{/if}
 		</p>
 	</header>
+
+	{#if recording}
+		<div class="listen-wrap" data-pagefind-ignore>
+			<Listen {recording} title={article.title} issue={issue.number} minutes={article.minutes} />
+		</div>
+	{/if}
 
 	{#if isOlcu && aphorisms}
 		<div class="aphorisms">
@@ -173,6 +180,10 @@
 	.meta a:hover {
 		color: var(--red);
 		text-decoration: underline;
+	}
+	/* No box of its own, so the player can stay in view along the whole article. */
+	.listen-wrap {
+		display: contents;
 	}
 	.missing {
 		margin: 2rem 0;

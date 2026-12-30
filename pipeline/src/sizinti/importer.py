@@ -80,6 +80,7 @@ class Gathered:
     supplied: dict[int, list[str]] = field(default_factory=dict)  # print checks the pipeline adds itself
     unmatched: list[str] = field(default_factory=list)  # EPUB articles without a CD match
     pdf: dict | None = None  # the printed issue as a PDF (sources/printed-pdfs.csv)
+    recordings: dict = field(default_factory=dict)  # (issue, article ID) → recording (sources/audio.csv)
     printed: dict = field(default_factory=dict)  # what the printed issue says (`printed` in fixes.yaml)
 
 
@@ -94,6 +95,20 @@ def _printed_pdfs(path: Path) -> dict[int, dict]:
         }
 
 
+@cache
+def _recordings(path: Path) -> dict[tuple[int, int], dict]:
+    """Recordings listed by sources/make_audio.py: (issue, article ID) → a file at /ses-N/, or a link."""
+    if not path.exists():
+        return {}
+    with open(path, encoding="utf-8") as f:
+        return {(int(r["issue"]), int(r["id"])): _recording(r) for r in csv.DictReader(f)}
+
+
+def _recording(r: dict) -> dict:
+    where = {"link": r["link"]} if r["link"] else {"file": r["file"], "bytes": int(r["bytes"])}
+    return where | {"seconds": int(r["seconds"])}
+
+
 def import_issue(number: int, sources: Path, content: Path, fixes_path: Path) -> ImportResult:
     iss, fixes = issue(number), _fixes(fixes_path)
     cd_dir, ep_dir = cd_folder(sources, iss.volume), epub_folder(sources, iss.year)
@@ -105,6 +120,7 @@ def import_issue(number: int, sources: Path, content: Path, fixes_path: Path) ->
     else:
         raise SystemExit(f"No source covers issue {number}.")
     g.pdf = _printed_pdfs(sources.parent / "printed-pdfs.csv").get(number)
+    g.recordings = _recordings(sources.parent / "audio.csv")
     return _write_issue(number, g, content, fixes)
 
 
@@ -350,7 +366,7 @@ def _write_issue(number: int, g: Gathered, content: Path, fixes: Fixes) -> Impor
             "glosses": a.glosses,
             "first_published_in": a.first_published_in,
             "republished_in": a.republished_in,
-            "audio": None,
+            "audio": g.recordings.get((number, a.id)),
             "text_missing": text_missing,  # why the text is missing, when the sources hold another article's
             "to_check": fixes.checks(g.source, a.id) + g.supplied.get(a.id, []),  # against the printed issue
             "sources": a.sources,

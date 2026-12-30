@@ -10,12 +10,12 @@ A static website (every page generated ahead of time), plus a command-line pipel
 - **Search index**: generated from the built pages at build time and queried in the reader's browser.
 - **Hosting**: static file hosting on a CDN.
 - Backend: none. Database: none at runtime.
-- Later: audio as SoundCloud embeds referenced from article content.
+- **Recordings**: MP3 files in separate repositories of the organization (`ses-1`, `ses-2`…), each a small static site of its own on the same address, so they don't count towards this site's size.
 
 ## Communication Patterns
 - Browser ↔ host: plain HTTPS requests for HTML, CSS, images and search index files.
 - Search: runs entirely in the browser, loading small index chunks on demand.
-- External services: none at runtime. SoundCloud players are embedded later.
+- External services: none at runtime. A few articles link to their reading on SoundCloud.
 
 ## Data Flow
 - Source CD (`sizinti.mdb` + `resimler/`) + `fixes.yaml` → **pipeline** → `content/` (committed to git)

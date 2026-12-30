@@ -1,6 +1,6 @@
 # Sızıntı Archive
 
-Reviving **Sızıntı dergisi** (monthly magazine on science, culture and faith, 1979–2016, 449 issues; closed in 2016) as a statically generated website: every issue, article, image, author and category, with search. Audio (SoundCloud) comes later.
+Reviving **Sızıntı dergisi** (monthly magazine on science, culture and faith, 1979–2016, 449 issues; closed in 2016) as a statically generated website: every issue, article, image, author and category, with search, and recordings of the articles that were read aloud.
 
 Rights belong to **Çağlayan dergisi**; the project owner is talking to them. Everything must be easy to hand over to them (see "Transferable" in `specs/BRD.md`).
 
@@ -37,6 +37,7 @@ docs/       how-tos: build.md, deploy.md, add-source.md, handover.md
 - **Article text is never edited.** Corrections are metadata only (titles, issue numbers, authors, categories), applied from `pipeline/fixes.yaml` and listed in the pipeline report. One exception: characters that a broken encoding destroyed in the source files are put back (`damaged_letters` in `fixes.yaml`, see "Damaged characters" in `notes/sources.md`), after the project owner approves.
 - **Stack**: Python 3.12 + uv for the pipeline; SvelteKit 3 + Svelte 5 (`adapter-static`, everything prerendered, config lives in `site/vite.config.ts`) + Tailwind 4 (reset + utilities; hand-written CSS with tokens in `site/src/app.css`, no daisyUI) for the site; Pagefind for search; markdown-it with attrs and container plugins. `content/` is the only contract between pipeline and site.
 - **Hosting**: GitHub Pages, organization `sizinti-arsivi`, repository `sizinti-arsivi.github.io` (public; site at https://sizinti-arsivi.github.io/), served at the root path so URLs survive a later custom domain. Archives go to the private repository `sizinti-arsivi/sources` as release assets. Pushes go over HTTPS with the GitHub CLI signed in as the organization's admin account (credential helper set for this repository only).
+- **Audio**: the rights holder agreed to publishing the recordings (told by the project owner, 2026-12-30). One recording per article, mono 48 kbit/s MP3, made by `sources/make_audio.py` and listed in `sources/audio.csv`. **No audio file goes into this repository**: they live in public repositories `sizinti-arsivi/ses-1`, `ses-2`… (GitHub Pages, up to 1 GB each), served at `/ses-1/…` on the same address. SoundCloud tracks are only linked. Reader names are not shown.
 - **Not indexed yet**: every page has `noindex, nofollow` (`site/src/app.html`) until the rights holder agrees; `robots.txt` allows crawling so the tag is seen.
 - **URLs** (permanent once launched): `/cilt/21`, `/sayi/252`, `/sayi/252/<slug>`, `/yazar/<slug>` (`/yazar/bilinmiyor` for unknown), `/konu/<slug>`, `/ara`.
 - **Contents in printed page order** with page ranges ("s. 2–6": `page` from `SAYFA`, `page_end` = next article's page − 1).
@@ -72,6 +73,7 @@ docs/       how-tos: build.md, deploy.md, add-source.md, handover.md
 - `{@html}` is only used for Markdown rendered at build time from our own `content/`, and for search excerpts built from our own pages.
 - No client-side navigation: `<body data-sveltekit-reload>` and the build deletes every `__data.json`. Don't add `goto()` or preloading without undoing both.
 - Search: Pagefind runs in `npm run build` (so `/ara/` only works on a build, not in `npm run dev`). Article pages carry a hidden ASCII copy of their text after a "⸻" marker so searches typed without Turkish letters work; `/ara/` maps matches back to the original for excerpts. Keep the marker and the copy in sync if the article page changes.
+- The article player is server-rendered markup (`Listen.svelte`) plus a plain script, `site/static/listen.js`, loaded only on pages with a recording. `npm run dev` and `http.server` don't have the recordings (they come from `ses-1`).
 - Don't name classes after Tailwind utilities (`contents`, `hidden`, `table`, `block`, `flex`, `container`…), or after daisyUI components (`status`, `label`, `card`…) if daisyUI ever comes back. Tailwind finds the word in the source and adds a global rule: a `class="contents"` section got `display: contents` and broke the issue page grid.
 
 ## Commands

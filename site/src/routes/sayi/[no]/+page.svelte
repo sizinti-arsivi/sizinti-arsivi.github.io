@@ -84,6 +84,11 @@
 								{#if c.section}<span class="section">{c.section}</span>{/if}
 								<span class="title">{c.title}</span>
 								<span class="author">{c.authorTitle ? `${c.authorTitle} ` : ''}{c.author}</span>
+								{#if c.minutes}
+									<span class="has-audio">
+										<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" /></svg>Dinle · {c.minutes} dk
+									</span>
+								{/if}
 							</span>
 						</a>
 					</li>
@@ -310,6 +315,20 @@
 		font-style: italic;
 		color: var(--muted);
 		font-size: 0.98rem;
+	}
+	.has-audio {
+		display: flex;
+		align-items: center;
+		gap: 0.3rem;
+		margin-top: 0.15rem;
+		font-family: var(--display);
+		font-size: 0.9rem;
+		font-variant-numeric: lining-nums;
+		color: var(--red);
+	}
+	.has-audio svg {
+		width: 0.85rem;
+		fill: currentColor;
 	}
 	.olcu {
 		grid-area: olcu;

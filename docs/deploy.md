@@ -22,7 +22,9 @@ The site is plain files in `site/build/`. They run on any static host. The proje
 4. **Pages.** In the repository, open Settings → Pages → Build and deployment → Source, and choose **GitHub Actions**. (Or: `gh api -X POST repos/sizinti-arsivi/sizinti-arsivi.github.io/pages -f build_type=workflow`.)
 5. **Sources repository.** Create a **private** repository, e.g. `sizinti-arsivi/sources`. Make a release (e.g. `v1`) and attach the 13 archives listed in `sources/README.md`. Release assets can be up to 2 GB each. GitHub turns spaces in asset names into dots, so upload the CD archives without spaces (`SIZINTI-01-05.rar`).
 
-The current setup: organization `sizinti-arsivi`; site repository `sizinti-arsivi.github.io` (live at https://sizinti-arsivi.github.io/); private `sources` with release `v1`.
+6. **Recordings repository.** Create a **public** repository named `ses-1`. Its content is `sources/extracted/audio/ses-1/`, plus a README and an empty `.nojekyll`. In Settings → Pages choose **Deploy from a branch**, `main`, `/ (root)`. It is served at `/ses-1/` on the site's address. Steps for new recordings: docs/add-source.md.
+
+The current setup: organization `sizinti-arsivi`; site repository `sizinti-arsivi.github.io` (live at https://sizinti-arsivi.github.io/); private `sources` with release `v1`; public `ses-1` with the recordings.
 
 ## Every deploy
 
@@ -63,4 +65,5 @@ GitHub then redirects `<organization>.github.io` to the new domain, keeping the 
 ## Limits
 
 - GitHub Pages: published site up to 1 GB; about 100 GB of traffic per month (soft limit). With issues 1–300 the build is 519 MB (images 330 MB, pages ~95 MB, search index 58 MB); all 449 issues are estimated at 0.6–0.7 GB.
+- Each recordings repository (`ses-1`, `ses-2`…) is a site of its own with the same limits.
 - If the site outgrows 1 GB, move the images to a second repository or site. Image URLs are built in one place (`imageUrl` in `site/src/lib/format.ts`).

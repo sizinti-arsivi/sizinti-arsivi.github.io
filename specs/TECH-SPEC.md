@@ -95,7 +95,7 @@ images: [ben-hasanin-bobregiyim-1.webp, ben-hasanin-bobregiyim-2.webp]
 glosses: {asgarî: asgar, biyokimyevî: biyokimyevi}  # word as written → gloss key (from the EPUB)
 first_published_in: null # issue number, when this is a reprint
 republished_in: []       # issue numbers where it was printed again
-audio: null              # SoundCloud URL, later
+audio: null              # recording: {file: ses-1/415/<slug>.mp3, bytes, seconds} or {link, seconds}
 text_missing: null       # why the text is missing, when the sources hold another article's text (page says so)
 to_check: []             # what to compare with the printed issue; listed in content/reports/to-recover.md
 sources: {author: cd, category: cd, glosses: epub}   # where each merged field came from (cd / epub / fixes / print)
@@ -105,6 +105,7 @@ sources: {author: cd, category: cd, glosses: epub}   # where each merged field c
 - Page numbers: 933 of 994 articles have one. The 61 without are the 60 "Ölçü veya Yoldaki Işıklar" columns and "Canım Annem".
 - **Ölçü** is stored as an article with `section: olcu` and `page: null`. The issue page shows it as a block next to the covers, with aphorisms split on "* * *". It also gets its own article page, for search and links.
 - **Printed issue as PDF**: `issue.json` has `pdf: {file, bytes, pages}` for issues in `sources/printed-pdfs.csv`; the site links the file on the GitHub release `pdf` (address in `site/src/lib/format.ts`).
+- **Recordings**: `audio` comes from `sources/audio.csv` (issue + article ID), written by `sources/make_audio.py`: one per article, the magazine's own reading before others, mono 48 kbit/s 24 kHz MP3 (compared by ear with the originals: no audible difference), without the original's tags. 48 kbit/s is 21.6 MB an hour, about 5 MB an article and 65 MB a complete issue.
 - **Author display**: when `byline` is set, the article shows the author plus "Dergide 'Sızıntı' imzasıyla yayımlandı" (or "imzasız" for "* * *").
 
 ### Article body format
@@ -136,7 +137,7 @@ Measured on volumes 21–25 (994 articles) and checked against all 4,866 article
 ### Site (`site/`)
 - Loads content at build time (`import.meta.glob` in `src/lib/server/`, server-only) and renders Markdown with markdown-it. No content is fetched at runtime.
 - Images: `site/static/img` is a symlink to `../../content/images`, so they're served at `/img/<issue>/<file>` and copied into `build/` by the static adapter.
-- Reading pages ship no JavaScript (`csr = false`). Only `/ara/` (search) turns it on.
+- Reading pages ship no framework JavaScript (`csr = false`). Only `/ara/` (search) turns it on. Pages with a recording load one small plain script, `static/listen.js`, for the player; without JavaScript the browser's own player is shown.
 - Search engines: `noindex, nofollow` on every page until the rights holder agrees (see `docs/deploy.md`).
 - Every link is a full page load (`data-sveltekit-reload` on `<body>`), so the build deletes the `__data.json` files SvelteKit writes for client-side navigation (`scripts/drop-page-data.mjs`; ~75 MB at 300 issues).
 - **Search** (Pagefind, built after `vite build`):
@@ -163,7 +164,7 @@ Measured on volumes 21–25 (994 articles) and checked against all 4,866 article
 
 ## Communication/Integration Patterns
 - **Internal**: the pipeline writes `content/`; the site reads it. No other coupling.
-- **External**: SoundCloud embed iframes (later). Nothing else.
+- **External**: recordings from the organization's `ses-1`, `ses-2`… (same address), PDFs from the GitHub release `pdf`, links to SoundCloud. Nothing else.
 
 ## Authentication & Security
 - **Auth Method**: none for readers. GitHub organization membership for maintainers.
@@ -188,6 +189,9 @@ Measured on volumes 21–25 (994 articles) and checked against all 4,866 article
   - Measured: CD 21–25 images go from 222 MB (JPEG) to ~83 MB (WebP), ~95 MB with thumbnails.
   - The full 1979–2016 run is roughly estimated at 0.6–0.8 GB. That fits, but is close to the limit.
   - If it outgrows the limit, images move to a second repository/site. Image URLs go through one configurable base URL, so article pages and their URLs don't change.
+- **Recordings are separate**: each repository `ses-N` is its own Pages site with its own 1 GB and 100 GB/month, published from its `main` branch at `/ses-N/`. `ses-1` starts with 161 files, 861 MB. `make_audio.py` fills a folder to 950 MB, then starts the next; files never move, so addresses are permanent.
+  - Why not release assets: GitHub serves them as downloads (`application/octet-stream`, `nosniff`), which players in Safari may refuse.
+  - Rejected: Amazon S3 and Azure storage. Both need an account in a person's name with a payment card, free use is limited in time or amount, and heavy traffic is billed. That works against both privacy and handover.
 - **Public by default**: a GitHub Pages site is public even when its repository is private. Sharing the github.io address is a deliberate choice to show the work.
 - **Domain**: the free github.io address for now. Çağlayan dergisi buys their own domain when they take over.
   - Avoid `.tr`, which is under Turkish jurisdiction.
@@ -201,7 +205,7 @@ Measured on volumes 21–25 (994 articles) and checked against all 4,866 article
 
 ## External Dependencies
 - GitHub (repository, Actions, Pages)
-- SoundCloud (later; embeds only)
+- SoundCloud (links to 15 readings; nothing embedded)
 - Python: `access-parser`, `beautifulsoup4`, `markdownify`, `Pillow`, `PyYAML`, `zeyrek`, `pytest`, `ruff`
 - npm: `@sveltejs/adapter-static`, `markdown-it`, `markdown-it-attrs`, `markdown-it-container`, `yaml`, `pagefind`, `tailwindcss`, `@fontsource-variable/fraunces`, `@fontsource-variable/source-serif-4`
 - Dev only: Playwright (via `uv run --with playwright`) for screenshots with `tools/shots.py`

@@ -57,6 +57,19 @@ Issues listed in `sources/printed-pdfs.csv` get a "PDF olarak indir" button on t
 
 To take one offline: `gh release delete-asset pdf <file>`, remove its line from the list, re-import the issue. The covers stay until you delete their images in `covers-pdf/` too.
 
+## Recordings
+
+Articles listed in `sources/audio.csv` can be listened to on their page. The files are not in this repository: they are in the public repository `sizinti-arsivi/ses-1` (then `ses-2`…), which GitHub Pages serves at `/ses-1/`.
+
+1. Put the original in `sources/archives/audio/` and add a line to `notes/audio.csv` (which recording belongs to which article). A track with source `SoundCloud` is linked, not copied.
+2. Make the files and the list: `uv run --no-project --with imageio-ffmpeg python sources/make_audio.py`. It converts only what is new, and starts `ses-2` when `ses-1` is nearly full (1 GB is the limit).
+3. Re-import the issues: `cd pipeline && uv run sizinti-import --issue 415`
+4. **Before** deploying the site, commit and push the new files in the clone of `ses-1` and wait until one opens at `https://sizinti-arsivi.github.io/ses-1/<issue>/<slug>.mp3`. A new repository is set up as in docs/deploy.md.
+
+To take one offline: delete the file in `ses-1`, remove its line from `notes/audio.csv`, delete the local copy in `sources/extracted/audio/`, run `make_audio.py` again and re-import the issue.
+
+When a corrected title changes an article's address (slug), update it in `notes/audio.csv` too, and rename the file in `sources/extracted/audio/` and in `ses-1`.
+
 ## A cover found on its own
 
 For issues from 2004 on without a PDF: `uv run --no-project --with pymupdf --with ./pipeline python sources/add_cover.py 421 front <file> - <where it was found>`, then re-import the issue. In place of `-`, a weak image gets a note that appears under the cover: `thumbnail`, `no-text` or `no-logo`. Artwork without the magazine's logo is used for back covers only.

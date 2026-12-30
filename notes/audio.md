@@ -2,7 +2,7 @@
 
 Survey of 2026-12-29. Every recording matched to an article is in `audio.csv` (one row per recording and article). Matches are by title and checked against length (recordings run at about 8 to 17 letters per second); `listened` marks the four the project owner confirmed by ear on 2026-12-30: 265, 318, "Sefer" in 418, and 5963 in 424.
 
-Copies are kept in `sources/archives/audio/` (gitignored, like the other sources). **Nothing may be published from there** until the rights holder agrees: SoundCloud says "all rights reserved", and the archive.org uploads, made by third parties, state no licence.
+Copies are kept in `sources/archives/audio/` (gitignored, like the other sources). The rights holder agreed to publishing the audio (told by the project owner, 2026-12-30). The site plays 161 of them from `sizinti-arsivi/ses-1` (`docs/add-source.md`) and links to the 15 on SoundCloud, which we haven't copied. Two readings of one article: the magazine's own is used, else Yusuf Ziya Özkan's. The only copy of "İnanan Gönüller" (192) has three damaged spots of a fraction of a second.
 
 ## Found and matched
 
