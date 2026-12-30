@@ -9,11 +9,13 @@ Then re-import the issue and upload the file to the GitHub release "pdf" (docs/a
 
 import csv
 import hashlib
+import re
 import shutil
 import sys
 from pathlib import Path
 
 import pymupdf
+from PIL import Image
 from sizinti.issues import issue
 from sizinti.slugs import slugify
 
@@ -22,17 +24,43 @@ LIST = HERE / "printed-pdfs.csv"
 FIELDS = ["issue", "file", "bytes", "pages", "sha256", "found_at"]
 COVERS = HERE / "extracted" / "covers-pdf"
 COVER_DPI = 150  # the embedded photos are 96 to 150 dpi; the text is vector and stays sharp
+MAX_WHITE_EDGE = 60  # px: some PDFs have white around the cover
 MIN_PAGES = 40  # the magazine had 52 pages with covers; fewer means an extract
+
+
+def render(page: pymupdf.Page) -> Image.Image:
+    """The page as an image, without the white strip some PDFs leave around the cover.
+
+    Drawn 4 times larger without anti-aliasing, then scaled down: the 2008-2009 PDFs are cut into tiles,
+    and anti-aliasing shows the seams between them as thin lines.
+    """
+    pymupdf.TOOLS.set_aa_level(0)
+    pix = page.get_pixmap(dpi=COVER_DPI * 4)
+    im = Image.frombytes("RGB", (pix.width, pix.height), pix.samples).reduce(4)
+    white = im.convert("L").point(lambda v: 255 if v > 250 else 0)
+    w, h = im.size
+
+    def strip(box) -> int:
+        """How many lines from one edge are white: entirely, or 90% for the first 10."""
+        for k in range(MAX_WHITE_EDGE):
+            line = white.crop(box(k))
+            if line.histogram()[255] < (0.9 if k < 10 else 1) * line.width * line.height:
+                return k
+        return MAX_WHITE_EDGE
+
+    left, right = strip(lambda k: (k, 0, k + 1, h)), strip(lambda k: (w - 1 - k, 0, w - k, h))
+    top, bottom = strip(lambda k: (0, k, w, k + 1)), strip(lambda k: (0, h - 1 - k, w, h - k))
+    return im.crop((left, top, w - right, h - bottom))
 
 
 def save_covers(doc: pymupdf.Document, number: int) -> None:
     """Render the first and last pages. The back cover prints the issue's DPP number, which ends in year/month."""
     page, iss = doc[-1], issue(number)
     COVERS.mkdir(parents=True, exist_ok=True)
-    doc[0].get_pixmap(dpi=COVER_DPI).save(COVERS / f"{number}-front.png")
+    render(doc[0]).save(COVERS / f"{number}-front.png")
     target = COVERS / f"{number}-back.png"
-    page.get_pixmap(dpi=COVER_DPI).save(target)
-    if f"-{iss.year}/{iss.month:02d}" in page.get_text():
+    render(page).save(target)
+    if re.search(rf"-{iss.year}/0?{iss.month}\b", page.get_text()):  # "2008/8" and "2009/01" both occur
         print(f"back cover: {target.name} (its DPP number matches the issue)")
     else:
         print(f"back cover: no matching DPP number on the last page. Look at {target}; delete it if it's an ad")

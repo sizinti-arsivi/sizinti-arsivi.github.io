@@ -57,6 +57,10 @@ Issues listed in `sources/printed-pdfs.csv` get a "PDF olarak indir" button on t
 
 To take one offline: `gh release delete-asset pdf <file>`, remove its line from the list, re-import the issue. The covers stay until you delete their images in `covers-pdf/` too.
 
+## A cover found on its own
+
+For issues from 2004 on without a PDF: `uv run --no-project --with pymupdf --with ./pipeline python sources/add_cover.py 421 front <file> - <where it was found>`, then re-import the issue. In place of `-`, a weak image gets a note that appears under the cover: `thumbnail`, `no-text` or `no-logo`. Artwork without the magazine's logo is used for back covers only.
+
 ## A new CD
 
 1. Add the archive to the sources folder and run `python3 sources/extract.py <folder>`.

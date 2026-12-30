@@ -1,4 +1,4 @@
-from sizinti.importer import _pdf_cover, _printed_pdfs
+from sizinti.importer import _epub_covers, _printed_pdfs
 
 
 def test_printed_pdfs(tmp_path):
@@ -11,11 +11,20 @@ def test_printed_pdfs(tmp_path):
     assert _printed_pdfs(path) == {400: {"file": "sizinti-400-mayis-2012.pdf", "bytes": 8113093, "pages": 52}}
 
 
-def test_pdf_cover(tmp_path):
-    assert _pdf_cover(400, "back", tmp_path) is None  # no PDF, no cover
-    path = tmp_path / "covers-pdf" / "400-back.png"
-    path.parent.mkdir()
-    path.touch()
-    assert _pdf_cover(400, "back", tmp_path) == path
-    assert _pdf_cover(400, "front", tmp_path) is None
-    assert _pdf_cover(401, "back", tmp_path) is None
+def test_epub_covers_prefer_the_pdf(tmp_path):
+    sources = tmp_path / "extracted"
+    found, pdf = sources / "covers-found", sources / "covers-pdf"
+    found.mkdir(parents=True)
+    pdf.mkdir()
+    (tmp_path / "covers-found.csv").write_text(
+        "issue,side,note,found_at\n416,back,no-text,http://x\n421,front,,http://x\n"
+    )
+    assert _epub_covers(416, sources) == ((None, None), (None, None))  # listed, but the image isn't here
+    back, front, unlisted = found / "416-back.png", found / "421-front.png", found / "421-back.png"
+    for path in (back, front, unlisted):
+        path.touch()
+    assert _epub_covers(416, sources) == ((None, back), (None, "no-text"))
+    assert _epub_covers(421, sources) == ((front, None), (None, None))
+    better = pdf / "416-back.png"
+    better.touch()
+    assert _epub_covers(416, sources) == ((None, better), (None, None))

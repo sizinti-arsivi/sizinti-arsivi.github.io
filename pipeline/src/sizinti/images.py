@@ -67,7 +67,7 @@ class IssueImages:
         return resolve
 
     def cover(self, path: Path | None, side: str, note: str | None = None) -> dict | None:
-        """`note` marks a weak image ("thumbnail", "mockup") that a better scan should replace."""
+        """`note` says what is weak about the image (thumbnail, mockup, no-text, no-logo), if anything."""
         if path is None:
             return None
         name, thumb = f"cover-{side}.webp", f"cover-{side}-tn.webp"

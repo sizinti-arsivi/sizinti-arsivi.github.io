@@ -58,7 +58,7 @@
 							alt="Arka kapak, {issue.label}"
 						/>
 					</CoverDialog>
-					<figcaption>Arka kapak</figcaption>
+					<figcaption>Arka kapak{covers.back.note ? ` · ${covers.back.note}` : ''}</figcaption>
 				</figure>
 			{/if}
 			{#if pdf}

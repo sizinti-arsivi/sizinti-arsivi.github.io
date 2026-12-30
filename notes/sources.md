@@ -212,13 +212,16 @@ Surveyed 2026-12-29: `notes/audio.md` (what exists, what is missing) and `notes/
 
 ## Printed issues as PDF (2004–2016)
 
-Found in the Wayback Machine by the project owner, 2026-12-29 (list in `notes/audio.md`): issues 355, 359, 360, 363, 381, 393, 400, 401, 402 and 435. Kept in `sources/archives/print-2004-2016/` (gitignored).
+Found in the Wayback Machine by the project owner, 2026-12-29 (list in `notes/audio.md`): issues 355, 359, 360, 363, 393, 400, 401, 402 and 435. Kept in `sources/archives/print-2004-2016/` (gitignored).
 
-- 400, 402 and 435 opened: 52 pages including covers, real text layer, printed page numbers, A5-like page (567×794 pt).
+- 355, 359, 360, 363, 393, 400, 401, 402 and 435 opened: 52 pages including covers, real text layer, printed page numbers, A5-like page (567×794 pt).
 - They have what the EPUBs lack: page numbers, back covers, images, printed bylines, and front covers of about 760–1180 px (before, issue 400 had only a 100 px thumbnail).
-- **Offered for download on the issue page** (decided by the project owner, 2026-12-29), listed in `sources/printed-pdfs.csv`: 400, 402, 435 so far. Steps: `docs/add-source.md`.
-- **Both covers come from the PDF** (400, 402, 435; decided by the project owner, 2026-12-29): the first page replaces the weak recovered front cover, the last page is the back cover. Each back cover has the logo, a verse or short text, the barcode and a DPP number ending in the issue's year and month (`112491-2012/05`), which `sources/add_pdf.py` checks.
+- **Offered for download on the issue page** (decided by the project owner, 2026-12-29), listed in `sources/printed-pdfs.csv`. Steps: `docs/add-source.md`.
+- **Both covers come from the PDF** (decided by the project owner, 2026-12-29): the first page replaces the weak recovered front cover, the last page is the back cover. Each back cover has the logo, a verse or short text, the barcode and a DPP number ending in the issue's year and month (`112491-2012/05`), which `sources/add_pdf.py` checks.
 - Later: page numbers and the to-recover list from them.
+- **Page images of the online flipbook** (Wayback Machine, 2026-12-29): issue 416, both covers and pages 38–46 and 49–51; cover thumbnails (142×200 px) of 408, 415, 421, 425 and 434. The large images lack the text the flipbook drew on top: on 416 the front cover has no month and no verse, the back cover's verse is barely visible, and the pages have no text or page numbers. Used (decided by the project owner, 2026-12-29): only the back of 416, with a note under the cover. Kept in `sources/archives/print-2004-2016/flipbook/` (gitignored).
+- **Zips on the old site (`dosya.sizinti.com.tr/dosyalar/<issue>.zip`, `cdn.sizinti.com.tr/dosya/<issue>.zip`) are the designers' raw cover artwork**, not the issue. Opened: 397, 398, 399, 400, 405, 408, 415, 421, 425, 434 (kept in `sources/archives/print-2004-2016/`). Each has the front and back cover as picture and verse only, without logo, month, titles or barcode, and two or three more pictures with a verse (`rd01`…) whose place in print is unknown. 408, 415, 421, 425 and 434 also have the complete front cover (`ön kapak - tümü`), which is used. The back cover artwork is the printed back cover before the logo, barcode and price were added (400: same picture and verse as in the PDF). **Back covers without the logo are used, with the note "logosu ve barkodu eksik"; front covers without it are not** (decided by the project owner, 2026-12-30).
+- The PDF of 381 and the recording 5940 are gone from the Wayback Machine (404).
 
 ## Not yet found
 

@@ -64,6 +64,8 @@ def collect(content: Path) -> dict[str, list[Gap]]:
             "thumbnail": "only a small thumbnail",
             "mockup": "only a tilted photo of the magazine",
             "straightened": "only a small photo of the magazine, straightened",
+            "no-text": "the image lacks its printed text",
+            "no-logo": "the artwork without logo and barcode",
         }
         for side in ("front", "back"):
             if note := ((meta.get("covers") or {}).get(side) or {}).get("note"):

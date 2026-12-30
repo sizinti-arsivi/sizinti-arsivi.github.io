@@ -37,7 +37,11 @@ Total: 1.03 GB of CD archives, 0.40 GB of EPUBs. What's inside each, and the kno
 
 ## Covers from PDFs
 
-`extracted/covers-pdf/<issue>-front.png` and `-back.png`: the first and last pages of each PDF in `printed-pdfs.csv`, at 150 dpi. Made by `add_pdf.py`; run it again on the PDF to recreate them.
+`extracted/covers-pdf/<issue>-front.png` and `-back.png`: the first and last pages of each PDF in `printed-pdfs.csv`, at 150 dpi, without the white edge some have. Made by `add_pdf.py`; run it again on the PDF to recreate them.
+
+## Covers found on their own
+
+`extracted/covers-found/<issue>-<side>.png`, listed with their addresses in `covers-found.csv` and made by `add_cover.py`: from the old website's flipbook and cover zips, found via the Wayback Machine. Used where the issue has no PDF. The originals are in `archives/print-2004-2016/` (`flipbook/`, `artwork/`).
 
 ## Re-extracting
 

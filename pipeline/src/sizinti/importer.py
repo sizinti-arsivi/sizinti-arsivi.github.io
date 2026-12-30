@@ -75,7 +75,7 @@ class Gathered:
     epub_dir: Path | None = None
     categories: dict = field(default_factory=dict)  # CD category ID → CdCategory
     covers: tuple[Path | None, Path | None] = (None, None)
-    cover_notes: tuple[str | None, str | None] = (None, None)  # "thumbnail" / "mockup": weak images
+    cover_notes: tuple[str | None, str | None] = (None, None)  # what is weak: images.py, cover()
     text_root: Path | None = None  # where image paths in the article text resolve (the EPUB, when EPUB-only)
     supplied: dict[int, list[str]] = field(default_factory=dict)  # print checks the pipeline adds itself
     unmatched: list[str] = field(default_factory=list)  # EPUB articles without a CD match
@@ -100,10 +100,7 @@ def import_issue(number: int, sources: Path, content: Path, fixes_path: Path) ->
         g = _gather_cd(number, cd_dir, ep_dir, fixes)
     elif ep_dir:
         g = _gather_epub(number, ep_dir, fixes)
-        g.covers, g.cover_notes = _recovered_front_cover(number, cover_folder(sources))
-        if front := _pdf_cover(number, "front", sources):  # sharper than any recovered cover
-            g.covers, g.cover_notes = (front, None), (None, None)
-        g.covers = (g.covers[0], _pdf_cover(number, "back", sources))
+        g.covers, g.cover_notes = _epub_covers(number, sources)
     else:
         raise SystemExit(f"No source covers issue {number}.")
     g.pdf = _printed_pdfs(sources.parent / "printed-pdfs.csv").get(number)
@@ -170,10 +167,26 @@ def _recovered_front_cover(number: int, folder: Path | None) -> tuple[tuple, tup
     return (path, None), (note, None)
 
 
-def _pdf_cover(number: int, side: str, sources: Path) -> Path | None:
-    """Cover of an EPUB-only issue: the first or last page of its PDF, saved by sources/add_pdf.py."""
-    path = sources / "covers-pdf" / f"{number}-{side}.png"
-    return path if path.exists() else None
+def _epub_covers(number: int, sources: Path) -> tuple[tuple, tuple]:
+    """Both covers of an EPUB-only issue: from its PDF, else one found on its own, else a recovered front."""
+    covers, notes = map(list, _recovered_front_cover(number, cover_folder(sources)))
+    found = _found_covers(sources.parent / "covers-found.csv")
+    for i, side in enumerate(("front", "back")):
+        name = f"{number}-{side}.png"
+        if (number, side) in found and (path := sources / "covers-found" / name).exists():
+            covers[i], notes[i] = path, found[number, side]
+        if (path := sources / "covers-pdf" / name).exists():  # saved by sources/add_pdf.py
+            covers[i], notes[i] = path, None
+    return tuple(covers), tuple(notes)
+
+
+@cache
+def _found_covers(path: Path) -> dict[tuple[int, str], str | None]:
+    """Covers listed by sources/add_cover.py: (issue, side) → what is weak about the image, if anything."""
+    if not path.exists():
+        return {}
+    with open(path, encoding="utf-8") as f:
+        return {(int(r["issue"]), r["side"]): r["note"] or None for r in csv.DictReader(f)}
 
 
 def _apply_article_fixes(g: Gathered, fixes: Fixes) -> None:
