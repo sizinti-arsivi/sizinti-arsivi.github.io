@@ -7,8 +7,8 @@ issue: 402
 volume: 34
 year: 2012
 month: 7
-page: null
-page_end: null
+page: 298
+page_end: 302
 section: null
 category: bilim-felsefesi
 author: arif-sarsilmaz
@@ -53,6 +53,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Biyologlar Aristo zamanından beri, farklı organizmaların, farklılıkları yanında bazı benzer yönlerinin de olduğunu müşahede etmekteydi. Canlıların benzerliklerine ve farklılıklarına bakarak yapılan sınıflandırma çalışmaları ile taksonomi bilimi ortaya konulmuştur. Taksonomistler, canlıları sınıflandırma yanında, yaptıkları yorumlarla bu farklılıklardaki düzen ve hiyerarşinin ne mânâya geldiğini de izaha çalışırlar.

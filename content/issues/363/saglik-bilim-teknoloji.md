@@ -7,8 +7,8 @@ issue: 363
 volume: 31
 year: 2009
 month: 4
-page: null
-page_end: null
+page: 148
+page_end: 149
 section: null
 category: saglik
 author: i-hakki-ihsanoglu
@@ -32,6 +32,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Orta Yaş, Egzersize Başlamak İçin Çok Geç Değil

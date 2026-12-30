@@ -7,8 +7,8 @@ issue: 402
 volume: 34
 year: 2012
 month: 7
-page: null
-page_end: null
+page: 283
+page_end: 285
 section: null
 category: tip
 author: omer-arifagaoglu
@@ -31,6 +31,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Çocukken İzmir'de yaşayan teyzem köyümüze ziyarete gelmişti. O zamanlar evlere yeni girmeye başlayan ses kayıt cihazı (teyp) ile hepimizin sesini kaydetmiştik. Kayıtlar bittikten sonra sıra seslerimizi dinlemeye gelmişti. Ben sesimi tanıyamadım. Babamın benimle dalga geçtiğini zannederek saatlerce ağladım. Hâlbuki duyduğum ses, benimdi, benim konuştuğum kelimeler çıkıyordu teypten. Bu farklılığın sebebi, kendi sesimizi farklı iki yoldan algılamamızdır. Bunlardan birincisi, doğrudan kafatası kemiklerimiz yoluyla iletilen ses, diğeri de kayıt cihazından havaya yayıldıktan sonra kulak zarı ve kulak kemikçiklerimiz üzerinden, yani hava yoluyla iletilen farklı titreşimlerle yayılan sestir.

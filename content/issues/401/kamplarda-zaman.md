@@ -7,13 +7,13 @@ issue: 401
 volume: 34
 year: 2012
 month: 6
-page: null
-page_end: null
+page: 210
+page_end: 212
 section: basyazi
 category: null
 author: m-fethullah-gulen
 author_title: null
-byline: null
+byline: Sızıntı
 images: []
 glosses:
   berzah: berzah
@@ -44,9 +44,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   section: epub
   glosses: epub
+  page: print
 ---
 
 Kamplarda geçen ayları, haftaları, günleri değil; bir tek günü, bir tek saati dahi anlatmaya kalkışsak anlatamayız. Nasıl anlatabiliriz ki, o, bütün benliğimize sinen, derinlemesine ruhlarımızda yaşanan ve uhrevî hazlarıyla tasavvurlarımızı aşan hayatın tam cennetçesiydi... Bahar bulutları gibi üzerimizden gelip geçen her dakika, başımıza geçmişten hatıralar yağdırır.. bizler de bu mavi hülyalar içinde kendimizi geleceğin aydınlık yamaçlarına atar.. şanlı mazideki günleri, kendilerine has ışık, renk, desen, kostüm ve şivesiyle en canlı şekilde bir kere daha yaşar.. zaman zaman hâlihazırdaki güzellikleri; hatıraların renkleri, ideallerin ışıklarıyla daha da derin hisseder, hattâ bazen birkaç dakika gibi en dar zaman dilimi içinde, duygu ve düşüncelerimizi sonsuzluğun, sınırsızlığın sardığını duyabilirdik...

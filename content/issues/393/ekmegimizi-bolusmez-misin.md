@@ -7,8 +7,8 @@ issue: 393
 volume: 33
 year: 2011
 month: 10
-page: null
-page_end: null
+page: 448
+page_end: 450
 section: null
 category: makale
 author: osman-alagoz
@@ -38,6 +38,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Tanıştığımız ilk günden beri ısrar ediyordu: "Hocam, arkadaşları da al gel, beraber bir yemek yiyelim."

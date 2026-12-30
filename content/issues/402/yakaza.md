@@ -7,8 +7,8 @@ issue: 402
 volume: 34
 year: 2012
 month: 7
-page: null
-page_end: null
+page: 286
+page_end: 287
 section: kalbin-zumrut-tepeleri
 category: kalbin-zumrut-tepelerinde
 author: m-fethullah-gulen
@@ -48,6 +48,7 @@ sources:
   section: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Kelime olarak uyanıklık demek olan yakaza; tasavvuf erbabınca, mebde' itibarıyla Hakk'ın emir ve yasakları karşısında uyanık, titiz ve duyarlı olmak; bir kısım ilâhî ihsanlara mazhariyet mânâsında müntehâ itibarıyla da, değişik makam ve mertebelerin bazı vâridleri karşısında her zaman fikrî, ruhî istikametini koruyup iltibaslara düşmemek ve hep basîret üzere bulunmak demektir.

@@ -7,8 +7,8 @@ issue: 401
 volume: 34
 year: 2012
 month: 6
-page: null
-page_end: null
+page: 246
+page_end: 250
 section: null
 category: bilim-felsefesi
 author: arif-sarsilmaz
@@ -57,6 +57,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Canlılarda değişme olduğu, inkâr edilmez biyolojik bir gerçektir. Fakat bu değişimin mahiyeti ve derecesi evrimciler için çok büyük bir problemdir. Onlar, ideolojik bir saplantı hâlinde yaratılışı inkâr için bütün himmet ve gayretleriyle türden türe geçiş olduğunu ispatlamaya çalışırken, bu değişimde hiçbir sınır tanımadan bir hücreli hayvanlardan insana kadar bütün canlıların bir ağaç şeklinde dallanarak birbirinden türediğini iddia ederler.

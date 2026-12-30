@@ -7,8 +7,8 @@ issue: 360
 volume: 30
 year: 2009
 month: 1
-page: null
-page_end: null
+page: 577
+page_end: 581
 section: null
 category: biyoloji
 author: c-hamza-aydin
@@ -58,6 +58,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Sesli Dinle

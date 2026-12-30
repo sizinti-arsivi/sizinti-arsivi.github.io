@@ -7,8 +7,8 @@ issue: 402
 volume: 34
 year: 2012
 month: 7
-page: null
-page_end: null
+page: 268
+page_end: 271
 section: null
 category: tarih
 author: murat-duman
@@ -55,6 +55,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 "Eğer dünya tek devletten meydana gelseydi, İstanbul bu devletin başşehri olurdu." diyen Napolyon, muazzam bir coğrafî konuma sahip İstanbul'un değerini dile getirmişti. Tarihten bugüne hep bir cazibe merkezi olan ve her köşesi ayrı bir sırrı barındıran İstanbul, bu söze lâyık bir şehirdir. Sultanahmet Camiî ile bütünleşen tarihî meydan ise, Roma İmparatorluğu, Bizans ve Osmanlılar devrinde önemini hiç yitirmeyen şehrin en hareketli noktasıydı. Roma ve Bizans devirlerinde "Hipodrom", Osmanlılar devrinde "At Meydanı" adıyla bilinen meydan, iki bin yıldır dinî, idarî, kültürel ve sosyal yapıların, âbide eserlerin yoğunlaştığı bir merkez oldu.

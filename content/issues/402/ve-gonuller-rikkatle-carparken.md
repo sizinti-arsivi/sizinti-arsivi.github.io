@@ -7,13 +7,13 @@ issue: 402
 volume: 34
 year: 2012
 month: 7
-page: null
-page_end: null
+page: 262
+page_end: 264
 section: basyazi
 category: null
 author: m-fethullah-gulen
 author_title: null
-byline: null
+byline: Sızıntı
 images: []
 glosses:
   Rahmeti Sonsuz'un: rahmet-i-sonsuz
@@ -42,9 +42,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   section: epub
   glosses: epub
+  page: print
 ---
 
 Bu mübarek günler ve geceler, her şeye ve herkese kendi rengini, kendi tadını ve kendi şivesini katar; kucakladığı her şeyi yumuşatır, hülyalaştırır ve tasavvurlarımızı aşan derinliklere ulaştırır. Çarşı-pazar, ev-mâbed, okul-kışla hemen her yerde sezilen derin bir büyü, mü'minlerin simalarında parıldayan uhrevîlik, bakışlarından süzülen ilâhîlik.. ve bilhassa gece saatlerinde gözlerimizin içine gülen rengârenk ışıklar, bize hep bir başka buudda yaşıyor olmanın nağmelerini fısıldarlar. Evlerinde, iş yerlerinde, mâbedlerde gördüğümüz, karşılaştığımız her sima, hep bir vuslat yolculuğu yaşıyor gibi, yer yer aşk u melâlle, zaman zaman da ümit ve beklentilerle dalgalanır ve bir duygu çağlayanı hâline gelerek sonsuza akar.

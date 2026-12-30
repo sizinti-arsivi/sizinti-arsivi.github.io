@@ -7,8 +7,8 @@ issue: 400
 volume: 34
 year: 2012
 month: 5
-page: null
-page_end: null
+page: 182
+page_end: 183
 section: kalbin-zumrut-tepeleri
 category: kalbin-zumrut-tepelerinde
 author: m-fethullah-gulen
@@ -49,6 +49,7 @@ sources:
   section: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Ses

@@ -41,6 +41,27 @@
     "bytes": 6573553,
     "pages": 52
   },
+  "printed": {
+    "olcu": false,
+    "missing": [
+      {
+        "page": 121,
+        "title": "Tarihte Bu Ay: Yıldız Sarayı'nın İttihatçılar Tarafından Yağmalanması"
+      },
+      {
+        "page": 143,
+        "title": "Kitaplık: \"Çocuğum İnternet Ağında\" Diyen Annelere..."
+      },
+      {
+        "page": 147,
+        "title": "Bulmaca"
+      },
+      {
+        "page": 150,
+        "title": "Damlalar"
+      }
+    ]
+  },
   "sources": {
     "cd": null,
     "epub": "epub-2009-2013"

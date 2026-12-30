@@ -7,8 +7,8 @@ issue: 355
 volume: 30
 year: 2008
 month: 8
-page: null
-page_end: null
+page: 338
+page_end: 339
 section: kalbin-zumrut-tepeleri
 category: kalbin-zumrut-tepelerinde
 author: m-fethullah-gulen
@@ -43,6 +43,7 @@ sources:
   section: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Bulunduğu yer ve olduğu halden sıkılma, kafesten kurtulmak isteme ve esaretten halâs olma arzusu diyeceğimiz kalak; âbidin, cennete olan iştiyakının ötesinde, arifin, marifet hislerinden daha derince ve muhibbin sabrını yakıp kül eden öyle bir kara sevdadır ki; bu sevdaya tutulan sâlikin, kalbinin ufuklarında sürekli vuslat şuaları çakar-durur ve kalbi her zaman " وَ رِضْوَانٌ مِنَ اللهِ أَكْبَرُ -Allah’ın hoşnutluğu en büyük olandır” mülahazasıyla atar.

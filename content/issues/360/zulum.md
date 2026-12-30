@@ -7,13 +7,13 @@ issue: 360
 volume: 30
 year: 2009
 month: 1
-page: null
-page_end: null
+page: 574
+page_end: 576
 section: basyazi
 category: null
 author: m-fethullah-gulen
 author_title: null
-byline: null
+byline: Sızıntı
 images:
 - zulum-1.webp
 glosses:
@@ -53,9 +53,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   section: epub
   glosses: epub
+  page: print
 ---
 
 "Adalet mülkün temeli, zulüm bu temele yerleştirilmiş bir dinamit; adalet, Hakk'ı ve halkı hoşnut etmenin en emin yolu, zulüm bu yolda yürekleri hoplatacak bir gulyabanî; adalet hakkın sesi ve soluğu, zulüm bir nefsânîlik hırıltısı; adalet, dünya ve âhiretin biricik emniyet vesilesi, zulüm bir gadr ü cevr dumanı, sisi; adalet, ubûdiyet de dediğimiz hakikatin Kur'ân'daki adı, zulüm hakikî insanî değerlere karşı saygısızlığın bir unvanı; adalet evrensel barışın en sağlam köprüsü, zulüm insanî ufku kirleten bayağılığın en denîsi...

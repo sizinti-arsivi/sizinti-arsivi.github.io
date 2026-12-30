@@ -7,8 +7,8 @@ issue: 393
 volume: 33
 year: 2011
 month: 10
-page: null
-page_end: null
+page: 460
+page_end: 461
 section: null
 category: saglik
 author: i-hakki-ihsanoglu
@@ -32,6 +32,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Kırmızı Et, Hususiyle İşlenmiş Et, Şeker Hastalığı Riskiyle İrtibatlı

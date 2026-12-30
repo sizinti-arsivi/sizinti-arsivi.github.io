@@ -7,8 +7,8 @@ issue: 363
 volume: 31
 year: 2009
 month: 4
-page: null
-page_end: null
+page: 114
+page_end: 117
 section: null
 category: saglik
 author: ebubekir-pasazade
@@ -47,6 +47,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Geçmişte 'bitki' olduğu söylenen, ancak daha sonra bazı farklı özellikleri sebebiyle hayvanlardan ve bitkilerden farklı ayrı bir âlem olarak kabul edilen mantarların mikroskopik ölçülerde hastalık yapanları olduğu gibi ilâç olanları da vardır. Şapkalı mantarlar olarak bilinen büyük türlerin bazıları ise, gıda olarak kullanılabilecek mahiyette yaratılmış nimetlerdendir. Ancak onları da iyi tanımak gerekir. Aksi takdirde gıda niyetine çok şiddetli bir zehir de yiyebiliriz.

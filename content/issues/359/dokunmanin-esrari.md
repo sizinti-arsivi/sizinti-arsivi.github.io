@@ -7,12 +7,12 @@ issue: 359
 volume: 30
 year: 2008
 month: 12
-page: null
-page_end: null
+page: 543
+page_end: 545
 section: null
 category: tip
 author: turan-leventoglu
-author_title: null
+author_title: Dr.
 byline: null
 images:
 - dokunmanin-esrari-1.webp
@@ -31,9 +31,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   category: epub
   glosses: epub
+  page: print
 ---
 
 "Bir an gözlerimizi kapatıp görme engelli olduğumuzu düşünelim. Dokunma hissini kullanmadan bir hareket yapmanın ne derece imkânsız olduğunu fark ederiz. Bir başka deyişle dış dünyanın âdeta parmak uçlarımıza indiğini hissederiz. Günlük hayatta çok sık kullandığımız; ancak çoğu zaman farkına varamadığımız dokunma hissimizin şaşırtıcı özellikleriyle bir anda baş başa kalırız. Dokunma hissimizi, bedenimizin dış dünya ile irtibatını sağlayan radar olarak düşünebiliriz. Dokunma, insanın varlık âlemiyle ilk tanışma yoludur. Bir bebek, hayata gözlerini açar açmaz dış dünyayı dokunma hissiyle tanımaya başlar.

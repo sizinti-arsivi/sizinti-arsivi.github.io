@@ -7,8 +7,8 @@ issue: 360
 volume: 30
 year: 2009
 month: 1
-page: null
-page_end: null
+page: 610
+page_end: 611
 section: null
 category: biyografi
 author: safvet-senih
@@ -33,6 +33,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Fatma Hanım 1888 yılında, Balkanlarda, Türklerin de yaşadığı bir bölgede, Bulgar bir ailenin kızı olarak dünyaya gelir. Çevresindeki Müslümanların yaşayışları, hayat tarzları ona oldukça tesir eder. Nakış ve örgü öğrenmek üzere yanlarına gelip gittiği yakın komşularından yaşlı bir Türk karı-koca ona İslâm'ı anlatır. Fatma Hanım, 14–15 yaşlarında iken Müslüman olur ve ailesinden gizli olarak İslâm'ı yaşamaya başlar. Ramazan ayında kardeşinin getirdiği yemekleri dökerek oruçlu olduğunu gizler. İsmini Fatma olarak değiştirir. 1900'lü yıllarda, Türklerin Bulgaristan'da çok sıkıntı çektiği dönemlerde, Fatma'ya İslâm'ı anlatan Türk aile Türkiye'ye dönme plânları yapmaktadır. Fatma Hanım durumu fark edince bu yaşlı aileye; "Eğer beni buralarda bırakırsanız iki elim yakanızda olur, Allah huzurunda kendinizi kurtaramazsınız" der. Aile, Fatma'yı da götürebilme plânları yapar. Fatma'nın Edirne'de akrabaları vardır. Yaşlı aile şöyle düşünür: "Ailesinin izniyle Fatma'yı Edirne'ye göndeririz. Orada akrabalarının yanında değil, bizim tanıdıklarımızın yanında kalır. Edirne'ye gittiğimizde de durumu Türk makamlarına bildirir ve Fatma'nın Müslümanlığını ilân ettiririz."

@@ -7,8 +7,8 @@ issue: 393
 volume: 33
 year: 2011
 month: 10
-page: null
-page_end: null
+page: 454
+page_end: 457
 section: null
 category: bilim-felsefesi
 author: arif-sarsilmaz
@@ -41,6 +41,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Evrimcilerin geçiş formu fosillerinin azlığı (hattâ yokluğu) konusunda başvurdukları en yaygın açıklama, fosil kayıtlarının eksikliği, yani fosillerin henüz bulunamadığıdır. Aslında bu, Darwin'den itibaren evrimcilerin her sıkıştıklarında tercih ettikleri bir çıkış yoludur. Nitekim kitabında "(Fosil kayıtlarındaki boşlukların) açıklaması, benim inancıma göre, jeolojik kayıtların eksikliğinde yatmaktadır." demiştir.1 Ancak bu kayıtların gerçekte hiç yaşamamış veya var olmamış oldukları için mi, yoksa yaşadıkları hâlde fosilleşmedikleri için mi bulunmadıklarını tartışmamız gerekir. Elbette ki, hayatın yaratılışı boyunca birçok organizmanın nesli tükenmiş, birçok organizma da fosilleşemeden çürümüştür. Asıl sıkıntı, fosilleşmedikleri veya bozuldukları için kayıtlara geçmeyen herhangi bir türe ait büyük sayılardaki fertlerle ilgili değildir. Tabiî ki bir türe ait bütün fertlerin fosilleşmesini bekleyemeyiz. Fakat her hâlükârda, fosilleşen çok sayıda fert vardır ve bunlar devamlı bulunmaktadır. Esas eksiklik, farklı tip organizmaları yansıtacak biçimdeki formların fosil kayıtlarındaki yokluğundadır. Zîrâ bulunan bir fosilin, evrimi gösterecek biçimde önemli olması için, her bir cinsin fosil kayıtlarında temsil ediliyor olması gerekir.

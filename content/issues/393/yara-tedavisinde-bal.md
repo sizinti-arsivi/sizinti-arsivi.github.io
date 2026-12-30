@@ -7,8 +7,8 @@ issue: 393
 volume: 33
 year: 2011
 month: 10
-page: null
-page_end: null
+page: 421
+page_end: 423
 section: null
 category: saglik
 author: m-emin-celebi
@@ -50,6 +50,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Bal; besin maddesi ve enerji kaynağı olmanın yanısıra bir sağlık iksiri ve çeşitli hastalıkların tedavisinde başvurulan şifa vesilesidir. Arılar vasıtasıyla üretilen bal, arı sütü ve polen; kimyevî ilaçlardan uzaklaşma eğiliminin arttığı günümüzde mühim bir ecza konumuna gelmiştir. Birçok hastalığın tedavisinde bal, polen, propolis, arı sütü ve arı zehri gibi mamuller kullanılmaktadır. Son yıllardaki araştırmalar, balın yara tedavisinde de oldukça tesirli olduğunu göstermiştir. Buna paralel olarak günümüzde 'apiterapi' adı verilen arı ürünleri ile tedavi metotları hızlı bir gelişme göstermiş ve apiterapi merkezleri kurulmuştur.

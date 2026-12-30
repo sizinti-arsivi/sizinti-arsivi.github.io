@@ -1,14 +1,14 @@
 ---
 id: 764
 source: epub-2004-2008
-title: Tefarik ve Böcekle Mücadele
+title: Tefârik ve Böcekle Mücadele
 slug: tefarik-ve-bocekle-mucadele
 issue: 359
 volume: 30
 year: 2008
 month: 12
-page: null
-page_end: null
+page: 534
+page_end: 535
 section: null
 category: botanik
 author: fatih-altun
@@ -46,6 +46,8 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
+  title: print
 ---
 
 "‘Aromaterapi' adı altında yapılan araştırmalar, insanın ruhu ile bedeni arasındaki münasebetlerde kokunun önemli fonksiyonlarla mücehhez kılındığını göstermektedir. Bugün Batı'da birçok ‘tamamlayıcı tıp' uzmanı, hastalarına çeşitli hastalıklarla alâkalı koku reçeteleri vermektedir. Aynı şekilde böcek ve kene gibi haşeratı kovucu kokular üzerinde de araştırmalar sürdürülmektedir. Bilhassa sıcak ve yağışlı iklimlerde çok bulunan eklembacaklılardan korunmak için, çeşitli bitkilerden eski usullerle elde edilen usâreler (özsu) veya tesirli kokular halk arasında bilinmektedir. Meselâ, pencerelerinde fesleğen bitkisi bulunan evlere sivrisinekler fazla yaklaşmaz.

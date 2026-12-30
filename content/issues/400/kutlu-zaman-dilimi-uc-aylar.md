@@ -7,13 +7,13 @@ issue: 400
 volume: 34
 year: 2012
 month: 5
-page: null
-page_end: null
+page: 158
+page_end: 161
 section: basyazi
 category: null
 author: m-fethullah-gulen
 author_title: null
-byline: null
+byline: Sızıntı
 images:
 - kutlu-zaman-dilimi-uc-aylar-1.webp
 - kutlu-zaman-dilimi-uc-aylar-2.webp
@@ -54,9 +54,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   section: epub
   glosses: epub
+  page: print
 ---
 
 Sesl

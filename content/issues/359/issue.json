@@ -25,12 +25,12 @@
     "tefarik-ve-bocekle-mucadele",
     "duz-kaslarda-tansiyona-uyum",
     "ask-ve-sevk-nasil-korunur",
-    "gurbet",
     "dokunmanin-esrari",
+    "gurbet",
     "bir-molekule-pek-cok-vazife-prostaglandinler",
     "temel-deki-kriz-insan",
     "insan-denen-mechul-22-tasfiye-cihazi-bobrekler-ve-idrar-yollari",
-    "serafettin-ali-bin-isa",
+    "serafeddin-ali-bin-isa",
     "saglik-bilim-teknoloji"
   ],
   "olcu": null,
@@ -38,6 +38,27 @@
     "file": "sizinti-359-aralik-2008.pdf",
     "bytes": 5548122,
     "pages": 52
+  },
+  "printed": {
+    "olcu": false,
+    "missing": [
+      {
+        "page": 557,
+        "title": "Kitaplık: İdeolojik Bir Kavganın Hikâyesi"
+      },
+      {
+        "page": 562,
+        "title": "Tarihte Bu Ay: Merzifonlu Kara Mustafa Paşa'nın İdamı"
+      },
+      {
+        "page": 563,
+        "title": "Bulmaca"
+      },
+      {
+        "page": 566,
+        "title": "Damlalar"
+      }
+    ]
   },
   "sources": {
     "cd": null,

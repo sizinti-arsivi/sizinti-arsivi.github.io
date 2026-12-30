@@ -7,8 +7,8 @@ issue: 401
 volume: 34
 year: 2012
 month: 6
-page: null
-page_end: null
+page: 242
+page_end: 245
 section: null
 category: deneme
 author: mirkena-ozer
@@ -29,6 +29,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Küçücük bir çift ayak, çok eski bir çift ayakkabı içinde, vıcık vıcık çamur olan yolda yürüyordu. Dokuz yaşındaki kız, ayakları altından kayan çamurun çıkardığı her sese, kendi yakarışını katıyordu: "Bir çift yeni ayakkabının zamanı henüz gelmedi mi? Lütfen Allah'ım bana hemen bir çift yeni ayakkabı ver!"

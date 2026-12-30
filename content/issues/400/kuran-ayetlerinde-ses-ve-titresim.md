@@ -7,12 +7,12 @@ issue: 400
 volume: 34
 year: 2012
 month: 5
-page: null
-page_end: null
+page: 162
+page_end: 165
 section: null
 category: inceleme
 author: m-sami-polatoz
-author_title: null
+author_title: Prof. Dr.
 byline: null
 images:
 - kuran-ayetlerinde-ses-ve-titresim-1.webp
@@ -46,9 +46,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   category: epub
   glosses: epub
+  page: print
 ---
 
 Ses ve titreşim günlük hayatımızın vazgeçilmez hâdiselerindendir. Bu hâdiseler birbiriyle oldukça bağlantılıdır. Ses, basınç dalgalarıyla oluşturulur. Basınç dalgaları da kulak zarı gibi yapıların titreşimine sebep olur. Bu yüzden ses, havadaki çok küçük basınç dalgalarındaki değişmelerin iletilmesi olarak da tarif edilir. Titreşim ise, bir denge noktası etrafındaki mekanik salınımdır. Salınım hareketi, bir cismin fizikî özelliğinin periyodik olarak değişmesi neticesinde oluşur. Bu fizikî özellik, yer değiştirme, hız, basınç sıcaklık vb. olabilir. Bu salınımlar, bir sarkaçın hareketi gibi periyodik olabileceği gibi çakıllı bir yolda tekerleğin hareketi gibi düzensiz de olabilir. Ses dalgaları, hava moleküllerinin küçük titreşimleri iletmesi ile meydana gelir. Araçta yolculuk ederken meydana gelen küçük sarsıntılar, sarkaç tarzı hareketler, elek mekanizmaları, çamaşır makinesinin sarsıntıları, depremler, titreşim tarzı hareketlere örneklerdir.

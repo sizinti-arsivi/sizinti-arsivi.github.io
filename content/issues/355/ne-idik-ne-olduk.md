@@ -7,13 +7,13 @@ issue: 355
 volume: 30
 year: 2008
 month: 8
-page: null
-page_end: null
+page: 314
+page_end: 315
 section: basyazi
 category: null
 author: m-fethullah-gulen
 author_title: null
-byline: null
+byline: Sızıntı
 images: []
 glosses:
   aynı hakikatlerin: ayn-ı-hakikat
@@ -44,9 +44,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   section: epub
   glosses: epub
+  page: print
 ---
 
 Bir zamanlar bizim dünyamızda her şey çok renkli ve çok derindi; öyle ki, bu âlemde her zaman sağlam bir dünyevîliğin yanında engin bir uhrevîlik göze çarpardı. Onun atmosferine girenler, idrak seviyelerine göre burayı ötelerle beraber yaşar ve kendilerini bir enginliğin üveyki gibi görürlerdi. Bazen umumî hava bir kısım olumsuzluklarla kararsa da, onun atmosferinde hiçbir zaman rahatsız edici bir sis ve duman görülmezdi. Hele şimdilerde olduğu ölçüde bir kirlilik asla söz konusu olmazdı.. bazen ufkumuzda bir kısım bulutlanmalar ve içtimaî kırılmalar müşahede edilse de, arkasından hemen bu tür menfîliklere sebebiyet veren şiddetler, hiddetler, öfkeler diner ve yeniden gönüller arası rûhî münasebetler teessüs eder, derken her şey bir kere daha yerli yerine otururdu.

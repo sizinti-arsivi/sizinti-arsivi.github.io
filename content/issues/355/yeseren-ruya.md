@@ -7,8 +7,8 @@ issue: 355
 volume: 30
 year: 2008
 month: 8
-page: null
-page_end: null
+page: 318
+page_end: 321
 section: null
 category: hatirat
 author: osman-alagoz
@@ -35,6 +35,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Arayış

@@ -7,8 +7,8 @@ issue: 393
 volume: 33
 year: 2011
 month: 10
-page: null
-page_end: null
+page: 458
+page_end: 458
 section: null
 category: tarih
 author: mehmet-haleoglu
@@ -36,6 +36,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Bosna-Hersek, İslâmiyet'in bugün Avrupa coğrafyasındaki en ileri hattıdır. Tarih boyunca devam eden, özellikle de 1990'lı yıllarda büyük faciaya dönüşen hâdiseler, bu bölgedeki tarihî mirasın yeniden farkına varılmasına vesile oldu. Cumhuriyet döneminde takip edilen dış politika, maalesef misak-ı millî sınırları dışındaki Müslüman ve Türklerle ilişkilerimizde büyük bir kopukluk meydana getirmiştir. İçeride ve dışarıda yaşadığımız türlü siyasî, sosyal ve ekonomik meseleler bunu daha da ağırlaştırmıştır. Ancak yaşanan hâdiseler, zaman geçse de insanların ve coğrafyanın tarihle bağlantısının koparılmasının çok zor olduğunu bir defa daha ortaya koymuştur.

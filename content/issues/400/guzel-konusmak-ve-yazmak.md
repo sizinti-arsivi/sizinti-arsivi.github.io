@@ -7,8 +7,8 @@ issue: 400
 volume: 34
 year: 2012
 month: 5
-page: null
-page_end: null
+page: 170
+page_end: 172
 section: null
 category: ictimai
 author: beyza-nur-karaduz
@@ -50,6 +50,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Mânâ ve muhabbetin engin deryasında yüzebilmek, gönüller arasında köprüler kurabilmek için "söz"ü güzel ve doğru söylemek gerekir. Ruhlarda "söz"lerin "şualar" oluşturabilmesi ve fert ile cemiyet hayatına huzurun maya olabilmesi için "söz" hep güzel olmalıdır. Güzel söz söyleme insan olabilmenin, güzel hisleri dostlarla birlikte yaşayabilmenin bir gereğidir. Kul olabilmenin, kurbiyet kazanabilmenin bir başka yolu da, sözü güzel ve doğru söyleyerek virane gönülleri saraylara döndürmekten geçer. Güzel söz, muhabbet deryasının altın ırmağı, kardeşliğin can suyudur. Dil tatlı, söz güzel olunca, Allah'ın sadece ve sadece insanlara ihsanda bunduğu konuşabilme kabiliyetinin şükrü de layıkıyla eda edilir. Gönüllüler hareketinin muhabbet sarayını söz incileriyle tanzim eden M. Fethullah Gülen Hocaefendi, şöyle der: "Üslûbumuz, bizim namusumuzdur, mânevî şahsiyetimizdir, aynamızdır. Biz şimdiye kadar hep sevgi türküleri söyledik; sevgi deyip güldük, sevgi deyip ağladık, hep muhabbet çiçekleri dermeye çalıştık; sadece nefretten nefret ettik, kimseye karşı düşmanlık beslemedik..."

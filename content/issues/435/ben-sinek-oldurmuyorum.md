@@ -7,8 +7,8 @@ issue: 435
 volume: 37
 year: 2015
 month: 4
-page: null
-page_end: null
+page: 119
+page_end: 121
 section: null
 category: biyoloji
 author: muhammed-emin
@@ -44,6 +44,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Entomoloji; veteriner fakültesinde, böceklerin anatomilerinin, fizyolojilerinin, sebep oldukları hastalıkların işlendiği dersti. Ne var ki, böceklerin yaradılış hikmetlerini düşünmeden derslerimizi tamamlıyor ve öğle yemeği için yemekhaneye koşuyorduk. Üstelik 'Yahu bu ders öğle yemeği öncesine konur mu, midemiz bulanıyor!' şeklinde hayıflanıyorduk. Tâ ki karasineklerin anlatıldığı derse kadar... O gün anlatılanları evde başka kitaplardaki bilgilerle zenginleştirdikten sonra, derslerde anlatılanlara hikmet gözlüğüyle bakar olmuştum. Sinekler anatomik yapıları ve maharetleriyle bizlere âdeta ders veriyordu.

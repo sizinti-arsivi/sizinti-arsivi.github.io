@@ -7,8 +7,8 @@ issue: 359
 volume: 30
 year: 2008
 month: 12
-page: null
-page_end: null
+page: 546
+page_end: 547
 section: kalbin-zumrut-tepeleri
 category: kalbin-zumrut-tepelerinde
 author: m-fethullah-gulen
@@ -57,6 +57,7 @@ sources:
   section: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Gariplik, yabancılık, vatandan ayrı düşme mânâlarına gelen gurbet; sofiye ıstılahında, Maksûd'a ulaşabilmek için, o güne kadar alışılagelen dünya ve onun câzibedar atmosferinden uzaklaşma veya o atmosferde uhrevî buudlu yaşama şeklinde yorumlanmıştır. Buna, dünyanın mânevî mimarlarının hâlleri de diyebiliriz ki, hâlden hâle intikal gurbeti, halktan Hakk'a yönelme gurbeti, Hak'tan halka nüzûl gurbeti bu sözcükle zihinlerimizde canlanan ahvâlden sadece bazılarıdır.

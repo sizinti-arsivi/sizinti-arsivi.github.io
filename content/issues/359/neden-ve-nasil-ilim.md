@@ -1,14 +1,14 @@
 ---
 id: 762
 source: epub-2004-2008
-title: Neden ve Nasıl İlim
+title: Neden ve Nasıl İlim?
 slug: neden-ve-nasil-ilim
 issue: 359
 volume: 30
 year: 2008
 month: 12
-page: null
-page_end: null
+page: 525
+page_end: 529
 section: null
 category: bilim-felsefesi
 author: yunus-cengel
@@ -59,6 +59,8 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
+  title: print
 ---
 
 "Kâinat kitabı daha fazla, daha geniş ve daha derinlemesine okunabildiği, ayrıca, bilgi çok daha hızlı üretilip iletildiği için, asrımıza bilgi çağı da denmektedir.1 Geçmişte zenginliğin ölçüsü sahip olunan tabiî kaynaklar ve beden gücüydü; zenginleşmenin yolu bunlara, bilhassa toprağa daha çok hükmetmekten geçiyordu. Tarım ve sanayi devrimleri mekanik bilimlerdeki gelişmeyi tetikledikten sonra, hammaddenin değerini kat kat arttıran ve kendisi de büyük bir katma değer getiren sanayileşme zenginliğin yeni ölçüsü oldu. Yirminci asrın ikinci yarısından itibaren bilhassa Batı'da eğitime ve bilime ağırlık verilmesiyle, bilgi üretimde ön plâna geçti ve yüksek teknoloji ürünlerinde hammaddenin kıymeti, bilginin yanında çok küçük kaldı. Meselâ iki tonluk bir uydunun değeri 200 milyon dolar civarındadır (Yani kilosu 100 bin dolar). Kullanılan malzemenin kilosunun sadece birkaç dolar olduğu dikkate alınırsa, bilgi ve becerinin kıymeti kolayca görülür. Üretim sürecindeki bu değişikliği fark eden ve bilim-teknoloji üreten ülkeler bilgi-tabanlı ekonomiye geçmeye çalışmaktadırlar. Bu ülkelerde en güçlü firmalar, araştırma-geliştirmeye (AR-GE) büyük para ayıranlardır. Bunun için de, coğrafya ayırt etmeksizin, üstün kâbiliyetli, çalışkan ve bilgiyle donanımlı gençleri câzip tekliflerle dünyanın dört bir yanından devşirmektedirler.

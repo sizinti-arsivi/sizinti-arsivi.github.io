@@ -7,8 +7,8 @@ issue: 359
 volume: 30
 year: 2008
 month: 12
-page: null
-page_end: null
+page: 536
+page_end: 538
 section: null
 category: tip
 author: omer-arifagaoglu
@@ -37,6 +37,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Ramazan ayının ilk günüydü. İftar saatine doğru açlık hissim doruk noktasına ulaşmıştı. Evde ilk günün heyecanıyla yemekler hazırlanmış, ilk iftar için hurma, zeytin gibi kahvaltılıklar da masaya özenle dizilmişti. Etrafıma fark ettirmesem de, ciddi bir açlık hissediyordum. Yemeklere bakarken bir taraftan da hangisinden ne kadar yiyeceğimi düşünüyordum. Beklenen vakit geldi ve ezan okundu. Orucu açtıktan sonra, küçük bir kâsede çorba içtik. Çorbadan sonra, doymak üzere olduğumu hissettim. Bu durum beni oldukça sevindirmişti. Zîrâ şişmanlıktan şikâyet ediyordum. O an masadan kalkmayı bile düşündüm; ancak eşim diğer yemeklerden de yememi istiyordu. "Biraz daha yesem ne olur ki!" düşüncesiyle yemeye devam ettim. Yedikçe yiyebiliyordum; midem ben yedikçe genişliyor, kendisine gelen her lokmaya yer açıyordu.

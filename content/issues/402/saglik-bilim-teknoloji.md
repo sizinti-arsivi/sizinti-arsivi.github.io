@@ -7,8 +7,8 @@ issue: 402
 volume: 34
 year: 2012
 month: 7
-page: null
-page_end: null
+page: 304
+page_end: 305
 section: null
 category: saglik
 author: i-hakki-ihsanoglu
@@ -34,6 +34,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Egzersiz Yapmak İçin Bir Sebep Daha: Zorlu Egzersizler Sedef Hastalığı Riskinin Azalmasına Vesile Oluyor

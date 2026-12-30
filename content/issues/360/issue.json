@@ -40,6 +40,27 @@
     "bytes": 3345294,
     "pages": 52
   },
+  "printed": {
+    "olcu": false,
+    "missing": [
+      {
+        "page": 604,
+        "title": "Tarihte Bu Ay: Çırağan Sarayı Yangını"
+      },
+      {
+        "page": 607,
+        "title": "Kitaplık: Haccı Yaşamak"
+      },
+      {
+        "page": 615,
+        "title": "Bulmaca"
+      },
+      {
+        "page": 618,
+        "title": "Damlalar"
+      }
+    ]
+  },
   "sources": {
     "cd": null,
     "epub": "epub-2009-2013"

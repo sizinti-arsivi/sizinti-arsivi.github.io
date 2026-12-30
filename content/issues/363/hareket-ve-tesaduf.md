@@ -7,8 +7,8 @@ issue: 363
 volume: 31
 year: 2009
 month: 4
-page: null
-page_end: null
+page: 132
+page_end: 135
 section: null
 category: fizik
 author: nizamettin-yildiz
@@ -49,6 +49,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Kâinatta her nesne, her kanun ve her hâdisenin inceden inceye hesaplandığını düşünmek, günümüz insanının kolayca inanabileceği bir husus değil. Kâinattaki hareket eden her şeyde, görünen/görünmeyen matematikî bir gerçeklik olduğu anlaşılmaktadır. Bu durum, ilim tentenesinin örgüleri arasında gezinen ilim adamlarını daha fazla hayrete sevk etmektedir.

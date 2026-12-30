@@ -7,8 +7,8 @@ issue: 393
 volume: 33
 year: 2011
 month: 10
-page: null
-page_end: null
+page: 426
+page_end: 427
 section: null
 category: inceleme
 author: nihat-dagli
@@ -37,6 +37,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Batı toplumlarında 'öteki'nin saldırı konusu olduğu bugünlerde, bu köşe için Sıtkı Özcan'ın hazırladığı "Ben Türkiye'deyken" başlıklı kitabı okudum. Amerika'daki Rumi Forum'un organizatörlüğünde Türkiye'yi gezmiş Amerikalı akademisyen, entelektüel ve din adamlarının Türkiye izlenimlerinden oluşan bir kitap... Kitaptan anlıyoruz ki, son beş yıldır Amerika'dan Türkiye'ye çok ilginç geziler yapılmış. Bu geziye katılan insanların ortak paydası bir şekilde Rumi Forum ile tanışmaları... Önceleri birbirlerini tanımayan, Türkiye'ye gezi vesilesiyle tanışan insanlar... Amerika'da bulunan Anadolu insanının bir araya getirdiği akademisyen, entelektüel ve din adamları... Ve Türkiye'ye gelişleri... Her açıdan sıkıntılı kimi yayınlar üzerinden duydukları, tanımadıkları ama hakkında pek iyi düşünmedikleri bir ülkeye doğru yola çıkışları... Heyecan, merak ve kaygı... Oryantalizmin ikame ettiği bir Doğu bagajıyla Türkiye'ye varış... İlk önce bütün haşmetiyle İstanbul! İçine düştükleri mekân, karşılarında buldukları insanlar, dikkatlerine sunulan 'hareket'in içinde görünür olan başka türlü bir hayat tasavvuru... Bursa, Manisa, İzmir (Efes), Kapadokya, Mardin... Onlarca medeniyetin toplamı/birikimi bir coğrafya... Kendilerine açılan kollar, kalbler, evler ve sofralar... Yoğun bir inanamazlık duygusu ve kurucu bir şaşkınlık...

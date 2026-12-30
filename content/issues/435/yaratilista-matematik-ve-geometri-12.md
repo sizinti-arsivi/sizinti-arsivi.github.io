@@ -7,8 +7,8 @@ issue: 435
 volume: 37
 year: 2015
 month: 4
-page: null
-page_end: null
+page: 142
+page_end: 145
 section: null
 category: bilim-felsefesi
 author: arif-sarsilmaz
@@ -38,12 +38,14 @@ first_published_in: null
 republished_in: []
 audio: null
 text_missing: null
-to_check: []
+to_check:
+- 'scanning error, print in brackets: goemetri (geometri)'
 sources:
   text: epub
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Seslerde Ahenk ve Görüntüde Nizam

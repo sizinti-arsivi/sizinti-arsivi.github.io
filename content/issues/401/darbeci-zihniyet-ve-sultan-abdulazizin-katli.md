@@ -7,8 +7,8 @@ issue: 401
 volume: 34
 year: 2012
 month: 6
-page: null
-page_end: null
+page: 218
+page_end: 221
 section: null
 category: tarih
 author: murat-duman
@@ -52,6 +52,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Son iki asırlık tarihimizde birçok defa çeşitli güçler tarafından şaşırtıcı benzerliklerle "siyasî iradeye müdahale" edildi. Bu coğrafyada yaşananları daha iyi idrak etmemizi kolaylaştıran hâdiselerden biri de, Sultan Abdülaziz'in askerî bir darbe ile tahttan indirilmesi ve katledilmesidir.

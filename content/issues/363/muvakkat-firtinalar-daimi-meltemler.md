@@ -7,13 +7,13 @@ issue: 363
 volume: 31
 year: 2009
 month: 4
-page: null
-page_end: null
+page: 106
+page_end: 108
 section: basyazi
 category: null
 author: m-fethullah-gulen
 author_title: null
-byline: null
+byline: Sızıntı
 images:
 - muvakkat-firtinalar-daimi-meltemler-1.webp
 glosses:
@@ -44,9 +44,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   section: epub
   glosses: epub
+  page: print
 ---
 
 Her şeye rağmen zaman, beklenen eşref günlere, eşref saatlere de kayıyor gibi.. gerçi hâlâ şerlere açık o "eyyâm-ı nahisât"a1 dâyelik yapan uğursuz günlerin gölgesi üzerlerimizde ve yer yer fırtınalar şiddetli esmeye devam ediyor, tahribe kilitlenmiş bir kısım çılgın ruhlar hız kesmeden yıkmalarını sürdürüyor ve her yanda fitne ocakları tutuşturarak inanan insanların seslerini kesmeye çalışıyorlar ama büyük çoğunluk itibarıyla bizler –inşâallah öyleyizdir– sürekli güzellikleri kolluyor, güzellikler arkasında koşuyor, hülyalarımızı güzelliklerle süslüyor ve neş'elerimizi gıcıklayan en derin hazlarla ötedeki saadet saraylarına ait kapıların aralandığını hissediyor ve gıcırtılarını duyar gibi oluyoruz.. duyar gibi oluyor ve bulunduğumuz yerden cennetlere atlıyormuşçasına masmavi ve aydınlık bir dünyayı temâşâ etme noktasında bulunuyor olma ruh hâletiyle dıştaki tipi-borana rağmen –zaman zaman da olsa– kendimizi bir haz zemzemesi içinde sanıyoruz. İmanın ve Hakk'a itimadın içimize saldığı nurlar sayesinde ne çevremizde oluşturulmak istenen gürültü ve velveleyle sarsılıyor, ne her yanı saran toz duman karşısında panikliyor ne de üst üste üzerimize gelen zulme, zalime ve zulümâta "eyvallah" ediyoruz. Allah'a güveniyor, hikmetle donanıyor ve her yörede soluklamaya çalışıyoruz dini-diyaneti, Hak rızasını ve kendi kültür değerlerimizi.

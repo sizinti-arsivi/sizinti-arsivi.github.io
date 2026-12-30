@@ -7,8 +7,8 @@ issue: 402
 volume: 34
 year: 2012
 month: 7
-page: null
-page_end: null
+page: 280
+page_end: 282
 section: null
 category: ictimai
 author: kamil-memis
@@ -47,6 +47,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Modernite; hayatı, kolaylaştırma vaadiyle parçalara böldü, kelimeleri de tekil mânâlara mahkûm etti. Bayramlar, modernitenin olumsuz taraflarını tamir etme adına bulunmaz fırsatlar sunar. Hayatın akışında gaflete düşen ve önemli fırsatları değerlendiremeyen insana, Rabb'i tarafından ekstra lütuflar, fırsatlar verilir. Yılın belli zamanlarında kandiller, bayramlar, cumalar ve bunlara insanların eklediği düğün, sünnet, mevlid gibi hayırlı beraberlikler, bilhassa günümüzde birer âb-ı hayat mesabesindedir. Elbette insan, fırsatları fark ettiği ve önemsediği kadar değerlendirir. Yaşadığımız hız ve haz çağında, neyin faydalı neyin zararlı olduğunu, neyin fırsat olup, neyin olmadığını fark etmek zorlaşmıştır. Dikkatli bakılıp, sakince değerlendirildiğinde, idrak ettiğimiz bayramlar, birçok fırsatı içinde barındırmaktadır. Kısacası, bayramlar iyi değerlendirildiğinde, kalb-akıl dengesinin kurulduğu, hayatın bütün olarak görüldüğü bir vasat oluşturur.

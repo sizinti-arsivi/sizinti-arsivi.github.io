@@ -7,8 +7,8 @@ issue: 435
 volume: 37
 year: 2015
 month: 4
-page: null
-page_end: null
+page: 146
+page_end: 146
 section: null
 category: tarih
 author: mehmet-haleoglu
@@ -34,12 +34,14 @@ first_published_in: null
 republished_in: []
 audio: null
 text_missing: null
-to_check: []
+to_check:
+- 'scanning errors, print in brackets: saldın (saldırı), otürarak (oturarak)'
 sources:
   text: epub
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Gazi Osman Paşa’nın Vefatı (5 Nisan 1900)

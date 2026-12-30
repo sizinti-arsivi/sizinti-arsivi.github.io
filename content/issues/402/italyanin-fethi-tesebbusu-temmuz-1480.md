@@ -7,8 +7,8 @@ issue: 402
 volume: 34
 year: 2012
 month: 7
-page: null
-page_end: null
+page: 293
+page_end: 293
 section: null
 category: tarih
 author: mehmet-haleoglu
@@ -35,6 +35,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 İstanbul'un fethinden sonra takip edilen siyasetle Osmanlı bir cihan devleti hâline gelmiş, Avrupa devletler muvazenesindeki tesirini her geçen gün artırmaya muvaffak olmuştu. Fatih Sultan Mehmed'in kendisini Roma İmparatorluğu'nun varisi olarak telâkki ederek, Batı Roma üzerinde hak iddia ettiği bilinen bir gerçekti. Venedik ve diğer Avrupa devletleriyle cereyan eden uzun muharebeler, Osmanlı'nın üstünlüğü ile neticelenmişti.

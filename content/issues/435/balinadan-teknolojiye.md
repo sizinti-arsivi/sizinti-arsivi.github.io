@@ -7,12 +7,12 @@ issue: 435
 volume: 37
 year: 2015
 month: 4
-page: null
-page_end: null
+page: 113
+page_end: 115
 section: null
 category: biyoteknoloji
 author: m-sami-polatoz
-author_title: Doç.Dr.
+author_title: Prof. Dr.
 byline: null
 images: []
 glosses:
@@ -26,9 +26,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   category: epub
   glosses: epub
+  page: print
 ---
 
 Otomobil ve uçakların şekillerinin yakıt tüketimini ve performansı doğrudan etkilediğini biliyor muydunuz? Bugün teknolojinin geldiği noktada, taşıtlarda tasarım iyileştirmesine ihtiyaç vardır. Bunun ipuçları, tabiattaki canlılarda bulunmaktadır. Ancak bunlar ustalıkla gizlendiği için keşfedilmeyi beklemektedir. Canlılardan ilhamla teknoloji geliştirme (biyomimetik), günümüzde ayrı bir bilim dalı kabul edilmektedir. Bu bilimin birçok sahada olduğu gibi hava araçlarında ve rüzgâr türbinlerinde de aktif olarak kullanılmasıyla daha verimli tasarımlar yapılmaya başlanmıştır.

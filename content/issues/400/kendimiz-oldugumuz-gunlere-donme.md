@@ -7,8 +7,8 @@ issue: 400
 volume: 34
 year: 2012
 month: 5
-page: null
-page_end: null
+page: 166
+page_end: 169
 section: null
 category: ictimai
 author: sait-simsek
@@ -44,6 +44,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Son günlerde vicdanının koridorlarını âdeta aşındırırcasına dolaşıyor, iç murakabesinin hesabını bir türlü veremiyordu. Milletine karşı hizmet borcunu lâyıkıyla yerine getiremediğini düşünüyor ve savcı edasıyla nefsini yerden yere vuruyordu. Dertsizsem, dert benim diyor ve yüreğindeki dert meşalesinin yeniden alevlenmesi için ızdırap ateşinin sinesine tekrar düşeceği günleri bekliyordu. Zîrâ iki tarafta da rahatlığın olmayacağını çok iyi biliyordu. Bu tarafta ızdırapla iki büklüm olanların, öbür tarafta feraha ereceği müjdesi verilmişti. Ama bilmek yetmiyordu. Önemli olan yaşamaktı. Bu duygularla son durumunu gözden geçirmeye başladı. Asıl derdi azaldıkça dert edilmeyecek durumların dert olmaya başladığını görüyordu. Etrafındaki insanlara daha çok takılmaya başlamıştı artık. Rabb'iyle münasebetinde de ciddi sıkıntılar olduğunu görmesi çok zor olmadı.

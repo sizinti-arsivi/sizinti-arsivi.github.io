@@ -7,8 +7,8 @@ issue: 363
 volume: 31
 year: 2009
 month: 4
-page: null
-page_end: null
+page: 138
+page_end: 139
 section: null
 category: biyoloji
 author: arif-sarsilmaz
@@ -37,6 +37,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 DOKUNMA DUYUSU ve KORUNMA ORGANIMIZ DERİ

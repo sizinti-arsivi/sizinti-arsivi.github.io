@@ -7,8 +7,8 @@ issue: 435
 volume: 37
 year: 2015
 month: 4
-page: null
-page_end: null
+page: 128
+page_end: 129
 section: null
 category: biyoteknoloji
 author: fatih-erzurumluoglu
@@ -30,6 +30,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 İnsanlar icat etmeden önce, mekanik etkileşimle hareket eden dişli çark sistemleri tabiatta birçok canlının donanımı içerisinde yer almaktaydı. Son zamanlardaki araştırmalar neticesinde, boyları yaklaşık 5 mm. olan Issus coleoptratus, diğer adıyla kum piresinin yarı ergin (nymph) formlarında, arka bacaklarda kalça ekleminin iç tarafında dişli mekanizmalar bulunduğu tespit edilmiştir (ön ve orta bacaklarda bunlar yoktur). Kum piresi yarı ergin dönemden erginliğe geçerken, bu dişli mekanizmalar son deri değiştirme esnasında kaybolmaktadır. Bu biyomekanik değişim muhtemelen hormonal değişimlerden dolayı meydana gelmektedir.

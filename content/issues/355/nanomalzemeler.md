@@ -7,8 +7,8 @@ issue: 355
 volume: 30
 year: 2008
 month: 8
-page: null
-page_end: null
+page: 340
+page_end: 343
 section: null
 category: muhendislik
 author: ahmet-isik
@@ -47,6 +47,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Bundan 20-25 yıl önce uzaya asansörle çıkılabileceği iddia edilse, bu iddia acaba insanlara ne kadar inandırıcı gelirdi? Yakın bir geçmişe kadar komik karşılanan ve ancak bilim kurgu romanlarına konu olabilecek bu fikir, günümüzde NASA tarafından üzerinde araştırma yapılıp proje üretilen bir konu olmuştur. Bu konunun yakın zamana kadar imkânsız görülmesinin sebebi, böyle bir asansör inşasında kullanılacak kablo için yeterince dayanıklı ve bir o kadar da hafif malzeme bulunamamasıydı. Bugün ise uzmanlara göre, hem hafif hem de çok yüksek mukavemete sahip karbon nanotüplerden oluşturulacak nanomalzemeler, uzay asansörünün îmâli için kilit malzeme durumundadır.

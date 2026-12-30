@@ -7,13 +7,13 @@ issue: 359
 volume: 30
 year: 2008
 month: 12
-page: null
-page_end: null
+page: 522
+page_end: 524
 section: basyazi
 category: null
 author: m-fethullah-gulen
 author_title: null
-byline: null
+byline: Sızıntı
 images: []
 glosses:
   canfesten: canfes
@@ -46,9 +46,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   section: epub
   glosses: epub
+  page: print
 ---
 
 "İmanlarımız ve ümitlerimizle dopdolu, irade ve azimlerimizle yay gibi gergin, hülyalarımızla yarınların yemyeşil yamaçlarına sarkmış, tatlı bir rûhî temâşânın çağrıştırdıklarını şuurlarımızın lisanına dökerek bir kere daha "gelecek" diyoruz. Mânâ ve ruhla mamur bir kökün; fil dişinden, sadeften, inciden, mercandan, billurdan inşa edilmiş bir geçmişin; sırmadan, şaldan, ipekten, atlastan, canfesten örülmüş bir kültürün üzerindeki sis bulutlarının aralandığını, sihirli bir dünyanın uzaktan gözlerimize, gönüllerimize büyüler çalıp geçtiğini âdeta müşahede ediyor ve insiyaklarımız itibarıyla, tıpkı mızrabını yemiş bir "bam teli" gibi ruhlarımızda ürpertiler hâsıl edecek olan heyecanlı günlerin arefesinde bulunduğumuz velvelesini duyar gibi oluyoruz.

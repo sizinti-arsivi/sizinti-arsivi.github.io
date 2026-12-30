@@ -1,14 +1,14 @@
 ---
 id: 770
 source: epub-2004-2008
-title: Temel(deki) Kriz İnsan
+title: 'Temel(deki) Kriz: İnsan'
 slug: temel-deki-kriz-insan
 issue: 359
 volume: 30
 year: 2008
 month: 12
-page: null
-page_end: null
+page: 552
+page_end: 557
 section: null
 category: ictimai
 author: omer-said-gonullu
@@ -44,6 +44,8 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
+  title: print
 ---
 
 Ekonomi kavramı günümüzde yeni tariflere muhtaç görünüyor. Geçmiştekinden farklı bir dünyada yaşıyoruz. Hayatı idame ettirebilmek için her ferdin kolları sıvamak mecburiyetinde olduğu binlerce yıl öncesinin dünyasında değiliz. Para, ürün fazlasını bir başkasınınkiyle takas eden insanların, ihtiyaçlarını daha pratik ve standart şekilde karşılamak için icat ettikleri bir vasıta olmanın çok ötesinde, hak etmediği bir konum kazanmış durumda artık. Para bugün sadece, üretilen bir mal veya hizmetin karşılığı olarak dolaşmıyor dünyayı. İnsanlar parayla sadece temel ihtiyaçlarını karşılamıyorlar. Para, kuralları hâkim güç tarafından konmuş, ister-istemez diğerleri tarafından da kabullenmiş global bir denge(sizlik) oyununun en korkutucu enstrümanlarından biri. Sözkonusu güç, hâkim sıfatını hemen her sektördeki üretim-dağıtım-tüketim süreçlerinde elde ettiği rakipsiz üstünlükle kazandı. Bununla gelen büyük sermaye birikimi ise, finans sektörünü geçmiştekiyle (Avrupa Orta ve Yeniçağı'nın bankalarıyla) mukayese edilmeyecek ölçüde şişirdi. Böylece ekonomi yirminci yüzyılda finans sektörünün hâkimiyeti altına girdi, bir bakıma oyuncağı oldu. Bugün global ekonomik dengelerde, ziraat, madencilik, sanayi ve hizmet sektörlerinden ziyade, kredi veren finans kuruluşlarının ve bankaların büyük ağırlığı var. Halbuki insanın yeryüzündeki serüveni ekmek ve su üzerinde ilerlemiyor mu?!.. Ne yazık ki, ekmek ve su, üretim-dışı para oyunları oynayanlar için çok ucuz, bulamayanlar için ise çok pahalı bugün. İşte bu yüzden ekonomi kelimesi tek başına pek bir mânâ taşımıyor, ve reel (gerçek) ekonomi ifadesi de sadece tasnif kolaylığı sağlayan bir ayrıma işaret etmiyor. Reel ekonomi, adı gibi bir realite; fakat bizatihî bir değeri olmayan, sadece kağıt (bilgisayar) üzerinde dolaşan sanal bir ekonomi de var dünyada, ve de bu bir realite. Borsa ve bankacılık işlemlerinin, bir sonraki yılın tahminî tarım rekolteleri üzerinden yapılan, hiçbir ürün ve emeğe karşılık gelmeyen alım-satımların onlarca trilyon dolarla ifade edildiği bir dünyada ekonominin tarifi de artık, yeryüzündeki kaynakların üretim, dağıtım ve tüketim süreçleri ile sınırlı değil.

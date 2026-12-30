@@ -39,6 +39,19 @@
     "bytes": 7252765,
     "pages": 52
   },
+  "printed": {
+    "olcu": false,
+    "missing": [
+      {
+        "page": 251,
+        "title": "Bulmaca"
+      },
+      {
+        "page": 254,
+        "title": "Damlalar"
+      }
+    ]
+  },
   "sources": {
     "cd": null,
     "epub": "epub-2009-2013"

@@ -7,8 +7,8 @@ issue: 355
 volume: 30
 year: 2008
 month: 8
-page: null
-page_end: null
+page: 334
+page_end: 335
 section: null
 category: biyoloji
 author: furkan-cetin
@@ -32,6 +32,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Canlılarda renk değiştirme kabiliyetinin; hayatta kalmaya, çevre şartlarına uyum sağlamaya ve düşmana karşı kendini müdafaa etmeye vesile olmanın dışında, hangi vazifeleri yerine getirdiği sorusu cevaplandırılmayı beklemektedir. Kadîr-i Zülcelâl’in sanatı ve şeriat-ı fıtriyesi olan tabiatta, bukalemun ve mürekkep balığında gözlenen renk değiştirme kabiliyetinin altın kaplumbağa böceğine de bahşedilmiş olduğu keşfedildi. Araştırmacılar bu böcekte, bilinenden (pigment taşıyan hücreler vasıtasıyla renk değişimi) farklı bir mekanizmayla renk değiştirildiğini tespit ettiler.

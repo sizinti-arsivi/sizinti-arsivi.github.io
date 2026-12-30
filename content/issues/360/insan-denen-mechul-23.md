@@ -7,8 +7,8 @@ issue: 360
 volume: 30
 year: 2009
 month: 1
-page: null
-page_end: null
+page: 608
+page_end: 609
 section: null
 category: biyoloji
 author: arif-sarsilmaz
@@ -41,6 +41,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 "Vücuttaki suyun ve tuzların miktarını ayarlamanın yanında, azotlu atıkların atılması gibi çok önemli işler gören böbreklerin, bu süzme ve geri emme faaliyetini aksatmadan yürütebilmesi için, kendilerinin de beslenmeleri gerekir. Bütün organlara gıda ve oksijen getiren dolaşım sisteminden bir atardamarla (arteria renalis) getirilen kan, bir toplardamarla (vena renalis) geri alınır. 70 kg'lık sağlıklı ve ergin bir kişinin her iki böbreğinden günde yaklaşık 1.700 litre kan geçirilir. Bunun için bir böbrekten dakikada 1,2 litre kan geçer. Vücuttaki bütün kan (yaklaşık 6 litre), 5 dakikada böbreklerden süzülerek geçirilir ve günde 300 kere böbreklerden deveran ettirilir. Bu durumda, kalbin bir dakikadaki faaliyetinin % 23'ü böbreklere tahsis edilmiştir denebilir. Hâlbuki böbrekler, toplam vücut ağırlığının ancak binde beşini teşkil eder. Böbreklerin sağlıklı çalışabilmesi için, bir gramının dakikada 4 ml. kana ihtiyacı vardır. Böbreklerin ölçülü miktardaki kan ihtiyacı, her dakika otomatik olarak Rabb'imizin sonsuz ilim ve kudretiyle hassas bir şekilde ayarlanır.

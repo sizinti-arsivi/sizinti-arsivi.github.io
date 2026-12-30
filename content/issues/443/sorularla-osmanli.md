@@ -11,7 +11,7 @@ page: null
 page_end: null
 section: null
 category: null
-author: bilinmiyor
+author: murat-duman
 author_title: null
 byline: null
 images: []
@@ -32,7 +32,7 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: none
+  author: fixes
   glosses: epub
 ---
 

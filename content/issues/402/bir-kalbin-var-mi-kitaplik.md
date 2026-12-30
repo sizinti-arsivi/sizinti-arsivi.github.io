@@ -7,8 +7,8 @@ issue: 402
 volume: 34
 year: 2012
 month: 7
-page: null
-page_end: null
+page: 278
+page_end: 279
 section: null
 category: deneme
 author: nihat-dagli
@@ -42,6 +42,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Hazreti Mevlâna: "Sen her ân müşteri isteğiyle kıvranıyorsun. Fakat neyin var ki, satacaksın? Hiç, hiç..." diyor. Hakikate talip olmuş ve bir şekilde hakikatin içine düşerek cümle kurmuş ehl-i irfanın dili tarih üstüdür. Öyledir; çünkü bu dil, insanın hakikatle münasebetinden doğar. Ve bu münasebet tarihle kayıtlı olmadığından, her dem yeniden doğumlar yaptırır. Dolayısıyla Mevlâna'nın soru ve çağrısı bu satırların yazarınadır; eli kalem tutan, birileri okusun diye cümle kuran, çoğalttığı o kadar cümlenin üzerine gidip oturan, orada öylece otururken görünmek isteyen herkesedir. O hâlde soruyu güncelleyelim: "Her ân müşteri isteğiyle kıvranıyoruz. Fakat neyimiz var ki, satacağız?"

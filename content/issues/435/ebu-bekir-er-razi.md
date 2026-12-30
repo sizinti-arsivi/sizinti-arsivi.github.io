@@ -1,14 +1,14 @@
 ---
 id: 227
 source: epub-2014-2016
-title: Ebû Bekir er-Razi
+title: Ebû Bekir er-Râzî
 slug: ebu-bekir-er-razi
 issue: 435
 volume: 37
 year: 2015
 month: 4
-page: null
-page_end: null
+page: 139
+page_end: 141
 section: null
 category: biyografi
 author: yusuf-karaosmanoglu
@@ -47,12 +47,15 @@ first_published_in: null
 republished_in: []
 audio: null
 text_missing: null
-to_check: []
+to_check:
+- 'scanning errors, print in brackets: Kaşkalar (Kuşkular), matlığını (aradığını), yaptığl (yaptığı), ayırırmış (ayırmış), Mansııri (Mansuri), Hayvan (Hayyan), flzlkle (fizikle), pasaimın (pasajının), Sanon (Sarton), Bianc (Blanc), Avmpa (Avrupa), kaynaklan (kaynakları), İstanbu (İstanbul)'
 sources:
   text: epub
   author: epub
   category: epub
   glosses: epub
+  page: print
+  title: print
 ---
 
 Avrupalıların Rhazes diye tanıyıp, yaşadığı asra da “er-Râzî asrı” dedikleri Ebû Bekir Muhammed İbn Zekeriyya er-Râzî, muhtemelen 865’te Rey şehrinde dünyaya gelmiştir. 0, vahiy ile akıl arasında mükemmel bir denge kurmasıyla tanınmış ve “tıbbın klinik ve tecrübî yönleriyle alâkalı olarak Müslüman hekimlerin en büyüğü kabul edilmiştir.”’ Başta tıp, eczacılık, kimya ve fizik olmak üzere, birçok ilim alanındaki çalışma ve eserleriyle büyük şöhrete ulaşan âlim, Avrupa bilim çevrelerinde Albubator diye de tanınmakta ve “dev bir anıt gibi iki yüzyılın üzerinde durmaktadır.”

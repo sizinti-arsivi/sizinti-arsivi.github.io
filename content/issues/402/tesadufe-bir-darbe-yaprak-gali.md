@@ -7,8 +7,8 @@ issue: 402
 volume: 34
 year: 2012
 month: 7
-page: null
-page_end: null
+page: 265
+page_end: 267
 section: null
 category: biyoloji
 author: safak-ozturk
@@ -40,6 +40,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Çeşitli meyve ağaçlarının yaprakları üzerinde ortaya çıkan değişik büyüklüklerdeki renkli pürüzler hiç dikkatinizi çekti mi? Bilim adamları bu yapılara gal (kabarcık) ismini vermişlerdir. Geçmişte galin, yaprak gelişimindeki anomalilerden kaynaklandığı veya bazı ağaç türlerinin yapraklarına ait bir özellik olduğu düşünülürdü. Bu kabarcıkların özelliği, içinde asit bulunmasıdır. Meşe yapraklarında oluşan galin içindeki asit, antik çağlarda mürekkep olarak kullanılmıştır.

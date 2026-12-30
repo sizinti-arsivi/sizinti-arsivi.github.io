@@ -7,8 +7,8 @@ issue: 360
 volume: 30
 year: 2009
 month: 1
-page: null
-page_end: null
+page: 582
+page_end: 585
 section: null
 category: ictimai
 author: ali-seyyar
@@ -58,6 +58,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Sesli Dinle

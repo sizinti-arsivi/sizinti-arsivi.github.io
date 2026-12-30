@@ -7,8 +7,8 @@ issue: 363
 volume: 31
 year: 2009
 month: 4
-page: null
-page_end: null
+page: 130
+page_end: 131
 section: kalbin-zumrut-tepeleri
 category: kalbin-zumrut-tepelerinde
 author: m-fethullah-gulen
@@ -49,6 +49,7 @@ sources:
   section: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Zamandan bir parça ve çağ da demek olan vakit; sofice, hak yolcusunun üzerine akıp gelen ilahi varidat ve kurb dalga boylu tecellilerin zamanıdır ki; böyle bir varidat kendine has televvünleriyle salikin benliğini sarar -tabii herkesin istidadı ölçüsünde- ve onun ruhuna kendi ilahiliğini nakşeder.. eğer gelen varidler, havf ve hüzün eksenliyse, salik adeta, bir havf ve hüzün timsali haline gelir; şayet sürür ve inşirah televvünlüyse bu kez de onun duygu dünyasında -temkin kaydıyla- bir huzur ve coşku duyulmaya başlar.

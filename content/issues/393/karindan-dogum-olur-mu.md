@@ -7,8 +7,8 @@ issue: 393
 volume: 33
 year: 2011
 month: 10
-page: null
-page_end: null
+page: 428
+page_end: 430
 section: null
 category: tip
 author: arslan-mayda
@@ -44,6 +44,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Hikmetli yaratılışın mu'cizevî yönlerini göremeyen ve İlâhî icraatta eksiklik arayan bazı inkâr-ı ulûhiyet temsilcileri, ciddi hiçbir birikime sahip olmadan, insan anatomisi ve fizyolojisi hakkında kendi kısır akıllarınca hükümler vermekteler. Evrim inancını müdafaa için insan vücudunda kendi kafalarına göre "yaratılış hatası ve kusur"(!) arayanlardan bazıları, doğum hâdisesini dillerine dolamaktalar. Onlara göre: "Normal yolla doğumlarda bazı sakatlıklar ortaya çıkmakta ve kadınlar zorluk çekmektedir. Bu doğum yeri ve şekli bir tasarım hatasıdır. Hata varsa tasarlayan yoktur. O hâlde evrim vardır. Evrimde de hata olabilir"(!) Bu düşüncelere sahip, insan anatomisinden habersiz bir evrimci; "Doğum karından olsaydı, daha iyi olmaz mıydı?" gibi bir fikir ortaya atabilmektedir. Böyle düşünenlere bazı sorular soralım ve bu sorular ışığında yaratılıştaki mükemmelliği anlamaya çalışalım.

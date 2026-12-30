@@ -7,8 +7,8 @@ issue: 401
 volume: 34
 year: 2012
 month: 6
-page: null
-page_end: null
+page: 238
+page_end: 241
 section: null
 category: biyoloji
 author: kadir-can
@@ -60,6 +60,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Günümüz toplumlarında kalite kontrolü, hayatın her alanına girmiş bulunmaktadır. Bir uçak veya otomobil fabrikasında, uzmanlıklarına göre bölünmüş çalışanların kimisi motor kısmında, kimisi elektrik aksamında, kimisi de yakıt sisteminde iyi bir ürün ortaya koymak için çalışır. Tamamlandıktan sonra, doğru yapılmış mı diye işleri başka birileri kontrol eder ve ortaya çıkan ürünlerin üzerine "Tamam, kontrol edilmiştir." damgası vurulur. Artık bu ürünler satışa hazır hâle gelmiştir. Buradaki işçilerden birinin yapacağı küçük bir hata, bütün ürünün hatalı olmasını netice verebilir. Araçlarımızdaki fren sistemindeki bir hata, uçaklarda radardaki ve yükseklik cihazındaki kusur, birçok kişinin hayatına mal olabilir.

@@ -7,8 +7,8 @@ issue: 355
 volume: 30
 year: 2008
 month: 8
-page: null
-page_end: null
+page: 336
+page_end: 337
 section: null
 category: felsefe
 author: numan-sariyazi
@@ -48,6 +48,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Medeniyet tarihçileri, Aydınlanma olarak isimlendirilen 18. yüzyıl hareketiyle başlayan sürecin Avrupa’da Fransız İhtilali’ni de içine alan bir yenilenme/yenileşme zinciri doğurduğunu kabul ederler. Bu süreçle birlikte, bilhassa Hristiyan Avrupa’da, genel olarak Avrupa etrafındaki ülkelerde ciddi mânâda çalkalanmalar olmuş, sosyal hâdiseler patlak vermiştir. Fakat Aydınlanma esasen skolâstik ve dogmatik Hristiyanlığa karşı ortaya çıkmışken, sanki bütün insanlığın aydınlanması imiş gibi takdim edilmiştir/edilmektedir. Hareketin bir ‘aydınlanma’ olarak isimlendirilmesinin altında, önceki asırlarda kilisenin fikrî, içtimaî ve ekonomik hayatı içinden çıkılmaz bir karanlığa sürüklemesi yatmaktadır.

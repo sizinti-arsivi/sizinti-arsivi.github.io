@@ -1,14 +1,14 @@
 ---
 id: 766
 source: epub-2004-2008
-title: Aşk ve Şevk Nasıl Korunur
+title: Aşk ve Şevk Nasıl Korunur?
 slug: ask-ve-sevk-nasil-korunur
 issue: 359
 volume: 30
 year: 2008
 month: 12
-page: null
-page_end: null
+page: 539
+page_end: 542
 section: null
 category: psikoloji
 author: c-hamza-aydin
@@ -53,6 +53,8 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
+  title: print
 ---
 
 "Hayat faaliyet ve harekettir, şevk ise matiyyesidir (bineğidir)."

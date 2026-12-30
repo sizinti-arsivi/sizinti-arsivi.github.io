@@ -7,8 +7,8 @@ issue: 359
 volume: 30
 year: 2008
 month: 12
-page: null
-page_end: null
+page: 564
+page_end: 565
 section: null
 category: saglik
 author: i-hakki-ihsanoglu
@@ -34,6 +34,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Sesli Dinle

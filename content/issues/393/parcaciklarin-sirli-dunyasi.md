@@ -7,8 +7,8 @@ issue: 393
 volume: 33
 year: 2011
 month: 10
-page: null
-page_end: null
+page: 451
+page_end: 453
 section: null
 category: astronomi
 author: nuri-balta
@@ -47,6 +47,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Bir kovaya su doldurup kovayı ters çevirdiğimizde, suyun döküldüğünü gözlemleriz. Kovanın yarısını doldurup aynı işlemi yaparsak, aynı neticeyi görürüz. Kovaya koyduğumuz su miktarını her defasında azaltırsak, belli bir süreden sonra kovadan suyun dökülmediğini görürüz. Meselâ bir damla su konan bir kovayı ters çevirdiğimizde, kovadan suyun dökülmediğini müşahede ederiz. Görüldüğü gibi ölçeği küçülttüğümüzde yerçekimi kuvveti tesirini yitirmeye başlamış ve küçük bir su damlası için adhezyon kuvveti, (farklı tür moleküller arasındaki çekme kuvveti) yerçekimi kuvvetinden daha müessir olmaya başlamıştır. Ölçeğimizi daha da küçültüp tek hücreli canlılara, meselâ mikroorganizmalara yakından baktığımızda, onlar için suyun yüzey gerilme kuvvetinin yerçekimi kuvvetinden çok daha önemli olduğunu gözlemleriz. Yüzey gerilimi, atom ve moleküllerin birbirlerini tesir sahası küçük olan bir kuvvetle (Van der Waals kuvveti) çekmelerinin neticesi oluşur.1

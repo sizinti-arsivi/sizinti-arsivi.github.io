@@ -7,12 +7,12 @@ issue: 355
 volume: 30
 year: 2008
 month: 8
-page: null
-page_end: null
+page: 356
+page_end: 357
 section: null
 category: teknoloji
-author: sizinti
-author_title: null
+author: i-hakki-ihsanoglu
+author_title: Prof. Dr.
 byline: null
 images: []
 glosses:
@@ -26,9 +26,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   category: epub
   glosses: epub
+  page: print
 ---
 
 KOYU ÇİKOLATA VE KAKAOLU İÇECEKLER

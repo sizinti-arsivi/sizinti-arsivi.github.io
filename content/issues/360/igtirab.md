@@ -7,8 +7,8 @@ issue: 360
 volume: 30
 year: 2009
 month: 1
-page: null
-page_end: null
+page: 598
+page_end: 599
 section: kalbin-zumrut-tepeleri
 category: kalbin-zumrut-tepelerinde
 author: m-fethullah-gulen
@@ -45,6 +45,7 @@ sources:
   section: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Katmerli gurbet de diyebileceğimiz iğtirab; sürekli düzelmeleri bozulmaların takip etmesi ve salâhları fesatların kovalaması, gece-gündüz devridaimi gibi, gönlün biraz aydınlanmasını müteâkip hemen yeniden karanlığın bastırması duygusudur ki, hemen her zaman طُوبَى لِلْغُرَبَاءِ muştusuyla serfiraz hizmet erlerinin korkulu rüyaları olagelmiştir ve onu düşündükçe ürpermişlerdir.

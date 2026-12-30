@@ -7,8 +7,8 @@ issue: 401
 volume: 34
 year: 2012
 month: 6
-page: null
-page_end: null
+page: 226
+page_end: 228
 section: null
 category: hikaye
 author: huseyin-ustunsoy
@@ -35,6 +35,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Pencereden süzülen bir demet gün ışığında, toz zerrecikleri oynaşıyordu. Sabah vaktiydi. Üst komşu, bu vakitlerde çıkıyordu evinden. Pat pat sesleri eşliğinde ayakkabılarını duvara vurarak giyiyordu. İşte ekmek arabasının sesi... Küt diye bırakılan iki ekmek kasası... O ise, sabah namazından sonra tekrar yatağına uzanmış ve hâlâ kalkmamıştı. Oysa her gün bu sesleri kahvaltı masasında işitirdi. Emeklilik, hayatı böyle geriden seyretmek miydi acaba? Olsun, yine de güzeldi! Pencereden süzülen ışık demeti altında bastonunu gördü, gülümsedi. Bugün emekliliğin alâmeti olan bastonunu alıp sokaklarda gezecekti.

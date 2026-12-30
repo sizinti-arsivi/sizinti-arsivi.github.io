@@ -7,12 +7,12 @@ issue: 359
 volume: 30
 year: 2008
 month: 12
-page: null
-page_end: null
+page: 548
+page_end: 551
 section: null
 category: tip
 author: musa-ermis
-author_title: null
+author_title: Dr.
 byline: null
 images:
 - bir-molekule-pek-cok-vazife-prostaglandinler-1.webp
@@ -46,9 +46,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   category: epub
   glosses: epub
+  page: print
 ---
 
 İşletmelerde herkesin bir konuda uzmanlaşması ve belli bir görevi üstlenmesi istenir. Fakat birbiriyle bağlantılı, birden fazla kısımdan oluşan işletmelerde bazı pozisyonlar birkaç vazifeyi üstlenmeyi gerektirir. ‘Çok şapkalı olmak' şeklinde tâbir edilen bu durum, belli bir koordinasyonun yerine getirilmesi için gereklidir. Canlıların vücutlarındaki bazı kimyevî moleküllerin, bulundukları yere göre çok şapkalı oldukları bilinmektedir. Bütün hücre ve dokularda üretilen prostaglandin molekülleri buna güzel bir misâldir. 1930'larda prostat sıvısında keşfedildiklerinden, bu moleküllere prostat bezinden yola çıkılarak (prostate gland) bu isim (prostaglandin) verilmiştir.

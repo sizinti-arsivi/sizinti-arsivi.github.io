@@ -7,8 +7,8 @@ issue: 363
 volume: 31
 year: 2009
 month: 4
-page: null
-page_end: null
+page: 122
+page_end: 124
 section: null
 category: biyoloji
 author: muhammed-emin
@@ -48,6 +48,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Canlıların hayatlarının merkezine rızık (beslenme) yerleştirilmiştir. Hayatın devamı bir yandan rızka, diğer yandan da gıdaları canlının kullanabileceği hâle dönüştüren sindirim organlarının sağlıklı çalışmasına bağlıdır. Ot, et ve tohum gibi farklı gıdaların her birinin sindirimi için çok özel enzimler ve mekanizmalar gereklidir. Canlının yediği gıda ile sindirim sisteminin uygunluğu, ancak küllî bir ilim ve iradeyle mümkündür. Gıdaların ağza alınmasıyla başlayan sindirim faaliyeti, en mükemmel fıtrî rafineri sistemlerini harekete geçirir. Sindirim sistemi başlı başına bir tefekkür tablosu ve Allah'ın (cc) güzel isimlerini gösteren bir aynadır. Tohum yiyen kuşlar ile ot yiyen, geviş getirenler bu hususta enteresan bir karşılaştırma mevzuu olabilir.

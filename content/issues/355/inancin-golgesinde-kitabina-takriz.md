@@ -7,12 +7,12 @@ issue: 355
 volume: 30
 year: 2008
 month: 8
-page: null
-page_end: null
+page: 350
+page_end: 351
 section: null
 category: inceleme
-author: vitalii-ivanovic-seremet
-author_title: null
+author: vitaliy-i-seremet
+author_title: Prof. Dr.
 byline: null
 images: []
 glosses:
@@ -37,9 +37,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   category: epub
   glosses: epub
+  page: print
 ---
 
 İrfan sahibi birinin çalışmalarının basında yer almaya başlaması gün doğumuna benzer. Okuyucu merak ve hayranlıkla onu seyreder. Güneşin ilk ışıkları zümrüt gibi çiğ damlalarını aydınlattığında da böyle olur, daha sonra insanoğlu büyük bir arzu ile derin bir nefes alır; dinçliğini, gücünü ve inancını tazeler. Evet, insanoğlu bilhassa Allah’ın bağışlayıcılığına olan inancını, hem sabahın tazeliğinde yeniler hem de Kâinatın Sahibi’ne, her şeyi bağışlayan Allah’a ruhunu açarak o irfan sahibinin güzel çalışmalarında tecessüm eden O’nun iradesini ve takdirini anlamaya çalışır.

@@ -7,12 +7,12 @@ issue: 355
 volume: 30
 year: 2008
 month: 8
-page: null
-page_end: null
+page: 346
+page_end: 349
 section: null
 category: jeoloji
 author: ibrahim-ugurlu
-author_title: null
+author_title: Dr.
 byline: null
 images:
 - tefekkuru-mayalayan-mekanlar-daglar-1.webp
@@ -45,9 +45,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   category: epub
   glosses: epub
+  page: print
 ---
 
 Dağlar, insanlık tarihinde birçok medeniyete ve yüz akı fikre ‘rahim’ vazifesi görmüş mekânlardır. Onlar, mütefekkirlerin kalemlerine, gönül sultanları ve beyin mimarlarının düşüncelerine billur sular gibi ilham boşalmasına vesile olmuşlardır. Dağlara bu yönüyle ‘yeryüzü sultanlarının tahtı’ dense sezadır. Hz. Nuh (as) ile etrafındaki müminlerin, Tufan hâdisesi sonrası ilâhî emirle üzerine yerleştikleri Cûdi; Hz. Musa’nın (as) yalınayak dolaştığı Tûr-i Sînâ; Efendimiz Hz. Muhammed’i (sas) barındıran Hira; Bediüzzaman (ra) gibi bir beyin ve gönül mimarının ilhamla dolup taştığı Erek ve Çamdağı insanlık tarihinde çok önemli vazifeler gördüler. Nice roman, şiir, destan, film ve türkü konusunu onlardan aldı. Dağlar tarih boyunca; sır, heybet, yücelik, bereket, korku ve sığınma gibi kelimelerle beraber anıldı. Simurg, Zümrüd-ü Anka, dev ve ejderha gibi masal kahramanları da onlarla beraber girdi insanların hayal dünyalarına.

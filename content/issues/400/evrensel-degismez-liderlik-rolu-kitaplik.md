@@ -7,8 +7,8 @@ issue: 400
 volume: 34
 year: 2012
 month: 5
-page: null
-page_end: null
+page: 172
+page_end: 173
 section: null
 category: deneme
 author: nihat-dagli
@@ -37,6 +37,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Elbette ki tarih daha çok topluluklardan bahseder; kavim ve milletlerden... Tarih denen kuleye malzeme olmuş topluluklarda insan teki görünmez; çünkü dâhil olduğu kümede erimiştir. Dolayısıyla tarihte insanı değil, bir şekilde kahraman olmuş 'lider'i görürüz. İnsanın ve toplumun görünürlüğü, yani tecrübe ve pratiği, öz olarak değişmemiş olsa da bugün nicelik açısından farklılık arz ediyor. Meselâ modern öncesi dönemde hayat, bugün olduğu gibi, uzmanlıklar alanı şeklinde bölünmemiş, daha çok 'bütün' fikri etrafında yaşanırdı. İnsan, yani fert hayatın bütünü karşısında yetkin olmak durumundaydı. Bugüne gelindiğinde ise, insan, hayatın hepsi hakkında değil bir kısmı için bilgi talep ediyor. Modern dönem, hayatın uzmanlık alanlarına bölünerek yaşanmasını imler. Zamanın ruhu kişiyi hayatı bir yerinden tanımaya ve tanıdığı yerden ona katılmaya çağırır. Bu çağrı o kadar kabullenilmiş ki, artık kişi sadece asıldığı noktada derinleşmiş, orda sıkışıp kalmıştır. Hayat çok şey, ama insan (yani fert) sadece bir şeyi bilmektedir. Kendi başına hayata yetmemekte, uzmanların toplamıyla birlikte hayatı karşılayabilmektedir. Bu durum 'lider'in kendisine de tesir etmiştir. Bugün lider, projenin her aşamasında tesirli olan kişi değil, projeye katılan uzmanlar arasında koordinasyonu sağlayan, birden fazla kişinin oluşturduğu birikimi kullanandır. Lider, toplamın mücessem hâli olarak belirendir.

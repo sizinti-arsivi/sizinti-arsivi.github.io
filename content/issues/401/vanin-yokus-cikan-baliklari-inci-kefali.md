@@ -7,8 +7,8 @@ issue: 401
 volume: 34
 year: 2012
 month: 6
-page: null
-page_end: null
+page: 222
+page_end: 224
 section: null
 category: zooloji
 author: mehmet-cem-golo
@@ -39,6 +39,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Van ili, tabiî ve tarihî güzellikleriyle insanı büyüleyen bir yerdir. Tuzlu ve sodalı sulara sahip Van Gölü ise, birçok balık türü için yaşanılacak bir ortam değildir. Bu sebeple uzun yıllar gölde balık olmadığı söylenmiştir. Ancak gölde, onun kimyevî özelliklerine uygun hususi donanımlarla yaratılmış bazı canlılar vardır. Göl, yeryüzünde sadece burada hayat süren inci kefali isimli bir balığa ev sahipliği yapar. Bu balık, narin yapısı ve gümüşî rengi ile bir inci tanesini andırır. Bu göz alıcı renginden dolayı inci kefali dense de, aslında bu balık, bir tür sazandır.1,2

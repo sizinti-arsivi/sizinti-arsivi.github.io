@@ -7,8 +7,8 @@ issue: 401
 volume: 34
 year: 2012
 month: 6
-page: null
-page_end: null
+page: 225
+page_end: 225
 section: null
 category: deneme
 author: mehmet-haleoglu
@@ -35,6 +35,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Oruç Reis ve kardeşi Barbaros Hayreddin tarafından ele geçirilen Cezayir, Kanunî Sultan Süleyman'ın talebiyle Barbaros'un Osmanlı deniz kuvvetlerinin Kaptan-ı Deryası olması üzerine Osmanlı idaresine girmiştir. "Garp Ocakları" adı verilen Trablusgarp, Tunus ve Cezayir idarî bakımdan farklı bir statüye tâbi idi. Her ne kadar Barbaros'un kurduğu teşkilât büyük değişikliklere uğramadıysa da Cezayir, Osmanlı hâkimiyeti altında kaldığı üç asır boyunca dört farklı dönem geçirmiştir. Cezayir; 1518–1587 yılları arasında Osmanlı'nın tayin ettiği beylerbeyiler tarafından idare olunmuş, 1587–1659 yılları arasında büyük güce ulaşan valilerin gücünü sınırlandırmak için görev süreleri 3 yıla indirilmiş, 1659–1671 yılları arasında ocak ağaları tarafından idare olunmuş, nihayet 1671'den 1830 yılına kadar da"dayı" adı verilen idareciler tarafından yönetilmiştir.

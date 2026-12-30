@@ -7,8 +7,8 @@ issue: 393
 volume: 33
 year: 2011
 month: 10
-page: null
-page_end: null
+page: 442
+page_end: 444
 section: kalbin-zumrut-tepeleri
 category: kalbin-zumrut-tepelerinde
 author: m-fethullah-gulen
@@ -57,6 +57,7 @@ sources:
   section: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Vücud; varlık, mahiyet, zât demektir ve tasavvuru da münakaşa edilmeyecek kadar açıktır. Böyle bir görüş, pek çok yeni felsefeciyle beraber bir hayli İslâm düşünürünün de paylaştığı bir görüştür. Ancak, vücud başka, zat ve mahiyet ise tamamen başkadır. Tasavvurda zat ve mahiyet vücuddan önce gelir. Söz gelimi bir parça su, hâricî vücud açısından henüz mevcûd değilken, onun hem zatı hem de mahiyeti pekâlâ tasavvur edilebilir, resimlendirilebilir ve bir çerçeveye konabilir. Oysaki vücud, böyle bir zat ve mahiyete nisbeten ikinci derecede ve zâid bir konumdadır; zira zatî hususiyetler, bazı arazî keyfiyetlerle müşterek mütalâa edilmeyince, orada hâricî bir vücuddan söz etmek mümkün değildir. Meseleyi yine "su" misâliyle ele alacak olursak, "su"daki farklı hâl ve keyfiyetler onun mahiyeti üzerine zâid hususi-yetlerdir. Zatî ve aslî keyfiyette hiçbir zaman değişiklik olmamasına karşılık, arazî keyfiyetler, her zaman yerlerini başka hâl ve tabiatlara bırakarak değişebilirler.. evet su, arazî keyfiyetleri itibarıyla sıvı olabileceği gibi, buz ve buhar hâline de gelebilir.

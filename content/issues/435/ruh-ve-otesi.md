@@ -7,8 +7,8 @@ issue: 435
 volume: 37
 year: 2015
 month: 4
-page: null
-page_end: null
+page: 130
+page_end: 135
 section: kalbin-zumrut-tepeleri
 category: kalbin-zumrut-tepelerinde
 author: m-fethullah-gulen
@@ -59,6 +59,7 @@ sources:
   section: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Kalbin Zümrüt Tepeleri ama önce, Şehris-tâ-nî'nin "el-Milel ve'n-nihal"i, Gazzâ-lî'nin "Te--hâ-fü-tü'l-felâsife"si, Mustafa Sabri Bey'in "Mevkıfu'l-akli ve'l-ilmi ve'l-âlem"i, Günaltay'ın "Felsefe-i ûlâ"sı, Ali Arslan Bey'in "el-Ba's ve'l-hulûd"u çerçevesinde, tasavvuftaki ruh telakkisine giriş niteliğinde, aklın gri yamaçlarında küçük bir gezintinin yararlı olacağını düşündüm. Şayet konuya ve konunun arkasındaki hakaike saygısızlıkta bulundu veya bâtılı tasvirle saf ve temiz düşüncelerde bulantı hâsıl etti isem Rabbimden afv u mağfiret dilerim...

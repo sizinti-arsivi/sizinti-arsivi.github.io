@@ -7,8 +7,8 @@ issue: 363
 volume: 31
 year: 2009
 month: 4
-page: null
-page_end: null
+page: 136
+page_end: 137
 section: null
 category: makale
 author: alperen-keskinkilic
@@ -42,6 +42,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 "İmparatorluğun en uzun yüzyılıydı."

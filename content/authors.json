@@ -956,6 +956,9 @@
   "enis-turk": {
     "name": "Enis Türk"
   },
+  "enis-turker": {
+    "name": "Enis Türker"
+  },
   "enver-ak": {
     "name": "Enver Ak"
   },
@@ -1558,9 +1561,6 @@
   },
   "ibrahim-ozbek": {
     "name": "İbrahim Özbek"
-  },
-  "ibrahim-ozturk": {
-    "name": "İbrahim Öztürk"
   },
   "ibrahim-r-emiroglu": {
     "name": "İbrahim R. Emiroğlu"
@@ -3521,8 +3521,8 @@
   "veysi-deniz": {
     "name": "Veysi Deniz"
   },
-  "vitalii-ivanovic-seremet": {
-    "name": "Vitalii İvanoviç Şeremet"
+  "vitaliy-i-seremet": {
+    "name": "Vitaliy İ. Şeremet"
   },
   "y-erdogan": {
     "name": "Y.Erdoğan"

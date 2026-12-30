@@ -21,8 +21,8 @@
   "articles": [
     "yeni-insan",
     "yara-tedavisinde-bal",
-    "kalbler-sahiden-acildiginda-kitaplik",
     "reklamlar-ne-kadar-masum",
+    "kalbler-sahiden-acildiginda-kitaplik",
     "karindan-dogum-olur-mu",
     "osmanlida-ornek-bir-hukuk-mucadelesi",
     "tarihi-kirilmalarla-ilim-ve-bilim",
@@ -41,6 +41,19 @@
     "file": "sizinti-393-ekim-2011.pdf",
     "bytes": 5044002,
     "pages": 52
+  },
+  "printed": {
+    "olcu": false,
+    "missing": [
+      {
+        "page": 459,
+        "title": "Bulmaca"
+      },
+      {
+        "page": 462,
+        "title": "Damlalar"
+      }
+    ]
   },
   "sources": {
     "cd": null,

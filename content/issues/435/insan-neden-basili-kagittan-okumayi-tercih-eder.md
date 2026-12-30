@@ -1,14 +1,14 @@
 ---
 id: 222
 source: epub-2014-2016
-title: İnsan Neden Basılı Kağıttan Okumayı Tercih Eder ?
+title: İnsan Neden Basılı Kâğıttan Okumayı Tercih Eder ?
 slug: insan-neden-basili-kagittan-okumayi-tercih-eder
 issue: 435
 volume: 37
 year: 2015
 month: 4
-page: null
-page_end: null
+page: 124
+page_end: 125
 section: null
 category: inceleme
 author: salim-yaman
@@ -28,6 +28,8 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
+  title: print
 ---
 
 Akıllı telefonlar, tabletler ve bilgisayarların hayatımıza girmesiyle her türlü makale ve kitabı ekranlardan okumak mümkün hâle geldi. Peki bu, okuma alışkanlığımızı nasıl değiştirecek? Yıllardır alıştığımız basılı ve kâğıt kitaplar yerlerini yeni model renkli ve hareketli elektronik kitaplara bırakıp tarih mi olacak? Kullanıcı dostu teknolojilere rağmen 1990’dan günümüze yapılan çalışmalar, okumak için kâğıdın hâlâ ekranlara tercih edildiğini göstermektedir. Peki, bu tercihin sebepleri ne olabilir?

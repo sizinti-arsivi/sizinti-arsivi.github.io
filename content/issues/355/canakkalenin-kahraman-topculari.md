@@ -7,8 +7,8 @@ issue: 355
 volume: 30
 year: 2008
 month: 8
-page: null
-page_end: null
+page: 328
+page_end: 333
 section: null
 category: tarih
 author: murad-muhsin
@@ -58,6 +58,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 18 Mart 1915 tarihiyle özdeşleşen Çanakkale (Kale-i Sultaniye) Deniz Savunma Harbi’nden birkaç sene sonra bölgeyi ziyaret eden bazı gazeteciler, Seddülbahir-Kumkale’deki Hamidiye Tabyası’nı, 5 Mart 1331 (Miladî 18 Mart 1915) Gazası’nın en şerefli kahramanı olarak tarif ediyorlardı. O günün dergi ve gazetelerinde neşrettikleri müşahedelerini onların kaleminden takip edelim:

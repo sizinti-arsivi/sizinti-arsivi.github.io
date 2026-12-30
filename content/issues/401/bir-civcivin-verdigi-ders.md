@@ -7,8 +7,8 @@ issue: 401
 volume: 34
 year: 2012
 month: 6
-page: null
-page_end: null
+page: 230
+page_end: 233
 section: null
 category: zooloji
 author: muhammed-emin
@@ -45,6 +45,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Mesleğim gereği bir tavuk kümesinde denetlemeler yapıyor, kümes içi şartların civcivlerin yaşaması için ideal olup olmadığını inceliyordum. Biraz soluklanmak için, kümes içerisinde su deposuna dayalı durumdaki merdivenin ikinci basamağına oturmuş, çizmelerimi de kümes tabanındaki çeltik üzerine koymuştum. Bir ân çizmemin uçlarında küçük darbeler hissettim. O da ne? Civcivler belirli aralıklarla çizmelerimi gagalıyordu. Bu narin canlılara bakarak tebessüm ettim. Acaba yavrucuklar hâl dilleriyle bir şeyler mi ifade etmeye çalışıyorlardı? Bir ânda onların dünyaya geliş serüvenlerini düşünmeye başladım. Civciv âdeta dile gelmiş ve yaratılış serüvenini hayalen bana fısıldamaya başlamıştı:

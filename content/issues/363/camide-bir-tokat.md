@@ -7,8 +7,8 @@ issue: 363
 volume: 31
 year: 2009
 month: 4
-page: null
-page_end: null
+page: 125
+page_end: 129
 section: null
 category: ictimai
 author: arif-akpinar
@@ -53,6 +53,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Uzun süredir içimdeki fırtınanın uğultusu beynimi tırmalıyor, kafamdaki soru işaretleri bir türlü cevabını bulamıyor ve korku veriyordu. Aklım kilitlenmişti. Yeni ve kesin bir çözüme ihtiyacım vardı. Beyin çarklarım, sanki pas tutmuş gibi hantallaşmıştı. Çıkıp dolaşmaya karar verdim. Belki dışarıda biraz dolaşırsam, bu mânâsız hayata bir son vermenin kestirme ve temiz(!) bir yolunu bulabilirdim.

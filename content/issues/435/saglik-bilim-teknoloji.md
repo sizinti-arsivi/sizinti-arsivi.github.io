@@ -7,8 +7,8 @@ issue: 435
 volume: 37
 year: 2015
 month: 4
-page: null
-page_end: null
+page: 148
+page_end: 149
 section: null
 category: saglik
 author: i-hakki-ihsanoglu
@@ -30,12 +30,14 @@ first_published_in: null
 republished_in: []
 audio: null
 text_missing: null
-to_check: []
+to_check:
+- 'scanning errors, print in brackets: uygulamaların (uyuklamaların), kromozomlarm (kromozomların), Runxl (RUNX1), vıl (yıl), karı (kan)'
 sources:
   text: epub
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Öğleden Sonra Yapılan Şekerleme, Gece Az Uyumanın Sebep Olduğu Hasarı Düzeltebilir

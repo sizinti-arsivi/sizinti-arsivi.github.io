@@ -7,8 +7,8 @@ issue: 400
 volume: 34
 year: 2012
 month: 5
-page: null
-page_end: null
+page: 188
+page_end: 190
 section: null
 category: tarih
 author: arif-erdem
@@ -53,6 +53,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Maddî bir karşılık beklemeden başkalarına yardım etme gibi ulvî bir düşüncenin mahsulü olan vakıf müessesesi, yüzyıllardan beri İslâm ülkelerinde büyük önem verilen, sosyal ve ekonomik hayat üzerinde derin tesirleri olan bir kurumdur.

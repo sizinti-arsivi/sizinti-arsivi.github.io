@@ -7,8 +7,8 @@ issue: 401
 volume: 34
 year: 2012
 month: 6
-page: null
-page_end: null
+page: 213
+page_end: 217
 section: null
 category: astronomi
 author: serhat-kafkas
@@ -55,6 +55,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Ateş pahası

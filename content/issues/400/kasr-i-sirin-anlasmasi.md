@@ -7,8 +7,8 @@ issue: 400
 volume: 34
 year: 2012
 month: 5
-page: null
-page_end: null
+page: 198
+page_end: 198
 section: null
 category: tarih
 author: mehmet-haleoglu
@@ -37,6 +37,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Uluslararası güncel meselelerden biri de, İran ve İsrail ile diğer ülkeler arasındaki münasebetlerdir. Günümüzde yaşadığımız hâdiseler, tarihin tekerrürü gibidir. Safevi Devleti'nin kuruluşu ile Şiiliği ideolojik bir hedef hâline getiren İran, her fırsatta ideolojisini Anadolu'ya ihraç etmek için gayret etmiştir. Osmanlı'nın özellikle Avrupa devletleri ile olan mücadeleleri, İran'ı idare edenlerce değerlendirilmesi gereken zamanlar olarak kabul edilmiş; İran yöneticileri topraklarını genişletmek ve Anadolu'yu tesir altına almak için hiçbir fırsatı kaçırmamıştır. İranlı yöneticiler çoğu zaman Osmanlı'ya karşı Batılı devletlerin desteğini sağlamaya çalışmışlarsa da, Batılı devletler onların samimiyetine inanmamışlardır. Çünkü onlara göre, İran da Müslüman bir devlettir ve onun halifeliği temsil eden İslâm dünyasının hâmisi durumundaki Osmanlı ile gerçekten düşman olması mümkün görünmemektedir. Buna ikna oldukları dönemlerde ise, mesafenin uzaklığı sebebiyle fiilî bir ittifak gerçekleşmemiştir. Ancak her dönemde Batılı devletler önemli miktarda ateşli silâhı İran'a satmaya muvaffak olmuştur.

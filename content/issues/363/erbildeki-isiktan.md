@@ -7,8 +7,8 @@ issue: 363
 volume: 31
 year: 2009
 month: 4
-page: null
-page_end: null
+page: 111
+page_end: 113
 section: null
 category: makale
 author: mustafa-arslan
@@ -30,6 +30,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 "Siz, buhranlar içerisinde bunalmış insanlığın imdadına koşacaksınız. Dünyadaki herkesin, mayası sevgiyle yoğrulmuş duygu ve düşüncelerinizi teneffüs etmeye ihtiyacı var. Bunun için gurbet sayılan diyarlara gidecek, yalnızlık ve sıkıntılara katlanacak, bulunduğunuz yerlerde ektiğiniz tohumlarım semere vermesi için gözyaşı dökeceksiniz. Ülkenizde de anneniz ve babanız size olan hasretinden ağlayacak. Her iki tarafta dökülen o mukaddes damlalar, Ceyhun hâline gelecek. Bu iki rahmet nehrinin uçları birbiriyle buluştuğu zaman insanlık kurtulacak." Bu ifadelerin ruhlarında meydana getirdiği heyecan tufanıyla, Muammer Bey ve arkadaşları Kuzey Irak'ın Erbil şehrine giderek, orada Işık Koleji'nin açılmasına vesile oldular. Kuzey Irak, güvenliğin olmadığı çok karışık bir yerdi. Kimin ne yaptığı belli değildi. Güçlü, zayıfı eziyor, mazlumun hakkını aramak için başvuracağı bir makam olmadığı için kötülükler, yapanların yanına kâr kalıyordu. Ülkemizin başına sarılan terör belâsı, buralarda yapılan faaliyetlerle güç kazanıyordu.

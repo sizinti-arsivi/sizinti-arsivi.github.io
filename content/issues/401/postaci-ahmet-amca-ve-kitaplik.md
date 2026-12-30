@@ -7,8 +7,8 @@ issue: 401
 volume: 34
 year: 2012
 month: 6
-page: null
-page_end: null
+page: 228
+page_end: 229
 section: null
 category: deneme
 author: nihat-dagli
@@ -31,6 +31,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 1990'ın başları, kışın tam ortası... Uzun, çok uzun zaman sonra İzmir'e kar düşmüştü. Dondurucu bir hava vardı dışarıda. Soba kömürüyle ısınmış bir evin bizi beklediğini biliyor, öylece yokuş yukarı çıkıyorduk. Sabahın bu erken vaktinde Postacı Ahmet Amca'ya kahvaltıya gidiyorduk. Biraz sonra varmıştık eve.

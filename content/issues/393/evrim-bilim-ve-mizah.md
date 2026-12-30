@@ -7,11 +7,11 @@ issue: 393
 volume: 33
 year: 2011
 month: 10
-page: null
-page_end: null
+page: 438
+page_end: 440
 section: null
 category: bilim-felsefesi
-author: ibrahim-ozturk
+author: safak-ozturk
 author_title: null
 byline: null
 images:
@@ -46,9 +46,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   category: epub
   glosses: epub
+  page: print
 ---
 
 İnsanlık, düşünce tarihi boyunca, düşünebilme kabiliyetinin kendisi de bir mu'cize iken, cisminin de tâbi olduğu hayat mu'cizesini araştırmakla meşgul oldu. Bugün Batı'da bilimin kurucusu kabul edilen Aristoteles'e göre, kurumuş ve hayat belirtisini yitirmiş her organik cisim, nemlendirildikten sonra hayat oluşturmaya muktedirdi. Hayatın en gerekli maddesi su olduğuna göre, onun bulunduğu her yerde hayat oluşabilirdi. Çağımızın ilmî birikimine sahip olmayan Aristo, nemlendirilip orta yerde bırakılan kuru bir et parçasının belli bir süre sonra kurtçuk üretmesini, bu görüşün ispatı olarak görüyordu. Buradan yola çıkılarak hayatın ve organik olanın tamamına ezelî ilkah kabiliyeti isnat ediliyordu. Bunu 17. yüzyıl ünlü Alman filozofu ve astronomi bilimcisi Johannes Kepler daha da ileri taşıyacaktı. Kepler'e göre bit ve pire, köpeklerin ve kadınların kan ve terinden; böcek ve kurtlar çiyden; kurbağalar bataklık zemininden ve bütün bitkiler de, topraktan kendi kendine oluşuyordu. Böylesi hurafelerin ortadan kalkması, optik ve genetik biliminin gelişmesiyle oldu. Mikroskobun icadıyla mikroâlemlere açılan yeni pencereler, bu büyük yanılgıyı belgeliyordu.

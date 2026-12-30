@@ -7,8 +7,8 @@ issue: 360
 volume: 30
 year: 2009
 month: 1
-page: null
-page_end: null
+page: 588
+page_end: 589
 section: null
 category: deneme
 author: ahmet-bugra
@@ -43,6 +43,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Bir insan, bütün hayatını başkaları uğruna nasıl feda edebilir? Eminim ki bu soruyu duyan birçok kişi: 'Bu devirde böyleleri kaldı mı?' diyecektir. Günlük meşgalelerin arasında pek fark edemiyoruz belki, ama çocuklarımızın geleceği için dünyanın dört bir yanında varlıklarını feda etmiş yiğitler; akıncılar misâli, anadan, yârdan, serden geçerek kalb ve zihinleri aydınlatan ışık erleri var. Sibirya'nın -50 derece soğuğunda veya Afrika'da 40–50 derece sıcağın hüküm sürdüğü ülkelerde yeni bir dirilişin soluklarıyla, yanık gönülleri gülşene çeviren alperenler var.

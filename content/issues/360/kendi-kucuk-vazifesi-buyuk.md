@@ -7,8 +7,8 @@ issue: 360
 volume: 30
 year: 2009
 month: 1
-page: null
-page_end: null
+page: 612
+page_end: 614
 section: null
 category: zooloji
 author: mahmut-veziroglu
@@ -38,6 +38,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Bitkilerin nesillerini devam ettirebilmeleri ya tohumları vasıtasıyla (generatif üreme) veya çelik, yumru ve sürgün gibi çeşitli aksamlarının kullanılmasıyla (vejetatif üreme) gerçekleştirilir. İnsanoğlu tabiatta cereyan ettirilen bu çoğalma şekillerini görmekte; fakat bunların gerçekleşmesi esnasında, ne tür hâdiselerin aksamadan yürütüldüğünü çoğu zaman fark edememekte veya hiç düşünmemektedir. İnsanların büyük çoğunluğu, bir tohumun veya bitkinin nasıl meydana getirildiğine maalesef dikkat etmemekte, bu eşsiz hâdisedeki hikmet ve gâyeden tefekkür tabloları çıkarma gayretine girmemektedir. Hâlbuki kâinatta yaratılmış olan her şey gibi tohumlar da Rabb'imizin büyüklüğünü gösteren muhteşem varlıklardır. "Şimdi ekmekte olduğunuzu (tohum) gördünüz mü? Onu sizler mi bitiriyorsunuz, yoksa bitiren Biz miyiz? Eğer dilemiş olsaydık, gerçekten onu bir ot kırıntısı kılardık; böylelikle şaşar kalırdınız." (Vakıa Sûresi, 63–65)

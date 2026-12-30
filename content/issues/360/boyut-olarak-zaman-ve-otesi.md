@@ -7,8 +7,8 @@ issue: 360
 volume: 30
 year: 2009
 month: 1
-page: null
-page_end: null
+page: 590
+page_end: 592
 section: null
 category: fizik
 author: osman-cakmak
@@ -36,6 +36,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 "Zamanı kolayca kavrayamasak da, onun kolayca anlayacağımız bir yönü var: boyut oluşu… Bir yerde buluşacağımız kişiye "zaman" randevusu vermezsek, sadece mekânı belirtmemiz yeterli olmaz. Havada giden bir uzay aracında veya bir helikopterdeyiz. Yer koordinatlarını -yani enlem, boylam ve yüksekliği- belirterek, konum bildiriyoruz. Bunun mânâlı olması için, o anki zamanımızı, yani tarih ve saati de belirtmek gerekir. Bunun için, uzay-zaman, dört boyutlu bir ölçüm sistemidir; et ve tırnak gibi.

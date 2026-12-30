@@ -7,8 +7,8 @@ issue: 393
 volume: 33
 year: 2011
 month: 10
-page: null
-page_end: null
+page: 445
+page_end: 447
 section: null
 category: siir
 author: nazim-intepe
@@ -39,6 +39,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Hipokrat, insanların ilk tedavi şeklinin masaj olduğunu söyler. Çünkü ağrıyan bir yerimizi veya bir yere çarpan herhangi bir uzvumuzu hemen ellerimizle ovarız. Masajın temel uygulamalarından olan bu hareketleri, kimsenin öğretmesine gerek olmadan fıtrî bir refleksle yaparız.

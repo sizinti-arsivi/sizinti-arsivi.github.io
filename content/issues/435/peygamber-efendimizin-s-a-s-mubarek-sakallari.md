@@ -7,8 +7,8 @@ issue: 435
 volume: 37
 year: 2015
 month: 4
-page: null
-page_end: null
+page: 122
+page_end: 123
 section: null
 category: hatirat
 author: abdullah-aymaz
@@ -42,6 +42,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Peygamber Efendimiz'in (sallallahu aleyhi ve sellem) lihye-i şerîfe veya lihye-i saâdet diye anılan sakalından günümüze ulaşanlar, rivayetlere göre, en fazla 50-60 tanedir. Bununla beraber pek çok câmide Efendimiz'in (sallallahu aleyhi ve sellem) sakalından teller bulunmaktadır. Bediüzzaman Hazretleri Lem'alar adlı eserinde bu hususta mealen şunları söyler: Lihye-i saâdet, yalnız o mübarek sakal tellerinden ibaret değildir. Resul-i Ekrem (sallallahu aleyhi ve sellem) mübarek başını traş ettikçe, O'nun hiçbir şeyini kaybetmeyen sahabeler, o nurlu, mübarek ve daimî yaşayacak saçları muhafaza etmişlerdir. O saç telleri binlercedir; şimdiki mevcuda müsâvi gelebilir.

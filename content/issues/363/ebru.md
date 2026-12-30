@@ -7,8 +7,8 @@ issue: 363
 volume: 31
 year: 2009
 month: 4
-page: null
-page_end: null
+page: 118
+page_end: 121
 section: null
 category: sanat
 author: musa-saracoglu
@@ -32,6 +32,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 'Mukaddes Söz' yazıya döküldükten bir süre sonra ecdadımızın ince sanat zevkiyle buluştu. Bu buluşmadan; hat, tezhip, ebrû ve cilt gibi sanatlar ortaya çıktı. Bu sanatlar Osmanlı medeniyetinin zirveye çıktığı 16. yüzyılda olgunluğa ulaşarak, kıymetli eserlerin doğmasına vesile oldu.

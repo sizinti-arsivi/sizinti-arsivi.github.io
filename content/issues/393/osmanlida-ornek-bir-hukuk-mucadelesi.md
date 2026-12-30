@@ -7,8 +7,8 @@ issue: 393
 volume: 33
 year: 2011
 month: 10
-page: null
-page_end: null
+page: 431
+page_end: 433
 section: null
 category: tarih
 author: abdullah-demir
@@ -47,6 +47,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Bir devlet, ne kadar güçlü olursa olsun, üç dine ve muhtelif mezheplere mensup, dilleri, kültürleri ve sosyal yapıları farklı milyonlarca insanı geniş bir coğrafyada altı asır sadece askerî gücüyle yönetebilme kudretine sahip değildir. Din, dil ve kültür olarak bu kadar farklı bir coğrafya, adalet sahibi bir yönetim olmadan asla bir arada tutulamaz. Adalet duygusu, Osmanlı devlet yönetiminde öne çıkan en mühim hususiyetlerden biridir.

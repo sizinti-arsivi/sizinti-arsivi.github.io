@@ -7,12 +7,12 @@ issue: 359
 volume: 30
 year: 2008
 month: 12
-page: null
-page_end: null
+page: 530
+page_end: 533
 section: null
 category: hatirat
 author: ferid-el-ensari
-author_title: null
+author_title: Prof. Dr.
 byline: null
 images: []
 glosses:
@@ -55,9 +55,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   category: epub
   glosses: epub
+  page: print
 ---
 
 Onları görmemiş olsaydım, haklarında duyduklarımın, bir hayal ürünü, bir vehim veya bir abartma olduğuna hükmedecektim. Ancak gördüm onları. Onlar, âdeta sahabe neslinin izdüşümü gibi, çok önemli iki hasleti aynı anda kendilerinde barındırmaktadırlar: Hicret ve nusret (yardım). Onların kimisinin ‘muhacir', kimisinin de ‘ensar' olduğu zehabına kapılmayın sakın. Aksine -sahabenin erişilmez ve muallâ konumu müstesna- onlar hem ‘muhacir' hem de ‘ensar' misyonunu temsil etmektedirler.

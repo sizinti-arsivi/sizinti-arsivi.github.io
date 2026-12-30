@@ -7,13 +7,13 @@ issue: 435
 volume: 37
 year: 2015
 month: 4
-page: null
-page_end: null
+page: 106
+page_end: 112
 section: basyazi
 category: null
 author: m-fethullah-gulen
 author_title: null
-byline: null
+byline: Sızıntı
 images: []
 glosses:
   Fevzâ: fevz
@@ -55,9 +55,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   section: epub
   glosses: epub
+  page: print
 ---
 
 İnsanlık tarihinde iman ve aksiyonu başkaları ile mukayese edilmeyecek ölçüde atbaşı götürebilmiş birisi varsa, o da Hazreti Muhammed (aleyhi ekmelüttehâyâ)'dır. O, her zaman aşkın bir inançla Allah'a bağlanmış, bütün benliğiyle O'nun elçisi olduğuna inanmış, O'na tam teslim olmuş; her zaman ciddî bir sorumluluk duygusuyla hareket etmiş; ne inancında, ne davasında, ne yürüdüğü yolun doğruluğunda ne de Allah'ın muvaffak kılacağında hiç mi hiç tereddüt yaşamamıştır; yaşamamış ve hep bir güven abidesi olarak görülüp kabul edilmiştir. Bu itibarla da, O'nu tanıma bahtiyarlığına eren hemen herkes O'na güvenmiş, O'na itimat etmiş ve O'nun arkasında bulunmayı da İlâhî bir mazhariyet saymıştır.

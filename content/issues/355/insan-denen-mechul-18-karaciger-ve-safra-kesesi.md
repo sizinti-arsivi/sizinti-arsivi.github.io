@@ -7,8 +7,8 @@ issue: 355
 volume: 30
 year: 2008
 month: 8
-page: null
-page_end: null
+page: 344
+page_end: 345
 section: null
 category: tip
 author: arif-sarsilmaz
@@ -43,6 +43,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Karaciğer ve safra kesesi

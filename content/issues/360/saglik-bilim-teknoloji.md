@@ -7,8 +7,8 @@ issue: 360
 volume: 30
 year: 2009
 month: 1
-page: null
-page_end: null
+page: 616
+page_end: 617
 section: null
 category: saglik
 author: i-hakki-ihsanoglu
@@ -32,6 +32,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 "Sert Kabuklu Yemişler, Kalb Hastalığı Riskini Azaltıyor

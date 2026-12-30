@@ -25,8 +25,8 @@
     "tiptaki-gelismeler-islama-davet-ediyor",
     "canakkalenin-kahraman-topculari",
     "siviya-bagli-renk-degistirme",
-    "kalak",
     "tezatlariyla-rousseau",
+    "kalak",
     "nanomalzemeler",
     "insan-denen-mechul-18-karaciger-ve-safra-kesesi",
     "tefekkuru-mayalayan-mekanlar-daglar",
@@ -39,6 +39,27 @@
     "file": "sizinti-355-agustos-2008.pdf",
     "bytes": 6828363,
     "pages": 52
+  },
+  "printed": {
+    "olcu": false,
+    "missing": [
+      {
+        "page": 349,
+        "title": "Kitaplık: Destanımızın Ete Kemiğe Bürünmüş Kahramanları"
+      },
+      {
+        "page": 354,
+        "title": "Tarihte Bu Ay: Osman Gazi'nin Vefatı"
+      },
+      {
+        "page": 355,
+        "title": "Bulmaca"
+      },
+      {
+        "page": 358,
+        "title": "Damlalar"
+      }
+    ]
   },
   "sources": {
     "cd": null,

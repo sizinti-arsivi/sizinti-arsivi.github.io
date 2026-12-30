@@ -7,8 +7,8 @@ issue: 363
 volume: 31
 year: 2009
 month: 4
-page: null
-page_end: null
+page: 144
+page_end: 146
 section: null
 category: biyoteknoloji
 author: yagmur-kucuk
@@ -35,6 +35,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Hatırlanacağı gibi, insan genomunun ilk müsvedde sürümü 2000 yılında tamamlanmıştı. O günlerde fert genomları arasındaki değişimin binde-bir civarında olduğuna inanılıyor, bu derece yüksek benzerlik, birçoklarının sohbetine konu oluyordu. Geçen süre içinde yeni bilgiler ortaya çıktıkça, insan genomu sürekli güncellendi, son olarak insan genomunun 36.2'inci kurumu ve sürümü NCBI tarafından yapıldı. Teknik sebeplerle dizisi belirlenemeyen 302 boşluk bulunan bu son sürümün, gen kodlayan bölgelerin yaklaşık % 99'unu kapsadığına inanılıyor.

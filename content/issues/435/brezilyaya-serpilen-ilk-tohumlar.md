@@ -7,8 +7,8 @@ issue: 435
 volume: 37
 year: 2015
 month: 4
-page: null
-page_end: null
+page: 116
+page_end: 118
 section: null
 category: inceleme
 author: metin-topkaraoglu
@@ -50,6 +50,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Sultan Abdülmecid döneminde Osmanlı Devleti, İngiltere'yle sıcak münasebetler tesis etmek için Seyr-i Sefâin Antlaşması imzalar (5 Şubat 1858). Bu anlaşmayla iki ülke diplomat, tüccar ve vatandaşlarının birbirlerinin ülkelerinde uyacakları hukukî, diplomatik ve ticarî kurallar belirlenir. Münasebetler gelişince, karşılıklı olarak konsolosluklar (şehbenderlikler) açılır. O günlerde padişahın buyruğuyla İzmir ve Bursa isimli iki Osmanlı gemisinin Basra Körfezi'ne gönderilmesine karar verilir. Bu seyahate kimlerin katılacağına dâir listeler hazırlanır.

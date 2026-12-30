@@ -7,8 +7,8 @@ issue: 401
 volume: 34
 year: 2012
 month: 6
-page: null
-page_end: null
+page: 234
+page_end: 237
 section: kalbin-zumrut-tepeleri
 category: kalbin-zumrut-tepelerinde
 author: m-fethullah-gulen
@@ -59,6 +59,7 @@ sources:
   section: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Tevhidi, mahiyet ve sıfatlardan mücerret bir vücud olarak kabul eden Aristo, İbn Sina ve Nasîruddin et-Tûsî gibi mütefekkirler, kendilerinden sonra daha farklı şekilde sistemleşip devam edecek olan monizm inhirafına kapı aralamış ve pek çok bâtıl cereyanın doğmasına vesile olmuşlardır. Tevhidde hulûl ve ittihada sapanlar ise -bunun neoplatonizm cereyanı ile İslâm ilâhiyatına bulaştığı da söylenebilir- varlığı, Hazreti Vacibu'l-Vücud'un mütemadî tezahürü ve eşyayı da âdeta O'nun aynı gibi görerek "tevhid" dedikleri aynı noktada şirke girmişlerdir. İlâhî sıfatları inkâr eden Kaderiye ve Cehmiye'nin Allah'a acz isnad etmeleri ve insan iradesini ilâhlaştırmaları açıktır ve dalâletleri de izahtan vârestedir. Hele insanı, eli-kolu bağlı, kaderin kahir rüzgârları karşısında savrulup duran çer çöp telakkileriyle ele alan Cebriye'nin hâli, aklın bedâhetine bütün bütün ters olmanın yanında Allah'a karşı da en büyük bir iftiradır. İşin doğrusu, bütün bu cereyanların hemen hepsinde bir dâne-i hakikat bulunsa da müntesipleri ifrat ve tefritlerle inhiraflardan kurtulamamış ve ortaya attıkları düşüncelerle de arkadan gelenlere bir sürü kayma noktaları hazırlamışlardır.

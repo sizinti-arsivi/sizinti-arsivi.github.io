@@ -7,13 +7,13 @@ issue: 393
 volume: 33
 year: 2011
 month: 10
-page: null
-page_end: null
+page: 441
+page_end: 441
 section: null
 category: siir
 author: m-fethullah-gulen
 author_title: null
-byline: null
+byline: '* * *'
 images:
 - derin-tasa-1.webp
 glosses:
@@ -26,9 +26,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   category: epub
   glosses: epub
+  page: print
 ---
 
 Bir derin tasam var dermâna muhtaç,

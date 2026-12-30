@@ -7,13 +7,13 @@ issue: 393
 volume: 33
 year: 2011
 month: 10
-page: null
-page_end: null
+page: 418
+page_end: 420
 section: basyazi
 category: null
 author: m-fethullah-gulen
 author_title: null
-byline: null
+byline: Sızıntı
 images:
 - yeni-insan-1.webp
 glosses:
@@ -42,9 +42,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   section: epub
   glosses: epub
+  page: print
 ---
 
 Târihî devr-i dâimlerle Hakk inayetinin tecellîlerine açık yeni bir çağın sath-ı mailine girmiş bulunuyoruz. Bizim dünyâmız adına 18. asır, özünden uzaklaşanların ve muhâkemesiz mukallitlerin;19. asır, kendini değişik fantezilere kaptırmış, geçmişiyle ve târihî dinamikleriyle zıtlaşanların; 20. asır, bütünüyle yabancılaşanların, kendini inkâr edenlerin, dolayısıyla da ışık ve rehberini hep dışarıda arayanların çağı olmuştur. Dörtbir yanda tüllenen emarelerin de te’yidiyle, 21. asır ise bir inanç ve inanmışlar asrı ve bizim için bir rönesans çağı olacaktır.

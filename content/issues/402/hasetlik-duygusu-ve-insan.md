@@ -7,8 +7,8 @@ issue: 402
 volume: 34
 year: 2012
 month: 7
-page: null
-page_end: null
+page: 294
+page_end: 297
 section: null
 category: ictimai
 author: arslan-mayda
@@ -52,6 +52,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Yaratılışta fıtratımıza başkalarının sahip olduğu güzel şeylere alâka ve onları edinme arzusu konmuştur. Bu arzunun ifadesi, gıpta ve haset olarak iki şekilde karşımıza çıkar. Bunlardan gıpta pozitif, haset ise son derece negatif bir duygudur. Haset, karşısındaki kişinin sahip olduğu servet, şöhret, makam, güzellik gibi geçici değerleri kaybedip muhtaç ve zelil duruma düşmesini şiddetli bir şekilde istemektir. Gıpta ise, başkalarının sahip olduğu güzel şeylerin kendisinde de olmasını arzulamaktır. Dolayısıyla gıpta insan fıtratına uygun, başkalarına zarar vermeyen ve insanı motive eden bir duygudur. Haset ise, insan münasebetlerini bitiren, tüketen ve insanları birbirine düşman yapan son derece sakıncalı bir duygudur. Haset; kıskançlık ve çekememezlik duygusunun en ağır şeklidir. Haset konusunda Efendimiz (sallallahü aleyhi ve sellem): "Ateşin odunu yiyip bitirdiği gibi, haset de iyilikleri yer bitirir." buyurmuştur.

@@ -7,8 +7,8 @@ issue: 363
 volume: 31
 year: 2009
 month: 4
-page: null
-page_end: null
+page: 120
+page_end: 120
 section: null
 category: sanat
 author: hasan-ahmet-gokce
@@ -42,6 +42,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Ebrû sanatı hakkında temas edilmesi gereken bir diğer nokta da, ebrûnun geçmiş yüzyıllarda tasavvufî terbiye vasıtalarından birisi olarak kullanılmış olmasıdır. Öyle ki, asırlar boyu; "Ya Rabbi! Sen'in sıfatlarına rücû ediyorum, suyun üzerine renkleri açarken beni koru, yoksa ben kendimi Hâlık sanırım." diye dua edip, Rablerine sığınarak tekne açan ebrû sanatçıları, kendilerini sadece renklere yön vermekle muvazzaf bir vasıta gibi görmüş ve esas itibariyle zuhûrata tâbi olduklarını akıllarından hiç çıkarmamışlardır. Zîrâ onlara göre, kâinattaki bütün hâdiseleri olduğu gibi, ebrûyu da şekillendiren İlâhî bir kuvvettir ve ancak tesirine girdiği bu ilâhî gücü hisseden sanatçının eseri o ilâhî esintilerden nasibini alabilir.

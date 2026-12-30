@@ -7,13 +7,13 @@ issue: 392
 volume: 33
 year: 2011
 month: 9
-page: null
+page: 389
 page_end: null
 section: null
 category: siir
 author: m-fethullah-gulen
 author_title: null
-byline: null
+byline: '* * *'
 images: []
 glosses:
   bâd-ı sabâ: bad-ı-saba
@@ -33,9 +33,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   category: epub
   glosses: epub
+  page: print
 ---
 
 (Ağır hastalığı münasebetiyle)

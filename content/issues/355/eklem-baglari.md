@@ -7,8 +7,8 @@ issue: 355
 volume: 30
 year: 2008
 month: 8
-page: null
-page_end: null
+page: 316
+page_end: 317
 section: null
 category: biyoloji
 author: arslan-mayda
@@ -34,6 +34,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 İnsan vücudunda 270 civarında oynar ve yarı oynar (oynamaz ve kaynaşmış olanlarla beraber 360) eklem vardır. Eklemler olmasaydı, sâbit bir iskeletin insan hayatına hiçbir faydası olmazdı. İnsan, basit bir faaliyet gibi görünen su içmeyi bile başaramazdı. İnsanoğlu ancak eklemler vesilesiyle yürüyebilmekte ve çeşitli faaliyetler yapabilmektedir.

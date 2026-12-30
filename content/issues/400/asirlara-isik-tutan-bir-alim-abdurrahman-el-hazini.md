@@ -7,8 +7,8 @@ issue: 400
 volume: 34
 year: 2012
 month: 5
-page: null
-page_end: null
+page: 191
+page_end: 193
 section: null
 category: ictimai
 author: yusuf-karaosmanoglu
@@ -45,6 +45,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 11.yüzyıl sonlarında Türkistan'ın Merv şehrinde doğan ve yetişen Abdurrahman el-Mansur el-Hazini, daha çok el-Hazini olarak tanınmıştır. el-Hazini, ömrünün çoğunu Horasan'da geçirmiş, 12. yüzyılın ortalarına doğru da vefat etmiştir. O, daha ilk talebelik yıllarında ilme olan iştiyakı ve çalışma disiplini ile fark edilmeye başlanmıştır. Selçuklu hükümdarı Sultan Sencer zamanında bir ilim merkezi hâline gelen Merv'de başta fizik olmak üzere astronomi ve matematikte mümkün olabilen en iyi eğitimi alarak kendisini yetiştirmiştir. Özellikle teraziler, yerçekimi, yoğunluk ve özgül ağırlık konularında, yaşadığı asrın değerli âlimlerinden biri olmuştur.

@@ -7,8 +7,8 @@ issue: 363
 volume: 31
 year: 2009
 month: 4
-page: null
-page_end: null
+page: 109
+page_end: 110
 section: null
 category: biyoloji
 author: ali-erkan-uguz
@@ -43,6 +43,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Kâinat sarayının lâmbası olan Güneş'in ışığı, yaklaşık 150 milyon kilometrelik yolu, saniyede 300.000 kilometre hızla 8 dakika gibi kısa bir zamanda kat ederek, dünyamızdaki canlıların başını şefkatle okşayacak şekilde hazine-i rahmetten gönderilir. Güneş ışığında bulunan enerjiyle bitkilere fotosentez yaptırılır ve organik besinler üretilirken, Esmâ-i İlâhî'nin bin bir çeşit tecellileri, yeryüzünde en zengin ilim ve san'at ile sahneye konur. Yeryüzünde fotosentezle yılda yaklaşık 160 milyar metre ton karbonhidrat üretilerek canlıların istifadesine sunulur. Dünyada hayatın devamı açısından bu seviyede bir başka biyokimyevî hâdise bilinmemektedir.

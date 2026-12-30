@@ -7,8 +7,8 @@ issue: 360
 volume: 30
 year: 2009
 month: 1
-page: null
-page_end: null
+page: 605
+page_end: 607
 section: null
 category: deneme
 author: m-said-turkoglu
@@ -48,6 +48,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 ""İnsanın fıtratında bekâya karşı gayet şedit bir aşk var. Hattâ her sevdiği şeyde, kuvve-i vâhime cihetiyle bir nevi bekâ tevehhüm eder, sonra sever. Ne vakit zevâlini düşünse veya görse, derinden derine feryat eder. Bütün firaklardan gelen feryatlar, aşk-ı bekâdan gelen ağlamaların tercümanlarıdır. Eğer tevehhüm-ü bekâ olmazsa muhabbet edemez. Hattâ denilebilir ki, âlem-i bekânın ve ebedî Cennetin bir sebeb-i vücudu, şu mahiyet-i insaniyedeki o şiddetli aşk-ı bekâdan çıkan gayet kuvvetli arzu-yu bekâ ve bekâ için fıtrî, umumî duadır ki, Bâkî-i Zülcelâl, o şedit, sarsılmaz, fıtrî arzuyu, o tesirli, kuvvetli, umumî duayı kabul etmiştir ki, fânî insanlar için bâki bir âlemi halk etmiş… Madem insan bekâya âşıktır; elbette bütün kemâlâtı, lezzetleri, bekâya tâbidir." (3. Lem'a'dan)

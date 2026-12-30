@@ -1,14 +1,14 @@
 ---
 id: 719
 source: epub-2004-2008
-title: Uzakları yakın Etmek
+title: Uzakları Yakın Etmek
 slug: uzaklari-yakin-etmek
 issue: 355
 volume: 30
 year: 2008
 month: 8
-page: null
-page_end: null
+page: 352
+page_end: 354
 section: null
 category: hatirat
 author: b-turgay-yalaniz
@@ -33,6 +33,8 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
+  title: print
 ---
 
 Adımları sözünden önce olanlara, güzel bir iş vardı bu bayram: Kucakları ve yürekleri dolu dolu, uzaklara gitmek; emanetleri mukaddes bilip, gerekli yerlere ulaştırmak…

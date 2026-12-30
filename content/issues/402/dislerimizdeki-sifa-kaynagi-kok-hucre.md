@@ -7,8 +7,8 @@ issue: 402
 volume: 34
 year: 2012
 month: 7
-page: null
-page_end: null
+page: 272
+page_end: 275
 section: null
 category: biyoloji
 author: mahmut-aydin
@@ -43,6 +43,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Dişler, çene kemiklerinin ağız boşluğuna bakan yüzlerinde dizili; çiğneme, koparma ve konuşma fonksiyonlarında vazifeli yapılardır. Normal şartlarda bir çocuğun belirli bir yaşta ağzında bulunması gereken diş sayısı, \[Çocuğun yaşı (ay olarak) ? 6\] formülüyle hesaplanabilir. Buna göre, 18 aylık bir çocukta; 18 – 6 = 12 diş olması beklenir. Daimî dişler, 6 yaşında sürmeye başlar ve ilk süren daimî diş, azı dişidir. 12–13 yaşlarındaki bir çocukta daimî dişlerin 28'i sürmüştür. Geri kalan 4 azı dişi 20 yaş dişi olarak bilinen ve sürme zamanı kesin olarak belirlenemeyen dişlerdir. Dişlerin sürme ve ağız ortamında yerini almaları ile alâkalı mekanizmalar tam olarak izah edilememişse de, bu mevzuda birtakım teoriler mevcuttur. Bu teorilerin her birinde, ayrı araştırma konusu olabilecek, marifete kapı açacak mükemmel hâdiseler vardır.

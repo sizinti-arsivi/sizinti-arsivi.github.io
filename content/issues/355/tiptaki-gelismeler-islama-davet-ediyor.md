@@ -7,12 +7,12 @@ issue: 355
 volume: 30
 year: 2008
 month: 8
-page: null
-page_end: null
+page: 322
+page_end: 327
 section: null
 category: tip
 author: ihsan-omeroglu
-author_title: null
+author_title: Doç. Dr.
 byline: null
 images:
 - tiptaki-gelismeler-islama-davet-ediyor-1.webp
@@ -45,9 +45,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   category: epub
   glosses: epub
+  page: print
 ---
 
 20\. yüzyılın ikinci yarısından itibaren hücrenin moleküler yapı ve işleyişindeki mekanizmaların keşfedilmeye başlanması, hem hastalıkların oluşma sebeplerini hem de sağlığı devam ettirebilmenin şartlarını daha iyi anlamamıza vesile oldu. Medyada artık ‘tıbbî başarıların, hızla gelişen ilim ve teknolojinin de yardımıyla hastalıkların tedavisine ve ortalama ömrün uzamasına büyük katkı sağlayacağı, 21. yüzyıl insanlarının çok daha sağlıklı olacağı’ yorumları yapılıyordu. Zîrâ yüz yıl önce en büyük ölüm sebebi olarak bilinen mikrobik hastalıklar, 1930’larda keşfedilip geliştirilen antibiyotiklerin kullanılmasıyla azaltılmış; toplu sakatlanmalara ve ölümlere yol açabilecek salgın hastalıkların önü alınmıştı.

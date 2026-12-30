@@ -7,8 +7,8 @@ issue: 402
 volume: 34
 year: 2012
 month: 7
-page: null
-page_end: null
+page: 276
+page_end: 278
 section: null
 category: astronomi
 author: yusuf-karaosmanoglu
@@ -44,6 +44,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Milâdî dokuzuncu asırda, basınçlı hava ile çalışan mekanik sistemlerin hareket ve kontrolünü inceleyen çalışmalarıyla tanınan Muhammed, Ahmed ve Hasan kardeşler, Üç Kardeşler olarak tarihe geçmişlerdir. Üç Kardeşler, Abbasi Halifesi Me'mun ve onu izleyen halifeler zamanında ilim ve teknolojide aktif rol oynamışlardır. Babaları Horasanlı Musa Bin Şakir, önemli bir astronom ve matematikçidir. Çalışmalarıyla Halife Me'mun'un dikkatini çeken Musa Bin Şakir'in vefatından sonra, çocuklarının (Üç Kardeşler'in) yetiştirilmesi işini, Halife Me'mun üzerine alır. Üç Kardeşler eğitimlerine Beytü'l-Hikme'nin müdürü olan Yahya bin Ebu Mansur'un yanında devam ederler. Üç Kardeşler burada, El' Hıvarizmi ve Siddhanta'nın icmalini hazırlamış, Batlamyus'un Astronomi Cedvelleri'ni (ziyc) düzeltmiş ve Rönesans'a kadar temel kitap olarak kalan Hesap Sanatı ile El-Cebr adlı eserlerini yazmışlardır.

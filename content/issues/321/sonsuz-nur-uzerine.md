@@ -11,7 +11,7 @@ page: null
 page_end: null
 section: null
 category: inceleme
-author: vitalii-ivanovic-seremet
+author: vitaliy-i-seremet
 author_title: Prof. Dr.
 byline: null
 images:

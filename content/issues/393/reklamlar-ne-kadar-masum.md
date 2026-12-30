@@ -7,8 +7,8 @@ issue: 393
 volume: 33
 year: 2011
 month: 10
-page: null
-page_end: null
+page: 424
+page_end: 426
 section: null
 category: inceleme
 author: kaan-kerem
@@ -39,6 +39,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Kapitalizm, 16. yüzyılda Batı Avrupa'da neşet eden ve zamanla bütün dünyaya yayılan bir iktisadî sistemdir. Kapitalizm özel mülkiyeti ve serbest girişimi temel alır ve elde edilen kârın piyasa içinde yeni yatırımlara dönüştürülerek ilânihaye devam eden bir sermaye birikimi sürecini netice verir. Bu sistemde, üretimin ve sermaye birikiminin devam edebilmesi için tüketimin de artarak devam etmesi gerekir. Bu yüzden kapitalist sistemde üreticiler sürekli olarak bir taraftan yeni pazarlar ve müşteriler bulmanın, diğer taraftan da mevcut müşterilerine satmak için yeni ürünler tasarlamanın gayreti içinde olmuşlardır.

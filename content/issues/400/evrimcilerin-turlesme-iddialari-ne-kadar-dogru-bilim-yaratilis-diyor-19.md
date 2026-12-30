@@ -7,8 +7,8 @@ issue: 400
 volume: 34
 year: 2012
 month: 5
-page: null
-page_end: null
+page: 194
+page_end: 197
 section: null
 category: bilim-felsefesi
 author: arif-sarsilmaz
@@ -44,6 +44,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Evrimciler; hırsla ve büyük ümitlerle en büyük delil diye düşündükleri bir türün farklı bir türe dönüşmesine ait ilmî veri, belge ve fotoğrafları inkâr edilemez şekilde kamuoyuna sunmayı beklemektedir. Maalesef spekülatif ve sübjektif yorumlar dışında, bir türün diğer bir türe dönüştüğüne dâir müşahhas bir bilgi yoktur. Üreme açısından izole olduğu için genetik bakımdan değişerek yeni bir türün ortaya çıktığına dâir ellerinde bir delil olmamasına rağmen bazı Darwinciler, hâlâ çok sayıda yeni türün ortaya çıkmakta olduğunu iddia etmektedir.1 İddia edilen bu örneklerin çoğu, aslında türlerin nasıl ortaya çıkmış olabileceğine dâir evrim teorisini savunmak için kullanılan, var olan türlere dâir bir analizdir. Ancak, türleşmeye dâir bir teoriyi desteklemek için mevcut yaşayan türler üzerinde analiz yapmak, başından sonuna kadar bir türleşme hâdisesini meydana gelirken gözlemlemekle aynı şey değildir.

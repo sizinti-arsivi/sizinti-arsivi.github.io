@@ -7,8 +7,8 @@ issue: 400
 volume: 34
 year: 2012
 month: 5
-page: null
-page_end: null
+page: 200
+page_end: 201
 section: null
 category: saglik
 author: i-hakki-ihsanoglu
@@ -37,6 +37,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Yeni bir çalışma, hastaneye yatırılan yaşlılarda hafıza problemlerinin ve düşünme kabiliyetinin taburcu olduktan sonra kötüleştiğini gösterdi. Araştırmaya yaşları 65'ten fazla olan 1.850 kişi katıldı. Bu yaşlılarla hafızalarını ve düşünme kabiliyetlerini test etmek için 12 yıl süreyle üç yılda bir görüşmeler yapıldı. Bu süre içerisinde yaşlıların % 71'i en az bir kere hastaneye yattı. Hafıza ve düşünme kabiliyeti testlerinin neticeleri yaşlanmayla hafifçe azaldı. Hastanede ilk kalıştan sonra test puanlarının iki kat daha hızlı azaldığı tespit edildi. Hastaların çoğunun hastanedeki durumu ağır değildi; sadece % 3'ü yoğun bakım ünitesinde kalmıştı. Hekimlerin mecburiyet olmadığı takdirde yaşlıları hastaneye yatırmaktan kaçınmaları gerektiğini gösteren bu çalışmanın raporu Neurology dergisinde yayımlandı. (WebMD Health News 21.03.2012)

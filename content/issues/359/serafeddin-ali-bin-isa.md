@@ -1,21 +1,21 @@
 ---
 id: 772
 source: epub-2004-2008
-title: Şerafettin Ali Bin İsa
-slug: serafettin-ali-bin-isa
+title: Şerafeddin Ali bin İsa
+slug: serafeddin-ali-bin-isa
 issue: 359
 volume: 30
 year: 2008
 month: 12
-page: null
-page_end: null
+page: 560
+page_end: 562
 section: null
 category: biyografi
 author: yusuf-karaosmanoglu
 author_title: null
 byline: null
 images:
-- serafettin-ali-bin-isa-1.webp
+- serafeddin-ali-bin-isa-1.webp
 glosses:
   Ayasofya: ayasofya
   Fethullah Gülen: m-fethullah-gülen-hocaefendi
@@ -41,11 +41,13 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
+  title: print
 ---
 
 -Batı dünyası onun göz hastalıklarıyla alâkalı ortaya koyduğu bilgileri kavramak için tam 800 sene beklemişti.-
 
-![](serafettin-ali-bin-isa-1.webp){width=494 height=164}
+![](serafeddin-ali-bin-isa-1.webp){width=494 height=164}
 
 Göz hastalıkları (oftalmoloji) dalı, Türk-İslâm coğrafyasındaki tıbbî çalışmalarda oldukça önem verilen bir tıp sahasıdır. Dolayısıyla İslâm dünyasında göz doktorları (oftalmolojistler, kehhaller), diğer doktorlara nazaran daha hususi bir konuma sahip olmuşlardır. 10 ve 11. yüzyıllar oftalmoloji sahasında büyük çalışmaların yapıldığı ve eserlerin verildiği bir dönemdir. Lâtincedeki oftalmoloji ile ilgili teknik terimlerin çoğunun Arapçadan geçmiş olması, İslâm dünyasında çalışmaların bu sahadaki tesirinin ne kadar kuvvetli olduğunu göstermektedir. Bu sahaya çalışmaları ve eserleriyle katkı sağlayan ilim adamlarından biri de, Şerafeddin Ali bin İsa'dır.
 

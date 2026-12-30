@@ -7,8 +7,8 @@ issue: 393
 volume: 33
 year: 2011
 month: 10
-page: null
-page_end: null
+page: 434
+page_end: 437
 section: null
 category: bilim-felsefesi
 author: omer-said-gonullu
@@ -60,6 +60,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Kur'ân'ın ilk defa orada nâzil olmaya başlamasından ve farz olan Hac ibadetinin binlerce yıldır devam etmesinden (22/26-27) anlaşıldığına göre, Hz. İbrahim (as) efendimiz, hanımı Hz. Hacer'i ve evlâdı Hz. İsmail'i (as) yanına alarak İlâhi emirle Mekke'ye gelmiştir. Kur'ân'ın beyanıyla, o gün otun bile bitmediği (14/35-41), hiçbir insan topluluğunun yerleşmek için tercih etmediği, hayata ve dünyaya çok uzak, o zor coğrafyaya ancak Allah emrettiği için gidilirdi.

@@ -7,8 +7,8 @@ issue: 400
 volume: 34
 year: 2012
 month: 5
-page: null
-page_end: null
+page: 174
+page_end: 177
 section: null
 category: tarih
 author: numan-turkoglu
@@ -55,6 +55,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Vakıf, kelime olarak 'durmak', 'durdurmak' mânâsına gelir. İslâm hukukunda ise, bir mülkün bütün faydasını insanların yararına bırakarak, kıyamete kadar başka birinin mülküne geçmeyecek şekilde kullanımının devamını sağlamaktır.

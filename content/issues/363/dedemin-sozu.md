@@ -7,8 +7,8 @@ issue: 363
 volume: 31
 year: 2009
 month: 4
-page: null
-page_end: null
+page: 140
+page_end: 143
 section: null
 category: hikaye
 author: osman-alagoz
@@ -36,6 +36,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Bir eski zaman adamıydı dedem. İnsanın yüreğine işleyen ve bir o kadar da şefkatle kucaklayan bakışları vardı. O beni süzerken tarifsiz bir aydınlık yayılırdı içime. Sözleri yumuşak mı yumuşaktı. Konuşmaya başlayınca susardı herkes. Sanki bal akardı ağzından. Muhatabının gözlerinin içine bakardı konuşurken. Onun okyanus derinliği taşıyan gözlerine öyle herkes bakmaya cesaret edemezdi. Onu görmeden yattığım günün gecesi, benim için kasvetli olurdu. Dizine oturtsun, tombul yanaklarımdan öpsün, uzun dalgalı saçlarımı okşasın isterdim. Dedem en çok, benimle oynarken tebessüm ederdi. Dudaklarının arasında inciler saklıydı sanki. Döküleceğinden sakına sakına açılırdı dudakları. Yeleğinin cebinde dururdu misvakı.

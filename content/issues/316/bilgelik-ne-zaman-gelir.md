@@ -11,7 +11,7 @@ page: null
 page_end: null
 section: null
 category: deneme
-author: vitalii-ivanovic-seremet
+author: vitaliy-i-seremet
 author_title: null
 byline: null
 images: []

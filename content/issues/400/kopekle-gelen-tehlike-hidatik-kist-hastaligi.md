@@ -7,12 +7,12 @@ issue: 400
 volume: 34
 year: 2012
 month: 5
-page: null
-page_end: null
+page: 184
+page_end: 187
 section: null
 category: saglik
 author: muvaffak-muharrir
-author_title: Dr.
+author_title: Prof. Dr.
 byline: null
 images:
 - kopekle-gelen-tehlike-hidatik-kist-hastaligi-1.webp
@@ -47,9 +47,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   category: epub
   glosses: epub
+  page: print
 ---
 
 Köpek, insanlık tarihi boyunca her zaman insana yakın yaşamış hayvanlardan biridir. Dostluk, sadakat ve vefa gibi kavramlarla anılan bir hayvan olmakla beraber, bu hususiyetini mübalağalı şekilde gösterdiğinden köpek bazılarınca hakir görülmüştür.

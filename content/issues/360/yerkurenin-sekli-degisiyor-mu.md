@@ -7,8 +7,8 @@ issue: 360
 volume: 30
 year: 2009
 month: 1
-page: null
-page_end: null
+page: 600
+page_end: 604
 section: null
 category: jeoloji
 author: abdullah-sancak
@@ -42,6 +42,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Yerküre'nin tanınması ve şeklinin belirlenmesi maksadıyla çok eski çağlardan beri süregelen çalışmalar hâlâ devam etmektedir. Ölçme usûlleri ve âletleri, teknolojik gelişmeler paralelinde sürekli değişmektedir. İlk çağlarda Arz'ın şeklinin düz olduğuna inanılıyordu. Milât'tan önce 500 yıllarından itibaren Dünya'nın şeklinin yuvarlak olduğuna dâir çeşitli fikirler ileri sürülmüş ve yarıçapını belirleme çalışmaları yapılmıştır. Daha sonraları, bilhassa 7. yüzyıldan itibaren Dünya'nın şeklinin tam olarak neye benzediği konusuna yoğunlaşılmıştır.1

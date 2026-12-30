@@ -7,8 +7,8 @@ issue: 401
 volume: 34
 year: 2012
 month: 6
-page: null
-page_end: null
+page: 252
+page_end: 253
 section: null
 category: saglik
 author: i-hakki-ihsanoglu
@@ -29,6 +29,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Neticeleri Neurology dergisinde yayımlanan bir çalışmaya göre, 80 yaşındaki kişilerde bile günlük fizik aktivite, Alzheimer hastalığı riskinin ve zihnî gerilemenin azalmasına vesile olabilmektedir. Sadece yürüme ve koşmanın değil, bulaşık yıkama, yemek yapma, hattâ tekerlekli sandalyeyi hareket ettirmenin dahi müspet tesir gösteren aktiviteler arasında olması ümit vericidir.

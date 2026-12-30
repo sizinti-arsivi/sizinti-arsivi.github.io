@@ -7,8 +7,8 @@ issue: 402
 volume: 34
 year: 2012
 month: 7
-page: null
-page_end: null
+page: 288
+page_end: 292
 section: null
 category: biyoloji
 author: ali-erkan-uguz
@@ -56,6 +56,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Masmavi bir okyanusun tertemiz koylarında oluşturulmuş bir oksijen molekülüyüm ben. Güneş ışınlarının aydınlattığı sahillerde, güzel bir yosunun kloroplast organelinde, fotosentez reaksiyonları sırasında üretildim. Kloroplastın lamelli birimlerinde dizilmiş klorofil molekülleri güneş ışınlarının uyarması ile elektron hareketlerinin merkezlerini oluşturur. Klorofillerde oluşturulan fotoliz; su moleküllerinin ayrıştırılarak elektron, hidrojen ve bendeniz oksijenin üretildiği mu'cizevî bir rahmet tecellisidir. Biz, bitki, yosun ve birçok tek hücreli tarafından üretilebiliriz. Ben de siz insanların deniz marulu olarak adlandırdığınız, harika yaratılmış bir yosundan ışığın kullanıldığı bir dizi reaksiyonlar ile oluşturuldum.

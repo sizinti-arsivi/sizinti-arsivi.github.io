@@ -7,8 +7,8 @@ issue: 435
 volume: 37
 year: 2015
 month: 4
-page: null
-page_end: null
+page: 126
+page_end: 127
 section: null
 category: hatirat
 author: metin-okumus
@@ -27,6 +27,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Daniel Rakotonomenjanahary, College La Lumiere’de (Işık Koleji) okuyor. 2012’de yapılan 10. Türkçe Olimpiyatı’na Hâlenur Kor’a ait “Kimsesizler” isimli şiirle katıldı. Konuşma ve Genel Kültür dalında Türkiye Büyük Millet Meclis’i Özel Ödülü’ne layık görüldü.

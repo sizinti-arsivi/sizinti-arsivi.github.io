@@ -7,8 +7,8 @@ issue: 400
 volume: 34
 year: 2012
 month: 5
-page: null
-page_end: null
+page: 178
+page_end: 181
 section: null
 category: biyoloji
 author: haci-luy
@@ -34,6 +34,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 İlkokul çağlarındaydım. Amcamın oturduğu dede evinde, tüp patlaması neticesi yangın çıkmıştı. Can kaybı yoktu şükür. Bütün köylü evin etrafında toplanmıştı. Rahmetli halam çocukluk yıllarının geçtiği baba ocağının yandığını görünce, üzüntüden yere yığılıvermişti. Hemen müdahale ettiler. Nefes alamıyordu. Ben ne olduğunu anlamaya çalışırken, etraftakiler: "Dili boğazına kaçmış!" diyordu. Ânında müdahale edilmeliydi. Diğer halam, parmaklarını ağzına sokup dilini geriye çekmek suretiyle kardeşinin hayata tutunmasına vesile olmuştu. O zaman, dil boğaza nasıl kaçabilir diye çok düşündüm. Hattâ dilimi arkaya iterek bazı denemeler yapıyordum. Halamın yaşadığı üzüntü, diğer bütün kaslarıyla birlikte dil kaslarını da felç etmişti. Bunun neticesi dil arkaya doğru kayarak nefes almayı engellemişti.

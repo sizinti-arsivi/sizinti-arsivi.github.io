@@ -7,12 +7,12 @@ issue: 360
 volume: 30
 year: 2009
 month: 1
-page: null
-page_end: null
+page: 586
+page_end: 587
 section: null
 category: tip
-author: enis-turk
-author_title: null
+author: enis-turker
+author_title: Dr.
 byline: null
 images:
 - bize-birakilmayan-kalbimiz-1.webp
@@ -28,9 +28,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   category: epub
   glosses: epub
+  page: print
 ---
 
 Sesli Dinle

@@ -7,8 +7,8 @@ issue: 435
 volume: 37
 year: 2015
 month: 4
-page: null
-page_end: null
+page: 136
+page_end: 138
 section: null
 category: fizik
 author: ihsan-kose
@@ -52,12 +52,14 @@ first_published_in: null
 republished_in: []
 audio: null
 text_missing: null
-to_check: []
+to_check:
+- 'scanning errors, print in brackets: kuru (kum), bulutlan (bulutları), yamada (yanında), üzene (üzere), taramak (tattırmak), saldı (saldık), açmadığım (açmadığını), göstereceğim (göstereceğini)'
 sources:
   text: epub
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Hemen her insan bilhassa çocukluk döneminde— eline aldığı bir parça kumu, avucundan aşağıya bırakarak kum tepesi oluşturmuştur. Basit gibi görünen bu hâdise (kum yığını oluşma modeli) dinamik ve kararlı değişkenlik gösteren sistemleri anlamaya çalışan bilim insanlarına bir ilham kaynağı olmuştur. Bu model, ekonomiden tıbba, insan psikolojisinden jeolojiye birçok çalışmada kullanılmaktadır.
