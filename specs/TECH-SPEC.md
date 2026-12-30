@@ -102,6 +102,7 @@ sources: {author: cd, category: cd, glosses: epub}   # where each merged field c
 - Page ranges are derived: an article ends on the page before the next article in the printed contents. If the next article starts partway down the same page, the range is one page short; the data can't tell. Shown as "s. 2–6", or "s. 42" for one page or an unknown end.
 - Page numbers: 933 of 994 articles have one. The 61 without are the 60 "Ölçü veya Yoldaki Işıklar" columns and "Canım Annem".
 - **Ölçü** is stored as an article with `section: olcu` and `page: null`. The issue page shows it as a block next to the covers, with aphorisms split on "* * *". It also gets its own article page, for search and links.
+- **Printed issue as PDF**: `issue.json` has `pdf: {file, bytes, pages}` for issues in `sources/printed-pdfs.csv`; the site links the file on the GitHub release `pdf` (address in `site/src/lib/format.ts`).
 - **Author display**: when `byline` is set, the article shows the author plus "Dergide 'Sızıntı' imzasıyla yayımlandı" (or "imzasız" for "* * *").
 
 ### Article body format

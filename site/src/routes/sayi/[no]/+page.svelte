@@ -4,7 +4,7 @@
 	import type { PageProps } from './$types';
 
 	let { data }: PageProps = $props();
-	let { issue, covers, contents, olcu } = $derived(data);
+	let { issue, covers, contents, olcu, pdf } = $derived(data);
 	let hasPages = $derived(contents.some((c) => c.pages));
 
 	const articleHref = (slug: string) =>
@@ -60,6 +60,12 @@
 					</CoverDialog>
 					<figcaption>Arka kapak</figcaption>
 				</figure>
+			{/if}
+			{#if pdf}
+				<a class="pdf-link" href={pdf.url} download>
+					<span class="pdf-action">PDF olarak indir</span>
+					<span class="pdf-size">{pdf.pages} sayfa · {pdf.size}</span>
+				</a>
 			{/if}
 		</section>
 
@@ -160,6 +166,31 @@
 		letter-spacing: 0.08em;
 		font-size: 0.85rem;
 		color: var(--muted);
+	}
+	.pdf-link {
+		grid-column: 1 / -1;
+		display: flex;
+		flex-wrap: wrap;
+		align-items: baseline;
+		justify-content: center;
+		gap: 0.1rem 0.75rem;
+		padding: 0.6rem 1rem;
+		background: var(--red);
+		color: var(--red-ink);
+		font-family: var(--display);
+		text-decoration: none;
+	}
+	.pdf-link:hover .pdf-action {
+		text-decoration: underline;
+		text-underline-offset: 0.2em;
+	}
+	.pdf-action {
+		font-weight: 700;
+		font-size: 1.05rem;
+	}
+	.pdf-size {
+		font-size: 0.9rem;
+		font-variant-numeric: lining-nums;
 	}
 	.toc {
 		grid-area: toc;

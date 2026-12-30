@@ -17,6 +17,7 @@ export interface Issue {
 	covers: { front: Cover | null; back: Cover | null };
 	articles: string[]; // slugs in printed page order, without the Ölçü
 	olcu: string | null;
+	pdf?: { file: string; bytes: number; pages: number }; // the printed issue, when we have it
 	sources: { cd: string | null; epub: string | null };
 }
 

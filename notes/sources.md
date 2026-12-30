@@ -201,12 +201,23 @@ Cover texts are quotations, not the Ölçü column. Checked on 8 covers or wallp
 - `https://fgulen.com/images/tr-TR/gallery/sizinti-<year>/<issue>_<n>_1280x1024.jpg`: landscape wallpapers (875×700) made from cover artwork, not cover scans. Partial: 289, 301, 313 and 326 exist; 325, 337, 362 and 445 don't.
 - Checked again 2026-12-26 when looking for 2004–2016 covers: images exist for 2003–2009 (one probe per year), none for 2010–2016 under this name. They are **not the issue's covers**: the three "290" images (a caveman and a businessman, a spider web, a key, each with a verse) don't match issue 290's front or back cover from the CD. Probably inside-cover art or website wallpapers; the number may not even be the issue. **Not used as covers** (decided with the project owner). They might hold Ölçü-like verses for 2004–2009; not pursued.
 
-## SoundCloud: sizintidergisi
+## Audio
 
-- https://soundcloud.com/sizintidergisi — 15 tracks, all uploaded 2016-03-12.
-- Sets: "Mart 2011" (7 tracks), "Kasım 2013" (8 tracks, incl. "Baş Yazı").
-- None match articles from volumes 21–25. More audio may exist on other accounts.
-- Listing works with `yt-dlp --flat-playlist -J <url>` (the pages need JavaScript, so plain fetching fails).
+Surveyed 2026-12-29: `notes/audio.md` (what exists, what is missing) and `notes/audio.csv` (each recording and its article).
+
+- The magazine's own files were at `cdn.sizinti.com.tr/ses/<issue>/<number>.mp3` (whole issues as `<issue>.zip`), before that at `www.sizinti.com.tr/sesler/<issue>/`. The `cdn` host is gone.
+- The domain sizinti.com.tr still resolves; who runs it now is unknown, so don't use or link it.
+- The CD field `SES` of volumes 21–25 names 33 editorial recordings (`MM_VV.mp3`) that are not on the CD.
+- Listing SoundCloud works with `yt-dlp --flat-playlist -J <url>` (the pages need JavaScript).
+
+## Printed issues as PDF (2004–2016)
+
+Found in the Wayback Machine by the project owner, 2026-12-29 (list in `notes/audio.md`): issues 355, 359, 360, 363, 381, 393, 400, 401, 402 and 435. Kept in `sources/archives/print-2004-2016/` (gitignored).
+
+- 400, 402 and 435 opened: 52 pages including covers, real text layer, printed page numbers, A5-like page (567×794 pt).
+- They have what the EPUBs lack: page numbers, back covers, images, printed bylines, and front covers of about 760–1180 px (issue 400 has only a 100 px thumbnail now).
+- **Offered for download on the issue page** (decided by the project owner, 2026-12-29), listed in `sources/printed-pdfs.csv`: 400, 402, 435 so far. Steps: `docs/add-source.md`.
+- Later: covers, page numbers and the to-recover list from them.
 
 ## Not yet found
 

@@ -51,6 +51,8 @@ Both are built as real SvelteKit pages with issue 252 content, at `/tasarim/a/�
 - The contents must be visible without scrolling. On desktop the issue page puts covers and Ölçü in a left column and the contents beside them. On phones the order is covers (two side by side, smaller), contents, Ölçü.
 - Clicking a cover opens it in a popup on the same page: a clear × button, Esc and a click outside all close it, and the browser's back button is never needed. Built with `<dialog>` + HTML invoker commands (`commandfor`/`command`), no framework JavaScript; a small fallback script in `site/src/app.html` covers older browsers. Component: `site/src/lib/components/CoverDialog.svelte`.
 
+- Issues with a PDF show a red button under the covers, "PDF olarak indir", with the page count and size.
+
 Implementation: `site/src/routes/+layout.svelte` (frame), `site/src/routes/sayi/[no]/` (issue), `site/src/routes/sayi/[no]/[slug]/` (article). The `/tasarim` mocks were deleted once these existed.
 
 ### Reading rules (from the pilot screenshots)

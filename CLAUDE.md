@@ -51,7 +51,7 @@ docs/       how-tos: build.md, deploy.md, add-source.md, handover.md
 - **EPUBs** (`sources/extracted/epub-*`): generated from a website, very likely sizintiarsiv.com. Only source of articles for 2004–2016. For 1979–2003 the text is identical to the CDs; they add real author names, clean section labels and Ottoman word glosses (no definitions). No page numbers, and covers only up to 2003.
 - **Covers 2004–2016** (`sources/extracted/covers-2004-2016/`, list in `sources/covers-2004-2016.csv`): front covers for 140 of the 149 issues, recovered via the Wayback Machine; 66 are weak (33 thumbnails, 33 tilted photos the pipeline straightens). No back covers. AI-redrawn covers are not used.
 - **Re-extracting**: `python3 sources/extract.py`. RARs need Windows `tar.exe` via WSL, because Linux libarchive 3.7 fails with CRC errors.
-- **Never commit or publish the source archives** (too big for git, and not ours to publish). Planned home: release assets in a private `sizinti-arsivi/sources` repository.
+- **Never commit or publish the source archives** (too big for git, and not ours to publish). Planned home: release assets in a private `sizinti-arsivi/sources` repository. The one exception, decided by the project owner: PDFs of printed issues listed in `sources/printed-pdfs.csv` are offered for download, as assets of the public release `pdf` (`docs/add-source.md`).
 
 ## Data gotchas
 

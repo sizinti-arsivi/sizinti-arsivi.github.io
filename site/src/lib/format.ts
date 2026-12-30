@@ -11,6 +11,18 @@ export function imageUrl(issue: number, name: string): string {
 	return `/img/${issue}/${name}`;
 }
 
+/** PDFs of printed issues are assets of this GitHub release: too big for the site, and easy to take down. */
+const PDF_RELEASE = 'https://github.com/sizinti-arsivi/sizinti-arsivi.github.io/releases/download/pdf/';
+
+export function pdfUrl(file: string): string {
+	return PDF_RELEASE + file;
+}
+
+/** 8113093 → "8,1 MB". */
+export function formatSize(bytes: number): string {
+	return `${(bytes / 1e6).toLocaleString('tr', { minimumFractionDigits: 1, maximumFractionDigits: 1 })} MB`;
+}
+
 /** "Prof.Dr." → "Prof. Dr." for display; the data keeps what the source wrote. */
 export function formatTitle(title: string | null): string | null {
 	return title ? title.replace(/\.(?=\S)/g, '. ').replace(/\s+/g, ' ').trim() : null;

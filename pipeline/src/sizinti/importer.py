@@ -79,6 +79,18 @@ class Gathered:
     text_root: Path | None = None  # where image paths in the article text resolve (the EPUB, when EPUB-only)
     supplied: dict[int, list[str]] = field(default_factory=dict)  # print checks the pipeline adds itself
     unmatched: list[str] = field(default_factory=list)  # EPUB articles without a CD match
+    pdf: dict | None = None  # the printed issue as a PDF (sources/printed-pdfs.csv)
+
+
+@cache
+def _printed_pdfs(path: Path) -> dict[int, dict]:
+    if not path.exists():
+        return {}
+    with open(path, encoding="utf-8") as f:
+        return {
+            int(r["issue"]): {"file": r["file"], "bytes": int(r["bytes"]), "pages": int(r["pages"])}
+            for r in csv.DictReader(f)
+        }
 
 
 def import_issue(number: int, sources: Path, content: Path, fixes_path: Path) -> ImportResult:
@@ -91,6 +103,7 @@ def import_issue(number: int, sources: Path, content: Path, fixes_path: Path) ->
         g.covers, g.cover_notes = _recovered_front_cover(number, cover_folder(sources))
     else:
         raise SystemExit(f"No source covers issue {number}.")
+    g.pdf = _printed_pdfs(sources.parent / "printed-pdfs.csv").get(number)
     return _write_issue(number, g, content, fixes)
 
 
@@ -290,6 +303,7 @@ def _write_issue(number: int, g: Gathered, content: Path, fixes: Fixes) -> Impor
             "covers": covers,
             "articles": [slugs[a.id] for a in articles if slugs[a.id] != olcu],
             "olcu": olcu,
+            **({"pdf": g.pdf} if g.pdf else {}),
             "sources": {"cd": g.cd_name, "epub": epub_name},
         },
     )

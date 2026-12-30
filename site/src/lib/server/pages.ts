@@ -1,6 +1,6 @@
 // Page data for issue and article pages, shared by every design. Plain serializable objects.
 import type { Article, Cover, CoverImage, Image, Issue } from '#lib/types.js';
-import { SECTIONS, bylineNote, formatPages, formatTitle, imageUrl } from '#lib/format.js';
+import { SECTIONS, bylineNote, formatPages, formatSize, formatTitle, imageUrl, pdfUrl } from '#lib/format.js';
 import { allArticles, authors, categories, getArticle, getIssue, issueArticles, issueNumbers, volumes } from './content';
 import { renderAphorisms, renderArticle } from './markdown';
 
@@ -34,6 +34,7 @@ export interface IssuePage {
 	covers: { front: CoverImage | null; back: CoverImage | null };
 	contents: ContentsEntry[];
 	olcu: (Byline & { slug: string; title: string; aphorisms: string[] }) | null;
+	pdf: { url: string; size: string; pages: number } | null; // the printed issue
 }
 
 export interface ArticlePage {
@@ -131,6 +132,9 @@ export function issuePage(number: number): IssuePage | undefined {
 		contents: issueArticles(issue).map(entry),
 		olcu: olcu
 			? { ...byline(olcu), slug: olcu.slug, title: olcu.title, aphorisms: renderAphorisms(number, olcu.body) }
+			: null,
+		pdf: issue.pdf
+			? { url: pdfUrl(issue.pdf.file), size: formatSize(issue.pdf.bytes), pages: issue.pdf.pages }
 			: null
 	};
 }

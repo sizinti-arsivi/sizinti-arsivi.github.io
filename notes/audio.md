@@ -1,0 +1,84 @@
+# Audio: what exists, what it belongs to, what is missing
+
+Survey of 2026-12-29. Every recording matched to an article is in `audio.csv` (one row per recording and article). Matches are by title and checked against length (recordings run at about 8 to 17 letters per second); `probable` marks the three that need a listen.
+
+Copies are kept in `sources/archives/audio/` (gitignored, like the other sources). **Nothing may be published from there** until the rights holder agrees: SoundCloud says "all rights reserved", and the archive.org uploads, made by third parties, state no licence.
+
+## Found and matched
+
+| Source | Recordings | Articles |
+|---|---|---|
+| archive.org `Szzntn` | 16 | issue 378 (Temmuz 2010), complete |
+| archive.org `DosyaBeyazSayfa…` (two items; `_201702` is the larger) | 87 | 83 articles: 81 editorials, "Mescid-i Aksa" (140), "Kalb ve Ruh Ufku" (318) |
+| soundcloud.com/sizintidergisi | 15 | 7 of 14 in issue 386, 8 of 14 in issue 418 |
+| Wayback Machine, `ses/408/408.zip` (really a RAR) | 15 | issue 408 (Ocak 2013), complete |
+| Wayback Machine, single files | 2 | "Evrim İnancındaki Boşluklar" (328), "Kutlu Zaman Dilimi Üç Aylar" (400) |
+
+Together 135 recordings, 34.4 hours, 130 articles. Several editorials have two readings. "Allah Sevgisi" is one recording for issues 293 and 294; "Bence Tam Ağlama Mevsimi" (361) comes in two parts.
+
+**Editorials (Başyazı)**: 84 of 425 have their own recording; 27 more are reprints of a recorded one, so 111 can be played.
+
+| Issues | Editorials | With audio |
+|---|---|---|
+| 1–150 | 146 | 2 |
+| 151–250 | 98 | 14 |
+| 251–300 | 38 | 26 |
+| 301–350 | 50 | 29 |
+| 351–400 | 50 | 25 |
+| 401–449 | 43 | 15 |
+
+## In the Wayback Machine (found by the project owner)
+
+| Issue | What | MB | Original address |
+|---|---|---|---|
+| 328 | audio, one article (mp3, old site id 2089) | 11.7 | `www.sizinti.com.tr/sesler/328/2089.mp3` |
+| 355 | full issue PDF | 5.8 | `dosya.sizinti.com.tr/pdf/355.pdf` |
+| 359 | full issue PDF | 4.9 | `www.sizinti.com.tr/dosyalar/pdf/359.pdf` |
+| 360 | full issue PDF | 2.9 | `www.sizinti.com.tr/dosyalar/pdf/360.pdf` |
+| 363 | full issue PDF | 5.9 | `www.sizinti.com.tr/dosyalar/pdf/363.pdf` |
+| 381 | full issue PDF | 2.9 | `dosya.sizinti.com.tr/dijital/381/files/381.pdf` |
+| 392 | zip, contents unknown | 8.1 | `dosya.sizinti.com.tr/dosyalar/392.zip` |
+| 393 | full issue PDF | 4.0 | `dosya.sizinti.com.tr/dijital/393/files/393.pdf` |
+| 393 | zip, contents unknown | 12.1 | `dosya.sizinti.com.tr/dosyalar/393.zip` |
+| 396 | zip, contents unknown | 7.9 | `dosya.sizinti.com.tr/dosyalar/396.zip` |
+| 397 | zip, contents unknown | 4.4 | `dosya.sizinti.com.tr/dosyalar/397.zip` |
+| 398 | zip, contents unknown | 5.2 | `dosya.sizinti.com.tr/dosyalar/398.zip` |
+| 399 | zip, contents unknown | 9.3 | `dosya.sizinti.com.tr/dosyalar/399.zip` |
+| 400 | audio, one article (mp3, old site id 5595) | 19.1 | `cdn.sizinti.com.tr/ses/400/5595.mp3?_=1` |
+| 400 | full issue PDF | 7.2 | `dosya.sizinti.com.tr/dijital/400/files/assets/downloads/publication.pdf` |
+| 400 | zip, contents unknown | 12.5 | `dosya.sizinti.com.tr/dosyalar/400.zip` |
+| 401 | full issue PDF | 6.5 | `dosya.sizinti.com.tr/dijital/401/files/assets/downloads/publication.pdf` |
+| 401 | single page PDF (p. 33) | 0.6 | `dosya.sizinti.com.tr/dijital/401/files/assets/downloads/page0033.pdf` |
+| 402 | full issue PDF | 6.8 | `dosya.sizinti.com.tr/dijital/402/files/assets/downloads/publication.pdf` |
+| 405 | zip, contents unknown | 10.8 | `dosya.sizinti.com.tr/dosyalar/405.zip` |
+| 408 | audio, whole issue (zip) | 147.2 | `cdn.sizinti.com.tr/ses/408/408.zip` |
+| 415 | audio, whole issue (zip) | 155.6 | `cdn.sizinti.com.tr/ses/415/415.zip` |
+| 423 | audio, one article (mp3, old site id 5940) | 9.9 | `cdn.sizinti.com.tr/ses/423/5940.mp3?_=1` |
+| 423 | audio, one article (mp3, old site id 5945) | 11.0 | `cdn.sizinti.com.tr/ses/423/5945.mp3?_=1` |
+| 424 | audio, one article (mp3, old site id 5958) | 10.7 | `cdn.sizinti.com.tr/ses/424/5958.mp3?_=1` |
+| 424 | audio, one article (mp3, old site id 5963) | 15.2 | `cdn.sizinti.com.tr/ses/424/5963.mp3?_=1` |
+| 425 | audio, one article (mp3, old site id 5970) | 16.0 | `cdn.sizinti.com.tr/ses/425/5970.mp3?_=1` |
+| 425 | audio, whole issue (zip) | 159.6 | `cdn.sizinti.com.tr/ses/425/425.zip` |
+| 433 | audio, one article (mp3, old site id 6087) | 5.8 | `cdn.sizinti.com.tr/ses/433/6087.mp3` |
+| 433 | audio, one article (mp3, old site id 6091) | 10.7 | `cdn.sizinti.com.tr/ses/433/6091.mp3` |
+| 434 | audio, whole issue (zip) | 177.3 | `cdn.sizinti.com.tr/ses/434/434.zip` |
+| 435 | full issue PDF | 3.2 | `dosya.sizinti.com.tr/dijital/435/files/assets/common/downloads/publication.pdf` |
+| 435 | single page PDF (p. 38) | 0.2 | `dosya.sizinti.com.tr/dijital/435/files/assets/common/downloads/page0038.pdf` |
+
+- Issue 408 is opened and matched: one MP3 per article, numbered in printed order (5713–5727), with a short title tag. The other three whole-issue files cover 415, 425 and 434 (42 articles).
+- The single recordings are named by the old website's article number. Numbers follow the printed order within an issue; 2089 and 5595 also name their article in the file tag.
+- The full PDFs (400, 402 and 435 opened) are the complete printed issues, 52 pages with real text, page numbers, and both covers: see "Printed issues as PDF" in `sources.md`. The small zips are not audio (397: cover artwork without the magazine's name, and bookmarks). The PDFs are a source for page numbers, bylines and missing data of 2004–2016 (`content/reports/to-recover.md`).
+- To open one: `https://web.archive.org/web/<year>id_/<original address>` in a browser. The Wayback Machine refuses automated requests from the project's machine.
+
+## Known to have existed, not found
+
+- **Issue 446** (Mart 2016): all 15 recordings, `cdn.sizinti.com.tr/ses/446/61891.mp3` to `61905.mp3`; titles on mbirgin.com.
+- **Editorials named on CD 21–25** (33 file names, `MM_VV.mp3`): 25 found in other recordings; missing are Nifak (258), Hakk'a Adanmış Ruhlar (261), Füsunlu Geceler (290), Kaos, İmtihan ve Ümit (292), Orada Uzakta Bir Cami (295), Sükutun Çığlıkları (297), Işık Karanlık Devr-i Daimi (298), Paranoya İhtiyacı (300).
+- **The rest of issues 386 (7 articles) and 418 (6 articles).**
+- The magazine had recordings for single articles by 2006 (issue 328), and every article of issue 378 (2010) was recorded; how many issues were recorded is unknown. The rights holder may have the originals.
+
+## Recordings without a matching article
+
+Same readers and same archive.org items, but no Sızıntı article has these titles; perhaps from other magazines or books:
+
+adalet 1, aklin iki yuzu ve makuliyet, ayasofya, beyan, bir aynadir butun varlik, dar bir acidan siir, dar bir cercevede kadin, dil ve dusunce, dunyada huzurun bendi yikildi, edebiyatin gucu, edepten edebiyata ince bir cizgi, guzel ve guzellik 1, guzel ve guzellik 2, guzellikten aska, hayat felsefemiz, islama icmali bir bakis 1, islama icmali bir bakis 2, kabe, kendi medeniyetimize dogru, kultur mirasimizin temel kaynaklari 1, kultur mirasimizin temel kaynaklari 2, kultur mirasimizin temel kaynaklari 3, kuran 1, kuran 2, mevlana celaleddin er rumi, mubarek bir cografyanin gurbet yillari, o gunler ne gunlerdi, viladetin cagristirdiklari.

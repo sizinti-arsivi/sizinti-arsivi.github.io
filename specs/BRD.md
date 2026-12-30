@@ -67,7 +67,7 @@
 * **Tags** beyond the original categories (added by hand or generated).
 * **Issues not on our CDs**: volumes 1–20 and issues from 2004–2016, once sources are found.
 * Page-scan or PDF view of the printed issue.
-* Downloading an issue (EPUB/PDF).
+* Downloading an issue as EPUB. (PDF: started 2026-12-29 for issues whose print PDF we have, see `docs/add-source.md`.)
 * Accounts, bookmarks, comments.
 * Corrections submitted by readers.
 * English interface.
