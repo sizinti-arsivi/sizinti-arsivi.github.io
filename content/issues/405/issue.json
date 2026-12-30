@@ -12,7 +12,13 @@
       "height": 153,
       "note": "thumbnail"
     },
-    "back": null
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 1181,
+      "height": 1653,
+      "note": "no-logo"
+    }
   },
   "articles": [
     "nesillerin-maariften-bekledikleri",

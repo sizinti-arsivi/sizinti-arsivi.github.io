@@ -8,10 +8,15 @@
     "front": {
       "src": "cover-front.webp",
       "thumb": "cover-front-tn.webp",
-      "width": 465,
-      "height": 651
+      "width": 1181,
+      "height": 1654
     },
-    "back": null
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 1181,
+      "height": 1654
+    }
   },
   "articles": [
     "yeni-insan",
@@ -32,6 +37,11 @@
     "saglik-bilim-teknoloji"
   ],
   "olcu": null,
+  "pdf": {
+    "file": "sizinti-393-ekim-2011.pdf",
+    "bytes": 5044002,
+    "pages": 52
+  },
   "sources": {
     "cd": null,
     "epub": "epub-2009-2013"

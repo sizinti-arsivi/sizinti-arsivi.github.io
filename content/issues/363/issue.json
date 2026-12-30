@@ -8,10 +8,15 @@
     "front": {
       "src": "cover-front.webp",
       "thumb": "cover-front-tn.webp",
-      "width": 465,
-      "height": 650
+      "width": 1179,
+      "height": 1650
     },
-    "back": null
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 1179,
+      "height": 1650
+    }
   },
   "articles": [
     "muvakkat-firtinalar-daimi-meltemler",
@@ -31,6 +36,11 @@
     "saglik-bilim-teknoloji"
   ],
   "olcu": null,
+  "pdf": {
+    "file": "sizinti-363-nisan-2009.pdf",
+    "bytes": 6573553,
+    "pages": 52
+  },
   "sources": {
     "cd": null,
     "epub": "epub-2009-2013"

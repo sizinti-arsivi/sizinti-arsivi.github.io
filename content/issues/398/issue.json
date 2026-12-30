@@ -12,7 +12,13 @@
       "height": 151,
       "note": "thumbnail"
     },
-    "back": null
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 1181,
+      "height": 1654,
+      "note": "no-logo"
+    }
   },
   "articles": [
     "insani-sevmek",

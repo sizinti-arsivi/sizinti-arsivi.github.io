@@ -8,11 +8,16 @@
     "front": {
       "src": "cover-front.webp",
       "thumb": "cover-front-tn.webp",
-      "width": 300,
-      "height": 400,
-      "note": "straightened"
+      "width": 1181,
+      "height": 1654
     },
-    "back": null
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 1181,
+      "height": 1653,
+      "note": "no-logo"
+    }
   },
   "articles": [
     "sukutun-cigliklari",

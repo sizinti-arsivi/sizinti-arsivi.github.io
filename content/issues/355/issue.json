@@ -8,10 +8,15 @@
     "front": {
       "src": "cover-front.webp",
       "thumb": "cover-front-tn.webp",
-      "width": 465,
-      "height": 667
+      "width": 1255,
+      "height": 1790
     },
-    "back": null
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 1255,
+      "height": 1790
+    }
   },
   "articles": [
     "ne-idik-ne-olduk",
@@ -30,6 +35,11 @@
     "saglik-bilim-teknoloji"
   ],
   "olcu": null,
+  "pdf": {
+    "file": "sizinti-355-agustos-2008.pdf",
+    "bytes": 6828363,
+    "pages": 52
+  },
   "sources": {
     "cd": null,
     "epub": "epub-2004-2008"

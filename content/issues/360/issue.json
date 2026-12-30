@@ -8,10 +8,15 @@
     "front": {
       "src": "cover-front.webp",
       "thumb": "cover-front-tn.webp",
-      "width": 465,
-      "height": 663
+      "width": 1229,
+      "height": 1752
     },
-    "back": null
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 1229,
+      "height": 1752
+    }
   },
   "articles": [
     "zulum",
@@ -30,6 +35,11 @@
     "saglik-bilim-teknoloji"
   ],
   "olcu": null,
+  "pdf": {
+    "file": "sizinti-360-ocak-2009.pdf",
+    "bytes": 3345294,
+    "pages": 52
+  },
   "sources": {
     "cd": null,
     "epub": "epub-2009-2013"

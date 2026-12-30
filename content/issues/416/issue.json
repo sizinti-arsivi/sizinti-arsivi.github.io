@@ -12,7 +12,13 @@
       "height": 400,
       "note": "straightened"
     },
-    "back": null
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 990,
+      "height": 1386,
+      "note": "no-text"
+    }
   },
   "articles": [
     "gonul-dili-hal-sivesi",

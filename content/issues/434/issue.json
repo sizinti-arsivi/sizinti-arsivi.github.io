@@ -5,8 +5,19 @@
   "month": 3,
   "label": "Mart 2015",
   "covers": {
-    "front": null,
-    "back": null
+    "front": {
+      "src": "cover-front.webp",
+      "thumb": "cover-front-tn.webp",
+      "width": 1181,
+      "height": 1654
+    },
+    "back": {
+      "src": "cover-back.webp",
+      "thumb": "cover-back-tn.webp",
+      "width": 1181,
+      "height": 1649,
+      "note": "no-logo"
+    }
   },
   "articles": [
     "ve-gaybin-son-habercisi",
