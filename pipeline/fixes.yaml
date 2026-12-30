@@ -843,6 +843,27 @@ printed:
     missing:
       - {page: 459, title: "Bulmaca"}
       - {page: 462, title: "Damlalar"}
+  396:
+    from: "Printed: contents (p. 622) and article pages of the issue's PDF"
+    olcu: false
+    articles:
+      529: {page: 574, byline: "Sızıntı"}
+      530: {page: 579}
+      531: {page: 584}
+      532: {page: 586}
+      533: {page: 592}
+      534: {page: 590, page_end: 592}
+      535: {page: 594}
+      536: {page: 598}
+      537: {page: 600}
+      538: {page: 602}
+      539: {page: 607}
+      540: {page: 614}
+      541: {page: 610, title: "Fosillerden Senaryo Üretme (Bilim 'Yaratılış' Diyor - 15)"} # the printed heading; the EPUB has "Fosilden"
+      542: {page: 616}
+    missing:
+      - {page: 615, title: "Bulmaca"}
+      - {page: 618, title: "Damlalar"}
   400:
     from: "Printed: contents (p. 206) and article pages of the issue's PDF"
     olcu: false

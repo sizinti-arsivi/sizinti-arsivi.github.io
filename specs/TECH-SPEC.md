@@ -130,7 +130,7 @@ Measured on volumes 21–25 (994 articles) and checked against all 4,866 article
 | `<font>`, `<span>`, `style`, Word `mso-*` | ~250 articles | dropped; the site's CSS does the styling |
 | "* * *" on its own line | most columns | Markdown thematic break, shown as "* * *" |
 
-- Rendering: `markdown-it` + `markdown-it-attrs` (image classes) + `markdown-it-container` (`::: center`).
+- Rendering: `markdown-it` + `markdown-it-attrs` (image classes) + `markdown-it-container` (`::: center`). Every unescaped `*` in the content is an italic or bold mark (the pipeline escapes the text's own asterisks), so the renderer pairs marks that CommonMark leaves in the text, such as `*“Pencik”*in` and `*one**two*` (`emphasis()` in `site/src/lib/server/markdown.ts`).
 - Images are content, not decoration: small images are often Arabic or Persian verses, hadith or prayers set as pictures, and the last image is often the author's e-mail badge. All are kept.
 - Image captions: we don't yet know how they're marked in the source (about 225 articles have an image followed by italic or centered text). Issue 252 has none; the rollout will show.
 - Pilot check (done for 252): all 16 articles' plain text is identical to the original; side-by-side review page for visual checks.

@@ -6,8 +6,35 @@ import container from 'markdown-it-container';
 import type { Image } from '#lib/types.js';
 import { imageUrl } from '#lib/format.js';
 
+/**
+ * Every unescaped "*" in our content is an italic or bold mark: the pipeline escapes the asterisks of
+ * the text itself. CommonMark doesn't know that, and leaves some marks in the text: *“Pencik”*in
+ * (a quote before the mark, a letter after it) or *one**two* (two italics side by side).
+ */
+function emphasis(md: InstanceType<typeof MarkdownIt>) {
+	md.inline.State = class extends md.inline.State {
+		scanDelims(start: number, canSplitWord: boolean) {
+			const scanned = super.scanDelims(start, canSplitWord);
+			if (this.src[start] !== '*') return scanned;
+			const before = this.src[start - 1] ?? ' ';
+			const after = this.src[start + scanned.length] ?? ' ';
+			return { ...scanned, can_open: /\S/.test(after), can_close: /\S/.test(before) };
+		}
+	};
+	// Marks still without a partner sit between two spans of the same kind, which are now one: drop them.
+	md.inline.ruler2.after('emphasis', 'leftover_marks', (state) => {
+		for (const list of [state.delimiters, ...state.tokens_meta.map((m) => m?.delimiters ?? [])]) {
+			for (const d of list) {
+				const token = state.tokens[d.token];
+				if ((d.open || d.close) && token.type === 'text' && token.content === '*') token.content = '';
+			}
+		}
+		return false;
+	});
+}
+
 function renderer(issue: number) {
-	const md = new MarkdownIt('commonmark', { html: true }).use(attrs).use(container, 'center');
+	const md = new MarkdownIt('commonmark', { html: true }).use(attrs).use(container, 'center').use(emphasis);
 	// The first paragraph with real text gets class "lead" (drop cap). Short bold lines such as a
 	// repeated title ("**SAMT**") and image-only paragraphs are skipped.
 	md.core.ruler.push('lead_paragraph', (state) => {

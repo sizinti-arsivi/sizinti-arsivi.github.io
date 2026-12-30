@@ -212,7 +212,7 @@ Surveyed 2026-12-29: `notes/audio.md` (what exists, what is missing) and `notes/
 
 ## Printed issues as PDF (2004–2016)
 
-Found in the Wayback Machine by the project owner, 2026-12-29 (list in `notes/audio.md`): issues 355, 359, 360, 363, 393, 400, 401, 402 and 435. On 2026-12-30: 430 from silo.tips, a site that re-hosts PDFs, 325 and 388 from Yumpu (page images, 1400 px wide, put into one PDF; no text layer). Kept in `sources/archives/print-2004-2016/` (gitignored).
+Found in the Wayback Machine by the project owner, 2026-12-29 (list in `notes/audio.md`): issues 355, 359, 360, 363, 393, 400, 401, 402 and 435. On 2026-12-30: 430 from silo.tips, a site that re-hosts PDFs, 325 and 388 from Yumpu (page images, 1400 px wide, put into one PDF; no text layer), 396 from Scribd (text layer; our texts match it). Kept in `sources/archives/print-2004-2016/` (gitignored).
 
 - All opened: 52 pages including covers, real text layer (not 325 and 388), printed page numbers, A5-like page (567×794 pt).
 - They have what the EPUBs lack: page numbers, back covers, images, printed bylines, and front covers of about 760–1180 px (before, issue 400 had only a 100 px thumbnail).

@@ -84,7 +84,7 @@ Same title, but the text was changed too much to share the recording: "Sefer" (2
 
 - Wayback Machine with every known address pattern (295 lookups): only files we have. No more audio zips for 403–449, none of the 15 recordings of 446. Other subdomains, sizinti.net, sizinti.com, sizintidergisi.com, sizintiarsivi.com, archive.today, DocPlayer, Issuu, Telegram, MEGA, Google Drive: nothing.
 - The two archive.org items: 57 editorials downloaded again; all were here already (415 and 434 as MP3 instead of WMA).
-- silo.tips had the PDF of 430. Yumpu has 325 and 388 as page images only (both are on the site). Scribd has 396 as a PDF (document 85713916), behind an account.
+- silo.tips had the PDF of 430. Yumpu has 325 and 388 as page images only (both are on the site). Scribd had 396 as a PDF with text (document 85713916; on the site).
 - archive.org also has 321 EPUBs, one per issue, February 1979 to July 2004 ("01 SIZINTI EPUB ARŞİV", 518 MB): not downloaded; worth comparing with ours for 300–306.
 
 ## Known to have existed, not found
