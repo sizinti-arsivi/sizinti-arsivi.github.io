@@ -215,9 +215,10 @@ Surveyed 2026-12-29: `notes/audio.md` (what exists, what is missing) and `notes/
 Found in the Wayback Machine by the project owner, 2026-12-29 (list in `notes/audio.md`): issues 355, 359, 360, 363, 381, 393, 400, 401, 402 and 435. Kept in `sources/archives/print-2004-2016/` (gitignored).
 
 - 400, 402 and 435 opened: 52 pages including covers, real text layer, printed page numbers, A5-like page (567×794 pt).
-- They have what the EPUBs lack: page numbers, back covers, images, printed bylines, and front covers of about 760–1180 px (issue 400 has only a 100 px thumbnail now).
+- They have what the EPUBs lack: page numbers, back covers, images, printed bylines, and front covers of about 760–1180 px (before, issue 400 had only a 100 px thumbnail).
 - **Offered for download on the issue page** (decided by the project owner, 2026-12-29), listed in `sources/printed-pdfs.csv`: 400, 402, 435 so far. Steps: `docs/add-source.md`.
-- Later: covers, page numbers and the to-recover list from them.
+- **Both covers come from the PDF** (400, 402, 435; decided by the project owner, 2026-12-29): the first page replaces the weak recovered front cover, the last page is the back cover. Each back cover has the logo, a verse or short text, the barcode and a DPP number ending in the issue's year and month (`112491-2012/05`), which `sources/add_pdf.py` checks.
+- Later: page numbers and the to-recover list from them.
 
 ## Not yet found
 

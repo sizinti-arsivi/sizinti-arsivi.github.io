@@ -35,6 +35,10 @@ Total: 1.03 GB of CD archives, 0.40 GB of EPUBs. What's inside each, and the kno
 
 `extracted/covers-2004-2016/`: front covers of 140 of the 149 EPUB-only issues (`<issue>.webp`), recovered by the project owner via the Wayback Machine from sizintiarsiv.com, the site the EPUBs were made from. `index.csv` (a copy of `covers-2004-2016.csv`, kept in git) lists each image's source address, width and a quality note: 74 usable or large, 33 tiny thumbnails, 33 tilted product photos. No back covers were found. The pipeline uses them as front covers and lists the weak ones in `content/reports/to-recover.md`. In the private release as `covers-2004-2016.zip`.
 
+## Covers from PDFs
+
+`extracted/covers-pdf/<issue>-front.png` and `-back.png`: the first and last pages of each PDF in `printed-pdfs.csv`, at 150 dpi. Made by `add_pdf.py`; run it again on the PDF to recreate them.
+
 ## Re-extracting
 
 ```

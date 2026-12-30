@@ -51,11 +51,11 @@ After changing `fixes.yaml`, re-import the issues it affects.
 
 Issues listed in `sources/printed-pdfs.csv` get a "PDF olarak indir" button on their page. The files are assets of the release `pdf` in this repository, not part of the site (GitHub Pages allows 1 GB) or of git. Deleting an asset takes the PDF offline.
 
-1. Check, copy and list it: `uv run --no-project --with pymupdf --with ./pipeline python sources/add_pdf.py 400 <file.pdf> <where it was found>`
+1. Check, copy and list it: `uv run --no-project --with pymupdf --with ./pipeline python sources/add_pdf.py 400 <file.pdf> <where it was found>`. It also saves the first and last pages as the covers (`sources/extracted/covers-pdf/400-front.png`, `400-back.png`); they replace a recovered front cover. If it finds no matching DPP number on the last page, look at the back image and delete it if it isn't the cover.
 2. Re-import the issue: `cd pipeline && uv run sizinti-import --issue 400`
 3. **Before** deploying, upload it: `gh release upload pdf sources/archives/print-2004-2016/sizinti-400-mayis-2012.pdf`
 
-To take one offline: `gh release delete-asset pdf <file>`, remove its line from the list, re-import the issue.
+To take one offline: `gh release delete-asset pdf <file>`, remove its line from the list, re-import the issue. The covers stay until you delete their images in `covers-pdf/` too.
 
 ## A new CD
 

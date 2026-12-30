@@ -42,7 +42,7 @@ Merge rules:
   - the republication note ("Bu yazı … yeniden yayımlandı")
   - gloss markers on Ottoman words, stored as a front matter map `glosses: {fâikiyetlerini: faikiyet, …}` (word as written → gloss key). The text comes from the CD, so the EPUB's inline spans aren't copied. Words get marked in the text later, once definitions exist.
 - **2004–2016: the EPUB is the only source** (`_gather_epub` in `importer.py`):
-  - articles in EPUB order, which is the printed order; `page: null`; front cover from `sources/extracted/covers-2004-2016/` when there is one (marked `note: thumbnail | straightened` for weak images; the tilted mock-up photos are straightened by a perspective transform, never redrawn), back cover `null`; IDs are the EPUB file numbers (`yazi_00557` → 557), `source` is the EPUB folder
+  - articles in EPUB order, which is the printed order; `page: null`; covers from the first and last pages of the issue's PDF when there is one (`sources/extracted/covers-pdf/`, saved by `sources/add_pdf.py`); otherwise the front from `sources/extracted/covers-2004-2016/` if we have it (marked `note: thumbnail | straightened` for weak images; the tilted mock-up photos are straightened by a perspective transform, never redrawn), and no back cover; IDs are the EPUB file numbers (`yazi_00557` → 557), `source` is the EPUB folder
   - author and academic title from the header (a trailing title in the name is split off), section from the label (BAŞYAZI, KALBİN ZÜMRÜT TEPELERİ), category from the label (the CD category of that name, else a new topic under Konular; Başyazı gets no topic)
   - images resolve inside the EPUB; images standing between paragraphs become block images
   - corrections go under `epubs:` in `fixes.yaml`, with the same fields as for CDs

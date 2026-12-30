@@ -101,6 +101,9 @@ def import_issue(number: int, sources: Path, content: Path, fixes_path: Path) ->
     elif ep_dir:
         g = _gather_epub(number, ep_dir, fixes)
         g.covers, g.cover_notes = _recovered_front_cover(number, cover_folder(sources))
+        if front := _pdf_cover(number, "front", sources):  # sharper than any recovered cover
+            g.covers, g.cover_notes = (front, None), (None, None)
+        g.covers = (g.covers[0], _pdf_cover(number, "back", sources))
     else:
         raise SystemExit(f"No source covers issue {number}.")
     g.pdf = _printed_pdfs(sources.parent / "printed-pdfs.csv").get(number)
@@ -158,13 +161,19 @@ def _cover_index(folder: Path) -> dict[int, dict]:
 
 
 def _recovered_front_cover(number: int, folder: Path | None) -> tuple[tuple, tuple]:
-    """Front cover of an EPUB-only issue from the recovered covers (no back covers were found)."""
+    """Front cover of an EPUB-only issue from the recovered covers (it has no back covers)."""
     path = folder / f"{number}.webp" if folder else None
     if not path or not path.exists():
         return (None, None), (None, None)
     quality = (_cover_index(folder).get(number) or {}).get("quality_note", "")
     note = "thumbnail" if "thumbnail" in quality else "mockup" if "mockup" in quality else None
     return (path, None), (note, None)
+
+
+def _pdf_cover(number: int, side: str, sources: Path) -> Path | None:
+    """Cover of an EPUB-only issue: the first or last page of its PDF, saved by sources/add_pdf.py."""
+    path = sources / "covers-pdf" / f"{number}-{side}.png"
+    return path if path.exists() else None
 
 
 def _apply_article_fixes(g: Gathered, fixes: Fixes) -> None:
