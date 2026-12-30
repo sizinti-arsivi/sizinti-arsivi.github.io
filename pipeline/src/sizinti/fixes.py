@@ -125,6 +125,7 @@ class Fixes:
         self.author_names = author_names(data.get("author_variants") or {})
         self.cds: dict[str, dict] = data.get("cds") or {}
         self.epubs: dict[str, dict] = data.get("epubs") or {}  # corrections to EPUB-only issues (2004–2016)
+        self.printed: dict[int, dict] = data.get("printed") or {}  # what the printed issue says, by issue
         self.categories: dict = data.get("categories") or {}
         self.title_rules: dict[str, dict] = data.get("title_rules") or {}
         self.damaged_letters: list[dict] = data.get("damaged_letters") or []

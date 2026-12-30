@@ -53,3 +53,19 @@ def test_epub_only_issue_gets_one_row_per_gap(tmp_path: Path):
     assert [x.detail for x in g["cover"]] == ["ön kapak ve arka kapak"]
     assert [x.detail for x in g["page"]] == ["no page numbers in the EPUB (articles are in printed order)"]
     assert [x.detail for x in g["image"]] == ["no images in the EPUB for this issue"]
+
+
+def test_a_look_at_the_printed_issue_settles_rows(tmp_path: Path):
+    folder = tmp_path / "issues" / "355"
+    folder.mkdir(parents=True)
+    meta = {"covers": {}, "sources": {"cd": None, "epub": "epub-2004-2008"}}
+    meta["printed"] = {"olcu": False, "missing": [{"page": 358, "title": "Damlalar"}]}
+    (folder / "issue.json").write_text(json.dumps(meta))
+    _article(folder, "a", "Metin.", page=314)
+    _article(folder, "b", "Metin.", page=316)
+    g = gaps.collect(tmp_path)
+    assert [(x.page, x.detail) for x in g["text"]] == [(358, "printed, but not in the EPUB: Damlalar")]
+    assert g["page"] == []
+    _article(folder, "c", "Metin.", page=None)
+    details = [x.detail for x in gaps.collect(tmp_path)["page"]]
+    assert details == ["page numbers known for only 2 of 3 articles"]

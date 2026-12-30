@@ -46,7 +46,7 @@ Not proven in print: judged from a rare surname, a spelling variant, or an initi
 | B7 | T.Numan Yiğiter (1×, 110); Numan Yiğiter (1×, 190) | **T. Numan Yiğiter** | medical subjects | accepted |
 | B8 | Mehmet Ramazanoğlu (2×, 133–158); Mehmed Ramazanoğlu (3×, 134–139) | **Mehmet Ramazanoğlu** | both "Dr.", 133–158; 139 is signed "Mehmet" where the database says Mehmed | accepted |
 | B9 | Halid Yavaş (2×, 108–115); Halit Yavaş (1×, 112) | **Halid Yavaş** | t/d spelling, 108–115 | accepted |
-| B10 | Vitalii İvanoviç Şeremet (1×, 321); Vitalii İvanaoviç Şeremet (2×, 316–355) | **Vitalii İvanoviç Şeremet** | typo | accepted |
+| B10 | Vitalii İvanoviç Şeremet (1×, 321); Vitalii İvanaoviç Şeremet (2×, 316–355) | **Vitaliy İ. Şeremet** | typo; 355 prints "Prof. Dr. Vitaliy İ. Şeremet" (seen 2026-12-30) | accepted; name as printed since 2026-12-30 |
 | B11 | Zülfe Eyles (1×, 309) | **Zülfe Eyleş** | 375 (joint article) has "Eyleş", 309 "Eyles": spelling only, same page address | accepted |
 | B12 | Yalkın Bektöre (1×, 116); Yatkın Bektöre (1×, 128) | **Yalkın Bektöre** | both "Op. Dr."; 128 itself prints "Yatkın", which is not a name | accepted |
 | B13 | Nizamaddin Karaahmetoğulları (2×, 110–251); N. Karaahmedoğulları (2×, 88–91) | **Nizameddin Karaahmetoğulları** | rare surname; 110 is signed "Nizameddin" | accepted |

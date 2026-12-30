@@ -42,7 +42,7 @@ Merge rules:
   - the republication note ("Bu yazı … yeniden yayımlandı")
   - gloss markers on Ottoman words, stored as a front matter map `glosses: {fâikiyetlerini: faikiyet, …}` (word as written → gloss key). The text comes from the CD, so the EPUB's inline spans aren't copied. Words get marked in the text later, once definitions exist.
 - **2004–2016: the EPUB is the only source** (`_gather_epub` in `importer.py`):
-  - articles in EPUB order, which is the printed order; `page: null`; covers from the first and last pages of the issue's PDF when there is one (`sources/extracted/covers-pdf/`, saved by `sources/add_pdf.py`); else covers found on their own (`sources/covers-found.csv`, images in `sources/extracted/covers-found/`, saved by `sources/add_cover.py`); otherwise the front from `sources/extracted/covers-2004-2016/` if we have it (marked `note: thumbnail | straightened | no-text | no-logo` for weak images; the tilted mock-up photos are straightened by a perspective transform, never redrawn), and no back cover; IDs are the EPUB file numbers (`yazi_00557` → 557), `source` is the EPUB folder
+  - articles in EPUB order, which is nearly the printed order (three of the nine issues checked in print had two articles swapped); `page: null`, unless the printed issue was read (`printed` in `fixes.yaml`: page numbers, which then set the order, and titles, authors and bylines as printed); covers from the first and last pages of the issue's PDF when there is one (`sources/extracted/covers-pdf/`, saved by `sources/add_pdf.py`); else covers found on their own (`sources/covers-found.csv`, images in `sources/extracted/covers-found/`, saved by `sources/add_cover.py`); otherwise the front from `sources/extracted/covers-2004-2016/` if we have it (marked `note: thumbnail | straightened | no-text | no-logo` for weak images; the tilted mock-up photos are straightened by a perspective transform, never redrawn), and no back cover; IDs are the EPUB file numbers (`yazi_00557` → 557), `source` is the EPUB folder
   - author and academic title from the header (a trailing title in the name is split off), section from the label (BAŞYAZI, KALBİN ZÜMRÜT TEPELERİ), category from the label (the CD category of that name, else a new topic under Konular; Başyazı gets no topic)
   - images resolve inside the EPUB; images standing between paragraphs become block images
   - corrections go under `epubs:` in `fixes.yaml`, with the same fields as for CDs
@@ -62,6 +62,8 @@ Merge rules:
   - titles trimmed
   - title typos, as decided in `notes/title-typos.md`
   - volumes 1–20 (`notes/title-typos-1979-1999.md`): title typos and one spelling per recurring column; the rules `lowercase_ve` and `colon_spacing` (`title_rules`) for every title; untitled articles named after their category; author names with a trailing title split ("Suat Yıldırım Doç. Dr."); duplicates dropped; `text: missing` where the sources hold another article's text, `text: epub` where only the EPUB has the right one; `section: null` for a book review titled like the Ölçü column
+  - `printed:` what was read in a printed issue or its PDF, one block per issue: first pages, printed titles, authors, academic titles and bylines, whether an Ölçü was printed, and printed sections the EPUB lacks. The last two go to `issue.json` as `printed: {olcu, missing}`, for the to-recover list only
+  - `text_from:` (EPUB-only issues) for an empty record whose text sits in another record
   - `check:` notes on anything uncertain; they go to the article's `to_check` and the to-recover list
   - 2004–2016 (`notes/title-typos-2004-2016.md`): title typos and series spellings under `epubs:`; the rule `series_number` (" - 2") for every title
   - one name per author (`author_variants`, `notes/author-names.md`), for every source; names match by slug
@@ -96,10 +98,10 @@ republished_in: []       # issue numbers where it was printed again
 audio: null              # SoundCloud URL, later
 text_missing: null       # why the text is missing, when the sources hold another article's text (page says so)
 to_check: []             # what to compare with the printed issue; listed in content/reports/to-recover.md
-sources: {author: cd, category: cd, glosses: epub}   # where each merged field came from (cd / epub / fixes)
+sources: {author: cd, category: cd, glosses: epub}   # where each merged field came from (cd / epub / fixes / print)
 ```
 - Images are renamed `<article-slug>-<n>.webp`, because the source names (`tmp6D-16.jpg`) mean nothing. The pipeline report keeps the old → new mapping.
-- Page ranges are derived: an article ends on the page before the next article in the printed contents. If the next article starts partway down the same page, the range is one page short; the data can't tell. Shown as "s. 2–6", or "s. 42" for one page or an unknown end.
+- Page ranges are derived: an article ends on the page before the next article in the printed contents. If the next article starts partway down the same page, the range is one page short; the data can't tell, but print can (`page_end` in a `printed` block). Shown as "s. 2–6", or "s. 42" for one page or an unknown end.
 - Page numbers: 933 of 994 articles have one. The 61 without are the 60 "Ölçü veya Yoldaki Işıklar" columns and "Canım Annem".
 - **Ölçü** is stored as an article with `section: olcu` and `page: null`. The issue page shows it as a block next to the covers, with aphorisms split on "* * *". It also gets its own article page, for search and links.
 - **Printed issue as PDF**: `issue.json` has `pdf: {file, bytes, pages}` for issues in `sources/printed-pdfs.csv`; the site links the file on the GitHub release `pdf` (address in `site/src/lib/format.ts`).

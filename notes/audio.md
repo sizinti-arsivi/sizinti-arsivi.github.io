@@ -1,6 +1,6 @@
 # Audio: what exists, what it belongs to, what is missing
 
-Survey of 2026-12-29. Every recording matched to an article is in `audio.csv` (one row per recording and article). Matches are by title and checked against length (recordings run at about 8 to 17 letters per second); `probable` marks the four that need a listen.
+Survey of 2026-12-29. Every recording matched to an article is in `audio.csv` (one row per recording and article). Matches are by title and checked against length (recordings run at about 8 to 17 letters per second); `listened` marks the four the project owner confirmed by ear on 2026-12-30: 265, 318, "Sefer" in 418, and 5963 in 424.
 
 Copies are kept in `sources/archives/audio/` (gitignored, like the other sources). **Nothing may be published from there** until the rights holder agrees: SoundCloud says "all rights reserved", and the archive.org uploads, made by third parties, state no licence.
 
@@ -12,20 +12,23 @@ Copies are kept in `sources/archives/audio/` (gitignored, like the other sources
 | archive.org `DosyaBeyazSayfa…` (two items; `_201702` is the larger) | 87 | 83 articles: 81 editorials, "Mescid-i Aksa" (140), "Kalb ve Ruh Ufku" (318) |
 | soundcloud.com/sizintidergisi | 15 | 7 of 14 in issue 386, 8 of 14 in issue 418 |
 | Wayback Machine, `ses/408/408.zip` (really a RAR) | 15 | issue 408 (Ocak 2013), complete |
-| Wayback Machine, single files | 8 | "Evrim İnancındaki Boşluklar" (328), "Kutlu Zaman Dilimi Üç Aylar" (400), "Büyük Vazifeler Üstlenen Tüycükler" and "Zulüm ile Payidar Kalmaz Memleket" (433), "Tarihini Arayan Şehir: İzmir" (425), "Bilim ve Ahlâk Arasındaki İnce Çizgi: Deney Hayvanları" (423), "İşitme Nimeti" (424), and probably "Yaratılışta Matematik ve Geometri - 1" (424: 5963 has no title in its tag, matched by number and length) |
+| Wayback Machine, `ses/415/415.zip` | 14 | issue 415 (Ağustos 2013), complete |
+| Wayback Machine, `ses/425/425.zip` | 13 | issue 425 (Haziran 2014), complete |
+| Wayback Machine, `ses/434/434.zip` | 15 | issue 434 (Mart 2015), complete |
+| Wayback Machine, single files | 7 | "Evrim İnancındaki Boşluklar" (328), "Kutlu Zaman Dilimi Üç Aylar" (400), "Büyük Vazifeler Üstlenen Tüycükler" and "Zulüm ile Payidar Kalmaz Memleket" (433), "Bilim ve Ahlâk Arasındaki İnce Çizgi: Deney Hayvanları" (423), "İşitme Nimeti" and "Yaratılışta Matematik ve Geometri - 1" (424) |
 
-Together 141 recordings, 35.7 hours, 136 articles. Several editorials have two readings. "Allah Sevgisi" is one recording for issues 293 and 294; "Bence Tam Ağlama Mevsimi" (361) comes in two parts.
+Together 182 recordings, 44.3 hours, 176 articles. Several editorials have two readings. "Allah Sevgisi" is one recording for issues 293 and 294; "Bence Tam Ağlama Mevsimi" (361) comes in two parts.
 
-**Editorials (Başyazı)**: 84 of 425 have their own recording; 27 more are reprints of a recorded one, so 111 can be played.
+**Editorials (Başyazı)**: 86 of 425 have their own recording; 26 more are reprints of a recorded one, and "Sükûtun Çığlıkları" (297) is recorded as its reprint in 425, so 113 can be played.
 
 | Issues | Editorials | With audio |
 |---|---|---|
 | 1–150 | 146 | 2 |
 | 151–250 | 98 | 14 |
-| 251–300 | 38 | 26 |
+| 251–300 | 38 | 27 |
 | 301–350 | 50 | 29 |
 | 351–400 | 50 | 25 |
-| 401–449 | 43 | 15 |
+| 401–449 | 43 | 16 |
 
 ## In the Wayback Machine (found by the project owner)
 
@@ -37,10 +40,10 @@ Together 141 recordings, 35.7 hours, 136 articles. Several editorials have two r
 | 360 | full issue PDF | 2.9 | `www.sizinti.com.tr/dosyalar/pdf/360.pdf` |
 | 363 | full issue PDF | 5.9 | `www.sizinti.com.tr/dosyalar/pdf/363.pdf` |
 | 381 | full issue PDF: gone (404) | 2.9 | `dosya.sizinti.com.tr/dijital/381/files/381.pdf` |
-| 392 | zip, contents unknown | 8.1 | `dosya.sizinti.com.tr/dosyalar/392.zip` |
+| 392 | zip, raw cover artwork, pictures with a verse and the printed page of the poem "Babama" (p. 389) | 8.1 | `dosya.sizinti.com.tr/dosyalar/392.zip` |
 | 393 | full issue PDF | 4.0 | `dosya.sizinti.com.tr/dijital/393/files/393.pdf` |
 | 393 | zip, contents unknown | 12.1 | `dosya.sizinti.com.tr/dosyalar/393.zip` |
-| 396 | zip, contents unknown | 7.9 | `dosya.sizinti.com.tr/dosyalar/396.zip` |
+| 396 | zip, raw cover artwork and pictures with a verse | 7.9 | `dosya.sizinti.com.tr/dosyalar/396.zip` |
 | 397 | zip, raw cover artwork | 4.4 | `dosya.sizinti.com.tr/dosyalar/397.zip` |
 | 398 | zip, raw cover artwork | 5.2 | `dosya.sizinti.com.tr/dosyalar/398.zip` |
 | 399 | zip, raw cover artwork | 9.3 | `dosya.sizinti.com.tr/dosyalar/399.zip` |
@@ -70,7 +73,7 @@ Together 141 recordings, 35.7 hours, 136 articles. Several editorials have two r
 | 435 | full issue PDF | 3.2 | `dosya.sizinti.com.tr/dijital/435/files/assets/common/downloads/publication.pdf` |
 | 435 | single page PDF (p. 38) | 0.2 | `dosya.sizinti.com.tr/dijital/435/files/assets/common/downloads/page0038.pdf` |
 
-- Issue 408 is opened and matched: one MP3 per article, numbered in printed order (5713–5727), with a short title tag. The other three whole-issue files cover 415, 425 and 434 (42 articles).
+- The four whole-issue files (408, 415, 425, 434) are opened and matched: one MP3 per article, numbered in printed order (5713–5727, 5816–5829, 5966–5978, 6102–6116), most with a short title tag.
 - The single recordings are named by the old website's article number. Numbers follow the printed order within an issue; 2089, 5595, 5945, 5958, 5970, 6087, 6091 and those of 408 also name their article in the file tag.
 - The full PDFs are the complete printed issues, 52 pages with real text, page numbers, and both covers: see "Printed issues as PDF" in `sources.md`. The small zips are not audio: cover artwork without the magazine's logo, and pictures with a verse. The PDFs are a source for page numbers, bylines and missing data of 2004–2016 (`content/reports/to-recover.md`).
 - To open one: `https://web.archive.org/web/<year>id_/<original address>` in a browser. The Wayback Machine refuses automated requests from the project's machine.
@@ -78,7 +81,7 @@ Together 141 recordings, 35.7 hours, 136 articles. Several editorials have two r
 ## Known to have existed, not found
 
 - **Issue 446** (Mart 2016): all 15 recordings, `cdn.sizinti.com.tr/ses/446/61891.mp3` to `61905.mp3`; titles on mbirgin.com.
-- **Editorials named on CD 21–25** (33 file names, `MM_VV.mp3`): 25 found in other recordings; missing are Nifak (258), Hakk'a Adanmış Ruhlar (261), Füsunlu Geceler (290), Kaos, İmtihan ve Ümit (292), Orada Uzakta Bir Cami (295), Sükutun Çığlıkları (297), Işık Karanlık Devr-i Daimi (298), Paranoya İhtiyacı (300).
+- **Editorials named on CD 21–25** (33 file names, `MM_VV.mp3`): 26 found in other recordings (297 as its reprint in 425); missing are Nifak (258), Hakk'a Adanmış Ruhlar (261), Füsunlu Geceler (290), Kaos, İmtihan ve Ümit (292), Orada Uzakta Bir Cami (295), Işık Karanlık Devr-i Daimi (298), Paranoya İhtiyacı (300).
 - **The rest of issues 386 (7 articles) and 418 (6 articles).**
 - The magazine had recordings for single articles by 2006 (issue 328), and every article of issue 378 (2010) was recorded; how many issues were recorded is unknown. The rights holder may have the originals.
 

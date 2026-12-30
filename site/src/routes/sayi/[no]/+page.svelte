@@ -5,7 +5,8 @@
 
 	let { data }: PageProps = $props();
 	let { issue, covers, contents, olcu, pdf } = $derived(data);
-	let hasPages = $derived(contents.some((c) => c.pages));
+	// one known page among many (392) is no reason for a column of blanks
+	let hasPages = $derived(contents.filter((c) => c.pages).length > contents.length / 2);
 
 	const articleHref = (slug: string) =>
 		href('/sayi/[no]/[slug]', { no: String(data.issue.number), slug });

@@ -74,12 +74,13 @@ def collect(content: Path) -> dict[str, list[Gap]]:
                     Gap(n, None, "", "", f"{name}: {weak.get(note, note)}, needs a better scan")
                 )
         if epub_only:
-            gaps["page"].append(
-                Gap(n, None, "", "", "no page numbers in the EPUB (articles are in printed order)")
-            )
-            gaps["text"].append(
-                Gap(n, None, "", "", "no Ölçü veya Yoldaki Işıklar in the EPUB (if it was printed)")
-            )
+            printed = meta.get("printed") or {}  # what a look at the printed issue settled
+            if printed.get("olcu") is not False:
+                gaps["text"].append(
+                    Gap(n, None, "", "", "no Ölçü veya Yoldaki Işıklar in the EPUB (if it was printed)")
+                )
+            for m in printed.get("missing") or []:
+                gaps["text"].append(Gap(n, m["page"], "", "", f"printed, but not in the EPUB: {m['title']}"))
             if not any((folder.parent.parent / "images" / folder.name).glob("[!c]*.webp")):
                 gaps["image"].append(Gap(n, None, "", "", "no images in the EPUB for this issue"))
         articles = {}
@@ -102,6 +103,14 @@ def collect(content: Path) -> dict[str, list[Gap]]:
                 gaps["text"].append(_gap(n, fm, f"only images ({images})" if images else "empty"))
             if fm.get("text_missing"):  # set by a fix when the sources hold another article's text
                 gaps["text"].append(_gap(n, fm, fm["text_missing"]))
+        if epub_only:
+            known = sum(fm.get("page") is not None for fm in articles.values())
+            if not known:
+                detail = "no page numbers in the EPUB (articles are in printed order)"
+                gaps["page"].append(Gap(n, None, "", "", detail))
+            elif known < len(articles):
+                detail = f"page numbers known for only {known} of {len(articles)} articles"
+                gaps["page"].append(Gap(n, None, "", "", detail))
         for slug, warning in _report_warnings(content / "reports" / f"{n}.md"):
             fm = articles.get(slug, {})
             gap = Gap(n, fm.get("page"), fm.get("title") or slug, slug, warning)

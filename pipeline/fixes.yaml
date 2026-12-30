@@ -12,7 +12,8 @@
 #
 # Per-article fields: issue, title, category (CD category ID), drop, author + byline (overrides the merged author; byline = what was printed),
 # section (overrides the section, e.g. null), text (missing | epub), check (what to compare with the printed
-# issue; listed in content/reports/to-recover.md).
+# issue; listed in content/reports/to-recover.md). EPUB-only issues also have text_from (the ID of the article
+# in the same issue whose text belongs here).
 #
 # Every change ends up in the pipeline report (content/reports/<issue>.md).
 
@@ -79,7 +80,7 @@ author_variants:
   "Mutlu Kağan": {names: ["Mutlu Kaan", "M. Kağan"], reason: "B5: medical doctor; Vantuz Balığı (48) falls between Koala (47) and issue 52"}
   "Mehmet Ramazanoğlu": {names: ["Mehmed Ramazanoğlu"], reason: "B8: both \"Dr.\", 133–158; 139 is signed \"Mehmet\" where the database says Mehmed"}
   "Halid Yavaş": {names: ["Halit Yavaş"], reason: "B9: t/d spelling, 108–115"}
-  "Vitalii İvanoviç Şeremet": {names: ["Vitalii İvanaoviç Şeremet"], reason: "B10: typo"}
+  "Vitaliy İ. Şeremet": {names: ["Vitalii İvanaoviç Şeremet", "Vitalii İvanoviç Şeremet"], reason: "355 prints \"Prof. Dr. Vitaliy İ. Şeremet\" (article p. 350 and contents); replaces B10"}
   "Zülfe Eyleş": {names: ["Zülfe Eyles"], reason: "B11: 375 (joint article) has \"Eyleş\", 309 \"Eyles\": spelling only, same page address"}
   "Yalkın Bektöre": {names: ["Yatkın Bektöre"], reason: "B12: both \"Op. Dr.\"; 128 itself prints \"Yatkın\", which is not a name"}
   "Nizameddin Karaahmetoğulları": {names: ["Nizamaddin Karaahmetoğulları", "N. Karaahmedoğulları"], reason: "B13: rare surname; 110 is signed \"Nizameddin\""}
@@ -663,3 +664,226 @@ epubs:
       57: {title: "Bilim 'Yaratılış' Diyor - 42", reason: "Title consistency (C): one spelling of the series \"Bilim 'Yaratılış' Diyor\""}  # issue 423
       401: {title: "Bir Şaheser: Selimiye", reason: "Title typo (A); as for \"Jeolojik Şahaser\" (1987)"}  # issue 448
       419: {title: "Osmanlı'da Mevlîd-i Şerîf Geleneği", reason: "Title typo (A); the text: \"mevlîd\", \"mevlîd-i nebî\""}  # issue 449
+      # Scanning errors in the EPUB's text, found by comparing it with the issue's PDF; the text stays as it is
+      226: {check: "scanning errors, print in brackets: kuru (kum), bulutlan (bulutları), yamada (yanında), üzene (üzere), taramak (tattırmak), saldı (saldık), açmadığım (açmadığını), göstereceğim (göstereceğini)", reason: "Scanning errors"}  # issue 435
+      227: {check: "scanning errors, print in brackets: Kaşkalar (Kuşkular), matlığını (aradığını), yaptığl (yaptığı), ayırırmış (ayırmış), Mansııri (Mansuri), Hayvan (Hayyan), flzlkle (fizikle), pasaimın (pasajının), Sanon (Sarton), Bianc (Blanc), Avmpa (Avrupa), kaynaklan (kaynakları), İstanbu (İstanbul)", reason: "Scanning errors"}  # issue 435
+      228: {check: "scanning error, print in brackets: goemetri (geometri)", reason: "Scanning errors"}  # issue 435
+      229: {check: "scanning errors, print in brackets: saldın (saldırı), otürarak (oturarak)", reason: "Scanning errors"}  # issue 435
+      230: {check: "scanning errors, print in brackets: uygulamaların (uyuklamaların), kromozomlarm (kromozomların), Runxl (RUNX1), vıl (yıl), karı (kan)", reason: "Scanning errors"}  # issue 435
+      # Named in the first line of the text itself
+      279: {text_from: 285, reason: "This record is empty; its text is in a second record of the same title (285)"}  # issue 439
+      285: {drop: true, reason: "Second record of \"Ruh ve Ötesi - 5\": its text now stands under 279, which has the author and section; the text begins \"Kalbin Zümrüt Tepeleri - M. FETHULLAH GÜLEN - Ağustos 2015\""}  # issue 439
+      286: {author: "Murat Duman", reason: "The text begins \"Murat Duman, Ağustos 2015\"; 435 prints \"Hazırlayan: Murat Duman\" on this column"}  # issue 439
+      329: {author: "Murat Duman", reason: "The text begins \"Murat Duman, Kasım 2015\""}  # issue 442
+      344: {author: "Murat Duman", reason: "The text begins \"Murat Duman, Aralık 2015\""}  # issue 443
+
+# Read in the printed issues (PDFs from the Wayback Machine; decided by the project owner, 2026-12-30).
+# One block per issue: `from` is the evidence and the reason in the reports; `articles` gives, by article ID,
+# the first page and whatever print has differently (title, author, author_title, byline); `box: true` is a short
+# text set in a box on another article's page; `page_end` is given when the next article starts partway down
+# this one's last page (else it is the page before the next article). When every article has a page, the pages set the order.
+# `olcu: false`: no "Ölçü veya Yoldaki Işıklar" was printed. `missing`: what was printed but is not in the EPUB;
+# it goes on the to-recover list, and a section that is not a box also ends the article before it.
+printed:
+  355:
+    from: "Printed: contents (p. 362) and article pages of the issue's PDF"
+    olcu: false
+    articles:
+      707: {page: 314, byline: "Sızıntı"}
+      708: {page: 316}
+      709: {page: 318}
+      710: {page: 322, author_title: "Doç. Dr."}
+      711: {page: 328}
+      712: {page: 334}
+      713: {page: 338}
+      714: {page: 336}
+      715: {page: 340}
+      716: {page: 344}
+      717: {page: 346, author_title: "Dr."}
+      718: {page: 350, author_title: "Prof. Dr."}
+      719: {page: 352, title: "Uzakları Yakın Etmek"}
+      720: {page: 356, author: "İ. Hakkı İhsanoğlu", author_title: "Prof. Dr."}
+    missing:
+      - {page: 349, title: "Kitaplık: Destanımızın Ete Kemiğe Bürünmüş Kahramanları", box: true}
+      - {page: 354, title: "Tarihte Bu Ay: Osman Gazi'nin Vefatı", box: true}
+      - {page: 355, title: "Bulmaca"}
+      - {page: 358, title: "Damlalar"}
+  359:
+    from: "Printed: contents (p. 570) and article pages of the issue's PDF"
+    olcu: false
+    articles:
+      761: {page: 522, byline: "Sızıntı"}
+      762: {page: 525, title: "Neden ve Nasıl İlim?"}
+      763: {page: 530, author_title: "Prof. Dr."}
+      764: {page: 534, title: "Tefârik ve Böcekle Mücadele"}
+      765: {page: 536}
+      766: {page: 539, title: "Aşk ve Şevk Nasıl Korunur?"}
+      767: {page: 546}
+      768: {page: 543, author_title: "Dr."}
+      769: {page: 548, author_title: "Dr."}
+      770: {page: 552, title: "Temel(deki) Kriz: İnsan"}
+      771: {page: 558}
+      772: {page: 560, title: "Şerafeddin Ali bin İsa"}
+      773: {page: 564}
+    missing:
+      - {page: 557, title: "Kitaplık: İdeolojik Bir Kavganın Hikâyesi", box: true}
+      - {page: 562, title: "Tarihte Bu Ay: Merzifonlu Kara Mustafa Paşa'nın İdamı", box: true}
+      - {page: 563, title: "Bulmaca"}
+      - {page: 566, title: "Damlalar"}
+  360:
+    from: "Printed: contents (p. 622) and article pages of the issue's PDF"
+    olcu: false
+    articles:
+      1: {page: 574, byline: "Sızıntı"}
+      2: {page: 577}
+      3: {page: 582}
+      4: {page: 586, author: "Enis Türker", author_title: "Dr."}
+      5: {page: 588}
+      6: {page: 590}
+      7: {page: 593}
+      8: {page: 598}
+      9: {page: 600}
+      10: {page: 605}
+      11: {page: 608}
+      12: {page: 610}
+      13: {page: 612}
+      14: {page: 616}
+    missing:
+      - {page: 604, title: "Tarihte Bu Ay: Çırağan Sarayı Yangını", box: true}
+      - {page: 607, title: "Kitaplık: Haccı Yaşamak", box: true}
+      - {page: 615, title: "Bulmaca"}
+      - {page: 618, title: "Damlalar"}
+  363:
+    from: "Printed: contents (p. 154) and article pages of the issue's PDF"
+    olcu: false
+    articles:
+      43: {page: 106, byline: "Sızıntı"}
+      44: {page: 109}
+      45: {page: 111}
+      46: {page: 114}
+      47: {page: 118}
+      48: {page: 120, box: true}
+      49: {page: 122}
+      50: {page: 125}
+      51: {page: 130}
+      52: {page: 132}
+      53: {page: 136}
+      54: {page: 138}
+      55: {page: 140}
+      56: {page: 144}
+      57: {page: 148}
+    missing:
+      - {page: 121, title: "Tarihte Bu Ay: Yıldız Sarayı'nın İttihatçılar Tarafından Yağmalanması", box: true}
+      - {page: 143, title: "Kitaplık: \"Çocuğum İnternet Ağında\" Diyen Annelere...", box: true}
+      - {page: 147, title: "Bulmaca"}
+      - {page: 150, title: "Damlalar"}
+  393:
+    from: "Printed: contents (p. 466) and article pages of the issue's PDF"
+    olcu: false
+    articles:
+      484: {page: 418, byline: "Sızıntı"}
+      485: {page: 421}
+      486: {page: 426}
+      487: {page: 424, page_end: 426}
+      488: {page: 428}
+      489: {page: 431}
+      490: {page: 434}
+      491: {page: 438, author: "Şafak Öztürk"}
+      492: {page: 441, byline: "* * *"}
+      493: {page: 442}
+      494: {page: 445}
+      495: {page: 448}
+      496: {page: 451}
+      497: {page: 454}
+      498: {page: 458}
+      499: {page: 460}
+    missing:
+      - {page: 459, title: "Bulmaca"}
+      - {page: 462, title: "Damlalar"}
+  400:
+    from: "Printed: contents (p. 206) and article pages of the issue's PDF"
+    olcu: false
+    articles:
+      588: {page: 158, byline: "Sızıntı"}
+      589: {page: 162, author_title: "Prof. Dr."}
+      590: {page: 166}
+      591: {page: 170, page_end: 172}
+      592: {page: 172}
+      593: {page: 174}
+      594: {page: 178}
+      595: {page: 182}
+      596: {page: 184, author_title: "Prof. Dr."}
+      597: {page: 188}
+      598: {page: 191}
+      599: {page: 194}
+      600: {page: 198}
+      601: {page: 200}
+    missing:
+      - {page: 199, title: "Bulmaca"}
+      - {page: 202, title: "Damlalar"}
+  401:
+    from: "Printed: contents (p. 258) and article pages of the issue's PDF"
+    olcu: false
+    articles:
+      602: {page: 210, byline: "Sızıntı"}
+      603: {page: 213}
+      604: {page: 218}
+      605: {page: 222}
+      606: {page: 225}
+      607: {page: 226, page_end: 228}
+      608: {page: 228}
+      609: {page: 230}
+      610: {page: 234}
+      611: {page: 238}
+      612: {page: 242}
+      613: {page: 246}
+      614: {page: 252}
+    missing:
+      - {page: 251, title: "Bulmaca"}
+      - {page: 254, title: "Damlalar"}
+  402:
+    from: "Printed: contents (p. 310) and article pages of the issue's PDF"
+    olcu: false
+    articles:
+      615: {page: 262, byline: "Sızıntı"}
+      616: {page: 265}
+      617: {page: 268}
+      618: {page: 272}
+      619: {page: 276, page_end: 278}
+      620: {page: 278}
+      621: {page: 280}
+      622: {page: 283}
+      623: {page: 286}
+      624: {page: 288}
+      625: {page: 293}
+      626: {page: 294}
+      627: {page: 298}
+      628: {page: 304}
+    missing:
+      - {page: 303, title: "Bulmaca"}
+      - {page: 306, title: "Damlalar"}
+  435:
+    from: "Printed: contents (p. 154) and article pages of the issue's PDF"
+    olcu: false
+    articles:
+      217: {page: 106, byline: "Sızıntı"}
+      218: {page: 113, author_title: "Prof. Dr."}
+      219: {page: 116}
+      220: {page: 119}
+      221: {page: 122}
+      222: {page: 124, title: "İnsan Neden Basılı Kâğıttan Okumayı Tercih Eder ?"}
+      223: {page: 126}
+      224: {page: 128}
+      225: {page: 130}
+      226: {page: 136}
+      227: {page: 139, title: "Ebû Bekir er-Râzî"}
+      228: {page: 142}
+      229: {page: 146}
+      230: {page: 148}
+    missing:
+      - {page: 147, title: "Sorularla Osmanlı (Murat Duman)"}
+      - {page: 150, title: "Damlalar"}
+  392:
+    from: "Printed: the page of the poem, found on its own (p. 389)"
+    articles:
+      477: {page: 389, byline: "* * *"}

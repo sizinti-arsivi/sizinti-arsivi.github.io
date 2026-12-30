@@ -204,7 +204,7 @@ def test_damaged_letters_rules_are_scoped():
 def test_author_variants():
     f = Fixes(FIXES)
     for name in ("Vitalii İvanaoviç Şeremet", "Vitalii İvanoviç Şeremet"):
-        assert f.fix_author(name)[0] == "Vitalii İvanoviç Şeremet"
+        assert f.fix_author(name)[0] == "Vitaliy İ. Şeremet"
     # spacing and accents don't matter; the reason says which decision applied
     new, reason = f.fix_author("M.Karlıdağ")
     assert new == "Mustafa Karlıdağ" and reason.startswith("A12")

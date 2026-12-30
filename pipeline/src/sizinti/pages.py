@@ -2,10 +2,15 @@
 before the next article in the printed contents. The last article of an issue has no known end.
 """
 
+from collections.abc import Iterable
 
-def page_ends(starts: list[int | None]) -> list[int | None]:
-    """First pages → last pages, in the same order. None where unknown."""
-    known = sorted({p for p in starts if p})
+
+def page_ends(starts: list[int | None], others: Iterable[int] = ()) -> list[int | None]:
+    """First pages → last pages, in the same order. None where unknown.
+
+    `others` are the first pages of printed sections we don't have, which end the article before them too.
+    """
+    known = sorted({p for p in starts if p} | set(others))
     out = []
     for p in starts:
         later = [q for q in known if p and q > p]

@@ -18,6 +18,7 @@ export interface Issue {
 	articles: string[]; // slugs in printed page order, without the Ölçü
 	olcu: string | null;
 	pdf?: { file: string; bytes: number; pages: number }; // the printed issue, when we have it
+	printed?: { olcu: boolean | null; missing: { page: number; title: string }[] }; // read in print; for the to-recover list only
 	sources: { cd: string | null; epub: string | null };
 }
 

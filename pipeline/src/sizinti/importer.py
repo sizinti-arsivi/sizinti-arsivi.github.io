@@ -16,7 +16,7 @@ from .fixes import Change, Fixes, normalize_title
 from .images import IssueImages
 from .issues import cd_folder, cover_folder, epub_folder, issue
 from .markdown import html_to_markdown
-from .merge import Article, epub_article, match_epub, merge
+from .merge import Article, epub_article, epub_id, match_epub, merge
 from .pages import format_pages, page_ends
 from .slugs import slugify, unique
 
@@ -80,6 +80,7 @@ class Gathered:
     supplied: dict[int, list[str]] = field(default_factory=dict)  # print checks the pipeline adds itself
     unmatched: list[str] = field(default_factory=list)  # EPUB articles without a CD match
     pdf: dict | None = None  # the printed issue as a PDF (sources/printed-pdfs.csv)
+    printed: dict = field(default_factory=dict)  # what the printed issue says (`printed` in fixes.yaml)
 
 
 @cache
@@ -132,11 +133,20 @@ def _gather_cd(number: int, cd_dir: Path, ep_dir: Path | None, fixes: Fixes) -> 
 
 
 def _gather_epub(number: int, ep_dir: Path, fixes: Fixes) -> Gathered:
-    """2004–2016: the EPUB is the only source. No page numbers or covers; its order is the printed order."""
+    """2004–2016: the EPUB is the only source. No page numbers or covers; its order is the printed order.
+
+    Page numbers, and the order they give, come from the printed issue where we have it (`printed`).
+    """
     iss, ep = issue(number), _epub(ep_dir)
     articles, changes = [], []
-    for e in ep.articles_for(iss.label):
+    in_issue = ep.articles_for(iss.label)
+    for e in in_issue:
         a = epub_article(e, ep.body_html(e.file), number)
+        if (other := fixes.article_fix(ep_dir.name, a.id).get("text_from")) is not None:
+            twin = next(x for x in in_issue if epub_id(x.file) == other)
+            a.html, a.glosses = ep.body_html(twin.file), dict(twin.glosses)
+            rec, reason = f"article {a.id}", fixes.article_fix(ep_dir.name, a.id)["reason"]
+            changes.append(Change(ep_dir.name, rec, "text", "empty", f"article {other}", reason))
         if fix := fixes.article_fix(ep_dir.name, a.id):
             if fix.get("drop"):
                 changes.append(
@@ -147,8 +157,44 @@ def _gather_epub(number: int, ep_dir: Path, fixes: Fixes) -> Gathered:
         changes += title_changes
         articles.append(a)
     g = Gathered(ep_dir.name, articles, changes, epub_dir=ep_dir, text_root=ep.root)
+    g.printed = fixes.printed.get(number) or {}
     _apply_article_fixes(g, fixes)
+    _apply_printed(g, number)
     return g
+
+
+PRINTED_FIELDS = ("page", "title", "author", "author_title", "byline")
+
+
+def _apply_printed(g: Gathered, number: int) -> None:
+    """Corrections read in the printed issue: page numbers (and the order), titles, authors, bylines."""
+    entries, reason = g.printed.get("articles") or {}, g.printed.get("from")
+    if unknown := set(entries) - {a.id for a in g.articles}:
+        raise ValueError(f"fixes.yaml: printed {number} names articles the issue lacks: {sorted(unknown)}")
+    for a in g.articles:
+        entry = entries.get(a.id) or {}
+        for name in PRINTED_FIELDS:
+            if name in entry and entry[name] != getattr(a, name):
+                old = getattr(a, name)
+                g.changes.append(Change(g.source, f"article {a.id}", name, old, entry[name], reason))
+                setattr(a, name, entry[name])
+                a.sources["author" if name in ("author_title", "byline") else name] = "print"
+    if all(a.page for a in g.articles):
+        g.articles.sort(key=lambda a: a.page)
+
+
+def _page_ends(g: Gathered) -> dict[int, int | None]:
+    """Last page of each article: as read in print, else the page before the next article or section.
+
+    A box on another article's page fills that page only and ends nothing.
+    """
+    entries = g.printed.get("articles") or {}
+    boxes = {a.id: a.page for a in g.articles if (entries.get(a.id) or {}).get("box")}
+    rest = [a for a in g.articles if a.id not in boxes]
+    others = [m["page"] for m in g.printed.get("missing") or [] if not m.get("box")]
+    ends = dict(zip([a.id for a in rest], page_ends([a.page for a in rest], others), strict=True))
+    read = {i: entry["page_end"] for i, entry in entries.items() if "page_end" in entry}
+    return boxes | ends | read
 
 
 @cache
@@ -219,7 +265,7 @@ def _apply_article_fixes(g: Gathered, fixes: Fixes) -> None:
 
 def _write_issue(number: int, g: Gathered, content: Path, fixes: Fixes) -> ImportResult:
     iss, articles = issue(number), g.articles
-    ends = dict(zip([a.id for a in articles], page_ends([a.page for a in articles]), strict=True))
+    ends = _page_ends(g)
     taken: set[str] = set()
     slugs = {}
     for a in articles:
@@ -326,6 +372,7 @@ def _write_issue(number: int, g: Gathered, content: Path, fixes: Fixes) -> Impor
             "articles": [slugs[a.id] for a in articles if slugs[a.id] != olcu],
             "olcu": olcu,
             **({"pdf": g.pdf} if g.pdf else {}),
+            **_printed_meta(g.printed),
             "sources": {"cd": g.cd_name, "epub": epub_name},
         },
     )
@@ -339,6 +386,14 @@ def _write_issue(number: int, g: Gathered, content: Path, fixes: Fixes) -> Impor
     result = ImportResult(number, articles, slugs, relevant, images, g.unmatched, warnings, ends)
     _write_report(content / "reports" / f"{number}.md", result, g.cd_name, epub_name)
     return result
+
+
+def _printed_meta(printed: dict) -> dict:
+    """For issue.json: what a look at the printed issue settled, for the to-recover list."""
+    if "olcu" not in printed and not printed.get("missing"):
+        return {}
+    missing = [{"page": m["page"], "title": m["title"]} for m in printed.get("missing") or []]
+    return {"printed": {"olcu": printed.get("olcu"), "missing": missing}}
 
 
 _AUTHOR_LINE = re.compile(r"^author: *(.*)$", re.M)
