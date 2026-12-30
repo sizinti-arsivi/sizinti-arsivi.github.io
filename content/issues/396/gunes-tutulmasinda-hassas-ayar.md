@@ -7,8 +7,8 @@ issue: 396
 volume: 33
 year: 2012
 month: 1
-page: null
-page_end: null
+page: 600
+page_end: 601
 section: null
 category: fizik
 author: gokay-goktolga
@@ -40,6 +40,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Güneş tutulması, Ay'ın Dünya ile Güneş arasına girmesi ile meydana gelen bir gökyüzü hâdisesidir. Bu hâdise, eski medeniyetlerden beri, insanoğlunun hep ilgisini çekmiş ve her zaman tefekküre açık bir konu olmuştur. Meselâ, bir Ay tutulması neden Dünya'da gece olan her yerden izlenebilir? Diğer yandan Güneş tutulmasının Dünya üzerinde izlenmesi niçin sadece 300 km. çaplı bir koridor ile sınırlıdır? Güneş tutulması iki şarta bağlıdır: Birincisi Ay yörüngesinin Dünya'nın yörünge düzlemi ile çakışması, ikincisi de Ay'ın yeni ay durumunda olmasıdır. Belki yılda 12 ay olmasına bağlı olarak 12 defa güneş tutulması beklenebilir; fakat yörünge düzlemleri arasındaki beş derecelik açı, bu çakışmayı seyrek hâle getirmektedir. Bir Güneş tutulmasında Ay'ın Dünya üzerine düşen gölge çapı, 300 km. iken Ay tutulmasında Dünya'nın ay üzerine düşen gölge çapı 12.000 km'dir.

@@ -8,16 +8,14 @@
     "front": {
       "src": "cover-front.webp",
       "thumb": "cover-front-tn.webp",
-      "width": 108,
-      "height": 151,
-      "note": "thumbnail"
+      "width": 1181,
+      "height": 1654
     },
     "back": {
       "src": "cover-back.webp",
       "thumb": "cover-back-tn.webp",
-      "width": 1180,
-      "height": 1653,
-      "note": "no-logo"
+      "width": 1181,
+      "height": 1654
     }
   },
   "articles": [
@@ -25,18 +23,36 @@
     "bunama-ve-alzheimer-hastaligi",
     "yabanci-muzik-kulturu-ve-dusundurdukleri",
     "medeniyetlerin-catismasi-mi-diyalogu-mu",
-    "barla-bir-dilin-insasina-dogru-kitaplik",
     "vucuttan-gelen-alarm-hapsirma",
+    "barla-bir-dilin-insasina-dogru-kitaplik",
     "avrupadaki-osmanli-bascarsi",
     "tecrid",
     "gunes-tutulmasinda-hassas-ayar",
     "2-abdulhamidin-ittihad-i-islam-siyaseti",
     "hosgoru-medeniyetinin-kaynagi",
+    "fosillerden-senaryo-uretme-bilim-yaratilis-diyor-15",
     "istanbul-bogazi-ile-halicin-donmasi",
-    "fosilden-senaryo-uretme-bilim-yaratilis-diyor-15",
     "saglik-bilim-teknoloji"
   ],
   "olcu": null,
+  "pdf": {
+    "file": "sizinti-396-ocak-2012.pdf",
+    "bytes": 5559195,
+    "pages": 52
+  },
+  "printed": {
+    "olcu": false,
+    "missing": [
+      {
+        "page": 615,
+        "title": "Bulmaca"
+      },
+      {
+        "page": 618,
+        "title": "Damlalar"
+      }
+    ]
+  },
   "sources": {
     "cd": null,
     "epub": "epub-2009-2013"

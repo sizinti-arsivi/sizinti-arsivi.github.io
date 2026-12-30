@@ -7,8 +7,8 @@ issue: 396
 volume: 33
 year: 2012
 month: 1
-page: null
-page_end: null
+page: 616
+page_end: 617
 section: null
 category: saglik
 author: i-hakki-ihsanoglu
@@ -33,6 +33,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Düşük Vücut Ağırlığı Alzheimer Hastalığının Erken Bir Bulgusu Olabilir

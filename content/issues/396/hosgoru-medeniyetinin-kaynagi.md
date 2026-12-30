@@ -7,8 +7,8 @@ issue: 396
 volume: 33
 year: 2012
 month: 1
-page: null
-page_end: null
+page: 607
+page_end: 609
 section: null
 category: tarih
 author: osman-nuri-suzen
@@ -45,6 +45,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 13-14 yaşlarındaydım. Ortaokul yıllarımdı. Evimizin karşısında neşeli, orta yaşlı bir manav vardı. Komşu esnaflarla iyi geçinir ve mahalleli tarafından sevilirdi. Herkes onu "Ermeni Dursun" diye tanırdı. Hoş, yüzüne karşı kimse öyle demezdi; ama gıyabında öyle söylenirdi. Dursun Amca Ermeni olmasına Ermeni'ydi, onun hâricinde her şeyiyle bizdendi. Müslüman'dı ve dini bütün bir insandı. Ermeni bir ailede doğmuş, çocuk yaşında yetim ve öksüz kalmıştı. Yaşadığı topraklardan göç başlayınca, ailesi onu götürememiş; Müslüman bir aileye emanet etmişti. Teslim alan aile onu kendi çocuklarından ayırmamış, miras kalan mallarına da hiç el sürmemişti. Dursun Amca'yı büyütmüşler, onu bir Müslüman Türk kızıyla evlendirmişler, ne kadar malı varsa kendisine iade etmişlerdi. Yanında büyüdüğü ailenin çocuklarını kardeş bilirdi. Birbirleriyle irtibatı hiç kesmemişlerdi. Yaşadığı bu beldede, ne onu büyüten aileden, ne ahaliden baskı görmüş ve ne de bir ayrıma tâbi tutulmuştu. Nihayet bu şirin Karadeniz sahil kasabasının sevilen bir esnafı olarak hayatını devam ettirmişti.

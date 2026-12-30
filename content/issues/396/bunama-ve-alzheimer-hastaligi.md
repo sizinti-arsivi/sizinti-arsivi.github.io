@@ -7,8 +7,8 @@ issue: 396
 volume: 33
 year: 2012
 month: 1
-page: null
-page_end: null
+page: 579
+page_end: 583
 section: null
 category: saglik
 author: kemal-serce
@@ -58,6 +58,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Her canlı gibi, insanoğlunun da Yaratıcı tarafından takdir edilmiş ve ölümle neticelenen fıtrî bir ömrü vardır. İnsan, yaşamayı sever, ölümden pek hoşlanmaz. İnsanın ömrünün sona ermesinden mütevellit haksız şekvalarının Rahîm-i Mutlak'a (celle celâlühü) yönelmemesi için birtakım musibet ve hastalıklar ölüme perde kılınmıştır. Ölüme yol açan binlerce hastalık vardır.

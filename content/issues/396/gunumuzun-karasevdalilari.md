@@ -7,13 +7,13 @@ issue: 396
 volume: 33
 year: 2012
 month: 1
-page: null
-page_end: null
+page: 574
+page_end: 578
 section: basyazi
 category: null
 author: m-fethullah-gulen
 author_title: null
-byline: null
+byline: Sızıntı
 images:
 - gunumuzun-karasevdalilari-1.webp
 glosses:
@@ -59,9 +59,10 @@ text_missing: null
 to_check: []
 sources:
   text: epub
-  author: epub
+  author: print
   section: epub
   glosses: epub
+  page: print
 ---
 
 Yüksek düşünceleri, yüce gayeleri, büyük ve evrensel projeleri ancak, her zaman yüksek uçabilen, uzun soluklu; yürüdüğü yolda hız kesmeden yürüyen, durduğu yerde kararlı duran, uhrevî zevklerle gerilmiş karasevdalılar gerçekleştirebilir. Şimdilerde bizim şuna buna değil, bu seviyede düşünen, inanan, düşüncelerini hayata geçirerek önce kendi milletini, sonra da bütün insanlığı aydınlığa çıkarıp, onların Hak'la buluşmalarını sağlayabilen, kendini hakikate adamış ruhlara ihtiyacımız var. Düşünülmesi gerekli olan şeyleri düşünüp, bilinmesi icap eden şeyleri bilen, bildiklerini hemen pratiğe dönüştüren ve bütün ölü ruhları yeni bir "ba'sü ba'del mevt"e hazırlama azmiyle Sûr'u dudağında İsrâfil gibi gezen; gezip her yerde herkese hayat üfleyen; ifade kabiliyeti var ise beyan gücüyle, eli kalem tutuyorsa kalemin diliyle, bediiyyâta açıksa herhangi bir sanatın desen ve çizgileriyle, şairse şiirin sihriyle, mûsıkîşinassa değişik beste ve nağmelerin büyüsüyle her zaman ruhunun ilhamlarını haykıran, her fırsatta iç ihsasla-rını seslendiren, dili gönlünün derinliklerine bağlı, gönlü de samimiyetle çarpan en yüce hakikate adanmış ruhlara...

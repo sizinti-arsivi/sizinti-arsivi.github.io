@@ -7,8 +7,8 @@ issue: 396
 volume: 33
 year: 2012
 month: 1
-page: null
-page_end: null
+page: 594
+page_end: 597
 section: null
 category: tarih
 author: murat-duman
@@ -49,6 +49,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Asırlardır farklı millet ve dinlere mensup insanlara ev sahipliği yapması münasebetiyle "Avrupa'nın Kudüs'ü" olarak vasıflandırılan Bosna-Hersek'in başşehri Saraybosna'ya bir grup arkadaşımızla birlikte gerçekleştirdiğimiz ziyaret, hepimizde derin izler bıraktı. Saraybosna'nın merkezindeki Başçarşı, bizim kültürümüzden ve mimarimizden izler taşıyan bir mekân.

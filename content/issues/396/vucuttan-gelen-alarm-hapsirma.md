@@ -7,8 +7,8 @@ issue: 396
 volume: 33
 year: 2012
 month: 1
-page: null
-page_end: null
+page: 590
+page_end: 592
 section: null
 category: saglik
 author: adem-arikanli
@@ -50,6 +50,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Kokuları algılama ve havayı akciğerlere hazır hâle getirmede vazifeli olan burunda, hikmetli bir yaratılış vardır. Burnumuz, bütün vücudu koruma ve vücudun ahenkli çalışmasına yardımcı olma işlerinde de vazifelidir.

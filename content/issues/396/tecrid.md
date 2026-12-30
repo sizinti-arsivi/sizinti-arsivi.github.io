@@ -7,8 +7,8 @@ issue: 396
 volume: 33
 year: 2012
 month: 1
-page: null
-page_end: null
+page: 598
+page_end: 599
 section: kalbin-zumrut-tepeleri
 category: kalbin-zumrut-tepelerinde
 author: m-fethullah-gulen
@@ -43,6 +43,7 @@ sources:
   section: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Soymak, soyulmak, yalnız bırakmak ve her şeyden el-etek çekmek mânâlarına gelen tecrîd; enfüsî olarak cismanî ve bedenî arzulardan bütün bütün sıyrılmak, âfâkî olarak da kalben, Allah'tan gayrı (mâsivâ) her şeyden yüz çevirip, sadece ve sadece O'na yönelme; yönelip zâhirini mal ü menâlden, bâtınını da O'ndan başkasına gönül verme dağınıklığından, O'na gönül verirken de karşılık bekleme gibi garazlardan-ivazlardan pak tutmaktır ki, işte bu mülâhazaların kahramanına da "ehl-i tecrîd" denir.

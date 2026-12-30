@@ -7,8 +7,8 @@ issue: 396
 volume: 33
 year: 2012
 month: 1
-page: null
-page_end: null
+page: 602
+page_end: 606
 section: null
 category: tarih
 author: ahmet-urguplu
@@ -58,6 +58,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Osmanlı tarihinde; "Biz canımızı Müslümanların ittihadı uğruna feda etmiş bir milletiz." diyen 1. Selim, Kanunî, Barbaros, Sokullu gibi padişahlar ve devlet adamları hayatlarını Müslümanların birleştirilmesine adamışlardır. Özellikle 19. yüzyıl sonunda gerek Osmanlı Devleti'nin içinde bulunduğu durum gerekse devletlerarası siyasî dengelerin değişmesi neticesinde bazı siyaset yazarlarıyla devlet adamlarının Batı emperyalizmi karşısında, Müslüman kimliğini ve kültürünü korumak üzere İttihad-ı İslâm (İslâm Birliği) fikrini savunmaya başladıkları görülür.1 Batı kaynaklarında yaygın kanaat, İttihad-ı İslâm fikrinin 1870'li yılların sonuna doğru arttığı ve 2. Abdülhamid tarafından tatbikata konulduğudur. Gerçekte bu tâbir Abdülhamid'den önceki Osmanlı padişahları tarafından kullanılmaktaydı. Sultan Abdülaziz'in son zamanlarında "İbret" ve "Basiret" gibi gazeteler ve "Cemiyet-i İhyâ-yı İslâm" gibi dernekler, bu fikri hararetli bir şekilde tartışmaya başladılar.2

@@ -7,8 +7,8 @@ issue: 396
 volume: 33
 year: 2012
 month: 1
-page: null
-page_end: null
+page: 586
+page_end: 589
 section: null
 category: ictimai
 author: cemal-inan
@@ -48,6 +48,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Samuel P. Huntington 1993 yılında "Medeniyetler Çatışması" tezini paylaştığında, ilmî çevrelerden ciddi eleştiriler almış ve sözkonusu tez, akademik dünyada pek kabul görmemişti.

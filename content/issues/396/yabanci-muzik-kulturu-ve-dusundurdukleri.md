@@ -7,8 +7,8 @@ issue: 396
 volume: 33
 year: 2012
 month: 1
-page: null
-page_end: null
+page: 584
+page_end: 585
 section: null
 category: inceleme
 author: muhammet-mertek
@@ -43,6 +43,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Bir pazar akşamı İstanbul dönüşü Düsseldorf'tan Hamm şehrine doğru hızlı trene bindim. Tren pek kalabalık değildi. Etrafımda yalnızca beş genç vardı. Biri iki koltuk ileride yüzü bana dönük, ikisi sol tarafımda karşılıklı oturuyordu. Biri arka sol koltuktaydı, diğeri de tam karşımda. Yaşlarını 16–22 arasında tahmin ettiğim ve birbirlerini tanımayan beş gencin ortak noktası, kulaklıkla müzik dinlemeleriydi. İster istemez insanın aklına bu gençlerin nasıl bir müzik dinledikleri sorusu geliyor.

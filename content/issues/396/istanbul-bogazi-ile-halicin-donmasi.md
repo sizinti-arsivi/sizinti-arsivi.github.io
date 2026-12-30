@@ -7,8 +7,8 @@ issue: 396
 volume: 33
 year: 2012
 month: 1
-page: null
-page_end: null
+page: 614
+page_end: 614
 section: null
 category: tarih
 author: mehmet-haleoglu
@@ -33,6 +33,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 İstanbul tarih boyunca değişik iklim şartlarının tezahürlerini yaşamıştır. Her ne kadar Akdeniz iklim şartlarının tesiri altında bir şehir olduğu düşünülse de, coğrafî konumu sebebiyle görülen farklı iklim hâdiseleri bu kanaati değiştirmektedir. Onun için İstanbul'u belirli bir iklimin çerçevesine sıkıştırmak kolay değildir. Şehrin iklim özelliği, her yıl farklılık gösterebilmektedir. İstanbul iklimi üzerinde tesirli dört unsur vardır: Akdeniz, Karadeniz, Balkanlar ve Anadolu. Bu bölgelerden biri veya birkaçında oluşan yüksek basınç, rüzgârları meydana getirmekte; bu rüzgârlar da Boğaz'ın geçiş alanından faydalanarak İstanbul üzerinde esmekte ve şehrin ikliminde büyük tesirler meydana getirmektedir. Bu sebeple İstanbul'da, Balkanlar ve Anadolu üzerindeki yüksek basınçların sebep olduğu sert kışların yaşanması ve bunun neticesinde Boğaz'ın buzlarla kaplanması şaşırtıcı olmamaktadır.

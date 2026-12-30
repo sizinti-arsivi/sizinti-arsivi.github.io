@@ -7,8 +7,8 @@ issue: 396
 volume: 33
 year: 2012
 month: 1
-page: null
-page_end: null
+page: 592
+page_end: 593
 section: null
 category: inceleme
 author: nihat-dagli
@@ -35,6 +35,7 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
 ---
 
 Tanzimat, Meşrutiyet ve Cumhuriyet... Selçuklu ve Osmanlı formu içinde hayat bulmuş bir İslâm pratiğinden düşüşü işaretleyen bir süreç. Mağlubiyetin, çözülüşün ve yeni bir şekil almanın düşünülmesi... Mağlup, o güne kadar yaslandığı ve kendisini belirleyen 'şey' konusunda şüpheler yaşamış. Bu mağlubiyette vakar değil, değersizlik hissi ağır basmış. Bir kez daha o tecrübe gerçekleşmiş; mağlup, galip görünenin yoluna ve meşrebine yönelmiş. Batılı ülkelerin ve değerlerin sadmesine uğramış Osmanlı; Tanzimat, Meşrutiyet ve Cumhuriyet izleğinden geçmiş.

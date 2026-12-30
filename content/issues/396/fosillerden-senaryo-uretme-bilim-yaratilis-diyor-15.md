@@ -1,22 +1,22 @@
 ---
 id: 541
 source: epub-2009-2013
-title: Fosilden Senaryo Üretme (Bilim 'Yaratılış' Diyor - 15)
-slug: fosilden-senaryo-uretme-bilim-yaratilis-diyor-15
+title: Fosillerden Senaryo Üretme (Bilim 'Yaratılış' Diyor - 15)
+slug: fosillerden-senaryo-uretme-bilim-yaratilis-diyor-15
 issue: 396
 volume: 33
 year: 2012
 month: 1
-page: null
-page_end: null
+page: 610
+page_end: 613
 section: null
 category: bilim-felsefesi
 author: arif-sarsilmaz
 author_title: Prof.Dr.
 byline: null
 images:
-- fosilden-senaryo-uretme-bilim-yaratilis-diyor-15-1.webp
-- fosilden-senaryo-uretme-bilim-yaratilis-diyor-15-2.webp
+- fosillerden-senaryo-uretme-bilim-yaratilis-diyor-15-1.webp
+- fosillerden-senaryo-uretme-bilim-yaratilis-diyor-15-2.webp
 glosses:
   Fosilden: fosil
   Meselâ: mesel
@@ -43,11 +43,13 @@ sources:
   author: epub
   category: epub
   glosses: epub
+  page: print
+  title: print
 ---
 
 Fosilden Senaryo Üretme
 
-![](fosilden-senaryo-uretme-bilim-yaratilis-diyor-15-1.webp){width=600 height=428}
+![](fosillerden-senaryo-uretme-bilim-yaratilis-diyor-15-1.webp){width=600 height=428}
 
 Evrimcilerin en iyi yaptıkları iş, noktaları birleştirip çizgiler çizerek senaryo üretmektir. Onlar boşluktaki iki noktayı işlerine geldiği şekilde birleştirerek bir çizgi çizerler ve sonra da bu çizgiyi gerçek kabul edip üzerine bir sürü plân inşa ederler. Bulunan fosilleri nokta kabul edersek, bu noktaları birleştiren çizgiler, evrimcilere göre soyun evrimci menşeini belirler. Tabiî ki bu noktaların mantıklı bir şekilde bağlanması gerekmektedir ve en önemlisi bu çizgi üzerinde çok sayıda noktanın (veya fosilin) bulunması lâzımdır. Bu yüzden, fosil kayıtlarındaki boşluklar ve eksik halkalar, evrim için problem oluşturmaktadır. Evrimci bir biyolog olan Douglas J. Futuyma'ya göre: "Memelilerin menşei sürüngenlerden gelmektedir. Sürüngenlerle memeliler arasındaki boşluk, memeli benzeri sürüngenlere ait fosiller tarafından kesin olarak doldurulmuştur ve burada herhangi bir boşluk yoktur. Memeli benzeri sürüngenlerin incelenmesi (Futuyma'nın hüsn-ü şehadetiyle) özelliklerin nasıl yüksek derecede değişime uğrayıp yeni fonksiyonlara hizmet edebildiğini göstermektedir."1
 
@@ -61,7 +63,7 @@ Kafataslarının morfolojik seriler hâlinde benzerliklerine göre dizilmesi, ge
 
 Meselâ, eğer memeliler bu soylardan sadece birinden meydana geldiyse, o zaman diğerleri kimin atası olacaktır. Eğer çok sayıda birbiri ile alâkasız tür, aynı memeli benzeri özelliklere sahip olarak "gerçek ata" kabul ediliyorsa, bu özelliklerin atalığa ait bir delil olması nasıl inandırıcı olabilir? Memeli benzeri özellikler, ortak ata ile ilişkili olmadan ortaya çıkamaz mı? Benzer veya ortak özellikler, ille de bir Darwinci yorum mu gerektirmektedir? Yoksa, Darwinci bir yorumu göstermek için hususen mi seçilmiştir? Bazı evrimcilerin iddia ettiği gibi, memeliler birçok kere çok sayıda farklı therapsid'den türemişse, tesadüfî ve gelişigüzel ortaya çıkan mutasyonların, kertenkelenin kafa kemiklerini bir heykeltıraş gibi yontarak memeli kulağında harika şekilde bir araya getirilmiş orta kulak kemikçiklerini birbirinden bağımsız olarak ortaya çıkarması imkân hârici bir durumdur.
 
-![](fosilden-senaryo-uretme-bilim-yaratilis-diyor-15-2.webp){width=600 height=420}
+![](fosillerden-senaryo-uretme-bilim-yaratilis-diyor-15-2.webp){width=600 height=420}
 
 Memeli kulağının öne sürülen evrimine daha yakından bakalım. Therapsid'lerin kafatasının ve alt çene kemiğinin, ilk memelilerinkine benzer (homolog) olduğu söylenir. Sürüngenlerin alt ve üst çeneleri, memelilerde bulunmayan iki kemikle birbirine eklemlenir. Darwin teorisine göre, bu iki kemiğin yeri modifikasyonların aktarılması sırasında, memelilerin orta kulağı olarak değişmiştir (Resim–2). Darwinciler bu hâdiseyi sürüngenlerin çene kemiklerinin, memelilerin kulağındaki yeni yerine "göç etmesi" olarak ifade ederler. Ancak, böyle hayret verici bir sürece dâir hiçbir fosil kaydı yoktur. Neo-Darwinci tabiî seleksiyon mekanizmasının da, tesadüfî genetik değişmeler üzerinde çalışarak, bu kemiklerin ne şekilde hareket ettiğine, çok özel yeni şekiller aldığına ve yeni bir yere en uygun biçimde yerleştiğine dâir hiçbir delil ve ikna edici izahı yoktur. Şöyle bir fikir yürütelim: bu değişimi yapmak için, önce bu kemiklerden birisinin, alt çene kemiğinden kafatasının orta kulak kısmına, çene eklemini atlayarak geçmesi gerekmektedir. Daha sonra ise, Neo-Darwinci akıllı ve şuurlu bir mekanizmanın(!) bu kemikleri yeniden şekillendirerek, yüksek derecede özelleştirmesi lâzımdır. Zîrâ bu orta kulak kemikçikleri son derece ölçülü, hesaplı ve plânlı inşa edilmiştir. Sesin iç kulağa en verimli şekilde iletilmesi için ayarlanması bu kemikler vasıtasıyla yapılır (Resim–3). Bu derece hassas ve hususi yapıların kendi kendine, herhangi bir akıl, ilim ve irade gerektirmeden, tesadüfen ve birden çok kereler meydana geldiğini iddia etmenin ideolojik bir saplantıdan başka bir izahı olabilir mi? Bu yüzden, memeli kulağının, sürüngen çenesinden evrimleştiğine dâir deliller çok zayıftır; dolayısıyla evrimin sürüngen çene kemiklerini, memeli kulağına nasıl göç ettirdiğine dâir hiçbir delilin olmadığını söyleyebiliriz.
 
