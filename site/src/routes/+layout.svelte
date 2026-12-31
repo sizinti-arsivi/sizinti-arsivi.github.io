@@ -20,6 +20,7 @@
 		},
 		{ href: href('/yazar'), label: 'Yazarlar', match: (p: string) => p.startsWith('/yazar') },
 		{ href: href('/konu'), label: 'Konular', match: (p: string) => p.startsWith('/konu') },
+		{ href: href('/dinle'), label: 'Dinle', match: (p: string) => p.startsWith('/dinle') },
 		{ href: href('/ara'), label: 'Ara', match: (p: string) => p.startsWith('/ara') }
 	];
 </script>
@@ -87,7 +88,8 @@
 	}
 	nav {
 		display: flex;
-		gap: 1.5rem;
+		flex-wrap: wrap;
+		gap: 0.4rem 1.5rem;
 		font-family: var(--display);
 		font-variant: small-caps;
 		letter-spacing: 0.08em;
@@ -105,6 +107,14 @@
 	nav a[aria-current='page'] {
 		color: var(--red);
 		border-bottom-color: var(--red);
+	}
+	/* five items on one line of a phone */
+	@media (max-width: 30rem) {
+		nav {
+			column-gap: 0.9rem;
+			letter-spacing: 0.04em;
+			font-size: 1rem;
+		}
 	}
 	.colophon {
 		max-width: 72rem;

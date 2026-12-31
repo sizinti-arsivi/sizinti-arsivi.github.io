@@ -586,6 +586,21 @@ cds:
       1307: {text: "epub", check: "text taken from the EPUB: compare with print", reason: "The CD holds the poem \"Yananlar\" (p. 311) here; the EPUB has the real text of \"Aşk\" (F)"}
       # G. Other findings
       985: {section: null, author: "Sızıntı", byline: null, check: "check the printed author of the review", reason: "A review of the book \"Ölçü veya Yoldaki Işıklar\" (p. 82), not the Ölçü column; author as printed (G)"}
+      # H. Two apostrophes for one (approved 2026-12-31)
+      5211: {title: "Beyin ve Sun'i Modeller", reason: "Two apostrophes in the source (H)"}
+      4833: {title: "Işık Evler 2 (Tulû'a Doğru)", reason: "Two apostrophes in the source (H); the text has \"tulû'a\""}
+      4947: {title: "Hakperest Bir Batılı: \"Kur'an Allah Kelamı\"", reason: "Two apostrophes in the source (H)"}
+      4955: {title: "20.y.y.'ın Modern Mankurtlaştırma Aracı TV", reason: "Two apostrophes in the source (H)"}
+      4972: {title: "20.y.y.'ın Modern Mankurtlaştırma Aracı TV (Televizyona Aykırı Bir Bakış 2)", reason: "Two apostrophes in the source (H)"}
+      4836: {title: "Pozitivizmin Türkiye'ye Girişi ve Modern Türk Edebiyatı Üzerine Tesirleri", reason: "Two apostrophes in the source (H)"}
+      4837: {title: "Sun'i Kan", reason: "Two apostrophes in the source (H)"}
+      4816: {title: "Pozitivizmin Türkiye'ye Girişi ve Modern Türk Edebiyatı Üzerindeki Tesirleri - 2", reason: "Two apostrophes in the source (H)"}
+      4828: {title: "Kutadgu Bilig'de Devlet Adamına Nasihatler", reason: "Two apostrophes in the source (H)"}
+      4854: {title: "Ma'bed", reason: "Two apostrophes in the source (H)"}
+      4879: {title: "Na't Geleneği ve Şefaat Ufku", reason: "Two apostrophes in the source (H)"}
+      4859: {title: "Batı'da İki Kitap Modeli", reason: "Two apostrophes in the source (H)"}
+      5027: {title: "Batı'dan Çok Önce", reason: "Two apostrophes in the source (H)"}
+      5057: {title: "Orta Doğu'da Dört Asırlık Barışın sonu", reason: "Two apostrophes in the source (H)"}
 
   cd-16-20:
     articles:

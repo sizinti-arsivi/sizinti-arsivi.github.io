@@ -324,3 +324,27 @@ export function categoryPage(slug: string): { slug: string; name: string; articl
 export function categoryEntries() {
 	return categoryIndex().map((c) => ({ slug: c.slug }));
 }
+
+export interface ListenPage {
+	count: number; // articles that can be listened to
+	hours: number; // a recording shared by several printings counts once
+	issues: { number: number; label: string; articles: ContentsEntry[] }[];
+}
+
+/** Every article with a recording, issue by issue. */
+export function listenPage(): ListenPage {
+	const seconds = new Map<string, number>();
+	const issues: ListenPage['issues'] = [];
+	let count = 0;
+	for (const a of allArticles()) {
+		if (!a.audio) continue;
+		count++;
+		seconds.set('link' in a.audio ? a.audio.link : a.audio.file, a.audio.seconds);
+		if (issues.at(-1)?.number !== a.issue) {
+			issues.push({ number: a.issue, label: getIssue(a.issue)!.label, articles: [] });
+		}
+		issues.at(-1)!.articles.push(entry(a));
+	}
+	const total = [...seconds.values()].reduce((sum, s) => sum + s, 0);
+	return { count, hours: Math.round(total / 3600), issues };
+}
