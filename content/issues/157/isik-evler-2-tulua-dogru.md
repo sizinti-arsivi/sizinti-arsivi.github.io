@@ -1,7 +1,7 @@
 ---
 id: 4833
 source: cd-11-15
-title: Işık Evler 2 (Tulu''a Doğru )
+title: Işık Evler 2 (Tulû'a Doğru)
 slug: isik-evler-2-tulua-dogru
 issue: 157
 volume: 14

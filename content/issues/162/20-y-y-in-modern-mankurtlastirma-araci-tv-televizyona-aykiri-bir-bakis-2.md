@@ -1,7 +1,7 @@
 ---
 id: 4972
 source: cd-11-15
-title: 20.y.y.''ın Modern Mankurtlaştırma Aracı TV (Televizyona Aykırı Bir Bakış 2)
+title: 20.y.y.'ın Modern Mankurtlaştırma Aracı TV (Televizyona Aykırı Bir Bakış 2)
 slug: 20-y-y-in-modern-mankurtlastirma-araci-tv-televizyona-aykiri-bir-bakis-2
 issue: 162
 volume: 14

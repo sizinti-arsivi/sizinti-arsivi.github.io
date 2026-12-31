@@ -1,7 +1,7 @@
 ---
 id: 4879
 source: cd-11-15
-title: Na''t Geleneği ve Şefaat Ufku
+title: Na't Geleneği ve Şefaat Ufku
 slug: nat-gelenegi-ve-sefaat-ufku
 issue: 166
 volume: 14

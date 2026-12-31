@@ -1,7 +1,7 @@
 ---
 id: 4836
 source: cd-11-15
-title: Pozitivizmin Türkiye''ye Girişi ve Modern Türk Edebiyatı Üzerine Tesirleri
+title: Pozitivizmin Türkiye'ye Girişi ve Modern Türk Edebiyatı Üzerine Tesirleri
 slug: pozitivizmin-turkiyeye-girisi-ve-modern-turk-edebiyati-uzerine-tesirleri
 issue: 163
 volume: 14

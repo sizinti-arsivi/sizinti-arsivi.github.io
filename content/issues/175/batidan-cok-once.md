@@ -1,7 +1,7 @@
 ---
 id: 5027
 source: cd-11-15
-title: Batı''dan Çok Önce
+title: Batı'dan Çok Önce
 slug: batidan-cok-once
 issue: 175
 volume: 15

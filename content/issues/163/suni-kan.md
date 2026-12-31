@@ -1,7 +1,7 @@
 ---
 id: 4837
 source: cd-11-15
-title: Sun''i Kan
+title: Sun'i Kan
 slug: suni-kan
 issue: 163
 volume: 14

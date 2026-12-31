@@ -1,7 +1,7 @@
 ---
 id: 4955
 source: cd-11-15
-title: 20.y.y.''ın Modern Mankurtlaştırma Aracı TV
+title: 20.y.y.'ın Modern Mankurtlaştırma Aracı TV
 slug: 20-y-y-in-modern-mankurtlastirma-araci-tv
 issue: 161
 volume: 14

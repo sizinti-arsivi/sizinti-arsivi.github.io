@@ -1,7 +1,7 @@
 ---
 id: 5057
 source: cd-11-15
-title: Orta Doğu''da Dört Asırlık Barışın sonu
+title: Orta Doğu'da Dört Asırlık Barışın sonu
 slug: orta-doguda-dort-asirlik-barisin-sonu
 issue: 180
 volume: 15

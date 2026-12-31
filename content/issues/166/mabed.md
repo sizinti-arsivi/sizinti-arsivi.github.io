@@ -1,7 +1,7 @@
 ---
 id: 4854
 source: cd-11-15
-title: Ma''bed
+title: Ma'bed
 slug: mabed
 issue: 166
 volume: 14

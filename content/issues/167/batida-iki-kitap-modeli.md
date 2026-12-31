@@ -1,7 +1,7 @@
 ---
 id: 4859
 source: cd-11-15
-title: Batı''da İki Kitap Modeli
+title: Batı'da İki Kitap Modeli
 slug: batida-iki-kitap-modeli
 issue: 167
 volume: 14

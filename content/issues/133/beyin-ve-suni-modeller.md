@@ -1,7 +1,7 @@
 ---
 id: 5211
 source: cd-11-15
-title: Beyin ve Sun''i Modeller
+title: Beyin ve Sun'i Modeller
 slug: beyin-ve-suni-modeller
 issue: 133
 volume: 12

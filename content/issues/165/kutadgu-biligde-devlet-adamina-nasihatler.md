@@ -1,7 +1,7 @@
 ---
 id: 4828
 source: cd-11-15
-title: Kutadgu Bilig''de Devlet Adamına Nasihatler
+title: Kutadgu Bilig'de Devlet Adamına Nasihatler
 slug: kutadgu-biligde-devlet-adamina-nasihatler
 issue: 165
 volume: 14
