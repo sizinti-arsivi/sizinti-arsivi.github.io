@@ -20,6 +20,7 @@ Specs, notes and decisions are in the private repository `sizinti-arsivi/workspa
 - Content is read at build time in `site/src/lib/server/` (server-only); pages get plain data from `#lib/server/pages.js`.
 - `{@html}` is only used for Markdown rendered at build time from our own `content/`, and for search excerpts built from our own pages.
 - No client-side navigation: `<body data-sveltekit-reload>` and the build deletes every `__data.json`. Don't add `goto()` or preloading without undoing both.
+- Every page has `<Seo>` (title, description, canonical, previews): a new page needs one, and a line in `routes/sitemap.xml/+server.ts`.
 - Search: Pagefind runs in `npm run build` (so `/ara/` only works on a build, not in `npm run dev`). Article pages carry a hidden ASCII copy of their text after a "⸻" marker so searches typed without Turkish letters work; `/ara/` maps matches back to the original for excerpts. Keep the marker and the copy in sync if the article page changes.
 - The article player is server-rendered markup (`Listen.svelte`) plus a plain script, `site/static/listen.js`, loaded only on pages with a recording. `npm run dev` and `http.server` don't have the recordings (they come from the repository `ses-1`).
 - Don't name classes after Tailwind utilities (`contents`, `hidden`, `table`, `block`, `flex`, `container`…), or after daisyUI components (`status`, `label`, `card`…) if daisyUI ever comes back. Tailwind finds the word in the source and adds a global rule: a `class="contents"` section got `display: contents` and broke the issue page grid.

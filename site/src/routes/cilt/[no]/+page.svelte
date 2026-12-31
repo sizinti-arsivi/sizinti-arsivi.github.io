@@ -1,13 +1,16 @@
 <script lang="ts">
 	import { href } from '#lib/href.js';
 	import type { PageProps } from './$types';
+	import Seo from '#lib/components/Seo.svelte';
 
 	let { data }: PageProps = $props();
 </script>
 
-<svelte:head>
-	<title>Cilt {data.volume} · {data.years} · Sızıntı Arşivi</title>
-</svelte:head>
+<Seo
+	title="Sızıntı cilt {data.volume} ({data.years}) · Sızıntı Arşivi"
+	description="Sızıntı dergisinin {data.volume}. cildi, {data.years}: {data.issues.length} sayının kapakları, içindekiler ve bütün yazıları."
+	image={data.issues.find((i) => i.cover)?.cover?.src}
+/>
 
 <main class="page-wrap">
 	<p class="page-kicker"><a href={href('/')}>Ciltler</a></p>

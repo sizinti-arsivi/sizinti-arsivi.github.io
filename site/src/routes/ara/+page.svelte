@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
+	import Seo from '#lib/components/Seo.svelte';
 
 	interface ResultData {
 		url: string;
@@ -152,8 +153,10 @@
 		);
 </script>
 
+<Seo title="Ara · Sızıntı Arşivi" description="Sızıntı dergisinin bütün yazılarında arama." />
+
 <svelte:head>
-	<title>Ara · Sızıntı Arşivi</title>
+	<meta name="robots" content="noindex" />
 </svelte:head>
 
 <main class="page-wrap page-narrow">

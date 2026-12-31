@@ -2,6 +2,8 @@
 	import { href } from '#lib/href.js';
 	import CoverDialog from '#lib/components/CoverDialog.svelte';
 	import type { PageProps } from './$types';
+	import Seo from '#lib/components/Seo.svelte';
+	import { shorten } from '#lib/format.js';
 
 	let { data }: PageProps = $props();
 	let { issue, covers, contents, olcu, pdf } = $derived(data);
@@ -15,9 +17,17 @@
 		Math.round((400 * c.full.height) / c.full.width);
 </script>
 
-<svelte:head>
-	<title>Sayı {issue.number} · {issue.label} · Sızıntı Arşivi</title>
-</svelte:head>
+<Seo
+	title="Sızıntı {issue.label}, sayı {issue.number} · Sızıntı Arşivi"
+	description={shorten(`Sızıntı dergisinin ${issue.label} sayısı (cilt ${issue.volume}, sayı ${issue.number}): ${data.contents.map((c) => c.title).join(', ')}`, 160)}
+	image={data.covers.front?.full.src}
+	data={{
+		'@type': 'PublicationIssue',
+		issueNumber: issue.number,
+		datePublished: `${issue.year}-${String(issue.month).padStart(2, '0')}`,
+		isPartOf: { '@type': 'Periodical', name: 'Sızıntı' }
+	}}
+/>
 
 <main class="issue">
 	<p class="dateline">{issue.label}<span>·</span>Yıl {issue.volume}<span>·</span>Sayı {issue.number}</p>

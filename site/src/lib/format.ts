@@ -56,3 +56,19 @@ export function issueLabel(number: number): string {
 	const year = 1979 + volume + (month === 1 ? 1 : 0);
 	return `${AYLAR[month - 1]} ${year}`;
 }
+
+/** Where the site is published: search engines and link previews need full addresses. */
+export const SITE_URL = 'https://sizinti-arsivi.github.io';
+
+/** The first words of a text, up to `max` characters. */
+export function shorten(text: string, max: number): string {
+	if (text.length <= max) return text;
+	const cut = text.slice(0, max);
+	return `${cut.slice(0, cut.lastIndexOf(' ')).replace(/[\s,;:.–-]+$/, '')}…`;
+}
+
+/** A schema.org description as the script tag search engines read. */
+export function jsonLd(data: Record<string, unknown>): string {
+	const json = JSON.stringify({ '@context': 'https://schema.org', ...data }).replace(/</g, '\\u003c');
+	return `<script type="application/ld+json">${json}</` + 'script>';
+}

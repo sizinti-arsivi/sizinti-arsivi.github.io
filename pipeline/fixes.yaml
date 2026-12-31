@@ -53,6 +53,7 @@ title_variants:
 # source. Names match as their page address does (dots, spaces and accents don't matter). Decided in
 # notes/author-names.md; the reason starts with the row there (A = proven by print, B = very likely).
 author_variants:
+  "H. Hüseyin Korkmaz": {names: ["H.Hüseyin Korkmaz"], reason: "One spelling of the initial, with a space (project owner, 2026-12-31); the sources have both"}
   "Safvet Senih": {names: ["S. Senih"], reason: "A1: text of 92 is signed \"Safvet Senih\", the database says S. Senih"}
   "C. Kemal Sümbül": {names: ["Kemal Sümbül", "Kemal Sünbül"], reason: "A2: banners of 151 and 156 and the byline of 206 print \"C. Kemal Sümbül\" where the database drops the C.; 141 prints \"C. Kemal Sünbül\""}
   "M. Sami Polatöz": {names: ["Sami Polatöz", "Mehmed Sami Polatöz", "Mehmet Sami Polatöz"], reason: "A3: banners of 148 and 149 print \"M. Sami Polatöz\" where the database says Sami"}

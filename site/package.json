@@ -9,7 +9,7 @@
 	},
 	"scripts": {
 		"dev": "vite dev",
-		"build": "vite build && node scripts/drop-page-data.mjs build && pagefind --site build",
+		"build": "vite build && node scripts/drop-page-data.mjs build && pagefind --site build && node scripts/drop-search-copy.mjs build",
 		"preview": "vite preview",
 		"prepare": "svelte-kit sync || echo ''",
 		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json",

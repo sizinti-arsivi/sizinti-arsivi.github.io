@@ -1,4 +1,4 @@
-# Crawling is allowed so crawlers can read the noindex tag on every page (src/app.html).
-# Blocking here would hide that tag and let bare URLs show up in results.
 User-agent: *
 Disallow:
+
+Sitemap: https://sizinti-arsivi.github.io/sitemap.xml

@@ -1,14 +1,18 @@
 <script lang="ts">
 	import { href } from '#lib/href.js';
 	import type { PageProps } from './$types';
+	import Seo from '#lib/components/Seo.svelte';
+	import { SITE_URL } from '#lib/format.js';
 
 	let { data }: PageProps = $props();
 </script>
 
-<svelte:head>
-	<title>Sızıntı Arşivi</title>
-	<meta name="description" content="Sızıntı dergisinin 1979–2016 arşivi: bütün sayılar, yazılar ve kapaklar." />
-</svelte:head>
+<Seo
+	title="Sızıntı Dergisi Arşivi (1979–2016): bütün sayılar ve yazılar"
+	description="Sızıntı dergisinin 1979–2016 yılları arasında çıkan 449 sayısı: bütün yazılar, kapaklar ve görseller. Okuyun, arayın, dinleyin."
+	image={data.volumes[0]?.cover?.src}
+	data={{ '@type': 'WebSite', name: 'Sızıntı Arşivi', alternateName: 'Sızıntı Dergisi Arşivi', url: `${SITE_URL}/`, inLanguage: 'tr' }}
+/>
 
 <main class="home">
 	<section class="intro">

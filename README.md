@@ -18,7 +18,7 @@ Files here mention `specs/` (scope and design) and `notes/` (findings and decisi
 
 ## Status
 
-All 449 issues are in. The site is not listed in search engines for now.
+All 449 issues are in. The site is open to search engines (`docs/deploy.md`).
 
 ## Rights
 

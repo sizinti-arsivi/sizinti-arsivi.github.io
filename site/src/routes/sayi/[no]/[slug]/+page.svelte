@@ -1,8 +1,9 @@
 <script lang="ts">
 	import { href } from '#lib/href.js';
 	import Listen from '#lib/components/Listen.svelte';
-	import { issueLabel } from '#lib/format.js';
+	import { SITE_URL, issueLabel } from '#lib/format.js';
 	import type { PageProps } from './$types';
+	import Seo from '#lib/components/Seo.svelte';
 
 	let { data }: PageProps = $props();
 	let { issue, article, opening, html, aphorisms, prev, next, isOlcu, recording } = $derived(data);
@@ -12,9 +13,23 @@
 	const articleHref = (slug: string) => href('/sayi/[no]/[slug]', { no, slug });
 </script>
 
-<svelte:head>
-	<title>{article.title} · Sayı {issue.number} · Sızıntı Arşivi</title>
-</svelte:head>
+<Seo
+	title="{article.title} · Sızıntı, sayı {issue.number}"
+	description={data.description}
+	image={data.image}
+	type="article"
+	data={{
+		'@type': 'Article',
+		headline: article.title,
+		...(article.authorSlug !== 'bilinmiyor' && article.author !== 'Sızıntı'
+			? { author: { '@type': 'Person', name: article.author, url: `${SITE_URL}${href('/yazar/[slug]', { slug: article.authorSlug })}` } }
+			: {}),
+		...(data.image ? { image: `${SITE_URL}${data.image}` } : {}),
+		datePublished: `${issue.year}-${String(issue.month).padStart(2, '0')}`,
+		inLanguage: 'tr',
+		isPartOf: { '@type': 'PublicationIssue', issueNumber: issue.number, isPartOf: { '@type': 'Periodical', name: 'Sızıntı' } }
+	}}
+/>
 
 <!-- Pagefind indexes this page body only; data-pagefind-* attributes give search results their metadata and filters. -->
 <main class="article" data-pagefind-body>
@@ -78,7 +93,8 @@
 
 	<!-- The same text without Turkish letters, so searches typed in ASCII ("isik") find "ışık". Not shown.
 	     "⸻" marks where the copy starts: the search page maps a match in the copy back to the original
-	     text to show a Turkish snippet (src/routes/ara/+page.svelte). -->
+	     text to show a Turkish snippet (src/routes/ara/+page.svelte).
+	     The build removes it once the search index is made (scripts/drop-search-copy.mjs). -->
 	<div hidden data-pagefind-weight="0.1">⸻ {data.asciiText}</div>
 
 	{#if article.republishedIn.length || article.firstPublishedIn}

@@ -48,6 +48,9 @@
 		<strong>Sızıntı Arşivi</strong> · Aylık ilim-kültür dergisi Sızıntı’nın 1979–2016 yılları arasında yayımlanan
 		sayıları. Yazılar dergide yayımlandığı gibidir.
 	</p>
+	<p>
+		Yazıların hakları yazarlarına ve hak sahiplerine aittir. Bu, kâr amacı gütmeyen gönüllü bir arşivdir.
+	</p>
 </footer>
 
 <style>

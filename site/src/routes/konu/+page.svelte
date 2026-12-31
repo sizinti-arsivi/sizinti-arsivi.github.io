@@ -1,13 +1,15 @@
 <script lang="ts">
 	import { href } from '#lib/href.js';
 	import type { PageProps } from './$types';
+	import Seo from '#lib/components/Seo.svelte';
 
 	let { data }: PageProps = $props();
 </script>
 
-<svelte:head>
-	<title>Konular · Sızıntı Arşivi</title>
-</svelte:head>
+<Seo
+	title="Konular · Sızıntı Arşivi"
+	description="Sızıntı dergisinin yazıları konularına göre: {data.categories.length} konu, 1979–2016."
+/>
 
 <main class="page-wrap">
 	<h1 class="page-title">Konular</h1>

@@ -47,7 +47,11 @@ A separate workflow, `.github/workflows/pipeline-tests.yml`, runs the pipeline's
 
 ## Search engines
 
-The site is kept out of search results for now: every page carries `<meta name="robots" content="noindex, nofollow">` (in `site/src/app.html`). `robots.txt` still allows crawling, so crawlers can read that tag. When the project owner decides to open the site to search engines, delete the meta line and deploy.
+The site is open to search engines since 2026-12-31. Every page has a title, a description, its canonical address and link-preview tags (`site/src/lib/components/Seo.svelte`); `/sitemap.xml` lists all pages worth finding and `robots.txt` points to it. The search page and the 404 page are `noindex`.
+
+- To close the site again, add `<meta name="robots" content="noindex, nofollow" />` to `site/src/app.html` and deploy. Leave `robots.txt` open, so that crawlers can read the tag.
+- The article pages hold a hidden copy of their text for our own search. The build removes it once the index is made (`site/scripts/drop-search-copy.mjs`), because search engines may take hidden text for spam.
+- With a new address, change `SITE_URL` in `site/src/lib/format.ts` and the sitemap line in `site/static/robots.txt`.
 
 ## Custom domain (later)
 

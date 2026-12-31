@@ -1,6 +1,6 @@
 // Page data for issue and article pages, shared by every design. Plain serializable objects.
 import type { Article, Cover, CoverImage, Image, Issue } from '#lib/types.js';
-import { SECTIONS, audioUrl, bylineNote, formatPages, formatSize, formatTitle, imageUrl, pdfUrl } from '#lib/format.js';
+import { SECTIONS, audioUrl, bylineNote, formatPages, formatSize, formatTitle, imageUrl, pdfUrl, shorten } from '#lib/format.js';
 import { allArticles, authors, categories, getArticle, getIssue, issueArticles, issueNumbers, volumes } from './content';
 import { renderAphorisms, renderArticle } from './markdown';
 
@@ -52,6 +52,8 @@ export interface ArticlePage {
 	html: string;
 	aphorisms: string[] | null; // Ölçü only
 	asciiText: string; // title and text without Turkish letters, indexed for searches typed in ASCII
+	description: string; // for search engines: author, issue and the first words
+	image: string | null; // for link previews: the opening picture, or the issue's cover
 	prev: { slug: string; title: string } | null;
 	next: { slug: string; title: string } | null;
 }
@@ -167,6 +169,8 @@ export function articlePage(number: number, slug: string): ArticlePage | undefin
 		return t ? { slug: t.slug, title: t.title } : null;
 	};
 	const { opening, html } = renderArticle(number, a.body);
+	const text = plainText(html);
+	const by = authors[a.author] ? `${authors[a.author].name}, ` : '';
 	return {
 		issue: info(issue),
 		article: {
@@ -181,7 +185,9 @@ export function articlePage(number: number, slug: string): ArticlePage | undefin
 		opening,
 		html,
 		aphorisms: isOlcu ? renderAphorisms(number, a.body) : null,
-		asciiText: asciify(`${a.title} ${plainText(html)}`),
+		asciiText: asciify(`${a.title} ${text}`),
+		description: shorten(`${by}Sızıntı ${issue.label} (sayı ${number}). ${a.text_missing ? '' : text}`.trim(), 160),
+		image: opening?.src ?? cover(number, issue.covers.front)?.full.src ?? null,
 		prev: i > 0 ? link(order[i - 1]) : null,
 		next: i >= 0 && i < order.length - 1 ? link(order[i + 1]) : null
 	};
