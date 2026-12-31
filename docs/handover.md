@@ -1,6 +1,6 @@
 # Handover
 
-The archive is built to be handed to the rights holder, Çağlayan dergisi. Everything that holds state is listed here. Nothing else is needed: the site has no server, database or accounts of its own.
+The archive is built so that it can be handed over, for example to those who continue the magazine. Everything that holds state is listed here. Nothing else is needed: the site has no server, database or accounts of its own.
 
 ## What there is
 

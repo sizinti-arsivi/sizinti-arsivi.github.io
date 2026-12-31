@@ -47,11 +47,11 @@ A separate workflow, `.github/workflows/pipeline-tests.yml`, runs the pipeline's
 
 ## Search engines
 
-The site is kept out of search results for now: every page carries `<meta name="robots" content="noindex, nofollow">` (in `site/src/app.html`). `robots.txt` still allows crawling, so crawlers can read that tag. When the rights holder agrees to public listing, delete the meta line and deploy.
+The site is kept out of search results for now: every page carries `<meta name="robots" content="noindex, nofollow">` (in `site/src/app.html`). `robots.txt` still allows crawling, so crawlers can read that tag. When the project owner decides to open the site to search engines, delete the meta line and deploy.
 
 ## Custom domain (later)
 
-When the rights holder has a domain (e.g. `sizinti-arsivi.org`):
+When there is a domain (e.g. `sizinti-arsivi.org`):
 
 1. In Settings → Pages → Custom domain, enter the domain and save.
 2. At the domain's DNS provider, point it to GitHub Pages:

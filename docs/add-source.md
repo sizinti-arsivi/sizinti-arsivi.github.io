@@ -43,7 +43,7 @@ cds:
 - Spellings that should be the same everywhere go under `title_variants`.
 - One author under several names goes under `author_variants`: the name to show, the other names, a reason. It applies to every source.
 - Article IDs are unique **per CD only**, so fixes are listed under the CD's folder name.
-- Decisions are the project owner's (after handover, the rights holder's). Show the evidence and a suggestion first. Record the decision in `notes/` (private repository `workspace`, folder `sizinti/`) as well as in `fixes.yaml`.
+- Decisions are the project owner's (after a handover, the new owner's). Show the evidence and a suggestion first. Record the decision in `notes/` (private repository `workspace`, folder `sizinti/`) as well as in `fixes.yaml`.
 
 After changing `fixes.yaml`, re-import the issues it affects.
 

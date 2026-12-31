@@ -18,4 +18,10 @@ Files here mention `specs/` (scope and design) and `notes/` (findings and decisi
 
 ## Status
 
-All 449 issues are in. The site is not listed in search engines until the rights holder agrees.
+All 449 issues are in. The site is not listed in search engines for now.
+
+## Rights
+
+Yazıların hakları yazarlarına ve hak sahiplerine aittir. Bu, kâr amacı gütmeyen gönüllü bir arşivdir.
+
+The rights to the articles belong to their authors and rights holders. This is a non-profit archive made by volunteers.
