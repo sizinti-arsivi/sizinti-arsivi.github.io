@@ -1,8 +1,8 @@
 ---
 id: 163
 source: epub-2009-2013
-title: Ecdadımızın Mekke\'de Yaptığı Hizmetler
-slug: ecdadimizin-mekke-de-yaptigi-hizmetler
+title: Ecdadımızın Mekke'de Yaptığı Hizmetler
+slug: ecdadimizin-mekkede-yaptigi-hizmetler
 issue: 371
 volume: 31
 year: 2009
@@ -15,7 +15,7 @@ author: murat-duman
 author_title: null
 byline: null
 images:
-- ecdadimizin-mekke-de-yaptigi-hizmetler-1.webp
+- ecdadimizin-mekkede-yaptigi-hizmetler-1.webp
 glosses:
   Allah Resûlü'nün: allah-resulü
   Asr-ı Saadet'ten: asr-ı-saadet
@@ -61,7 +61,7 @@ sources:
 
 Müslüman olduktan sonra tarihte yepyeni bir sayfa açan Türk milleti, Büyük Selçuklular devrinden itibaren İslâm âleminde sözü geçen bir millet hâline gelmiştir. Daha Abbasîler devrinde idarî ve askerî bürokraside önemli vazifeler üstlenen Türkler, Haremeyn'e (mübarek Mekke ve Medine şehirlerine) büyük bir alâka ve hürmet göstermişlerdir.
 
-![](ecdadimizin-mekke-de-yaptigi-hizmetler-1.webp){width=500 height=153}
+![](ecdadimizin-mekkede-yaptigi-hizmetler-1.webp){width=500 height=153}
 
 Haremeyn hizmetlerinin başlaması
 

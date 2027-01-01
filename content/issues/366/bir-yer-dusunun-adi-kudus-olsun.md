@@ -1,7 +1,7 @@
 ---
 id: 96
 source: epub-2009-2013
-title: Bir Yer Düşünün, Adı \'Kudüs\' Olsun
+title: Bir Yer Düşünün, Adı 'Kudüs' Olsun
 slug: bir-yer-dusunun-adi-kudus-olsun
 issue: 366
 volume: 31
