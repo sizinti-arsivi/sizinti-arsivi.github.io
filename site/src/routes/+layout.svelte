@@ -51,6 +51,7 @@
 	<p>
 		Yazıların hakları yazarlarına ve hak sahiplerine aittir. Bu, kâr amacı gütmeyen gönüllü bir arşivdir.
 	</p>
+	<p>Soru, öneri ve katkılarınız için: <a href="mailto:sizinti-arsivi@proton.me">sizinti-arsivi@proton.me</a></p>
 </footer>
 
 <style>
@@ -130,6 +131,12 @@
 	.colophon p {
 		margin: 0 0 0.4rem;
 		max-width: 46rem;
+	}
+	.colophon a {
+		color: inherit;
+	}
+	.colophon a:hover {
+		color: var(--red);
 	}
 	.colophon strong {
 		color: var(--ink);
