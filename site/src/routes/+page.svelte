@@ -14,6 +14,11 @@
 	data={{ '@type': 'WebSite', name: 'Sızıntı Arşivi', alternateName: 'Sızıntı Dergisi Arşivi', url: `${SITE_URL}/`, inLanguage: 'tr' }}
 />
 
+<svelte:head>
+	<!-- Google Search Console checks this line from time to time: keep it -->
+	<meta name="google-site-verification" content="AdzkZOwfI7Oqw8UescE_mBK0yb55fEOVVnevTuNv8bQ" />
+</svelte:head>
+
 <main class="home">
 	<section class="intro">
 		<h1>Sızıntı Arşivi</h1>

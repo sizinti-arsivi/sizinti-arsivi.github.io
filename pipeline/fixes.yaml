@@ -681,6 +681,8 @@ epubs:
       769: {title: "Bir Moleküle Pek Çok Vazife: PROSTAGLANDİNLER", reason: "Title typo (A); the text: \"prostaglandin\""}  # issue 359
   epub-2009-2013:
     articles:
+      96: {title: "Bir Yer Düşünün, Adı 'Kudüs' Olsun", reason: "Stray backslashes in the source (approved 2026-12-31)"}  # issue 366
+      163: {title: "Ecdadımızın Mekke'de Yaptığı Hizmetler", reason: "Stray backslash in the source (approved 2026-12-31)"}  # issue 371
       18: {check: "a quotation mark in front of the first word was removed as stray: check that print has none", reason: "Stray quotation mark"}  # issue 361
       19: {check: "a quotation mark in front of the first word was removed as stray: check that print has none", reason: "Stray quotation mark"}  # issue 361
       22: {check: "a quotation mark in front of the first word was removed as stray: check that print has none", reason: "Stray quotation mark"}  # issue 361

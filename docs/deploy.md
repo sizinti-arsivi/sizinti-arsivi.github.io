@@ -51,6 +51,7 @@ The site is open to search engines since 2026-12-31. Every page has a title, a d
 
 - To close the site again, add `<meta name="robots" content="noindex, nofollow" />` to `site/src/app.html` and deploy. Leave `robots.txt` open, so that crawlers can read the tag.
 - The article pages hold a hidden copy of their text for our own search. The build removes it once the index is made (`site/scripts/drop-search-copy.mjs`), because search engines may take hidden text for spam.
+- The site is registered in Google Search Console through the `google-site-verification` line on the home page (`site/src/routes/+page.svelte`). A new owner adds a line of their own.
 - With a new address, change `SITE_URL` in `site/src/lib/format.ts` and the sitemap line in `site/static/robots.txt`.
 
 ## Custom domain (later)
